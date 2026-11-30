@@ -1,0 +1,16 @@
+linkage_status,n,median_guilders,median_rd,q25_rd,q75_rd,women,period
+linked to a census household,71,2000,833.3,400,1435.2,0,1744_1794
+not linked,176,3200,1333.3,666.7,2000,11,1744_1794
+verified person but no census observation,10,1400,583.3,404.2,1000,0,1744_1794
+linked to a census household,52,4800,2000,1333.3,2893.3,1,1795_1829
+not linked,122,5600,2333.3,1823.8,3333.3,15,1795_1829
+verified person but no census observation,1,12000,5000,5000,5000,0,1795_1829
+linked to a census household,233,1440,500,200,1470.4,1,all
+not linked,491,2500,1000,333.3,2000,44,all
+verified person but no census observation,73,1000,333.3,200,666.7,0,all
+linked to a census household,110,600,200,133.3,425,0,to_1743
+not linked,193,1000,333.3,133.3,666.7,18,to_1743
+verified person but no census observation,62,1000,333.3,200,666.7,0,to_1743
+linked to a census household,181,1000,333.3,200,833.3,0,to_1794_pooled_rd
+not linked,369,1686,666.7,266.7,1333.3,29,to_1794_pooled_rd
+verified person but no census observation,72,1000,333.3,200,666.7,0,to_1794_pooled_rd

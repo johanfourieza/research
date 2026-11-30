@@ -1,0 +1,13 @@
+key,value,unit,source_file,source_location,note
+lifetime_collection_low,97,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 1c and section 8 (97-99% overall),"approved printed range, 1719-1825; rebuild envelope 96.89-99.34 (fund_lifetime_stockflow_bounds_v3.csv) rounds to the same range"
+lifetime_collection_high,99,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 1c and section 8,
+lifetime_collection_lower_bound,96.6,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 1c (lower bound),treats all accrued interest in 1825 and in vanished balances as lost and all write-offs as interest; rebuild same construction 96.89
+lifetime_charges_rd,553000,rixdollars,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 1c,"496,092 observed + about 56,900 imputed; rebuild 551,521 (495,087 + 56,435)"
+overdue_exit_takeover_1795_1825,0.18,years,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 5 (In 1795-1825 the gap is 0.18 vs 0.50),rebuild 0.175 (n=89)
+overdue_exit_cash_1795_1825,0.50,years,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 5,rebuild 0.528 (n=33)
+overdue_exit_p_1795_1825,0.006,p-value,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 5 (permutation p = 0.006),rebuild one-sided permutation p about 0.005
+loss_bound_A_principal,1.6,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,"section 4 upper-bounds table, bound A",rebuild 1.63 (fund_loss_upper_bounds_v3.csv)
+loss_bound_B_principal,2.9,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,"section 4 upper-bounds table, bound B",rebuild 2.95
+cured_within_one_1719_1749,64,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 8 table (...within one year),rebuild 63.7 (fund_annual_shortfall_return_rates_v3.csv)
+cured_within_one_1750_1794,60,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 8 table,rebuild 59.4
+cured_within_one_1795_1825,73,per cent,output/data/v3/verification/round4_collection/COLLECTION_VERIFICATION.md,section 8 table,rebuild 72.7

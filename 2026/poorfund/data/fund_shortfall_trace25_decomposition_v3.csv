@@ -1,0 +1,17 @@
+scenario,mechanism,accounts,shortfall_rd,share,scope
+lower,final cash settlement,24,3841.142115615422,0.07740717378896145,same 25 original sampled spells
+lower,gap censored: already overdue at gap,5,236.45833333333326,0.004765137751027713,same 25 original sampled spells
+lower,gap censored: charged in last year before gap,5,514.25,0.010363229977653578,same 25 original sampled spells
+lower,paid by successor,19,3148.6157424262015,0.06345129615950061,same 25 original sampled spells
+lower,paid later by same debtor,165,33641.76571102686,0.6779530479683263,same 25 original sampled spells
+lower,still owing at end of data,4,387.3333333333333,0.007805589521331036,same 25 original sampled spells
+lower,unresolved successor or principal split,38,5750.7282906947685,0.11588939196007494,same 25 original sampled spells
+lower,written off or write-off endpoint,28,2102.2663423452295,0.0423651328731244,same 25 original sampled spells
+upper,final cash settlement,26,3064.0792903904608,0.08115783958016604,same 25 original sampled spells
+upper,gap censored: already overdue at gap,5,236.45833333333326,0.006263038800674971,same 25 original sampled spells
+upper,gap censored: charged in last year before gap,5,514.25,0.013620867819899652,same 25 original sampled spells
+upper,paid by successor,11,2465.6800401337155,0.06530812233899116,same 25 original sampled spells
+upper,paid later by same debtor,152,28074.909737009904,0.7436162072599428,same 25 original sampled spells
+upper,still owing at end of data,4,387.3333333333333,0.01025924382221578,same 25 original sampled spells
+upper,unresolved successor or principal split,11,1326.796210243701,0.03514266563670051,same 25 original sampled spells
+upper,written off or write-off endpoint,19,1685.0625,0.044632014741409154,same 25 original sampled spells

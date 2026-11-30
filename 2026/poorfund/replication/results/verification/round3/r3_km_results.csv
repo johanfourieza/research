@@ -1,0 +1,31 @@
+variant,group,n,events,q25,median,med_lo,med_hi,q75,over10,over10_lo,over10_hi,over20,over20_lo,over20_hi
+V0 Codex set-up reproduced,1750-1794,202,129,3,8,6,9,16,0.397,0.313,0.479,0.172,0.107,0.252
+V0 Codex set-up reproduced,1795-1825,184,120,4,8,6,9,15,0.372,0.294,0.45,0.21,0.14,0.29
+V0 Codex set-up reproduced,pre-1750,400,301,3,7,6,9,17,0.395,0.343,0.447,0.175,0.132,0.222
+V1 drop 131 spells matched to carried register entries,1750-1794,157,100,3,7,5,8,16,0.363,0.271,0.456,0.169,0.095,0.262
+V1 drop 131 spells matched to carried register entries,1795-1825,182,118,4,8,6,9,15,0.37,0.292,0.448,0.214,0.143,0.295
+V1 drop 131 spells matched to carried register entries,pre-1750,316,238,3,7,6,9,17,0.392,0.333,0.451,0.187,0.139,0.242
+V2 V0 with unknown exits censored,1750-1794,202,99,5,9,8,13,20,0.488,0.394,0.576,0.242,0.156,0.339
+V2 V0 with unknown exits censored,1795-1825,184,98,4,9,7,11,21,0.434,0.349,0.517,0.268,0.186,0.358
+V2 V0 with unknown exits censored,pre-1750,400,233,5,10,8,12,20,0.492,0.433,0.548,0.25,0.194,0.309
+"V3 all 1134 spells, origin = first observation (lower bound)",1750-1794,326,209,3,7,6,8,16,0.378,0.313,0.442,0.188,0.132,0.251
+"V3 all 1134 spells, origin = first observation (lower bound)",1795-1825,218,147,3,6,5,8,13,0.33,0.261,0.401,0.19,0.128,0.262
+"V3 all 1134 spells, origin = first observation (lower bound)",pre-1750,590,466,2,6,5,7,14,0.342,0.301,0.384,0.14,0.109,0.175
+"V4 relinked false breaks/gaps, strict known origin",1750-1794,157,108,4,8,6,10,19,0.402,0.313,0.49,0.201,0.127,0.288
+"V4 relinked false breaks/gaps, strict known origin",1795-1825,182,116,4,8,6,9,15,0.371,0.292,0.45,0.215,0.143,0.296
+"V4 relinked false breaks/gaps, strict known origin",pre-1750,316,258,4,9,7,10,18,0.43,0.372,0.487,0.177,0.132,0.228
+V4b V4 with unknown exits censored,1750-1794,157,86,5,9,8,15,23,0.483,0.382,0.576,0.274,0.18,0.377
+V4b V4 with unknown exits censored,1795-1825,182,103,4,8,7,10,21,0.411,0.328,0.492,0.254,0.175,0.34
+V4b V4 with unknown exits censored,pre-1750,316,212,5,10,9,12,20,0.497,0.434,0.556,0.241,0.185,0.302
+"V5 relinked, all spells, origin = first observation (lower bound)",1750-1794,271,189,4,8,6,10,18,0.407,0.339,0.474,0.207,0.149,0.271
+"V5 relinked, all spells, origin = first observation (lower bound)",1795-1825,205,134,4,7,6,9,13,0.35,0.277,0.424,0.202,0.136,0.277
+"V5 relinked, all spells, origin = first observation (lower bound)",pre-1750,520,441,3,7,6,8,16,0.383,0.339,0.427,0.156,0.123,0.192
+"V6 relinked + widow successions merged in every period, strict origin",1750-1794,139,91,4,9,7,14,20,0.46,0.36,0.554,0.229,0.145,0.326
+"V6 relinked + widow successions merged in every period, strict origin",1795-1825,182,116,4,8,6,9,15,0.371,0.292,0.45,0.215,0.143,0.296
+"V6 relinked + widow successions merged in every period, strict origin",pre-1750,284,226,4,10,8,12,20,0.474,0.411,0.534,0.216,0.164,0.272
+"C0 chains, Codex set-up reproduced",1750-1794,108,25,9,22,13,,,0.7,0.556,0.805,0.536,0.366,0.679
+"C0 chains, Codex set-up reproduced",1795-1825,67,11,21,,21,,,0.847,0.712,0.922,0.753,0.559,0.871
+"C0 chains, Codex set-up reproduced",pre-1750,262,129,6,14,11,18,24,0.587,0.512,0.655,0.377,0.298,0.456
+"C1 chains, drop carried-register starts",1750-1794,107,25,8,22,13,,,0.696,0.551,0.803,0.533,0.364,0.676
+"C1 chains, drop carried-register starts",1795-1825,67,11,21,,21,,,0.847,0.712,0.922,0.753,0.559,0.871
+"C1 chains, drop carried-register starts",pre-1750,254,124,6,14,11,18,26,0.591,0.514,0.659,0.381,0.301,0.461

@@ -1,0 +1,909 @@
+spell_id,debt_chain_id,raw_names,first_year,last_year,entry_mode,start_unknown,exit_mode,exit6,crosses_missing_ledger_gap,rowA,rowB,rowC
+spell_kas_doc_0015:1:102,spell_kas_doc_0015:1:102,Barbara Geens,1686,1686,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,1,1,1
+spell_kas_doc_0015:1:135,spell_kas_doc_0015:1:135,Catharina Ustingh,1686,1686,opening balance,TRUE,censored (gap),Censored,FALSE,2,2,2
+spell_kas_doc_0015:1:195,spell_kas_doc_0015:1:195,Piter J: v: Marseveen,1686,1686,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,3,3,3
+spell_kas_doc_0015:1:220,spell_kas_doc_0015:1:220,Arm-hossen,1686,1686,opening balance,TRUE,censored (gap),Censored,FALSE,4,4,4
+spell_kas_doc_0015:1:223,spell_kas_doc_0015:1:223,Jeroen Douwes,1686,1686,opening balance,TRUE,censored (gap),Censored,FALSE,5,5,5
+spell_kas_doc_0015:1:58,spell_kas_doc_0015:1:58,Hendrik Cornelisz:,1686,1686,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,6,6,6
+spell_kas_doc_0015:1:90,spell_kas_doc_0015:1:90,Hendrik Sneewint,1686,1686,opening balance,TRUE,censored (gap),Censored,FALSE,7,7,7
+spell_kas_doc_0015:1:83,spell_kas_doc_0015:1:83,Gerrit van Wijnegom;Gerrit van Wijnegon,1686,1688,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,TRUE,8,8,8
+spell_kas_doc_0015:1:86,spell_kas_doc_0015:1:86,Matthijs Greve,1686,1688,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,9,9,9
+spell_kas_doc_0015:1:192,spell_kas_doc_0015:1:192,Abraham Hartoogh;Abraham Hertoogh;Abraham Hartoog,1686,1689,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,10,10,10
+spell_kas_doc_0015:1:200,spell_kas_doc_0015:1:200,Jan Rigman;Jan Righman,1686,1689,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,11,11,11
+spell_kas_doc_0015:1:204,spell_kas_doc_0015:1:204,Willem Cornelisz:;Willim Cornelisz:,1686,1689,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,12,12,12
+spell_kas_doc_0015:1:93,spell_kas_doc_0015:1:93,Jan H: Vlok;Jan Hendrik Vlok;Jan H:k Vlock,1686,1689,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,13,13,13
+spell_kas_doc_0015:1:117,spell_kas_doc_0015:1:117,Francois Viljon;Franscois Viljon;Fransois Viljon,1686,1690,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,14,14,14
+spell_kas_doc_0015:1:131,spell_kas_doc_0015:1:131,Hendrik Elbertz;Hendrik Elbertz:,1686,1690,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,15,15,15
+spell_kas_doc_0015:1:149,spell_kas_doc_0015:1:149,Piter v: Westhuijsen;Pieter v: de Westhuijsen;Pieter v: Weesthuijsen,1686,1690,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,16,16,16
+spell_kas_doc_0015:1:152,spell_kas_doc_0015:1:152,Willem Schalk,1686,1690,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,17,17,17
+spell_kas_doc_0015:1:59,spell_kas_doc_0015:1:59,Leendert van Gijselen;Leendert v: Gijselen,1686,1690,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,18,18,18
+spell_kas_doc_0015:1:166,spell_kas_doc_0015:1:166,Louis van Bengalen;Louis v: Bengalen;Louis van Bengaale,1686,1691,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,19,19,19
+spell_kas_doc_0015:1:173,spell_kas_doc_0015:1:173,Douwes Gerbrantz;Douwen Gerbrantz:;Douwe Gerbrantse Stein,1686,1691,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,20,20,20
+spell_kas_doc_0015:1:212,spell_kas_doc_0015:1:212,Seker persoon;Seeker persoon,1686,1691,opening balance,TRUE,unknown,Unknown,TRUE,21,21,21
+spell_kas_doc_0015:1:106,spell_kas_doc_0015:1:106,Jacob A: Brouwer;Jacob Aarse Brouwer,1686,1692,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,22,22,22
+spell_kas_doc_0015:1:121,spell_kas_doc_0015:1:121,Gerrit Victor;Gerret Victor,1686,1692,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,23,23,23
+spell_kas_doc_0015:1:63,spell_kas_doc_0015:1:63,Barent Hendrikz:;Barent Hendrikz;Barent Hendrikse;Barent Hendriksz:,1686,1692,opening balance,TRUE,unknown,Unknown,FALSE,24,24,24
+spell_kas_doc_0015:1:128,spell_kas_doc_0015:1:128,Hans J: Grim;Hans J: Grimpt;Hans Jurgen Grimp,1686,1693,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,25,25,25
+spell_kas_doc_0015:1:163,spell_kas_doc_0015:1:163,Jan G: Visser;Jan C Visser;Jan C: Visser;Joan C:t Visser;Jan Coenrad Visscher;Jan Coenraad Vischer,1686,1694,opening balance,TRUE,unknown,Unknown,FALSE,26,26,26
+spell_kas_doc_0015:1:97,spell_kas_doc_0015:1:97,Adriaen van Brakel;Adriaan van Brakel;Adrian van Brakel,1686,1694,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,27,27,27
+spell_kas_doc_0015:1:138,spell_kas_doc_0015:1:138,Hendrik de Lange;Hend: de Lange;Hendrick de Lange,1686,1695,opening balance,TRUE,censored (gap),Censored,TRUE,28,28,28
+spell_kas_doc_0015:1:145,spell_kas_doc_0015:1:145,Joan Pretorius;Jan Praetorius;Johannes Pretorius;Joh:s Pretorius,1686,1695,opening balance,TRUE,censored (gap),Censored,FALSE,29,29,29
+spell_kas_doc_0015:1:185,spell_kas_doc_0015:1:185,Hans Wuber;Hans J: Wuber;Hans Jurgen Wuber;Hans Jacob Wuber,1686,1695,opening balance,TRUE,censored (gap),Censored,TRUE,30,30,30
+spell_kas_doc_0015:1:197,spell_kas_doc_0015:1:197,Simon de Groot;Simon [de] Groot;Simon Groot,1686,1695,opening balance,TRUE,censored (gap),Censored,FALSE,31,31,31
+spell_kas_doc_0015:1:70,spell_kas_doc_0015:1:70,Willem Meijert;Willem Meijijert;Willem Meijer,1686,1695,opening balance,TRUE,censored (gap),Censored,FALSE,32,32,32
+spell_kas_doc_0015:1:77,spell_kas_doc_0015:1:77,Dirk Coutse;Dirck Coutse;Dirk Coutsche;Dirck Coutsche;Dirk Coetsche,1686,1695,opening balance,TRUE,censored (gap),Censored,FALSE,33,33,33
+spell_kas_doc_0015:1:142,spell_kas_doc_0015:1:142,Jan v: Outbeijerlandt;Jan v: Oudtbeijerlandt;Jan v: Oudbeijerlandt;Jan v: Oudbeijijerland;Jan van Oudbeijerland;Jan v: Outbeijerland,1686,1701,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,34,34,34
+spell_kas_doc_0015:1:159,spell_kas_doc_0015:1:159,Jan van Breijne;Jan van Breenen;Jan van Brenen;Jan v: Brenen,1686,1701,opening balance,TRUE,unknown,Unknown,FALSE,35,35,35
+spell_kas_doc_0015:1:170,spell_kas_doc_0015:1:170,Arnout Willemz;Arnout Jansz:;Aarnout Jansz:;Aarnout Janse;Arnout Janse;Arnoud Jansz:,1686,1701,opening balance,TRUE,unknown,Unknown,FALSE,36,36,36
+spell_kas_doc_0015:1:67,spell_kas_doc_0015:1:67,Jan P: Broertjens;Jan P: Broertjen;Jan P: Broerdjen;Jan P: Broertje;Jan Pietersz: Broertje;Jan Pieterse Broertis;Jan Pietersz: Broertjes,1686,1702,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,37,37,37
+spell_kas_doc_0015:1:208,spell_kas_doc_0015:1:208,Willem van Wijk;Willem van Wijck;Willem v: Wijk,1686,1704,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,38,38,38
+spell_kas_doc_0015:1:54,spell_kas_doc_0015:1:54,Maarten van Staden;Maarten van Staaden;Marten van Staden;Marten v: Staden;Marten van Staaden,1686,1704,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,39,39,39
+spell_kas_doc_0015:1:74,spell_kas_doc_0015:1:74,Matthijs de Sweedt;Matthijs de Sweet;Matthijs de Sweed;Mathijs de Sweede;Mathijs de Zweed;Matthijs de Zweed,1686,1710,opening balance,TRUE,unknown,Unknown,TRUE,40,40,40
+spell_kas_doc_0015:1:110,spell_kas_doc_0015:1:110,Alexander Blancq;Alexander Blank;Aelexander Blank;Alexander Blanck,1686,1711,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,41,41,41
+spell_kas_doc_0015:1:124,spell_kas_doc_0015:1:124,Hermen v: Noorthoorn;Hermen van Noorthoorn;Hermen v: Noordhoorn;Hermen Jansz: v: Noordhoorn;Herman Jansz: van Noordhoorn;Harmen Jansz: v: Noorthoorn;Herman Jansz: v: Noorthoorn;Herman Jansz: van Noorthoorn;Herman Janzen van Noordhoorn;Harman Jansz:e v: den Uijthoorn;Harman Jansz:e van de Noordhoorn;Harmen Jansz: van Noordhoorn;Harmen Jansz: van Noorthoorn,1686,1712,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,42,42,42
+spell_kas_doc_0015:1:181,spell_kas_doc_0015:1:181,Nicolaes Cleeff;Nicolaas Cleeff;Nicolaas Cleef;Niclaas Cleef;Niecolas Cleef;Niclas Cleef;Nicolaas Kleef;Nicolaes Cleef,1686,1714,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,43,43,43
+spell_kas_doc_0015:1:224,spell_kas_doc_0015:1:224,Jan van Oldenburgh;Jan van Oldenburg;Jan v: Oldenburg;Jan van Oldenborgh,1686,1718,new cash advance,TRUE,repaid in full,Repaid in cash,TRUE,44,44,44
+spell_kas_doc_0015:1:114,spell_kas_doc_0015:1:114,Evert van Guinea;Evert van Guenea;Evert v: Guine;Evert v: Gunea;Evert v: Guinea;Evert van Gunea;Evert van Guina,1686,1719,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,45,45,45
+spell_kas_doc_0015:1:188,spell_kas_doc_0015:1:188,Jan Mostert;Jan Mosterd;Jan Mostart;Jan Mostaart;Jan Mostard,1686,1721,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,46,46,46
+spell_kas_doc_0015:1:156,spell_kas_doc_0015:1:156,Lambert Louwrenz;Lambert Louwrenz:;Lambert Louwrentz:;Lammert Louwrense v: Hof;Lambert Laurensz:;Lambert Laurensz: van Hoff;Lambert Louwrensz:;Lambert Laurentz:;Lambert Laurenz:;Lambert Lourensz:;Lambert Lourensz:e;Lambert Laurentsz:;Lambert Louwrentsz:;Lambert Lourentsz:,1686,1724,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,47,47,47
+spell_kas_doc_0015:1:177,spell_kas_doc_0015:1:177,Joan Mulder;Johannes Mulder;Johannes Muller,1686,1732,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,48,48,48
+spell_kas_doc_0016:1:51,spell_kas_doc_0016:1:51,Barent van den Brink;Barent vanden Brink,1687,1691,new cash advance,FALSE,unknown,Unknown,FALSE,49,49,49
+spell_kas_doc_0016:1:28,spell_kas_doc_0016:1:28,Guilliam Thauw;Guilliam du Toit;Guilliaum du Toit,1687,1692,new cash advance,FALSE,unknown,Unknown,FALSE,50,50,50
+spell_kas_doc_0016:1:55,spell_kas_doc_0016:1:55,Jan Stevensz:;Jan Stevenz:;Jan Steevenz:;Jan Stevensz: Botma,1687,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,51,51,51
+spell_kas_doc_0016:1:31,spell_kas_doc_0016:1:31,Joris van Stralen;Joris van Straalen,1687,1701,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,52,52,52
+spell_kas_doc_0016:1:35,spell_kas_doc_0016:1:35,Willem J: Werelt;Willem J: Wereldt;Willem J: Wereld;Willem van de Wereld;Willem v: de Wereld;Willem van de Weereld,1687,1704,new cash advance,FALSE,unknown,Unknown,FALSE,53,53,53
+spell_kas_doc_0017:1:104,spell_kas_doc_0017:1:104,Diderik Potter;Didrik Putter,1688,1689,opening balance,TRUE,unknown,Unknown,FALSE,54,1,54
+spell_kas_doc_0017:1:108,spell_kas_doc_0017:1:108,Albert Barentz:,1688,1689,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,55,2,55
+spell_kas_doc_0017:1:318,spell_kas_doc_0017:1:318,Hendrik Mulder,1688,1689,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,56,3,56
+spell_kas_doc_0017:1:355,spell_kas_doc_0017:1:355,Jan Luij,1688,1689,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,57,4,57
+spell_kas_doc_0017:1:325,spell_kas_doc_0017:1:325,Christoffel Wirth;Christophel Wirth,1688,1691,new cash advance,TRUE,unknown,Unknown,FALSE,58,5,58
+spell_kas_doc_0017:1:334,spell_kas_doc_0017:1:334,Godfrid Meijhuijsen;Godfriet Meijhuijsen,1688,1693,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,59,6,59
+spell_kas_doc_0017:1:322,spell_kas_doc_0017:1:322,Hendrik Harts;Hendrik Harst,1688,1695,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,60,7,60
+spell_kas_doc_0017:1:135,spell_kas_doc_0017:1:135,Catrijn Ustingh;Katrijn Usting;Catarina Usting;Catharina Usting;Cathrina Ustingh,1688,1701,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,61,54,61
+spell_kas_doc_0017:1:67,spell_kas_doc_0017:1:67,Hendrik Jacobz:;Hend: Jacobse;Hendrik Jacobsz:;Hendrick Jacobsz:;Henrik Jacobz:;Hendrik Jacobsz:e;Hendrik Jacobsen,1688,1708,opening balance,TRUE,unknown,Unknown,TRUE,62,55,62
+spell_kas_doc_0018:1:338,spell_kas_doc_0018:1:338,Barbara Rottinga,1689,1693,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,63,56,63
+spell_kas_doc_0019:1:137,spell_kas_doc_0019:1:137,Douwen Gerbrandz:,1690,1690,opening balance,TRUE,unknown,Unknown,FALSE,64,8,64
+spell_kas_doc_0019:1:207,spell_kas_doc_0019:1:207,Maria Wilms;Maria Willemse,1690,1691,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,65,9,65
+spell_kas_doc_0019:1:208,spell_kas_doc_0019:1:208,Piter Vileers;Pierre de Villiers;Pierre Villiers,1690,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,66,57,66
+spell_kas_doc_0019:1:291,spell_kas_doc_0019:1:291,Jan van Uijtregt;Jan van Uijtreht;Jan van Utregt;Jan v: Uitregt;Jan van Uijtregte,1690,1705,new cash advance,FALSE,unknown,Unknown,FALSE,67,58,67
+spell_kas_doc_0020:1:254,spell_kas_doc_0020:1:254,Jaques de Savoije,1691,1691,new cash advance,FALSE,unknown,Unknown,FALSE,68,1,68
+spell_kas_doc_0020:1:58,spell_kas_doc_0020:1:58,Coore môlen aen Stellenbosch,1691,1691,opening balance,TRUE,unknown,Unknown,FALSE,69,2,69
+spell_kas_doc_0020:1:206,spell_kas_doc_0020:1:206,Abraham Hertoog;Abraham Hertog;Abram Hertog;Abraham Hartogh,1691,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,70,3,70
+spell_kas_doc_0020:1:239,spell_kas_doc_0020:1:239,Jan Fuber,1691,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,71,4,71
+spell_kas_doc_0020:1:244,spell_kas_doc_0020:1:244,Hans Hend: Smith;Hans Hendrik Smit;Hans Hendrick Smit;Hans Hend:k Smit,1691,1695,transfer,FALSE,censored (gap),Censored,FALSE,72,10,72
+spell_kas_doc_0020:1:258,spell_kas_doc_0020:1:258,Hans Pieterse van Malchien;Hans Pietersz: van Malchien;Hans Pieterse v: Malchien;Hans P:terse v: Malchien,1691,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,73,11,73
+spell_kas_doc_0020:1:247,spell_kas_doc_0020:1:247,Joost Strijdom;Joost Streijdom,1691,1701,new cash advance,FALSE,unknown,Unknown,TRUE,74,12,74
+spell_kas_doc_0020:1:242,spell_kas_doc_0020:1:242,Frans Hendrix soon;Frans Hendriksz:;Frans Hendrikz:;Frantz Henrikz:;Frans Hendriksz:e,1691,1705,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,75,13,75
+spell_kas_doc_0020:1:251,spell_kas_doc_0020:1:251,Hendrik Venter;Hend:k Venter;Henrik Venter;Hendrik Venters,1691,1708,new cash advance,FALSE,unknown,Unknown,FALSE,76,59,76
+spell_kas_doc_0020:1:174,spell_kas_doc_0020:1:174,Andre Gausche;André Gauché;André Gauche;Andre Gauche;Andre Gauché;André Gaucheé;Andreé Gaucheé;Andree Gauchee;Andre Gouchee;Andre Gousheé;Andree Gauché;André Gouche;Andre Gouche,1691,1711,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,77,60,77
+spell_kas_doc_0020:1:235,spell_kas_doc_0020:1:235,Fransois du Toit;Francois du Toit;Francoijs du Toijt;François du Toit,1691,1711,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,78,61,78
+spell_kas_doc_0020:1:261,spell_kas_doc_0020:1:261,Herkules du Pree;Herkules du Pré;Hercules du Pré;Hercules du Pre;Hercules du Pree;Hercules du Preé;Hercules Dupree;Hercules du Pre d’ oude;Hercules du Pree de oude;Hercules du Pre de oude;Hercules du Pres de oude;Hercules des Pres,1691,1721,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,79,62,79
+spell_kas_doc_0021:1:53,spell_kas_doc_0021:1:53,Barent van den Brink,1692,1692,new cash advance,FALSE,unknown,Unknown,FALSE,80,8,80
+spell_kas_doc_0021:1:68,spell_kas_doc_0021:1:68,Christoffel Wurth,1692,1692,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,81,14,81
+spell_kas_doc_0021:1:269,spell_kas_doc_0021:1:269,Steven Vermeij,1692,1693,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,82,15,92
+spell_kas_doc_0021:1:265,spell_kas_doc_0021:1:265,Pietieter Jansz: v: Marsev:;Pieter Jansz: v: Marsseveen;Pieter Jansz: v: Ma[r]sseveen,1692,1694,new cash advance,FALSE,unknown,Unknown,FALSE,83,16,82
+spell_kas_doc_0021:1:279,spell_kas_doc_0021:1:279,Casper Etlig,1692,1694,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,84,17,83
+spell_kas_doc_0021:1:290,spell_kas_doc_0021:1:290,Jacob Plenius;Jacob Plenis,1692,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,85,18,84
+spell_kas_doc_0021:1:293,spell_kas_doc_0021:1:293,Matthijs Diederik v: Luxemb:;Matthijs Diederik van Luxemb:;Matthijs Died:k v: Luxemburg,1692,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,86,63,85
+spell_kas_doc_0021:1:300,spell_kas_doc_0021:1:300,Borgert Brand,1692,1695,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,87,64,86
+spell_kas_doc_0021:1:304,spell_kas_doc_0021:1:304,Johannes Pijffer;Johannes Peijffer;Joh:s Pijffer,1692,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,88,65,87
+spell_kas_doc_0021:1:286,spell_kas_doc_0021:1:286,Jacob van Dornijk;Jacob van Doornick,1692,1701,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,89,66,88
+spell_kas_doc_0021:1:297,spell_kas_doc_0021:1:297,Pierre le Feuvre;Pierre le Fevre,1692,1701,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,90,67,89
+spell_kas_doc_0021:1:213,spell_kas_doc_0021:1:213,Jacque de Savoije;Jacques de Savoije,1692,1702,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,91,68,90
+spell_kas_doc_0021:1:283,spell_kas_doc_0021:1:283,Helmert Paal,1692,1703,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,92,69,91
+spell_kas_doc_0021:1:276,spell_kas_doc_0021:1:276,Andries Oelofsz:;Andris Ollofsz:;Andries Oelhofz:;Andries Oelofz:;Andries Olofsz:;Andries Olofsz:e,1692,1707,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,93,70,94
+spell_kas_doc_0021:1:272,spell_kas_doc_0021:1:272,Guilliam Frisnet;Guilliaum Frisnet;Guiliam Frisnet;Guiljam Frisnet,1692,1710,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,94,71,93
+spell_kas_doc_0021:1:77,spell_kas_doc_0021:1:77,Douwe Gerbrantsz: Stein;Douwe Gerbrantsz: Steijn;Douwe Gerbrandsz: Steijn;Dauwe Gerbrandz: Steijn;Douwe Gerbrantzen Stijn;Douwe Gerbrandsz:e Stein;Douwe Gerbrandsz:e Stijn;Douwe Gerbrandsz: Stein;Douwe Gerbrantsz: Stijn;Douwe Gerbrandsz: Stijn;Douwe Gerbrandsz:;Douwe Gerbrantsz:,1692,1717,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,95,72,95
+spell_kas_doc_0022:1:116,spell_kas_doc_0022:1:116,Gerrit Victor,1693,1693,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,96,1,96
+spell_kas_doc_0022:1:54,spell_kas_doc_0022:1:54,Almoespenn:,1693,1693,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,97,2,97
+spell_kas_doc_0022:1:304,spell_kas_doc_0022:1:304,Domingo van Bengalen;Dommingo v: Bengalen,1693,1694,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,98,5,98
+spell_kas_doc_0022:1:297,spell_kas_doc_0022:1:297,Jan Cotze;Jan Coetzee,1693,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,99,9,99
+spell_kas_doc_0022:1:301,spell_kas_doc_0022:1:301,Joost en Borgert Pietersz:;Joost en Borgerd Pieterse;Joost Pietersz:,1693,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,100,19,100
+spell_kas_doc_0022:1:311,spell_kas_doc_0022:1:311,Pieter Dammes;Pieter Dames,1693,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,101,20,101
+spell_kas_doc_0022:1:315,spell_kas_doc_0022:1:315,Christophel Groenewald;Christofel Grunewaald;Christoffel Groenewald,1693,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,102,21,102
+spell_kas_doc_0022:1:329,spell_kas_doc_0022:1:329,Didlof Bibout;Didelof Bibout,1693,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,103,49,103
+spell_kas_doc_0022:1:87,spell_kas_doc_0022:1:87,Barent van den Brink;Barent v: den Brink;Barend van den Brink,1693,1701,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,104,73,104
+spell_kas_doc_0022:1:326,spell_kas_doc_0018:1:338,Hendrik Percijn;Hendrik Persijn,1693,1702,transfer,FALSE,repaid in full,Repaid in cash,TRUE,105,74,63
+spell_kas_doc_0022:1:308,spell_kas_doc_0022:1:308,Jan Siek,1693,1708,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,106,75,105
+spell_kas_doc_0022:1:332,spell_kas_doc_0021:1:269,Christian Ellers;Christian Elers;Herman Palmers;Harman Palmers;Harmen Palmars;Harman Palmars;Harmen Palmers,1693,1709,transfer,FALSE,repaid in full,Repaid in cash,FALSE,107,76,92
+spell_kas_doc_0022:1:120,spell_kas_doc_0022:1:120,Guilliam du Toit;Gulliam du Toit;Guilliaum du Toijt;Guiliam du Toit;Guiljam du Toit,1693,1710,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,108,77,106
+spell_kas_doc_0022:1:319,spell_kas_doc_0022:1:319,Gerrit Meijer;Gerrit Maijer;Gerret Maijer;Gerrid Meijer,1693,1711,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,109,78,107
+spell_kas_doc_0022:1:322,spell_kas_doc_0022:1:322,Pieter van der Poel;Pieter v: der Poel;Pieter van d:r Poel,1693,1713,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,110,79,108
+spell_kas_doc_0022:1:294,spell_kas_doc_0022:1:294,Matthijs Wigtman;Matthijs Wighmann;Mathijs Wigman;Matthijs Wigman,1693,1715,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,111,80,109
+spell_kas_doc_0023:1:328,spell_kas_doc_0023:1:328,Jan Ripkens van Koningswinter,1694,1694,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,112,8,110
+spell_kas_doc_0023:1:51,spell_kas_doc_0023:1:51,Almoespenn:,1694,1694,opening balance,TRUE,unknown,Unknown,FALSE,113,14,111
+spell_kas_doc_0023:1:318,spell_kas_doc_0023:1:318,Jan Margara,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,114,22,112
+spell_kas_doc_0023:1:325,spell_kas_doc_0023:1:325,Marten Pausion;Marten Pausjon,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,115,23,113
+spell_kas_doc_0023:1:333,spell_kas_doc_0023:1:333,Louwies van Bengalen;Louwijs van Bengalen,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,116,24,114
+spell_kas_doc_0023:1:337,spell_kas_doc_0023:1:337,Boij Boijse;Booij Booijsz:,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,117,50,115
+spell_kas_doc_0023:1:344,spell_kas_doc_0023:1:344,Cornelis v: Nieuwkerken;Corn:s v: Nieuwkerken,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,118,81,116
+spell_kas_doc_0023:1:347,spell_kas_doc_0023:1:347,Pouwel Maron;Paul Maron,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,119,82,117
+spell_kas_doc_0023:1:354,spell_kas_doc_0023:1:354,Jan Geel,1694,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,120,83,118
+spell_kas_doc_0023:1:351,spell_kas_doc_0023:1:351,Gerrit Jansz: v: Deventer;Gerrit Jansz: van Deventer,1694,1701,new cash advance,FALSE,unknown,Unknown,FALSE,121,84,119
+spell_kas_doc_0023:1:311,spell_kas_doc_0023:1:311,Arij Gerritsz: van Princelo;Arij Gerritsz: v: Princelo;Arij Gerritsz: v: Princeloo;Arij Gerritz: v: Princeloo;Arij Gerritzen v: Princeloo;Arij Gerritsz:e Prinseloo;Arij Gerritsz:e van Princeloo,1694,1705,new cash advance,FALSE,unknown,Unknown,FALSE,122,85,120
+spell_kas_doc_0023:1:314,spell_kas_doc_0023:1:314,Jacob Aartsz: Brouwer;Jacob Artsz: Brouwer;Jacob Aartz: Brouwer;Jacob Aardsz:e Brouwer;Jacob Aartsz:e Brouwer,1694,1705,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,123,86,121
+spell_kas_doc_0023:1:361,spell_kas_doc_0023:1:361,Willem Duijser;Willem Duijtser;Willem Duijsert;Willem Duisert;Willem Duijssent,1694,1705,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,124,87,122
+spell_kas_doc_0023:1:321,spell_kas_doc_0023:1:321,Cornelis Obitsz:;Cornelis Obits;Cornelis Obitz:;Cornelis Obitsz:e,1694,1713,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,125,88,123
+spell_kas_doc_0023:1:358,spell_kas_doc_0023:1:358,Barent Borger;Barent Borgert;Barend Burgert;Barent Burgert;Barend Burgart;Barend Burgertsz:e;Barent Burgaartsz:;Barend Burghartsz:;Barent Burghart;Barend Burghart,1694,1714,new cash advance,FALSE,written off,Written off,FALSE,126,89,124
+spell_kas_doc_0023:1:340,spell_kas_doc_0023:1:340,Francis v: Armenties;Francis v: Armentiers;Francois van Armentiers;Francois van Armentriers;François van Armentiers,1694,1717,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,127,90,125
+spell_kas_doc_0023:1:330,spell_kas_doc_0023:1:330,Willem Nel,1694,1721,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,128,91,126
+spell_kas_doc_0024:1:121,spell_kas_doc_0024:1:121,Christoffel Hasewinkel,1695,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,129,1,127
+spell_kas_doc_0024:1:241,spell_kas_doc_0024:1:241,Jan Conrad Visscher,1695,1695,opening balance,TRUE,censored (gap),Censored,FALSE,130,2,128
+spell_kas_doc_0024:1:333,spell_kas_doc_0024:1:333,Marten van Staden,1695,1695,opening balance,TRUE,censored (gap),Censored,FALSE,131,6,129
+spell_kas_doc_0024:1:414,spell_kas_doc_0024:1:414,P:r Rupenaar,1695,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,132,15,130
+spell_kas_doc_0024:1:422,spell_kas_doc_0024:1:422,Rutgard Mentsing,1695,1695,new cash advance,FALSE,censored (gap),Censored,FALSE,133,25,131
+spell_kas_doc_0024:1:365,spell_kas_doc_0024:1:365,Piet:r Jansz: van Marsseveen;Pieter Jansz: van Marssev:;Pieter Janz: v: Marseveen;Pieter J: van Marseveen;Pieter Jansz:e van Marseveen;Pieter Jansz: van Marseveen;Pieter Jansz: van Maarseveen;Pieter Jansz: van Maarsseveen;Pieter Jansz: v: Marseveen;Pieter Jansz: van Maerseveen,1695,1718,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,134,56,132
+spell_kas_doc_0025:1:251,spell_kas_doc_0025:1:251,Jan Pietersz: Broerties,1701,1701,opening balance,TRUE,unknown,Unknown,FALSE,135,1,133
+spell_kas_doc_0025:1:267,spell_kas_doc_0025:1:267,Jan van Oldenburgh,1701,1701,opening balance,TRUE,unknown,Unknown,FALSE,136,2,134
+spell_kas_doc_0025:1:396,spell_kas_doc_0025:1:396,Pieter Jansz: van Nimwegen,1701,1701,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,137,3,135
+spell_kas_doc_0025:1:375,spell_kas_doc_0025:1:375,Rutgert Mensing;Rutger Menssinh;Rutger Mensing,1701,1703,opening balance,TRUE,unknown,Unknown,FALSE,138,4,136
+spell_kas_doc_0025:1:220,spell_kas_doc_0025:1:220,Hans Pietersz: van Malchien;Hans Pieterz: v: Malchien;Hans Pieterzen van Malchien;Hans Pietersz:e van Malchien,1701,1704,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,139,5,137
+spell_kas_doc_0025:1:311,spell_kas_doc_0025:1:311,Johannes Brink;Johannes Brinck;Joannes Brink,1701,1705,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,140,6,138
+spell_kas_doc_0025:1:370,spell_kas_doc_0025:1:370,Reijnier Laurensz: Nauta;Reijnier Laurentz: Nauta;Reijnier Laurenz: Nauta;Reijnier Lourensz: Nouta;Reijnier Lourensz:e Nouta;Reinier Laurentsz: Nouta;Reinier Laurensz: Nouta,1701,1707,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,141,7,154
+spell_kas_doc_0025:1:143,spell_kas_doc_0025:1:143,Boij Boijsz:;Boij Boijze;Boije Boijessen;Booij Booijsen;Booij Booijsz:,1701,1708,opening balance,TRUE,unknown,Unknown,FALSE,142,8,139
+spell_kas_doc_0025:1:130,spell_kas_doc_0025:1:130,Abraham Evertsz:;Abraham Evertz:;Abraham Evertsz:e,1701,1711,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,143,9,140
+spell_kas_doc_0025:1:324,spell_kas_doc_0025:1:324,Louis van Bengale;Louis van Bengalen;Louis van Bengaalen,1701,1711,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,144,10,141
+spell_kas_doc_0025:1:337,spell_kas_doc_0025:1:337,Matthijs Diedericksz: van Luxemb:;Matthijs Diederikz: v: Luxemb:;Matthijs Diederikz: van Luxenb:;Mathijs Diederik v: Lutsenb:g;Mathijs Diederiksz: van Lutsenb:g;Mathijs Diedriksz:;Matthijs Diederiksz:;Matthijs Diederiks;Matthijs Dideriks;Mathijs Didriksz:,1701,1711,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,145,11,142
+spell_kas_doc_0025:1:401,spell_kas_doc_0025:1:401,Cornelis van Nek,1701,1712,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,146,14,143
+spell_kas_doc_0025:1:276,spell_kas_doc_0025:1:276,Jan van Uijtrecht;Jan van Uijtregt,1701,1715,opening balance,TRUE,unknown,Unknown,TRUE,147,15,144
+spell_kas_doc_0025:1:350,spell_kas_doc_0025:1:350,Pierre de Villiers;Piere de Villiers;Pierre Villiers,1701,1715,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,148,16,145
+spell_kas_doc_0025:1:289,spell_kas_doc_0025:1:289,Joost Pietersz: v: IJsenb:g;Joost Pietersz: v: IJsenberg;Joost Pieterzen IJsenberg;Joost Pietersz:e van IJsburg;Joost Pietersz:,1701,1718,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,149,17,146
+spell_kas_doc_0025:1:315,spell_kas_doc_0025:1:315,Jan Magni;Jan Magnie;Jan Machnie;Jan Manie;Jan Manié;Jan Manje;Jan Manjé,1701,1718,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,150,18,147
+spell_kas_doc_0025:1:366,spell_kas_doc_0025:1:366,Paul Heins;Poul Heijns;Poul Heins;Paul Heijns,1701,1718,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,151,19,148
+spell_kas_doc_0025:1:207,spell_kas_doc_0025:1:207,Guilliam Visage;Guiliam Visage;Guilliam Visagie;Guiljam Visage,1701,1719,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,152,20,149
+spell_kas_doc_0025:1:306,spell_kas_doc_0025:1:306,Jesias Michielsz:;Jesias Michielz:;Jesaias Michielz:;Jesaijas Michielsz:e;Jesijas Michielsz:e;Jesaias Michielsz:;Josias Michielsz:;Josias Mighielsz:;Josias Michels;Jozias Michielsz:,1701,1720,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,153,21,150
+spell_kas_doc_0025:1:168,spell_kas_doc_0025:1:168,Dirck Coetzee;Dirk Coutzeé;Dirk Coetzee;Dirk Coetseé;Dirk Coetzé;Dirk Coetze;Dirk Coetsé;Dirk Coetse,1701,1724,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,154,22,151
+spell_kas_doc_0025:1:151,spell_kas_doc_0025:1:151,Cornelis Victor,1701,1725,opening balance,TRUE,censored (gap),Censored,FALSE,155,23,152
+spell_kas_doc_0025:1:160,spell_kas_doc_0025:1:160,Cornelis Nieukercken;Cornelis van Nieukerken;Cornelis van Nieukerk;Cornelis van Nieuwkerk;Cornelisz: van Nieuwkerk;Cornelis van Nieuwkerke;Cornelis van Nieuwkerken;Cornelis v: Nieuwkerken,1701,1725,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,156,24,153
+spell_kas_doc_0026:1:352,spell_kas_doc_0022:1:87,De weduwe v: den Brink of erfgenaam van Barend van den Brink,1702,1702,takeover,FALSE,unknown,Unknown,FALSE,157,25,104
+spell_kas_doc_0026:1:190,spell_kas_doc_0026:1:190,Gerrit Jansz: v: Deventer voor ’t teegenwoordige Herculs du Preé de jonge;Gerrit Janzen van Deventer voor tegenwoorde Hercules du Preé de jonge,1702,1703,opening balance,TRUE,unknown,Unknown,FALSE,158,26,155
+spell_kas_doc_0026:1:237,spell_kas_doc_0026:1:237,Jan van Breenen;Jan van Breemen;Jan van Brienen;Jan van Briemen,1702,1712,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,159,27,156
+spell_kas_doc_0027:1:334,spell_kas_doc_0027:1:334,Wernaard van den Brinck;Wernard van den Brink;Warnard van den Brink;Warnar van den Brink;Warnaar van den Brink;Warner van den Brink,1703,1725,opening balance,TRUE,censored (gap),Censored,FALSE,160,1,157
+spell_kas_doc_0029:1:238,spell_kas_doc_0029:1:238,Rutger Mensing,1704,1704,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,161,2,158
+spell_kas_doc_0029:1:136,spell_kas_doc_0029:1:136,Gerret Jansz:e van Deventer;Gerrit Jansz:e van Deventer;Gerrid Jansz: van Deventer;Gerrit Jansz: van Deventer;Gerrit Jansz: van Deventer NB Hercules du Pre;Gerrit Jansz: van Deventer NB Hercules du Pré;Gerrit Jansz: Deventer N:a Hercules du Pree;Gerrit Jansz: van de Venter,1704,1724,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,162,3,159
+spell_kas_doc_0031:1:206,spell_kas_doc_0031:1:206,Almoes:,1705,1705,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,163,4,160
+spell_kas_doc_0031:1:186,spell_kas_doc_0031:1:186,Willem van der Wereld;Willem van de Wereld;Willem van de Weereld,1705,1715,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,164,12,161
+spell_kas_doc_0032:1:188,spell_kas_doc_0032:1:188,Almoes,1706,1706,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,165,2,162
+spell_kas_doc_0034:1:182,spell_kas_doc_0034:1:182,Almoes,1707,1707,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,166,4,163
+spell_kas_doc_0034:1:198,spell_kas_doc_0034:1:198,Grav steeden,1707,1707,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,167,5,164
+spell_kas_doc_0035:1:185,spell_kas_doc_0035:1:185,Michiel Basson,1708,1712,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,168,2,165
+spell_kas_doc_0035:1:35,spell_kas_doc_0021:1:276,Andries Olofsz: weduwe;Andries Oelofsz: wed:e;Andries Olofz:;Andries Olofsz:,1708,1714,takeover,FALSE,repaid in full,Repaid in cash,TRUE,169,6,94
+spell_kas_doc_0035:1:172,spell_kas_doc_0025:1:370,d’ weduwe Reijnier Laurensz: Nauta;de Wed:e Rijnier Laurensz: Nauta;d’ wed:e Reijnier Laurensz: Nautra;Reijnier Laurensz: Nauta;Reijnier Laurentsz: Nauta;Reijnier Laurens Nauta;Rheijnier Laurents Nauta,1708,1724,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,170,13,154
+spell_kas_doc_0036:1:184,spell_kas_doc_0036:1:184,Jacob Paassen;Jacob Paasen,1709,1711,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,171,4,166
+spell_kas_doc_0036:1:193,spell_kas_doc_0036:1:193,Philip Markel;Philip Morkel,1709,1711,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,172,5,167
+spell_kas_doc_0036:1:103,spell_kas_doc_0036:1:103,Hendrik Venters,1709,1714,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,173,7,168
+spell_kas_doc_0036:1:187,spell_kas_doc_0036:1:187,Jacobus ten Damme,1709,1714,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,174,25,169
+spell_kas_doc_0036:1:94,spell_kas_doc_0036:1:94,Hendrik Jacobsz:,1709,1714,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,175,26,170
+spell_kas_doc_0036:1:42,spell_kas_doc_0036:1:42,Booij Booijsz:;Booij Booijsse,1709,1716,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,176,28,171
+spell_kas_doc_0036:1:190,spell_kas_doc_0036:1:190,Laurens Laurensz:;Laurens Laurensz: Paling;Laurens Laurensz: Palingh;Laurens Louwrensz: Paling;Laurents Laurentsze Palingh;Lourens Lourensz: Paling;Laurens Palingh;Laurents Paling;Laurens Paling,1709,1732,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,177,29,172
+spell_kas_doc_0037:1:204,spell_kas_doc_0037:1:204,Willem Basson,1710,1710,new cash advance,FALSE,unknown,Unknown,FALSE,178,8,173
+spell_kas_doc_0037:1:200,spell_kas_doc_0037:1:200,Gabriel Doman;Gabriel Dooman,1710,1717,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,179,30,174
+spell_kas_doc_0037:1:207,spell_kas_doc_0037:1:207,Reijnier van Sande;Reijnier van de Zande;Reijnier van der Sande,1710,1717,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,180,31,175
+spell_kas_doc_0038:1:204,spell_kas_doc_0038:1:204,Abraham Hartog,1711,1711,new cash advance,FALSE,unknown,Unknown,FALSE,181,32,176
+spell_kas_doc_0038:1:194,spell_kas_doc_0038:1:194,Willem Basson,1711,1714,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,182,33,177
+spell_kas_doc_0038:1:210,spell_kas_doc_0038:1:210,Anthonij Fik,1711,1717,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,183,34,178
+spell_kas_doc_0038:1:200,spell_kas_doc_0038:1:200,Jan Cornelisz: Stip,1711,1721,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,184,35,179
+spell_kas_doc_0038:1:207,spell_kas_doc_0038:1:207,Jan Jurgen Coetzee;Jan Jurgen Coetsé;Jan Jurgen Coetse,1711,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,185,36,180
+spell_kas_doc_0041:1:250,spell_kas_doc_0041:1:250,Hendrik Albertsz: van Berlijn,1712,1716,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,186,8,181
+spell_kas_doc_0041:1:266,spell_kas_doc_0041:1:266,Jan Jeronimus Heijns,1712,1717,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,187,37,182
+spell_kas_doc_0041:1:257,spell_kas_doc_0041:1:257,H: Gidion Malerbe;Gidion Malerbe,1712,1718,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,188,38,187
+spell_kas_doc_0041:1:106,spell_kas_doc_0041:1:106,Abraham Hartog;Abraham Hartogh,1712,1720,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,189,39,183
+spell_kas_doc_0041:1:253,spell_kas_doc_0041:1:253,Mathijs Strijdom;Matthijs Strijdom,1712,1720,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,190,40,184
+spell_kas_doc_0041:1:260,spell_kas_doc_0041:1:260,Jacobus Steijn,1712,1731,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,191,49,185
+spell_kas_doc_0041:1:263,spell_kas_doc_0041:1:263,Philip Menard;Philip Menart;Philip Minart,1712,1747,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,192,50,186
+spell_kas_doc_0042:1:287,spell_kas_doc_0042:1:287,Lammert van der Schelde;Lammert van der Schelden,1713,1714,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,193,4,188
+spell_kas_doc_0042:1:280,spell_kas_doc_0042:1:280,Daniel Zaeijman,1713,1715,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,194,5,189
+spell_kas_doc_0042:1:258,spell_kas_doc_0042:1:258,Jasper Raats;Jasper Raets,1713,1716,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,195,9,190
+spell_kas_doc_0042:1:261,spell_kas_doc_0042:1:261,Gerrit Meijer,1713,1717,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,196,10,191
+spell_kas_doc_0042:1:267,spell_kas_doc_0042:1:267,Harme Palmer;Harmen Palmer,1713,1717,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,197,11,193
+spell_kas_doc_0042:1:284,spell_kas_doc_0042:1:284,Adam van Nieuwenbroek,1713,1719,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,198,32,192
+spell_kas_doc_0042:1:274,spell_kas_doc_0042:1:274,Jacob Vogel,1713,1720,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,199,41,195
+spell_kas_doc_0042:1:264,spell_kas_doc_0042:1:264,Cornelis van Nek,1713,1721,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,200,51,194
+spell_kas_doc_0042:1:271,spell_kas_doc_0042:1:271,Louis le Riche,1713,1724,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,201,52,196
+spell_kas_doc_0042:1:277,spell_kas_doc_0042:1:277,Hendrik Gildenhuijse;Hendrik Gildenhuijzen;Hendrik Gildenhuijze;Hendrik Gildenhuijsen,1713,1733,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,202,53,197
+spell_kas_doc_0043:1:298,spell_kas_doc_0043:1:298,Anthonij Maertens;Anthonij Martens,1714,1721,new cash advance,FALSE,unknown,Unknown,FALSE,203,2,198
+spell_kas_doc_0043:1:292,spell_kas_doc_0043:1:292,Estienne Viret;Estienne Vieret;Estienne Wieret,1714,1725,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,204,14,200
+spell_kas_doc_0043:1:301,spell_kas_doc_0043:1:301,Casper en Frans Batenhorst;Casper en Frans Batenhorst in compagnie;Casper en Frans Batenhorst in comp:,1714,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,205,27,199
+spell_kas_doc_0043:1:295,spell_kas_doc_0043:1:295,Andries Kreugel;Andries Krugel,1714,1734,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,206,42,201
+spell_kas_doc_0043:1:305,spell_kas_doc_0043:1:305,Francois Retief;François Retief,1714,1736,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,207,54,202
+spell_kas_doc_0044:1:282,spell_kas_doc_0044:1:282,Hendrik Fredriksz: Clopper,1715,1716,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,208,55,203
+spell_kas_doc_0044:1:288,spell_kas_doc_0044:1:288,De wed:e en haer soon Gerrit Romont;de wed:e en haer soon Gerrit Romont,1715,1717,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,209,57,204
+spell_kas_doc_0044:1:279,spell_kas_doc_0044:1:279,Joost Schenk,1715,1719,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,210,58,205
+spell_kas_doc_0044:1:295,spell_kas_doc_0044:1:295,Johannes Heijns,1715,1719,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,211,59,206
+spell_kas_doc_0044:1:285,spell_kas_doc_0044:1:285,Pieter Meijer,1715,1720,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,212,60,207
+spell_kas_doc_0044:1:298,spell_kas_doc_0044:1:298,Christoffel Esterhuijs;Christoffel Esterhuijzen,1715,1721,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,213,61,208
+spell_kas_doc_0044:1:292,spell_kas_doc_0044:1:292,Philip Constant;Philip Constand,1715,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,214,63,209
+spell_kas_doc_0045:1:293,spell_kas_doc_0045:1:293,Nicolaes Heijning,1716,1718,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,215,4,210
+spell_kas_doc_0045:1:304,spell_kas_doc_0045:1:304,Moses van Macasser;Moijses van Maccassar;Moijses van Macassar,1716,1721,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,216,6,211
+spell_kas_doc_0045:1:301,spell_kas_doc_0045:1:301,Daniel Zevenhoven;Daniel Sevenhoven,1716,1722,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,217,7,214
+spell_kas_doc_0045:1:295,spell_kas_doc_0045:1:295,Hendrik Plooij;Hendrik Ploij,1716,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,218,25,212
+spell_kas_doc_0045:1:298,spell_kas_doc_0045:1:298,Jasper Raets;Jasper Raats,1716,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,219,26,213
+spell_kas_doc_0046:1:306,spell_kas_doc_0046:1:306,Anthonij Hoesemans,1717,1718,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,220,5,215
+spell_kas_doc_0046:1:313,spell_kas_doc_0046:1:313,Johannes Wessels,1717,1718,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,221,12,216
+spell_kas_doc_0046:1:316,spell_kas_doc_0046:1:316,d’ Erfgen:e van Maria Evertsz:;d’ Erfgenamen van Maria Evertsz:;D’ Erfgenamen van Maria Everts,1717,1719,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,222,15,217
+spell_kas_doc_0046:1:300,spell_kas_doc_0042:1:267,Sebastiaen Sigismund;Sebastiaan Sigismund,1717,1720,transfer,FALSE,repaid in full,Repaid in cash,FALSE,223,16,193
+spell_kas_doc_0046:1:332,spell_kas_doc_0046:1:332,Martinus Ackerman;Martinus Akkerman,1717,1720,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,224,33,219
+spell_kas_doc_0046:1:322,spell_kas_doc_0046:1:322,Willem Wiederholt,1717,1724,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,225,43,218
+spell_kas_doc_0046:1:303,spell_kas_doc_0046:1:303,Jan Gerritsz:,1717,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,226,64,220
+spell_kas_doc_0046:1:309,spell_kas_doc_0046:1:309,Johannes Bastiaensz:;Johannes Bastiaansz:,1717,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,227,65,221
+spell_kas_doc_0046:1:319,spell_kas_doc_0046:1:319,Ernst Fredrik Swart;Ernst Fredrik de Swart;Ernest Frederik de Swart,1717,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,228,66,222
+spell_kas_doc_0046:1:326,spell_kas_doc_0046:1:326,Arent Vlok;Arend Vlock;Arend Vlok,1717,1725,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,229,67,223
+spell_kas_doc_0046:1:329,spell_kas_doc_0046:1:329,Willem Odendael;Willem Odendaal,1717,1744,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,230,68,224
+spell_kas_doc_0047:1:312,spell_kas_doc_0047:1:312,Pieter Andriesz: Zax;Pieter Andriesz: Sax;Pieter Andries Sax,1718,1720,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,231,8,225
+spell_kas_doc_0047:1:308,spell_kas_doc_0047:1:308,Jan Hendrik Munnik,1718,1721,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,232,9,226
+spell_kas_doc_0047:1:317,spell_kas_doc_0047:1:317,Floris Slabbarts;Floris Slabbart,1718,1721,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,233,28,227
+spell_kas_doc_0047:1:315,spell_kas_doc_0047:1:315,Joost Hendriksz: van Rheenen;Joost Hendrik van Rheenen;Joost Hendrik van Rhenen,1718,1724,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,234,55,228
+spell_kas_doc_0047:1:301,spell_kas_doc_0047:1:301,Claude Marais;Claude Marrais,1718,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,235,69,229
+spell_kas_doc_0047:1:304,spell_kas_doc_0047:1:304,Coenraed Fiet;Coenraad Fiet;Coenraat Fiet,1718,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,236,70,230
+spell_kas_doc_0047:1:316,spell_kas_doc_0047:1:316,Claes van de Westhuijsen;Claas van de Westhuisen;Claas van de Westhuijzen;Claas van de Westhuijsen,1718,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,237,71,231
+spell_kas_doc_0047:1:313,spell_kas_doc_0047:1:313,Hendrik Scheffer,1718,1731,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,238,73,232
+spell_kas_doc_0047:1:311,spell_kas_doc_0047:1:311,Bernardus van Hoven;Bernhardus van Hoven;Barend van Hoven;Barend van Hooven;Baarent van Hooven;Baarent van Hoven;Barent van Hooven,1718,1736,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,TRUE,239,74,233
+spell_kas_doc_0047:1:298,spell_kas_doc_0041:1:257,Jurgen Radijn,1718,1744,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,240,75,187
+spell_kas_doc_0048:1:214,spell_kas_doc_0048:1:214,Joost Pietersz:,1719,1719,opening balance,TRUE,unknown,Unknown,FALSE,241,10,234
+spell_kas_doc_0048:1:317,spell_kas_doc_0048:1:317,Jan le Sage,1719,1720,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,242,11,235
+spell_kas_doc_0048:1:320,spell_kas_doc_0048:1:320,Jan Mahieu,1719,1722,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,243,30,236
+spell_kas_doc_0048:1:313,spell_kas_doc_0048:1:313,Jacob Thomson;Jacob Tomson,1719,1724,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,244,31,238
+spell_kas_doc_0048:1:327,spell_kas_doc_0048:1:327,"Johanna, Maria en Evert Colijn;Johanna, Maria en Everd Colijn;Johanna Maria en Everd Colijn",1719,1724,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,245,34,237
+spell_kas_doc_0049:1:316,spell_kas_doc_0049:1:316,Paul Roux,1720,1720,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,246,4,239
+spell_kas_doc_0049:1:234,spell_kas_doc_0049:1:234,Johannes Oberholster,1720,1724,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,247,5,240
+spell_kas_doc_0049:1:361,spell_kas_doc_0049:1:361,Jacob Bisseux,1720,1724,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,248,12,241
+spell_kas_doc_0049:1:341,spell_kas_doc_0049:1:341,Steven ter Blanche;Steven terre Blanche;Steven Terre Blanche,1720,1734,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,249,17,242
+spell_kas_doc_0049:1:159,spell_kas_doc_0049:1:159,Charles du Plessis;Carle du Plessis;Charl du Plesis;Charl du Plessis,1720,1744,opening balance,TRUE,unknown,Unknown,TRUE,250,18,243
+spell_kas_doc_0049:1:358,spell_kas_doc_0049:1:358,Christoffel Groenewald;Christoffel Groenewalt;Christoffel Groenewaldt,1720,1749,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,251,19,244
+spell_kas_doc_0050:1:280,spell_kas_doc_0044:1:285,De wed:e Pieter Meijer,1721,1721,takeover,FALSE,repaid in full,Repaid in cash,FALSE,252,10,207
+spell_kas_doc_0050:1:225,spell_kas_doc_0042:1:274,De wed:e Jacob Vogel;De wed:w Jacob Vogel,1721,1722,takeover,FALSE,repaid in full,Repaid in cash,FALSE,253,15,195
+spell_kas_doc_0050:1:314,spell_kas_doc_0050:1:314,Jan de Wit,1721,1722,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,254,20,245
+spell_kas_doc_0050:1:318,spell_kas_doc_0050:1:318,Theunis Bota,1721,1723,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,255,32,246
+spell_kas_doc_0050:1:269,spell_kas_doc_0046:1:332,De wed:e Martinus Akkerman;Martinus Akkermans wed:w;Martinus Ackermans wed:w,1721,1724,takeover,FALSE,repaid in full,Repaid in cash,FALSE,256,37,219
+spell_kas_doc_0050:1:324,spell_kas_doc_0050:1:324,Jan Gerritsz: Stoots;Jan Gerrits Stoots,1721,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,257,38,247
+spell_kas_doc_0050:1:328,spell_kas_doc_0050:1:328,Isaak Esser;Isaac Esser,1721,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,258,44,248
+spell_kas_doc_0050:1:341,spell_kas_doc_0050:1:341,Jonas van der Poel,1721,1725,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,259,45,249
+spell_kas_doc_0050:1:342,spell_kas_doc_0050:1:342,Cornelis van Roijen;Cornelis van Rooijen,1721,1733,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,260,56,250
+spell_kas_doc_0050:1:331,spell_kas_doc_0050:1:331,Hendrik van Dijk,1721,1736,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,261,57,251
+spell_kas_doc_0050:1:321,spell_kas_doc_0050:1:321,Jacques del Port;Jasques del Port;Jasques Delport;Jacques Delport,1721,1741,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,262,58,252
+spell_kas_doc_0050:1:338,spell_kas_doc_0050:1:338,Boij Boijsz:;Boij Booijsz:;Booij Booijsz:,1721,1744,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,263,59,253
+spell_kas_doc_0050:1:334,spell_kas_doc_0050:1:334,Jacobus Hendriksz:;Jacobus Hendrik;Jacobus Hendricksz:;Jacobus Hendrikse;Jacobus Hendriks,1721,1772,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,264,72,254
+spell_kas_doc_0051:1:108,spell_kas_doc_0051:1:108,Anthonij Martens,1722,1722,opening balance,TRUE,unknown,Unknown,FALSE,265,4,255
+spell_kas_doc_0051:1:303,spell_kas_doc_0051:1:303,Jan Jacob Stokvliet,1722,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,266,8,256
+spell_kas_doc_0051:1:306,spell_kas_doc_0051:1:306,Coenraadt Groenewald;Coenraad Groenewalt,1722,1734,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,267,11,257
+spell_kas_doc_0052:1:292,spell_kas_doc_0052:1:292,D’ wed:we Hercules Verdeaux;De wed:w Hercules Verdeaux,1723,1725,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,268,2,258
+spell_kas_doc_0052:1:155,spell_kas_doc_0045:1:301,De wed:w Daniel Seevenbooven;De wed:w Daniel Sevenhoven;De wed:w Daniel Seevenhooven;De wed:w Daniel Sevenhooven;de wed:w Daniel Seevenhooven;de wed:we Daniel Seevenhooven,1723,1737,takeover,FALSE,repaid in full,Repaid in cash,FALSE,269,6,214
+spell_kas_doc_0052:1:289,spell_kas_doc_0052:1:289,Anthonij Nortje;Anthonij Nordje;Anthonij Nordjé;Anthonij Nordjee,1723,1759,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,270,9,259
+spell_kas_doc_0053:1:301,spell_kas_doc_0053:1:301,Catharina Elisabeth Meijer,1724,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,271,4,260
+spell_kas_doc_0053:1:304,spell_kas_doc_0025:1:370,"Beatrix Potgieter, wed:we Dirk Froonhof;Beatrix Potgieter wed:we Dirk Froonhof",1724,1725,transfer,FALSE,censored (gap),Censored,FALSE,272,7,154
+spell_kas_doc_0053:1:308,spell_kas_doc_0029:1:136,Cristiaan Maasdorp;Christiaan Maasdorp,1724,1725,transfer,FALSE,censored (gap),Censored,FALSE,273,10,159
+spell_kas_doc_0053:1:311,spell_kas_doc_0049:1:361,Abraham Blusee,1724,1725,transfer,FALSE,censored (gap),Censored,FALSE,274,15,241
+spell_kas_doc_0053:1:324,spell_kas_doc_0053:1:324,Christiaen Biezel;Christiaan Biesel,1724,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,275,16,261
+spell_kas_doc_0053:1:298,spell_kas_doc_0053:1:298,Frans van den Es,1724,1731,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,276,20,262
+spell_kas_doc_0053:1:318,spell_kas_doc_0053:1:318,Jan van Helsdingen;Jan van Helding;Jan van Helsding,1724,1732,new cash advance,FALSE,unknown,Unknown,FALSE,277,21,263
+spell_kas_doc_0053:1:321,spell_kas_doc_0053:1:321,Abraham Lever;Abraham Leever,1724,1733,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,278,28,264
+spell_kas_doc_0053:1:314,spell_kas_doc_0053:1:314,Jan Nortje;Jan Nordje;Jan Nordjé,1724,1750,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,279,30,265
+spell_kas_doc_0053:1:294,spell_kas_doc_0053:1:294,Martinus Basteroo;Martinus Bastroo;Martinus Bastero;Marthinus Bastroo;Marthinus Bastro;Martinus Bastro,1724,1759,new cash advance,FALSE,censored (gap),Censored,TRUE,280,33,266
+spell_kas_doc_0054:1:292,spell_kas_doc_0054:1:292,De wed:w Hercules Verdaux,1725,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,281,32,267
+spell_kas_doc_0054:1:295,spell_kas_doc_0054:1:295,Isaak van Es,1725,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,282,35,268
+spell_kas_doc_0054:1:298,spell_kas_doc_0054:1:298,Jonas van der Poel,1725,1725,new cash advance,FALSE,censored (gap),Censored,FALSE,283,39,269
+spell_kas_doc_0054:1:285,spell_kas_doc_0054:1:285,Jan Fredrik Delitz;Jan Fredrick Delitsz:,1725,1731,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,284,40,270
+spell_kas_doc_0054:1:288,spell_kas_doc_0054:1:288,Jacob Terron,1725,1734,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,285,41,271
+spell_kas_doc_0054:1:308,spell_kas_doc_0054:1:308,Gerrit van Aart,1725,1734,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,TRUE,286,46,272
+spell_kas_doc_0054:1:234,spell_kas_doc_0048:1:313,Jacob Tomsons wed:w;Jacob Tomsons wed:we,1725,1743,takeover,FALSE,unknown,Unknown,TRUE,287,51,238
+spell_kas_doc_0054:1:305,spell_kas_doc_0054:1:305,Jan Nel,1725,1744,new cash advance,FALSE,unknown,Unknown,TRUE,288,60,273
+spell_kas_doc_0054:1:302,spell_kas_doc_0054:1:302,Jacobus Coetse;Jacobus Coetsee,1725,1745,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,289,61,274
+spell_kas_doc_0055:1:121,spell_kas_doc_0055:1:121,Adriaan Nel,1731,1731,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,290,1,275
+spell_kas_doc_0055:1:190,spell_kas_doc_0055:1:190,Harmen van Marlo,1731,1731,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,291,2,276
+spell_kas_doc_0055:1:236,spell_kas_doc_0055:1:236,Isaac Dalje,1731,1731,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,292,3,277
+spell_kas_doc_0055:1:239,spell_kas_doc_0055:1:239,Jan de Waal,1731,1731,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,293,4,278
+spell_kas_doc_0055:1:249,spell_kas_doc_0055:1:249,Johannes Craa,1731,1732,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,294,5,279
+spell_kas_doc_0055:1:262,spell_kas_doc_0055:1:262,Nicolaas van den Heuvel,1731,1732,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,295,7,280
+spell_kas_doc_0055:1:290,spell_kas_doc_0055:1:290,Baarend Vlotman;Baarent Vlotman,1731,1732,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,296,8,281
+spell_kas_doc_0055:1:323,spell_kas_doc_0055:1:323,Susanna Bockelenberg,1731,1732,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,297,10,282
+spell_kas_doc_0055:1:160,spell_kas_doc_0043:1:292,Estienne Wierets wed:we,1731,1733,takeover,TRUE,repaid in full,Repaid in cash,TRUE,298,12,200
+spell_kas_doc_0055:1:307,spell_kas_doc_0055:1:307,Hendrik Pretorius,1731,1733,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,299,13,291
+spell_kas_doc_0055:1:313,spell_kas_doc_0055:1:313,Jan Ultje van Laar,1731,1734,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,300,14,283
+spell_kas_doc_0055:1:242,spell_kas_doc_0055:1:242,Johannes Pleunis,1731,1736,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,301,15,288
+spell_kas_doc_0055:1:246,spell_kas_doc_0055:1:246,Jacob de Villiers de jonge,1731,1736,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,302,16,284
+spell_kas_doc_0055:1:300,spell_kas_doc_0055:1:300,"Alletta de Nijs, wed:w Christiaan Biesel;Alletta de Nijs. wed:w Christiaan Biesel;Alletta de Nijs wed:w Christiaan Biesel;Alletta de Nijs wed:we Christiaan Biesel",1731,1736,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,303,22,294
+spell_kas_doc_0055:1:310,spell_kas_doc_0055:1:310,Adriaan Nel,1731,1738,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,304,23,285
+spell_kas_doc_0055:1:252,spell_kas_doc_0055:1:252,Jacob de Vries,1731,1740,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,305,24,286
+spell_kas_doc_0055:1:163,spell_kas_doc_0055:1:163,"Elisabeth Smit, wed:w Cornelis van Ek;Elisabeth Smit, wed:w Cornelis van Nek;Elisabeth Smit wed:w Cornelis van Ek;Elisabeth Smit. wed:w Cornelis van Nek;Elisabeth Smit. wed:w Cornelis van Ek;Elisabeth Smit wed:we Cornelis van Ek",1731,1741,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,306,25,287
+spell_kas_doc_0055:1:277,spell_kas_doc_0055:1:277,Tobias van Ek [Nek];Tobias van Ek;Thobias van Ek,1731,1742,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,307,26,289
+spell_kas_doc_0055:1:226,spell_kas_doc_0055:1:226,Isaak van Es;Isaac van Es;Isaacq van Es,1731,1744,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,308,27,301
+spell_kas_doc_0055:1:283,spell_kas_doc_0055:1:283,Willem Leendertsz: Camerling,1731,1744,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,309,31,293
+spell_kas_doc_0055:1:293,spell_kas_doc_0055:1:293,Jan Heijns,1731,1744,new cash advance,TRUE,unknown,Unknown,FALSE,310,32,290
+spell_kas_doc_0055:1:317,spell_kas_doc_0055:1:317,Willem van Staden;Willem van Staaden,1731,1744,new cash advance,TRUE,unknown,Unknown,FALSE,311,34,292
+spell_kas_doc_0055:1:269,spell_kas_doc_0055:1:269,Pieter Roux,1731,1746,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,312,35,295
+spell_kas_doc_0055:1:297,spell_kas_doc_0055:1:297,Jan Nicolaas Beegel,1731,1747,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,313,36,296
+spell_kas_doc_0055:1:320,spell_kas_doc_0055:1:320,Anna van Nek [Ek];Anna van Ek;Anna van Eck,1731,1748,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,314,37,297
+spell_kas_doc_0055:1:287,spell_kas_doc_0055:1:287,Elias Nel,1731,1749,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,315,38,300
+spell_kas_doc_0055:1:147,spell_kas_doc_0055:1:147,Claas van Mallebaar;Claas van Mallabaar,1731,1750,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,316,39,298
+spell_kas_doc_0055:1:182,spell_kas_doc_0055:1:182,Gerrit van Kerken,1731,1752,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,317,43,302
+spell_kas_doc_0055:1:303,spell_kas_doc_0055:1:303,Anthonij Duijf;Anthonij Duijff,1731,1752,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,318,44,299
+spell_kas_doc_0055:1:124,spell_kas_doc_0055:1:124,Albert Berg;Albert Bergh;A[l]bert Bergh,1731,1755,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,319,45,304
+spell_kas_doc_0055:1:153,spell_kas_doc_0055:1:153,Dirk Cornelisz: Uijs;Dirk Cornelisz: Uijsch;Dirk Corneelis Uijs;Dirk Cornelis Uijs,1731,1759,opening balance,TRUE,censored (gap),Censored,FALSE,320,47,303
+spell_kas_doc_0056:1:346,spell_kas_doc_0056:1:346,Simon Petrus Bergh;Simon Petrus Berg,1732,1733,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,321,52,305
+spell_kas_doc_0056:1:313,spell_kas_doc_0056:1:313,Pieter du Plessis;Pieter du Plesis,1732,1734,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,322,55,306
+spell_kas_doc_0056:1:306,spell_kas_doc_0056:1:306,Arnoldus Koevoet,1732,1736,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,323,62,307
+spell_kas_doc_0056:1:316,spell_kas_doc_0056:1:316,"Geertruij Nauta, wed:w Christiaan Rasp;Geertruij Nauta wed:w Christiaan Rasp;Geertruij Nauta wed:we Christiaan Rasp",1732,1736,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,324,63,308
+spell_kas_doc_0056:1:329,spell_kas_doc_0056:1:329,Paul Roux;Poul Roux,1732,1744,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,325,64,313
+spell_kas_doc_0056:1:323,spell_kas_doc_0056:1:323,Jan Brand,1732,1745,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,326,65,311
+spell_kas_doc_0056:1:326,spell_kas_doc_0056:1:326,Jan Nieuwhuijsen;Jan Nieuwenluijsen;Jan Nieuwenhuijsen,1732,1745,new cash advance,FALSE,written off,Written off,FALSE,327,66,309
+spell_kas_doc_0056:1:343,spell_kas_doc_0056:1:343,Jan Leroux de jonge;Jan Le Roux de jonge,1732,1746,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,328,67,310
+spell_kas_doc_0056:1:339,spell_kas_doc_0056:1:339,Andries Milet,1732,1750,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,329,69,312
+spell_kas_doc_0056:1:309,spell_kas_doc_0056:1:309,Anthonij Vicq;Anthonij Vick;Anthonij Vik,1732,1758,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,330,70,314
+spell_kas_doc_0056:1:319,spell_kas_doc_0056:1:319,Jan Hendrik Tewis;Jan Hendrik Teewis;Jan Hendrik Debits,1732,1758,new cash advance,FALSE,written off,Written off,FALSE,331,71,316
+spell_kas_doc_0056:1:336,spell_kas_doc_0056:1:336,Andries Bester;Andries Bestert,1732,1758,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,332,76,315
+spell_kas_doc_0056:1:333,spell_kas_doc_0056:1:333,Christiaan Leuwenberg;Christiaan Leeuwenberg;Christiaan Leeuwenbergh;Christiaan Liebenbergh;Christiaan Lievenbergh;Christiaan Lievenberg,1732,1778,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,333,77,317
+spell_kas_doc_0057:1:339,spell_kas_doc_0057:1:339,Jan Jurgen Fox,1733,1736,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,334,1,318
+spell_kas_doc_0057:1:329,spell_kas_doc_0057:1:329,Michiel Bok,1733,1738,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,335,2,319
+spell_kas_doc_0057:1:162,spell_kas_doc_0057:1:162,Baarend Vlotman;Barent Vlotman;Baarent Vlotman;Barend Vlotman,1733,1742,opening balance,TRUE,written off,Written off,FALSE,336,3,320
+spell_kas_doc_0057:1:333,spell_kas_doc_0055:1:307,Geertruij Pretorius wed:w Jan Cloeten;Geertruij P:retorius wed:w Jan Cloeten;Geertruij Pretorius wed:we Jan Cloeten;Geertruij Pretorius wed:w Jan Kloete;Geertruij Pretorius wed:w Jan Kloeten,1733,1742,transfer,FALSE,written off,Written off,FALSE,337,4,291
+spell_kas_doc_0057:1:336,spell_kas_doc_0057:1:336,Jacob Cloppenburg;Jacob Cloppenburgh,1733,1755,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,338,20,321
+spell_kas_doc_0058:1:328,spell_kas_doc_0058:1:328,Simon Petrus Berg;Simon Petrus Bergh,1734,1735,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,339,5,322
+spell_kas_doc_0058:1:358,spell_kas_doc_0054:1:308,Theunis van Aart,1734,1736,transfer,FALSE,repaid in full,Repaid in cash,FALSE,340,7,272
+spell_kas_doc_0058:1:341,spell_kas_doc_0058:1:341,Matthijs de Wulf;Matthijs Wolf,1734,1738,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,341,8,323
+spell_kas_doc_0058:1:331,spell_kas_doc_0058:1:331,Hendrik Walboom,1734,1740,new cash advance,FALSE,unknown,Unknown,FALSE,342,10,324
+spell_kas_doc_0058:1:354,spell_kas_doc_0058:1:354,Jan Coetse Hans Jurgens zoon;Jan Coetse Hans Jurgenszoon;Jan Coetse Hans Jurgens Zoon;Jan Coetse Hans Jurgensoon,1734,1740,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,343,21,325
+spell_kas_doc_0058:1:344,spell_kas_doc_0058:1:344,Jan Jacobsz;Jan Jacobsz:,1734,1741,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,344,29,326
+spell_kas_doc_0058:1:338,spell_kas_doc_0058:1:338,Willem Rubeek,1734,1744,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,345,40,328
+spell_kas_doc_0058:1:334,spell_kas_doc_0058:1:334,Dirk Weesburg;Dirk Weesburgh;Dirck Weesburgh,1734,1746,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,346,48,327
+spell_kas_doc_0058:1:348,spell_kas_doc_0058:1:348,Christiaan Wijnands;Christiaan Wijnandsz:,1734,1751,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,347,49,329
+spell_kas_doc_0058:1:351,spell_kas_doc_0058:1:351,Jan Jurgen Schreuder,1734,1755,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,348,73,330
+spell_kas_doc_0059:1:352,spell_kas_doc_0059:1:352,Christiaan Rabe,1735,1742,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,349,12,331
+spell_kas_doc_0060:1:364,spell_kas_doc_0060:1:364,Jan Marten Tank,1736,1739,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,350,11,332
+spell_kas_doc_0060:1:354,spell_kas_doc_0055:1:242,Jan Christiaan Lamprecht;Jan Christiaan Lampregt,1736,1740,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,351,13,288
+spell_kas_doc_0060:1:357,spell_kas_doc_0060:1:357,Willem Adolf Crego,1736,1740,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,352,14,334
+spell_kas_doc_0060:1:347,spell_kas_doc_0056:1:316,Jan Jacob Graandam,1736,1741,transfer,FALSE,repaid in full,Repaid in cash,FALSE,353,17,308
+spell_kas_doc_0060:1:344,spell_kas_doc_0055:1:300,Hans Jurgen Honk,1736,1744,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,354,28,294
+spell_kas_doc_0060:1:360,spell_kas_doc_0060:1:360,Zacharias Eijkenstroom,1736,1745,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,355,41,333
+spell_kas_doc_0060:1:350,spell_kas_doc_0047:1:311,Floris Brand,1736,1756,transfer,FALSE,repaid in full,Repaid in cash,FALSE,356,42,233
+spell_kas_doc_0061:1:301,spell_kas_doc_0061:1:301,Theunis van Aart,1737,1738,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,357,5,335
+spell_kas_doc_0061:1:328,spell_kas_doc_0061:1:328,Johanna van Hoorn wed:we Pieter Burij;Johanna van Hoorn wed:w Pieter Burij,1737,1740,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,358,46,336
+spell_kas_doc_0061:1:331,spell_kas_doc_0061:1:331,Matthijs Lakenberg,1737,1740,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,359,52,337
+spell_kas_doc_0061:1:335,spell_kas_doc_0061:1:335,Jan Ultjes van Laar,1737,1742,new cash advance,FALSE,unknown,Unknown,FALSE,360,53,338
+spell_kas_doc_0062:1:345,spell_kas_doc_0062:1:345,Judit Kuijp wed:w Willem Meijer,1738,1740,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,361,1,339
+spell_kas_doc_0062:1:341,spell_kas_doc_0062:1:341,Susanna van Boven wed:w Servaas de Cok;Susanna van Boven weed:w Servaas de Kok,1738,1744,new cash advance,FALSE,unknown,Unknown,FALSE,362,7,340
+spell_kas_doc_0062:1:348,spell_kas_doc_0062:1:348,Catharina Heijlon d’ wed:w Philip Constand;Catharina Heijlon wed:w Philip Constand;Catharina Heijlon wed:w Philip Constant;Catharina Hijlon wed:w Philip van Constant;Catharina Heijlon wed:w Philip van Constant;Catharina Hijlon wed:e Philip van Constand;Catharina Hijlon wed:w Philip van Constand;Catharine Hijlon wed:e P:p van Constand;Catharina Hijlon weed:e Phielip van Constand;Catharina Hijlon weduwe Philip Constand,1738,1753,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,363,15,341
+spell_kas_doc_0062:1:350,spell_kas_doc_0062:1:350,Diederik Mulder;Didrik Mulder;Diedrik Mulder,1738,1767,new cash advance,FALSE,censored (gap),Censored,FALSE,364,16,342
+spell_kas_doc_0063:1:353,spell_kas_doc_0063:1:353,Jan Louis du Plessis,1739,1739,new cash advance,FALSE,unknown,Unknown,FALSE,365,6,343
+spell_kas_doc_0063:1:356,spell_kas_doc_0063:1:356,Harmon Combrink;Harmen Combrink,1739,1743,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,366,22,344
+spell_kas_doc_0063:1:383,spell_kas_doc_0063:1:383,Jacobus Louw Pieterszoon;Jacobus Louw Pietersoon;Jacob Louw Pietersoon;Jacob Louis Pietersoon,1739,1743,new cash advance,FALSE,unknown,Unknown,FALSE,367,54,345
+spell_kas_doc_0063:1:366,spell_kas_doc_0063:1:366,Matthijs Strijdom,1739,1744,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,368,55,350
+spell_kas_doc_0063:1:386,spell_kas_doc_0063:1:386,Cornelis Pietersz: Stapper;Cornelis Pietersz: Stappert,1739,1744,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,369,56,356
+spell_kas_doc_0063:1:380,spell_kas_doc_0063:1:380,Urbanus Ouwerman,1739,1745,transfer,FALSE,repaid in full,Repaid in cash,FALSE,370,57,346
+spell_kas_doc_0063:1:370,spell_kas_doc_0063:1:370,Ignatius Marrais,1739,1746,transfer,FALSE,repaid in full,Repaid in cash,FALSE,371,62,347
+spell_kas_doc_0063:1:390,spell_kas_doc_0063:1:390,Baarent Smit en Paulus Beek;Barent Smit en Paulus Beek;Barend Smit en Paulus Beek,1739,1747,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,372,63,348
+spell_kas_doc_0063:1:393,spell_kas_doc_0063:1:393,Matthijs Lotter,1739,1751,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,373,74,351
+spell_kas_doc_0063:1:360,spell_kas_doc_0063:1:360,Jan Hassing;Jan Hassingh,1739,1752,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,374,78,349
+spell_kas_doc_0063:1:321,spell_kas_doc_0063:1:321,Theunis van Aart;Theunis van Aard;Theunis van Aardt,1739,1759,transfer,FALSE,censored (gap),Censored,FALSE,375,79,352
+spell_kas_doc_0063:1:373,spell_kas_doc_0063:1:373,Charl Marrais de jonge;Charl Marrais d’ jonge;Carel Marais de oude,1739,1759,transfer,FALSE,censored (gap),Censored,FALSE,376,80,353
+spell_kas_doc_0063:1:363,spell_kas_doc_0063:1:363,Johannes Bruijns;Johannis Bruijns,1739,1780,new cash advance,FALSE,censored (gap),Censored,TRUE,377,81,354
+spell_kas_doc_0063:1:376,spell_kas_doc_0063:1:376,Pieter Leroux;Pieter le Roux;Pieter Le Roux;Pieter Leroux de oude;Pieter Le Roux de oude;Pieter Le Roux d’ oude;Pieter le Roux d’ oude,1739,1780,transfer,FALSE,repaid in full,Repaid in cash,TRUE,378,82,355
+spell_kas_doc_0064:1:310,spell_kas_doc_0064:1:310,Jan Louis du Plessis,1740,1741,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,379,2,357
+spell_kas_doc_0064:1:388,spell_kas_doc_0064:1:388,Jan Jacob Crause,1740,1741,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,380,5,358
+spell_kas_doc_0064:1:391,spell_kas_doc_0055:1:242,George Shoester;George Schoester,1740,1742,transfer,FALSE,repaid in full,Repaid in cash,FALSE,381,8,288
+spell_kas_doc_0064:1:395,spell_kas_doc_0064:1:395,Lucas Meijer;Lucas Mijer,1740,1744,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,382,23,360
+spell_kas_doc_0064:1:408,spell_kas_doc_0064:1:408,Hendrik de Vries,1740,1744,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,383,83,359
+spell_kas_doc_0064:1:398,spell_kas_doc_0064:1:398,Daniel Strijdom,1740,1751,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,384,84,361
+spell_kas_doc_0064:1:405,spell_kas_doc_0064:1:405,Christoffel Flek;Christoffel Vlek,1740,1751,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,385,85,362
+spell_kas_doc_0064:1:413,spell_kas_doc_0064:1:413,Dirk Wijdenaar;Dirck Wijdenaar,1740,1751,transfer,FALSE,repaid in full,Repaid in cash,FALSE,386,86,363
+spell_kas_doc_0064:1:392,spell_kas_doc_0064:1:392,Nicolaas Faase;Nicolaas Faasen,1740,1755,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,387,87,364
+spell_kas_doc_0064:1:411,spell_kas_doc_0060:1:357,Jurgen Schoeman,1740,1756,transfer,FALSE,written off,Written off,FALSE,388,88,334
+spell_kas_doc_0064:1:401,spell_kas_doc_0064:1:401,Jacobus Cuijlets,1740,1759,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,389,89,365
+spell_kas_doc_0065:1:385,spell_kas_doc_0065:1:385,Helmut Luttig,1741,1742,opening balance,TRUE,unknown,Unknown,FALSE,390,6,366
+spell_kas_doc_0065:1:400,spell_kas_doc_0058:1:344,Michiel Basson,1741,1743,transfer,FALSE,repaid in full,Repaid in cash,FALSE,391,11,326
+spell_kas_doc_0065:1:396,spell_kas_doc_0065:1:396,Willem Pool,1741,1745,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,392,90,367
+spell_kas_doc_0065:1:401,spell_kas_doc_0065:1:401,Johannes Marrais Charl soon;Johannes Marrais Charlsoon;Johannis Marrais Charls z:,1741,1745,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,393,91,368
+spell_kas_doc_0065:1:392,spell_kas_doc_0065:1:392,Steven ten Holder,1741,1748,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,394,92,369
+spell_kas_doc_0065:1:389,spell_kas_doc_0065:1:389,Adriaan van Brakel,1741,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,395,93,370
+spell_kas_doc_0065:1:404,spell_kas_doc_0065:1:404,Harmanus van Wielingen;Hermanus van Wielingen;Hermanus van Wielingh,1741,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,396,94,371
+spell_kas_doc_0066:1:395,spell_kas_doc_0066:1:395,Nicolaas Smuts,1742,1742,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,397,1,372
+spell_kas_doc_0066:1:403,spell_kas_doc_0066:1:403,Hendrik Booijsz:,1742,1743,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,398,10,373
+spell_kas_doc_0066:1:398,spell_kas_doc_0055:1:307,Jan Groenewalt,1742,1744,transfer,FALSE,repaid in full,Repaid in cash,FALSE,399,13,291
+spell_kas_doc_0066:1:399,spell_kas_doc_0066:1:399,Gerrit Mostert,1742,1746,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,400,14,374
+spell_kas_doc_0066:1:409,spell_kas_doc_0066:1:409,Pieter Kris,1742,1750,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,401,21,375
+spell_kas_doc_0066:1:406,spell_kas_doc_0066:1:406,Charl du Plessis Jansz:;Charl Duplessis Jansz:,1742,1752,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,402,24,376
+spell_kas_doc_0066:1:413,spell_kas_doc_0066:1:413,Hendrik Pieter Hesse;Hendrik Peeter Hesse;Hendrik P:r Hesse;Hendrik Peter Hesse,1742,1759,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,403,46,377
+spell_kas_doc_0066:1:416,spell_kas_doc_0066:1:416,Nicolaas van Blerck;Nicolaas van Blerk;Nicolaas van Blercq,1742,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,404,52,378
+spell_kas_doc_0068:1:281,spell_kas_doc_0068:1:281,Jacob Louw Pieter soon,1744,1744,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,405,1,379
+spell_kas_doc_0068:1:371,spell_kas_doc_0068:1:281,David de Villiers,1744,1746,transfer,FALSE,repaid in full,Repaid in cash,FALSE,406,2,379
+spell_kas_doc_0069:1:216,spell_kas_doc_0055:1:300,d’ wed:e Hans Jurgen Honk,1745,1745,takeover,FALSE,repaid in full,Repaid in cash,FALSE,407,3,294
+spell_kas_doc_0069:1:244,spell_kas_doc_0069:1:244,Christiaan Ernst Schutte get:t dʼ wed: Jan Nel,1745,1745,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,408,4,380
+spell_kas_doc_0069:1:319,spell_kas_doc_0055:1:283,dʼ wed:e Willem Leendertsz: Camerling get:t Jeronimus Pierman,1745,1745,takeover,FALSE,unknown,Unknown,FALSE,409,5,293
+spell_kas_doc_0069:1:326,spell_kas_doc_0058:1:338,dʼ wed:e Willem Rubeek,1745,1745,takeover,FALSE,written off,Written off,FALSE,410,6,328
+spell_kas_doc_0069:1:376,spell_kas_doc_0069:1:376,Pieter van Grol,1745,1745,opening balance,TRUE,unknown,Unknown,FALSE,411,8,381
+spell_kas_doc_0069:1:392,spell_kas_doc_0069:1:392,Pieter Paulus Tamé,1745,1745,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,412,10,384
+spell_kas_doc_0069:1:222,spell_kas_doc_0064:1:408,d’ wed:e Hendrik de Vries;dʼ wed:e Hendrik de Vries,1745,1746,takeover,FALSE,repaid in full,Repaid in cash,FALSE,413,11,359
+spell_kas_doc_0069:1:322,spell_kas_doc_0069:1:322,Carel Tietus Júst gertrouwt dʼ wed:e Willem van Staaden;Carel Titus Just get:t wed:e van Staaden;Carel Titus Just get:t d’ wed:e van Staaden,1745,1747,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,414,12,382
+spell_kas_doc_0069:1:371,spell_kas_doc_0069:1:371,Hermanus Vermaak;Harmanus Vermaak,1745,1747,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,415,17,383
+spell_kas_doc_0069:1:374,spell_kas_doc_0058:1:338,Daniel Malaan,1745,1747,transfer,FALSE,repaid in full,Repaid in cash,FALSE,416,22,328
+spell_kas_doc_0069:1:315,spell_kas_doc_0046:1:329,dʼ wed:e Willem Odendaal;dʼ weed:e Willem Odendaal,1745,1748,takeover,FALSE,repaid in full,Repaid in cash,TRUE,417,25,224
+spell_kas_doc_0069:1:382,spell_kas_doc_0069:1:382,Pieter Lindeblat,1745,1748,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,418,26,385
+spell_kas_doc_0069:1:389,spell_kas_doc_0069:1:389,Barend Smith;Barend Smit,1745,1750,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,419,29,388
+spell_kas_doc_0069:1:337,spell_kas_doc_0064:1:395,dʼ wed:e Lucas Meijer;d’ weed:e Lucas Mijer;d’ wed:e Lucas Mijer;d’ weed:e Lucas Meijer,1745,1751,takeover,FALSE,repaid in full,Repaid in cash,FALSE,420,51,360
+spell_kas_doc_0069:1:285,spell_kas_doc_0063:1:366,d’ wed:e Matthijs Strijdom;dʼ wed:e Matthijs Strijdom;dʼ weed:e Matthijs Strijdom,1745,1752,takeover,FALSE,repaid in full,Repaid in cash,FALSE,421,53,350
+spell_kas_doc_0069:1:300,spell_kas_doc_0056:1:329,dʼ wed:e Paul Roux;dʼ weed:e Paul Roux;dʼ wed: Paul Roux,1745,1753,takeover,FALSE,repaid in full,Repaid in cash,FALSE,422,54,313
+spell_kas_doc_0069:1:307,spell_kas_doc_0069:1:307,Hermanus Smuts get:t dʼ wed:e Servaas de Kok;Harmanus Smuts get:t d’ weed:e de Kok;Harmanus Smuts;Hermanus Smuts,1745,1754,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,423,58,386
+spell_kas_doc_0069:1:237,spell_kas_doc_0055:1:226,dʼ wed:e Isaacq van Es;dʼ weed:e Isaacq van Es;dʼ wed: Isaacq van Es;dʼ wed:e Isaak van Es thans d’ wed:e Corneelis van Rooijen,1745,1755,takeover,FALSE,unknown,Unknown,FALSE,424,95,301
+spell_kas_doc_0069:1:386,spell_kas_doc_0069:1:386,Barend Pietersz:,1745,1755,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,425,96,387
+spell_kas_doc_0069:1:368,spell_kas_doc_0069:1:368,Johannis Coenradus dʼ Craamer;Johannes C:s de Cramer;Johannis C:s de Craamer;Johannes C:s de Craamer;Johannis Coenradus de Cramer;Johannes Coenradus de Cramer;Johannis Coenraadus de Craamer;Johannis Coenradus de Kramer,1745,1757,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,426,97,389
+spell_kas_doc_0069:1:379,spell_kas_doc_0069:1:379,Nicolaas Cartensz:;Nicolaas Carstensz:;Nicolaas Carstens,1745,1758,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,427,98,390
+spell_kas_doc_0069:1:227,spell_kas_doc_0041:1:257,dʼ wed:e Jurgen Radijn;dʼ weed:e Jurgen Radijn;dʼ weed:e Jurgen Rn;dʼ wed: Jurgen Radijn;dʼ weed:we Jurgen Radijn;de weed:we Jurgen Radijn;de weed:e Jurgen Radijn,1745,1759,takeover,FALSE,censored (gap),Censored,TRUE,428,99,187
+spell_kas_doc_0069:1:149,spell_kas_doc_0069:1:149,Wijnand Louw get:t de wed:e Charl du Plessis;Wijand Louw get:t de wed:e C:l Duplessis;Wijand Louw get:t d’ wed:e C:l Duplessis;Wijand Louw;Wijnand Louw;Wijandt Louw;Wijnant Louw,1745,1763,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,429,100,391
+spell_kas_doc_0069:1:173,spell_kas_doc_0063:1:386,d’ wed:e Cornelis Pieterse Stapper;dʼ wed:e Cornelis Stapper;dʼ wed:e Cornelis P:s Stapper;dʼ wed:e Cornelis Pieterse Stapper;dʼ weed:e Cornelis P:z: Stapper;dʼ wed: Cornelis Pietersz: Stapper;dʼ wed:e Corneelis Pietersz: Stappers;de weed:we Cornelis Pietersz: Stappers;de weed:we Cornelis Pieterse Stappers;dʼ wed:we Cornelis Pietersse Stappers;dʼ wed:we Cornelis Pieterse Stappers;D’ wed:w Cornelis Pietersse Stappers;dʼ wed:w Cornelis Pietersse Stappers;dʼ wed:w Cornelis Pieterse Stappers;de weduwe Cornelis Pietersse Stappers,1745,1780,takeover,FALSE,censored (gap),Censored,FALSE,430,101,356
+spell_kas_doc_0070:1:289,spell_kas_doc_0070:1:289,Hermanus Smuts getrouwt d’ wed:e de Kok,1746,1746,opening balance,TRUE,unknown,Unknown,FALSE,431,1,392
+spell_kas_doc_0070:1:356,spell_kas_doc_0069:1:392,dʼ wed:e Pieter P:s Tamé;dʼ wed:e Pieter Paulus Tamé,1746,1747,takeover,FALSE,unknown,Unknown,FALSE,432,7,384
+spell_kas_doc_0070:1:242,spell_kas_doc_0056:1:323,dʼ wed:e Jan Brand;dʼ weed:e Jan Brand,1746,1749,takeover,FALSE,repaid in full,Repaid in cash,FALSE,433,13,311
+spell_kas_doc_0070:1:299,spell_kas_doc_0070:1:299,Jeronimus Priman get:t de wed:e Camerling;Jeronimus Pirman get:t d’ wed:e Camerling;Jeronimus Pirman,1746,1758,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,434,18,393
+spell_kas_doc_0070:1:232,spell_kas_doc_0054:1:302,dʼ wed:e Jacobus Coetsee;dʼ weed:e Jacobus Coetsee;dʼ wed: Jacobus Coetsee;dʼ wed:e Jacobus Coetee;de weed:we Jacobus Coetse;dʼ wed:we Jacobus Coetzee,1746,1763,takeover,FALSE,unknown,Unknown,TRUE,435,23,274
+spell_kas_doc_0071:1:344,spell_kas_doc_0071:1:344,Michiel Pens,1747,1748,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,436,3,394
+spell_kas_doc_0071:1:347,spell_kas_doc_0071:1:347,Michiel Smuts;Marthinus Smuts,1747,1748,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,437,4,395
+spell_kas_doc_0071:1:357,spell_kas_doc_0071:1:357,Johannes Muller;Johannis Mulder;Johannes Mulder,1747,1753,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,438,5,396
+spell_kas_doc_0071:1:350,spell_kas_doc_0071:1:350,Carel Titus Just,1747,1755,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,439,6,398
+spell_kas_doc_0071:1:340,spell_kas_doc_0071:1:340,Laurens Bielt;Lourens Bielt;Louwrens Bielt,1747,1758,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,440,8,397
+spell_kas_doc_0071:1:337,spell_kas_doc_0071:1:337,Isaacq Sultania;Isaak Sultania,1747,1767,new cash advance,FALSE,censored (gap),Censored,TRUE,441,10,399
+spell_kas_doc_0071:1:354,spell_kas_doc_0071:1:354,Jacobus Meijburgh;Jacobus Mijburgh;Jacobus Meijburg,1747,1787,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,442,27,400
+spell_kas_doc_0072:1:216,spell_kas_doc_0072:1:216,dʼ weed:e Pieter P:s Tamé getrouwt W: Rodenburgh;dʼ wed:e Pieter P:s Tamé getrouwt W: Rodenburgh,1748,1749,opening balance,TRUE,unknown,Unknown,FALSE,443,1,401
+spell_kas_doc_0072:1:342,spell_kas_doc_0072:1:342,Jan Adolff Greeff,1748,1749,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,444,2,402
+spell_kas_doc_0072:1:366,spell_kas_doc_0072:1:366,Cornelis de Waal,1748,1751,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,445,11,403
+spell_kas_doc_0072:1:386,spell_kas_doc_0072:1:386,Jacomina Visser,1748,1751,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,446,14,404
+spell_kas_doc_0072:1:359,spell_kas_doc_0072:1:359,Jan Odendaal,1748,1752,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,447,28,405
+spell_kas_doc_0072:1:362,spell_kas_doc_0072:1:362,Lourens Basteroo;Lourens Bastroo;Louwrens Bastroo,1748,1755,new cash advance,FALSE,unknown,Unknown,FALSE,448,31,406
+spell_kas_doc_0072:1:372,spell_kas_doc_0072:1:372,Jonas Hendriksz:;Jonas Hendrikz:,1748,1755,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,449,32,410
+spell_kas_doc_0072:1:349,spell_kas_doc_0072:1:349,Zacharias de Beer,1748,1756,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,450,34,407
+spell_kas_doc_0072:1:356,spell_kas_doc_0072:1:356,Hans Hendrik Thomasz:;Hans Hendrik Tomas,1748,1756,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,451,35,408
+spell_kas_doc_0072:1:352,spell_kas_doc_0072:1:352,Carel Christoffel Chrommert;Carel Christoffel Grommert,1748,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,452,40,409
+spell_kas_doc_0072:1:379,spell_kas_doc_0072:1:379,Johannes Booijens;Johannis Booijens,1748,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,453,41,411
+spell_kas_doc_0072:1:346,spell_kas_doc_0072:1:346,Carel Christoph Rijkvoet;Carel Christoffel Rijkvoet,1748,1764,new cash advance,FALSE,censored (gap),Censored,FALSE,454,48,412
+spell_kas_doc_0072:1:369,spell_kas_doc_0072:1:369,Hendrik Strijdom en Louis Mostert;Hendrik Streijdom en Louis Mostert,1748,1764,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,455,55,413
+spell_kas_doc_0072:1:389,spell_kas_doc_0072:1:389,Johannes Hendrik Groenewaldt;Johannes H:k Groenewalt;Johannes H:k Groenewaldt;Johannes Hendrik Groenewald;Johannis Hendrik Groenewalt;Johannis Hend:k Groenewalt;Johannes Hendrik Groenewalt,1748,1764,new cash advance,FALSE,censored (gap),Censored,TRUE,456,56,414
+spell_kas_doc_0072:1:376,spell_kas_doc_0072:1:376,Anna Leroux wed:e Hendrik Thomasz:;Anna Leroux weed:e Hendrik Thomasz:;Anna Leroux weduwe Hendrik Thomasz:;Anna Leroux weed:we Hendrik Tomas;Anna Leroux weed:e Hendrik Tomas;Anna Leroux wed:e Hendrik Tomas;Anna Leroux wed:we Hendrik Tomas;Anna Leroux wed:we Hendrik Thomas;Anna Le Roux wed:w Hendrik Thomas,1748,1767,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,457,57,415
+spell_kas_doc_0072:1:382,spell_kas_doc_0072:1:382,Abraham Russouw,1748,1791,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,458,59,416
+spell_kas_doc_0073:1:385,spell_kas_doc_0055:1:287,Willem Meijburgh;Willem Mijburgh,1749,1754,transfer,FALSE,repaid in full,Repaid in cash,FALSE,459,7,300
+spell_kas_doc_0073:1:378,spell_kas_doc_0073:1:378,Helmoet Luttig;Helmoet Luttigh;Helmoet Luttingh,1749,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,460,12,417
+spell_kas_doc_0073:1:382,spell_kas_doc_0073:1:382,Pieter Greeff;Pieter Greef,1749,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,461,17,418
+spell_kas_doc_0073:1:386,spell_kas_doc_0073:1:386,Eva Alida Mos;Eva Alida Mosch,1749,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,462,22,419
+spell_kas_doc_0074:1:387,spell_kas_doc_0074:1:387,Dirk Francke;Dirck Francke,1750,1755,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,463,3,420
+spell_kas_doc_0074:1:397,spell_kas_doc_0074:1:397,Pieter de Nicker,1750,1756,transfer,FALSE,repaid in full,Repaid in cash,FALSE,464,4,421
+spell_kas_doc_0074:1:390,spell_kas_doc_0074:1:390,Johannes Krugel;Johannis Krugel,1750,1757,new cash advance,FALSE,written off,Written off,FALSE,465,25,422
+spell_kas_doc_0074:1:356,spell_kas_doc_0074:1:356,Otto Willem Rootenburgh;Otto Willem Rotenburgh;Otto Willem Rodenburgh,1750,1758,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,466,26,425
+spell_kas_doc_0074:1:180,spell_kas_doc_0049:1:358,d’ weed:e Christoffel Groenewaldt;dʼ wed:e Christoffel Groenewaldt;dʼ weed:e Christoffel Groenewaldt;dʼ wed: Christoffel Groenewald;dʼ wed:e Christoffel Groenewald;de weed:w Christoffel Groenewalt;dʼ wed:e Christoffel Groenewalt;de weed:we Christoffel Groenewalt,1750,1759,takeover,FALSE,censored (gap),Censored,FALSE,467,36,244
+spell_kas_doc_0074:1:383,spell_kas_doc_0074:1:383,Christiaan Wijnstrauch;Christiaan Weijnstrauch,1750,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,468,37,423
+spell_kas_doc_0074:1:393,spell_kas_doc_0074:1:393,Harmanus Bosman de jonge;Harmanus Bosman;Harmanus Bosmann;Hermanus Bosman de jonge;Hermanus Bosman,1750,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,469,50,424
+spell_kas_doc_0074:1:400,spell_kas_doc_0074:1:400,Jurgen Hendrik Engela;Jurgen Hend:k Engela,1750,1771,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,470,60,426
+spell_kas_doc_0075:1:364,spell_kas_doc_0066:1:409,Pieter Kris de wed:e,1751,1751,takeover,FALSE,unknown,Unknown,FALSE,471,1,375
+spell_kas_doc_0075:1:392,spell_kas_doc_0058:1:348,Jan Jurgen Smal,1751,1754,transfer,FALSE,repaid in full,Repaid in cash,FALSE,472,2,329
+spell_kas_doc_0075:1:173,spell_kas_doc_0069:1:389,dʼ wed:e Barend Smit;dʼ wed: Barend Smit;dʼ wed: Barent Smit,1751,1755,takeover,FALSE,repaid in full,Repaid in cash,FALSE,473,13,388
+spell_kas_doc_0076:1:321,spell_kas_doc_0063:1:393,Matthijs Lotter de wed:e,1752,1752,takeover,FALSE,unknown,Unknown,FALSE,474,19,351
+spell_kas_doc_0076:1:362,spell_kas_doc_0076:1:362,Christiaan Marick,1752,1755,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,475,21,427
+spell_kas_doc_0076:1:369,spell_kas_doc_0076:1:369,Willem Nusser;Willem Visser,1752,1756,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,476,29,428
+spell_kas_doc_0076:1:162,spell_kas_doc_0076:1:162,Christiaan Louwrentius;Christiaan Lourentius;Christiaan Laurentius,1752,1758,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,477,30,429
+spell_kas_doc_0076:1:366,spell_kas_doc_0076:1:366,Gabriel Rossouw;Gabriel Russouw,1752,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,478,38,430
+spell_kas_doc_0077:1:372,spell_kas_doc_0077:1:372,d’ wed:e Goosen;d’wed: Goosen,1753,1754,new cash advance,FALSE,unknown,Unknown,FALSE,479,1,431
+spell_kas_doc_0077:1:321,spell_kas_doc_0077:1:321,Johan Hasse;Johann Hasse,1753,1756,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,480,11,432
+spell_kas_doc_0077:1:226,spell_kas_doc_0055:1:182,d’ wed: Gerrit van Kerken;d’ wed:e Gerrit van Kerken;de weed:we Gerrit van Kerken,1753,1757,takeover,FALSE,written off,Written off,FALSE,481,14,302
+spell_kas_doc_0077:1:375,spell_kas_doc_0077:1:375,Hendrik van Elwe,1753,1759,transfer,FALSE,censored (gap),Censored,FALSE,482,39,433
+spell_kas_doc_0078:1:264,spell_kas_doc_0071:1:357,d’ wed: Johannes Mulder;d’ wed:e Johannes Mulder;de weed:we Johannes Mulder,1754,1756,takeover,FALSE,repaid in full,Repaid in cash,FALSE,483,19,396
+spell_kas_doc_0078:1:350,spell_kas_doc_0078:1:350,Bartel Jansz:;Barthel Jansz:,1754,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,484,24,434
+spell_kas_doc_0078:1:353,spell_kas_doc_0078:1:353,Gerrit Visser de oude,1754,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,485,28,435
+spell_kas_doc_0079:1:356,spell_kas_doc_0079:1:356,Jan Fredrik Schreuder,1755,1756,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,486,5,436
+spell_kas_doc_0079:1:352,spell_kas_doc_0079:1:352,Wendsel Christoffel Coetser,1755,1757,transfer,FALSE,repaid in full,Repaid in cash,FALSE,487,15,437
+spell_kas_doc_0079:1:335,spell_kas_doc_0079:1:335,d’wed:e Cornelis Goosen;de weed:we Cornelis Goosen,1755,1759,opening balance,TRUE,censored (gap),Censored,FALSE,488,43,438
+spell_kas_doc_0079:1:348,spell_kas_doc_0055:1:124,Olof Bergh;Oloff Bergh,1755,1764,transfer,FALSE,censored (gap),Censored,TRUE,489,44,304
+spell_kas_doc_0080:1:143,spell_kas_doc_0071:1:350,de weed:we Carel Titus Just,1756,1756,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,490,1,398
+spell_kas_doc_0080:1:181,spell_kas_doc_0080:1:181,de weed:we Cornelis van Rooijen,1756,1756,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,491,2,439
+spell_kas_doc_0080:1:187,spell_kas_doc_0074:1:387,de weed:we Dirk Franke,1756,1756,takeover,FALSE,repaid in full,Repaid in cash,FALSE,492,7,420
+spell_kas_doc_0080:1:292,spell_kas_doc_0064:1:392,"de weed:we Nicolaas Faasen, Jans Fred:k Hennop",1756,1756,takeover,FALSE,unknown,Unknown,FALSE,493,49,364
+spell_kas_doc_0080:1:322,spell_kas_doc_0076:1:362,de weed:we Christiaan Mariek,1756,1756,takeover,FALSE,repaid in full,Repaid in cash,FALSE,494,51,427
+spell_kas_doc_0080:1:227,spell_kas_doc_0057:1:336,de weed:we Jacob Cloppenburgh,1756,1758,takeover,FALSE,repaid in full,Repaid in cash,FALSE,495,53,321
+spell_kas_doc_0080:1:255,spell_kas_doc_0072:1:372,de weed:we Jonas Hendriksz:,1756,1758,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,496,54,410
+spell_kas_doc_0080:1:374,spell_kas_doc_0071:1:350,Dirk de Vos,1756,1758,transfer,FALSE,repaid in full,Repaid in cash,FALSE,497,58,398
+spell_kas_doc_0080:1:278,spell_kas_doc_0080:1:278,Roelof Andriesz: Suijdhof;Roelof Andriese Suijdhof;Roelof Andreiese Suijdhof,1756,1759,opening balance,TRUE,censored (gap),Censored,FALSE,498,61,440
+spell_kas_doc_0080:1:357,spell_kas_doc_0080:1:357,Frans Jurgen;Frans Jurgens,1756,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,499,62,441
+spell_kas_doc_0080:1:361,spell_kas_doc_0080:1:361,Jochem Rijkheer,1756,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,500,63,442
+spell_kas_doc_0080:1:364,spell_kas_doc_0080:1:364,Albertus van der Poel,1756,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,501,64,443
+spell_kas_doc_0080:1:371,spell_kas_doc_0080:1:371,Petrus van der Poel;Peetrus van der Poel,1756,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,502,65,444
+spell_kas_doc_0080:1:375,spell_kas_doc_0080:1:375,Jan Harmen Lategaan,1756,1759,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,503,66,445
+spell_kas_doc_0080:1:379,spell_kas_doc_0080:1:379,Johannis Coetse Dirk zoon;Johannes Coetse Dirkzoon;Johannes Coetze Dirk zoon;Johannes Coetse Dirk zoon,1756,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,504,67,446
+spell_kas_doc_0080:1:380,spell_kas_doc_0080:1:380,Pieter Leroux Jansz:;Pieter Leroux Jan zoon,1756,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,505,68,447
+spell_kas_doc_0080:1:381,spell_kas_doc_0080:1:381,Sijbrand Vermeulen;Seijbrand Vermeulen,1756,1767,new cash advance,FALSE,censored (gap),Censored,FALSE,506,69,448
+spell_kas_doc_0080:1:367,spell_kas_doc_0080:1:367,Christiaan Burgert van Dijk;Christ:n Burgert van Dijk,1756,1780,new cash advance,FALSE,censored (gap),Censored,TRUE,507,74,449
+spell_kas_doc_0081:1:348,spell_kas_doc_0076:1:369,"de weed:we Willem Nusser Visser, nu Hermanus Keeven",1757,1757,takeover,FALSE,unknown,Unknown,FALSE,508,3,428
+spell_kas_doc_0081:1:374,spell_kas_doc_0055:1:182,Johannes Hendricus Blankenbergh,1757,1757,transfer,FALSE,repaid in full,Repaid in cash,FALSE,509,6,302
+spell_kas_doc_0081:1:212,spell_kas_doc_0081:1:212,Fredrik Hennop,1757,1758,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,510,13,450
+spell_kas_doc_0081:1:354,spell_kas_doc_0081:1:354,Godfriedt Hijdenrijk;Godfried Heijdenrijk,1757,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,511,20,451
+spell_kas_doc_0081:1:357,spell_kas_doc_0081:1:357,Hermanus Combrink,1757,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,512,21,452
+spell_kas_doc_0081:1:360,spell_kas_doc_0081:1:360,Ferdinandus Nel,1757,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,513,31,453
+spell_kas_doc_0081:1:375,spell_kas_doc_0081:1:375,Hendrik Brandt;Hendrik Brand,1757,1759,opening balance,TRUE,censored (gap),Censored,FALSE,514,32,454
+spell_kas_doc_0081:1:370,spell_kas_doc_0081:1:370,Carel Willem en Jan Marten Smalberger;Carel Willem en Jan Marten Smalberg;Carel Willem en Jan Martin Smalberg,1757,1763,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,515,45,455
+spell_kas_doc_0081:1:367,spell_kas_doc_0081:1:367,Andries Dreijer,1757,1764,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,516,73,456
+spell_kas_doc_0081:1:382,spell_kas_doc_0081:1:382,David Villiers de jonge;David de Villiers de jonge,1757,1764,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,517,75,457
+spell_kas_doc_0081:1:364,spell_kas_doc_0081:1:364,Johannes van Bengaalen,1757,1772,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,518,78,458
+spell_kas_doc_0081:1:378,spell_kas_doc_0081:1:378,Jan de Minnaar;Jan Minnaar,1757,1772,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,519,83,459
+spell_kas_doc_0081:1:385,spell_kas_doc_0081:1:385,Susanna Guarde weed:we Josua Juber;Susanna Guarde wed:we Josua Jubert;Susanna Guarde wed:w Josua Jubert,1757,1772,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,520,84,460
+spell_kas_doc_0082:1:347,spell_kas_doc_0082:1:347,Hermanus Keeve,1758,1759,opening balance,TRUE,censored (gap),Censored,FALSE,521,1,461
+spell_kas_doc_0082:1:384,spell_kas_doc_0056:1:319,Gijsbert Roos,1758,1759,transfer,FALSE,censored (gap),Censored,FALSE,522,2,316
+spell_kas_doc_0082:1:385,spell_kas_doc_0072:1:372,Jan Fredrik Hurlingh,1758,1759,transfer,FALSE,censored (gap),Censored,FALSE,523,4,410
+spell_kas_doc_0082:1:390,spell_kas_doc_0082:1:390,Dirk Coetse de oude,1758,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,524,5,462
+spell_kas_doc_0082:1:396,spell_kas_doc_0082:1:396,Jan Christiaan Roode,1758,1759,opening balance,TRUE,censored (gap),Censored,FALSE,525,7,463
+spell_kas_doc_0082:1:398,spell_kas_doc_0082:1:398,Alletta van den Heuvel,1758,1759,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,526,11,464
+spell_kas_doc_0082:1:401,spell_kas_doc_0082:1:401,Sirke Jansz:,1758,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,527,19,465
+spell_kas_doc_0082:1:408,spell_kas_doc_0082:1:408,Johannes de Vries,1758,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,528,29,466
+spell_kas_doc_0082:1:411,spell_kas_doc_0082:1:411,Pieter Laubser;Pieter Loubser,1758,1759,transfer,FALSE,censored (gap),Censored,FALSE,529,34,467
+spell_kas_doc_0082:1:416,spell_kas_doc_0082:1:416,Jan de Waal de oude,1758,1759,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,530,35,468
+spell_kas_doc_0082:1:404,spell_kas_doc_0082:1:404,Jan Christiaan Grondelingh;Jan Christiaan Grondlingh,1758,1764,new cash advance,FALSE,censored (gap),Censored,FALSE,531,42,469
+spell_kas_doc_0082:1:412,spell_kas_doc_0082:1:412,Pieter Andries Zax;Pieter Andriese Zax;Pieter Andriesse Zax,1758,1764,new cash advance,FALSE,censored (gap),Censored,FALSE,532,49,470
+spell_kas_doc_0082:1:419,spell_kas_doc_0082:1:419,Nicolaas Carstensz:,1758,1772,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,533,51,471
+spell_kas_doc_0082:1:386,spell_kas_doc_0082:1:386,Leendert Oloffsz:;Leendert Oloffs;Leendert Olofs,1758,1780,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,534,85,472
+spell_kas_doc_0082:1:393,spell_kas_doc_0082:1:393,Philip Minnaar de jonge;Philip Minnaar d’ jonge;Philip Minnaar dʼ jonge;Philip Minnaar de Jonge,1758,1798,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,535,86,473
+spell_kas_doc_0083:1:253,spell_kas_doc_0083:1:253,Jan Hendrik Tewis,1759,1759,opening balance,TRUE,censored (gap),Censored,FALSE,536,3,474
+spell_kas_doc_0083:1:376,spell_kas_doc_0083:1:376,Jan Hendrik Sneijder,1759,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,537,6,475
+spell_kas_doc_0083:1:380,spell_kas_doc_0083:1:380,Jan Esselaar,1759,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,538,14,476
+spell_kas_doc_0083:1:383,spell_kas_doc_0083:1:383,Matthiam Leroux,1759,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,539,15,477
+spell_kas_doc_0083:1:386,spell_kas_doc_0083:1:386,Pieter van Zijl,1759,1759,new cash advance,FALSE,censored (gap),Censored,FALSE,540,25,478
+spell_kas_doc_0083:1:154,spell_kas_doc_0083:1:154,Christiaan Lourentius;Christiaan Laurentius,1759,1764,opening balance,TRUE,censored (gap),Censored,TRUE,541,87,479
+spell_kas_doc_0083:1:390,spell_kas_doc_0083:1:390,Albregt Herholt;Albrecht Herholt,1759,1766,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,542,88,480
+spell_kas_doc_0083:1:322,spell_kas_doc_0074:1:356,Otto Willem Rodenburgh de weed:we;dʼ wed:we Otto Willem Roodenburgh;dʼ wed:we Otto Willem Roodenburg;dʼ wed:we Otto Willem Rodenburg;dʼ wed:e Otto Willem Roodenburg,1759,1767,takeover,FALSE,written off,Written off,TRUE,543,90,425
+spell_kas_doc_0083:1:393,spell_kas_doc_0083:1:393,Jan Arend Redecker;Jan Arend Redeeker,1759,1772,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,544,91,481
+spell_kas_doc_0084:1:255,spell_kas_doc_0084:1:255,Johannes Brounholkers,1763,1763,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,545,1,482
+spell_kas_doc_0084:1:324,spell_kas_doc_0084:1:324,Hermanus Lucas Crause,1763,1763,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,546,2,483
+spell_kas_doc_0084:1:174,spell_kas_doc_0084:1:174,Fedinandus Nel,1763,1764,new cash advance,TRUE,censored (gap),Censored,FALSE,547,3,484
+spell_kas_doc_0084:1:238,spell_kas_doc_0084:1:238,Johan Hendrik Merklijn;Jan Hendrik Merklijn,1763,1764,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,548,4,493
+spell_kas_doc_0084:1:248,spell_kas_doc_0084:1:248,Justus Ameloo;Justus Amelo,1763,1764,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,549,5,485
+spell_kas_doc_0084:1:308,spell_kas_doc_0084:1:308,Ernest Philip Kap,1763,1764,new cash advance,TRUE,censored (gap),Censored,FALSE,550,6,486
+spell_kas_doc_0084:1:315,spell_kas_doc_0084:1:315,Jan Martin Vogel;Jan Marten Vogel,1763,1764,new cash advance,TRUE,censored (gap),Censored,FALSE,551,7,487
+spell_kas_doc_0084:1:316,spell_kas_doc_0084:1:316,Barend Pietersz:;Barend Pieters,1763,1764,new cash advance,TRUE,censored (gap),Censored,FALSE,552,8,488
+spell_kas_doc_0084:1:234,spell_kas_doc_0084:1:234,Jacob David Kristen,1763,1766,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,553,9,489
+spell_kas_doc_0084:1:318,spell_kas_doc_0084:1:318,Paulus Beek,1763,1766,new cash advance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,554,11,497
+spell_kas_doc_0084:1:167,spell_kas_doc_0084:1:167,Dirk Coetzee d’ oude;Dirk Coetze d’ oude,1763,1767,opening balance,TRUE,censored (gap),Censored,TRUE,555,12,490
+spell_kas_doc_0084:1:188,spell_kas_doc_0084:1:188,Hans Didrik Moor;Hans Diederik Moor,1763,1767,opening balance,TRUE,censored (gap),Censored,TRUE,556,13,491
+spell_kas_doc_0084:1:203,spell_kas_doc_0084:1:203,Johannes Hend:k Groenewald;Johannes Hendrik Groenewald,1763,1767,opening balance,TRUE,censored (gap),Censored,TRUE,557,14,492
+spell_kas_doc_0084:1:252,spell_kas_doc_0084:1:252,Jan Rudolph Tim,1763,1767,opening balance,TRUE,censored (gap),Censored,TRUE,558,15,494
+spell_kas_doc_0084:1:295,spell_kas_doc_0084:1:295,Willem Engels,1763,1767,opening balance,TRUE,censored (gap),Censored,TRUE,559,17,495
+spell_kas_doc_0084:1:302,spell_kas_doc_0084:1:302,Mattheus Wigt,1763,1767,new cash advance,TRUE,censored (gap),Censored,FALSE,560,18,496
+spell_kas_doc_0084:1:321,spell_kas_doc_0084:1:321,Johan Daniel Holts;Johan Daniel Holst,1763,1767,new cash advance,TRUE,repaid in full,Repaid in cash,TRUE,561,19,498
+spell_kas_doc_0084:1:333,spell_kas_doc_0084:1:333,Jan Grijling;Jan Greijlingh;Jan Greijling,1763,1767,new cash advance,TRUE,censored (gap),Censored,FALSE,562,20,499
+spell_kas_doc_0084:1:227,spell_kas_doc_0084:1:227,Jan Michiel Cromhout;Jan Miechiel Cromhout,1763,1771,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,563,21,501
+spell_kas_doc_0084:1:312,spell_kas_doc_0084:1:312,Jan Hendrik Eckert,1763,1771,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,564,22,500
+spell_kas_doc_0084:1:242,spell_kas_doc_0084:1:242,Jan Christoffel Dell,1763,1772,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,565,24,502
+spell_kas_doc_0084:1:245,spell_kas_doc_0084:1:245,Johannes Daniel,1763,1774,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,566,25,503
+spell_kas_doc_0084:1:224,spell_kas_doc_0084:1:224,Jan Casper Wijffenbagh;Jan Casper Wijssenbagh;Jan Casper Wijfenbagh;Jan Casper Weijffenbag,1763,1775,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,567,26,504
+spell_kas_doc_0084:1:146,spell_kas_doc_0084:1:146,Christiaan Fredrik Herbst,1763,1780,opening balance,TRUE,censored (gap),Censored,TRUE,568,28,505
+spell_kas_doc_0084:1:179,spell_kas_doc_0084:1:179,Fredrik Siegesmond Modeman,1763,1780,opening balance,TRUE,censored (gap),Censored,TRUE,569,29,506
+spell_kas_doc_0084:1:231,spell_kas_doc_0084:1:231,Johan Adam Loekhoup;Jan Adam Loekhoup,1763,1780,opening balance,TRUE,censored (gap),Censored,FALSE,570,30,507
+spell_kas_doc_0084:1:265,spell_kas_doc_0084:1:265,Marthinus Laurens Smit;Marthinus Laurens Smith,1763,1780,opening balance,TRUE,censored (gap),Censored,FALSE,571,31,508
+spell_kas_doc_0084:1:332,spell_kas_doc_0084:1:332,Philip Wouter de Vos,1763,1780,new cash advance,TRUE,censored (gap),Censored,TRUE,572,32,509
+spell_kas_doc_0084:1:298,spell_kas_doc_0084:1:298,Johan Deowald Andreas,1763,1786,new cash advance,TRUE,unknown,Unknown,TRUE,573,33,510
+spell_kas_doc_0084:1:262,spell_kas_doc_0084:1:262,Maarten Baartman;Marten Baartman,1763,1790,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,574,34,511
+spell_kas_doc_0084:1:329,spell_kas_doc_0084:1:329,Pieter Wijdeman;Pieter Weijdeman,1763,1790,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,575,35,512
+spell_kas_doc_0084:1:184,spell_kas_doc_0084:1:184,Gerrit Coetzee,1763,1797,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,576,36,513
+spell_kas_doc_0084:1:305,spell_kas_doc_0084:1:305,Jan Pieter Voges;Jan Pieter Vooges,1763,1804,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,TRUE,577,37,514
+spell_kas_doc_0085:1:315,spell_kas_doc_0084:1:238,Philip Phoks,1764,1767,transfer,FALSE,censored (gap),Censored,FALSE,578,38,493
+spell_kas_doc_0085:1:316,spell_kas_doc_0085:1:316,Johan George Staadelaar;Jan George Stadelaar;Jan George Staadelaar,1764,1777,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,579,39,515
+spell_kas_doc_0086:1:270,spell_kas_doc_0086:1:270,Pieter Andriesz: Zax,1766,1766,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,580,1,522
+spell_kas_doc_0086:1:231,spell_kas_doc_0086:1:231,Jan Crul,1766,1767,opening balance,TRUE,censored (gap),Censored,FALSE,581,2,516
+spell_kas_doc_0086:1:294,spell_kas_doc_0086:1:294,Jan de Waal de oude,1766,1767,opening balance,TRUE,censored (gap),Censored,FALSE,582,3,517
+spell_kas_doc_0086:1:295,spell_kas_doc_0086:1:295,Jurg Wolfgang Springler;Jurg Wolffgang Springler,1766,1767,opening balance,TRUE,censored (gap),Censored,FALSE,583,4,518
+spell_kas_doc_0086:1:259,spell_kas_doc_0086:1:259,Oloff Bergh,1766,1773,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,584,5,519
+spell_kas_doc_0086:1:255,spell_kas_doc_0086:1:255,Nicolaas van Wielingh;Nicolaas van Wieling,1766,1777,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,585,6,520
+spell_kas_doc_0086:1:252,spell_kas_doc_0086:1:252,Nicolaas Springer,1766,1780,opening balance,TRUE,repaid in full,Repaid in cash,TRUE,586,7,521
+spell_kas_doc_0086:1:297,spell_kas_doc_0086:1:270,Christiaan Pieter Brand,1766,1780,transfer,TRUE,censored (gap),Censored,TRUE,587,8,522
+spell_kas_doc_0086:1:227,spell_kas_doc_0086:1:227,Jan Christiaan Brasler,1766,1788,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,588,23,523
+spell_kas_doc_0087:1:125,spell_kas_doc_0083:1:390,dʼ wed:we Albregt Herholt,1767,1767,takeover,FALSE,censored (gap),Censored,TRUE,589,40,480
+spell_kas_doc_0087:1:266,spell_kas_doc_0084:1:318,dʼ wed:we Paulus Beek,1767,1767,takeover,FALSE,repaid in full,Repaid in cash,FALSE,590,41,497
+spell_kas_doc_0087:1:302,spell_kas_doc_0074:1:356,Thobias van Dijk,1767,1767,transfer,FALSE,censored (gap),Censored,FALSE,591,42,425
+spell_kas_doc_0087:1:299,spell_kas_doc_0087:1:299,Joseph Jonie,1767,1774,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,592,43,524
+spell_kas_doc_0087:1:295,spell_kas_doc_0087:1:295,Leonard Walpot,1767,1778,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,593,44,525
+spell_kas_doc_0089:1:200,spell_kas_doc_0089:1:200,Johannes Bresler,1771,1773,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,594,1,526
+spell_kas_doc_0089:1:270,spell_kas_doc_0089:1:270,Daniel Verweij,1771,1774,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,595,2,527
+spell_kas_doc_0089:1:263,spell_kas_doc_0089:1:263,Juff:w de wed:w wijlen d’ Heer Marthinus Heems;Juff:w de wed:w Marthinus Heems,1771,1775,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,596,3,528
+spell_kas_doc_0089:1:266,spell_kas_doc_0089:1:266,Hans Diederik Moor,1771,1775,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,597,4,529
+spell_kas_doc_0089:1:193,spell_kas_doc_0089:1:193,Johannes Rode,1771,1776,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,598,9,530
+spell_kas_doc_0089:1:235,spell_kas_doc_0089:1:235,Oloff Abraham Bergh,1771,1776,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,599,10,533
+spell_kas_doc_0089:1:260,spell_kas_doc_0089:1:260,Carel Colbee,1771,1776,new cash advance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,600,11,534
+spell_kas_doc_0089:1:197,spell_kas_doc_0089:1:197,Johan Godfried Geneke,1771,1780,opening balance,TRUE,censored (gap),Censored,FALSE,601,12,531
+spell_kas_doc_0089:1:218,spell_kas_doc_0089:1:218,Michiel Elser;Miechiel Elser,1771,1780,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,602,13,532
+spell_kas_doc_0089:1:256,spell_kas_doc_0089:1:256,Jan Jurgen Haman,1771,1790,transfer,TRUE,taken over by another debtor,Taken over by another debtor,TRUE,603,14,535
+spell_kas_doc_0090:1:177,spell_kas_doc_0084:1:227,De wed:w Jan Michiel Cromhout,1772,1772,takeover,FALSE,repaid in full,Repaid in cash,TRUE,604,15,501
+spell_kas_doc_0090:1:277,spell_kas_doc_0090:1:277,Nicolaas Serteijn;Nicolaas Sertijn,1772,1774,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,605,16,538
+spell_kas_doc_0090:1:287,spell_kas_doc_0090:1:287,Pieter Hendrik van der Lith,1772,1775,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,606,17,536
+spell_kas_doc_0090:1:294,spell_kas_doc_0090:1:294,Christiaan Daniel Persoon,1772,1775,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,607,18,537
+spell_kas_doc_0090:1:281,spell_kas_doc_0090:1:281,Hendrik Hermanus Bos;Hend:k Hermanus Bos;Hendrik Hermanus Bosch,1772,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,608,19,539
+spell_kas_doc_0090:1:291,spell_kas_doc_0090:1:291,Bartholomeus Schonke,1772,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,609,20,540
+spell_kas_doc_0090:1:284,spell_kas_doc_0090:1:284,Simon Petrus van Blerk,1772,1786,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,610,38,541
+spell_kas_doc_0091:1:249,spell_kas_doc_0091:1:249,Nicolaas van As,1773,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,611,21,542
+spell_kas_doc_0091:1:252,spell_kas_doc_0091:1:252,Jacobus Fredrik Wagenaar;Jacob Fredrik Waagenaar;Jacob Fredrik Wagenaar,1773,1786,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,612,22,543
+spell_kas_doc_0092:1:190,spell_kas_doc_0089:1:200,D’ wed:w Johannes Bresler,1774,1774,takeover,FALSE,repaid in full,Repaid in cash,FALSE,613,15,526
+spell_kas_doc_0092:1:276,spell_kas_doc_0090:1:277,Johannes Roep,1774,1776,transfer,FALSE,repaid in full,Repaid in cash,FALSE,614,24,538
+spell_kas_doc_0092:1:262,spell_kas_doc_0092:1:262,Johannes Crugo,1774,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,615,40,544
+spell_kas_doc_0092:1:269,spell_kas_doc_0092:1:269,Domingo Rosa,1774,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,616,41,545
+spell_kas_doc_0092:1:280,spell_kas_doc_0092:1:280,Pauwel Bester,1774,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,617,42,546
+spell_kas_doc_0092:1:266,spell_kas_doc_0092:1:266,Marthinus Kette,1774,1790,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,618,45,547
+spell_kas_doc_0092:1:259,spell_kas_doc_0092:1:259,Samuel Walters;Samuël Walters,1774,1798,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,619,46,548
+spell_kas_doc_0092:1:272,spell_kas_doc_0092:1:272,Jurgen Hennig;Jurgen Henning,1774,1808,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,TRUE,620,47,550
+spell_kas_doc_0092:1:277,spell_kas_doc_0092:1:277,Wentzel Tiggie;Wentzel Tichij,1774,1811,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,621,48,549
+spell_kas_doc_0093:1:272,spell_kas_doc_0093:1:272,Anthonij Meegel;Anthonij Megel,1775,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,622,1,551
+spell_kas_doc_0093:1:280,spell_kas_doc_0093:1:280,Pieter Streijdom;Pieter Strijdom,1775,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,623,5,552
+spell_kas_doc_0093:1:283,spell_kas_doc_0093:1:283,Fredrik August Redel,1775,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,624,49,553
+spell_kas_doc_0093:1:286,spell_kas_doc_0093:1:286,Johan Valentijn Grebel,1775,1803,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,625,50,554
+spell_kas_doc_0093:1:276,spell_kas_doc_0093:1:276,Jan Casper Morgendaal;Jan Casper Morgandaal;Jan Caspar Morgendaal;Johan Casper Morgendaal,1775,1812,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,626,51,555
+spell_kas_doc_0094:1:280,spell_kas_doc_0094:1:280,Christiaan Daniel Persoon,1776,1776,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,627,2,556
+spell_kas_doc_0094:1:284,spell_kas_doc_0094:1:284,Joseph Wolmerans,1776,1779,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,628,15,557
+spell_kas_doc_0094:1:279,spell_kas_doc_0089:1:235,Jacob Helbeek,1776,1780,transfer,FALSE,censored (gap),Censored,FALSE,629,16,533
+spell_kas_doc_0094:1:290,spell_kas_doc_0094:1:290,Jacob Greijvenstijn;Jacob Greijvensteijn,1776,1794,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,630,25,558
+spell_kas_doc_0094:1:287,spell_kas_doc_0094:1:287,Michiel Hoebert;Miechiel Hoebert,1776,1809,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,631,43,559
+spell_kas_doc_0095:1:296,spell_kas_doc_0095:1:296,Johan Godlob Stegman,1777,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,632,3,560
+spell_kas_doc_0095:1:299,spell_kas_doc_0095:1:299,Johannes Marthinus Horak,1777,1780,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,633,4,561
+spell_kas_doc_0095:1:134,spell_kas_doc_0089:1:260,dʼ wed:w Carel Colbee;de weduwe Carel Colbee;de weduwe Carel Colbé,1777,1790,takeover,FALSE,repaid in full,Repaid in cash,TRUE,634,17,534
+spell_kas_doc_0095:1:293,spell_kas_doc_0095:1:293,Johan Adam Ensselink,1777,1798,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,635,18,562
+spell_kas_doc_0095:1:289,spell_kas_doc_0095:1:289,August Christoffel Kock;August Christoffel Kok;August Christ:l Kok;Augustus Christoffel Kok;Augustus Christoffel Kock,1777,1812,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",TRUE,636,26,563
+spell_kas_doc_0096:1:294,spell_kas_doc_0096:1:294,Dirk Groeneboom,1778,1779,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,637,2,564
+spell_kas_doc_0096:1:287,spell_kas_doc_0096:1:287,Hendrik de Jong,1778,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,638,9,565
+spell_kas_doc_0096:1:290,spell_kas_doc_0096:1:290,Johan Adam Nopak,1778,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,639,10,566
+spell_kas_doc_0096:1:297,spell_kas_doc_0096:1:297,Philip Peter Spies;Philip Pieter Spies,1778,1799,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,TRUE,640,11,567
+spell_kas_doc_0097:1:226,spell_kas_doc_0097:1:226,Jan Frederik Mulder,1779,1779,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,641,6,568
+spell_kas_doc_0097:1:272,spell_kas_doc_0097:1:272,Joachim Frederik Kruger,1779,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,642,24,569
+spell_kas_doc_0097:1:302,spell_kas_doc_0097:1:302,Abraham Bosman Isaaksz:,1779,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,643,39,570
+spell_kas_doc_0097:1:307,spell_kas_doc_0097:1:307,Christiaan Andreas Storm,1779,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,644,52,571
+spell_kas_doc_0097:1:315,spell_kas_doc_0097:1:315,Anthonij Gerber,1779,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,645,53,572
+spell_kas_doc_0098:1:235,spell_kas_doc_0098:1:235,Johan Coenraad Werner,1780,1780,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,646,44,573
+spell_kas_doc_0098:1:313,spell_kas_doc_0098:1:313,Jan Elias Vooberg,1780,1780,new cash advance,FALSE,censored (gap),Censored,FALSE,647,54,574
+spell_kas_doc_0099:1:126,spell_kas_doc_0099:1:126,Johannes Leuwer,1786,1786,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,648,1,575
+spell_kas_doc_0099:1:183,spell_kas_doc_0099:1:183,Michiel Cornelis Berning,1786,1787,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,649,2,576
+spell_kas_doc_0099:1:291,spell_kas_doc_0099:1:291,Christiaan Valentijn Berning,1786,1787,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,650,3,577
+spell_kas_doc_0099:1:49,spell_kas_doc_0099:1:49,Casparus van Eerten,1786,1788,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,651,4,578
+spell_kas_doc_0099:1:69,spell_kas_doc_0099:1:69,"Hendrina Jansen, gesepareerde huisvrouw van Pieter Terron",1786,1788,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,652,5,579
+spell_kas_doc_0099:1:73,spell_kas_doc_0099:1:73,Harmen Aartz:,1786,1788,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,653,6,584
+spell_kas_doc_0099:1:115,spell_kas_doc_0099:1:115,Jan Jurgen Sausman,1786,1789,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,654,7,590
+spell_kas_doc_0099:1:130,spell_kas_doc_0099:1:130,Jonas Albertus van der Poel,1786,1789,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,655,8,580
+spell_kas_doc_0099:1:137,spell_kas_doc_0099:1:137,Jan Theunis Mulder,1786,1789,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,656,9,581
+spell_kas_doc_0099:1:310,spell_kas_doc_0099:1:310,Jan Jacob Nahé,1786,1789,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,657,10,587
+spell_kas_doc_0099:1:180,spell_kas_doc_0099:1:180,Willem Marthinus Dafel,1786,1790,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,658,12,582
+spell_kas_doc_0099:1:306,spell_kas_doc_0099:1:306,David Malangh Davidsz:,1786,1790,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,659,13,583
+spell_kas_doc_0099:1:123,spell_kas_doc_0099:1:123,Johan Albrecht Schuts,1786,1791,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,660,15,585
+spell_kas_doc_0099:1:303,spell_kas_doc_0099:1:303,Willem Paulsen,1786,1791,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,661,16,593
+spell_kas_doc_0099:1:173,spell_kas_doc_0099:1:173,Willem Buissine,1786,1793,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,662,19,586
+spell_kas_doc_0099:1:61,spell_kas_doc_0099:1:61,Daniël Hendrik Toenius;Daniel Hendrik Toenius,1786,1793,opening balance,TRUE,unknown,Unknown,FALSE,663,20,588
+spell_kas_doc_0099:1:194,spell_kas_doc_0099:1:194,Jan Hendrik Helberg,1786,1794,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,664,21,591
+spell_kas_doc_0099:1:197,spell_kas_doc_0099:1:197,Johan Andries Heijse,1786,1796,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,665,24,589
+spell_kas_doc_0099:1:119,spell_kas_doc_0099:1:119,Jan Fredrik Hartong,1786,1798,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,666,28,592
+spell_kas_doc_0099:1:42,spell_kas_doc_0099:1:42,Andries Christiaan Wijdeman,1786,1798,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,667,29,594
+spell_kas_doc_0099:1:190,spell_kas_doc_0099:1:190,Fredrik Jacob Bernhardie;Fredrik Jacob Bernhardi;Fredrik Jacob Berhardi,1786,1799,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,668,30,595
+spell_kas_doc_0099:1:217,spell_kas_doc_0099:1:217,Hendrik Oostwald Eksteen,1786,1799,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,669,31,598
+spell_kas_doc_0099:1:299,spell_kas_doc_0099:1:299,Olof Abraham Bergh,1786,1801,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,670,32,596
+spell_kas_doc_0099:1:46,spell_kas_doc_0099:1:46,Andries Auret,1786,1801,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,671,39,597
+spell_kas_doc_0099:1:133,spell_kas_doc_0099:1:133,Johan Carel Godlieb Höffer;Johan Carel Godlieb Hoffer;Joh: Carel Godlieb Höffer,1786,1806,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,672,40,599
+spell_kas_doc_0099:1:294,spell_kas_doc_0099:1:294,Frans Jurgens,1786,1809,new cash advance,TRUE,repaid in full,Repaid in cash,FALSE,673,41,600
+spell_kas_doc_0099:1:176,spell_kas_doc_0099:1:176,Willem Godfried Lotter;Willem Godfried Lötter;William Godfried Lotter,1786,1815,opening balance,TRUE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,674,42,602
+spell_kas_doc_0099:1:313,spell_kas_doc_0099:1:313,"Johanna Dorothea Stol;Johanna Dorothea Stol geh: met L: Stokbro;Johanna Dorothea Stol, geh:d met L: Stokbro;Johanna Dorothea Stol, geh:d met Lucas Stokbro;Johanna Dorethea Stoll, geh:d met Lucas Stokbro;Johanna Dorethea Stol geh:d met Luc:s Stokbro;Johanna Dorethea Stol, geh:d met Lucas Stokbro;Johanna Dorethea Stoll geh:d met Lucas Stokbro;Johanna Dorothea Stoll geh:d met L: Stokbro",1786,1821,new cash advance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,675,44,603
+spell_kas_doc_0099:1:187,spell_kas_doc_0099:1:187,Johannes Joachim Theron;Joh:s Joachim Theron,1786,1824,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,676,49,601
+spell_kas_doc_0100:1:291,spell_kas_doc_0100:1:291,Bernardus Mostert,1787,1795,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,677,52,604
+spell_kas_doc_0100:1:284,spell_kas_doc_0100:1:284,de weduwe Willem Versveld;De weduwe Willem Versveld,1787,1804,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,678,53,607
+spell_kas_doc_0100:1:301,spell_kas_doc_0100:1:301,Adam Jacobsz:,1787,1805,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,679,54,605
+spell_kas_doc_0100:1:223,spell_kas_doc_0100:1:223,Daniël de Waal;Daniel de Waal,1787,1811,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,680,55,606
+spell_kas_doc_0101:1:296,spell_kas_doc_0099:1:73,Oltman Ahlers,1788,1790,transfer,FALSE,unknown,Unknown,FALSE,681,1,584
+spell_kas_doc_0102:1:285,spell_kas_doc_0102:1:285,Jan Jacob Graaf,1789,1789,new cash advance,FALSE,unknown,Unknown,FALSE,682,2,608
+spell_kas_doc_0102:1:304,spell_kas_doc_0102:1:304,Dominique Michael Barbier,1789,1790,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,683,3,609
+spell_kas_doc_0102:1:301,spell_kas_doc_0099:1:310,Daniël Hendrik Smit;Daniel Hendrik Smit,1789,1793,transfer,FALSE,repaid in full,Repaid in cash,FALSE,684,22,587
+spell_kas_doc_0102:1:211,spell_kas_doc_0099:1:115,Sebastiaan Lijbrand,1789,1797,transfer,FALSE,repaid in full,Repaid in cash,FALSE,685,27,590
+spell_kas_doc_0102:1:286,spell_kas_doc_0102:1:286,Anthonij Anreith,1789,1801,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,686,33,610
+spell_kas_doc_0103:1:300,spell_kas_doc_0103:1:300,"Neeltje van Os, weduwe wijlen Christiaan Brasler",1790,1790,transfer,FALSE,repaid in full,Repaid in cash,FALSE,687,4,611
+spell_kas_doc_0103:1:307,spell_kas_doc_0102:1:304,Jacobus Vercueil,1790,1792,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,688,5,609
+spell_kas_doc_0103:1:326,spell_kas_doc_0103:1:326,Johannes Bek,1790,1792,transfer,FALSE,unknown,Unknown,FALSE,689,6,612
+spell_kas_doc_0103:1:282,spell_kas_doc_0103:1:282,Arend Brink,1790,1796,transfer,FALSE,repaid in full,Repaid in cash,FALSE,690,23,613
+spell_kas_doc_0103:1:314,spell_kas_doc_0099:1:217,Johannes Jacobus Graaf,1790,1799,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,691,38,598
+spell_kas_doc_0103:1:210,spell_kas_doc_0103:1:210,Carel Christiaan Bernhardi,1790,1800,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,692,56,614
+spell_kas_doc_0103:1:321,spell_kas_doc_0089:1:256,Johannes Nicolaas Haman,1790,1800,transfer,FALSE,repaid in full,Repaid in cash,FALSE,693,57,535
+spell_kas_doc_0103:1:317,spell_kas_doc_0103:1:317,Daniël Petrus Haupt;Daniel Petrus Haupt,1790,1817,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,694,58,616
+spell_kas_doc_0103:1:310,spell_kas_doc_0103:1:310,Johannes Bernardus Buijs;Johannes Bern:s Buijs;Joh:s Bernardus Buijs,1790,1818,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,695,60,615
+spell_kas_doc_0104:1:281,spell_kas_doc_0104:1:281,de Eerw: Helperus Ritzema van Lier;De Eerw: Helperus Ritzema van Lier,1791,1792,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,696,2,618
+spell_kas_doc_0104:1:209,spell_kas_doc_0104:1:209,Sebastiaan Valentijn van Reenen,1791,1797,opening balance,TRUE,taken over by another debtor,Taken over by another debtor,FALSE,697,7,617
+spell_kas_doc_0104:1:277,spell_kas_doc_0099:1:303,Christiaan Hendrik Paulsen,1791,1798,transfer,FALSE,repaid in full,Repaid in cash,FALSE,698,8,593
+spell_kas_doc_0105:1:288,spell_kas_doc_0102:1:304,De Executeuren des boedels van Charles van Cahman;De executeurs des boedels van Charles van Cahman,1792,1793,transfer,FALSE,repaid in full,Repaid in cash,FALSE,699,1,609
+spell_kas_doc_0105:1:281,spell_kas_doc_0104:1:281,Philip Dhiel;Philip Diehl,1792,1797,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,700,3,618
+spell_kas_doc_0105:1:284,spell_kas_doc_0102:1:304,Jacob Wispeler,1792,1797,transfer,FALSE,repaid in full,Repaid in cash,FALSE,701,4,609
+spell_kas_doc_0105:1:289,spell_kas_doc_0102:1:304,Jacobus Johannes Vos,1792,1799,transfer,FALSE,repaid in full,Repaid in cash,FALSE,702,9,609
+spell_kas_doc_0105:1:291,spell_kas_doc_0102:1:304,Jacobus Johannes van den Bergh;Jacobus Joh:s van den Bergh,1792,1799,transfer,FALSE,repaid in full,Repaid in cash,FALSE,703,10,609
+spell_kas_doc_0105:1:272,spell_kas_doc_0105:1:272,Marthinus Laurens Smit;Marthinus Laur:s Smit,1792,1806,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,704,12,619
+spell_kas_doc_0106:1:280,spell_kas_doc_0106:1:280,Johan Hendrik Vos,1793,1797,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,705,13,621
+spell_kas_doc_0106:1:154,spell_kas_doc_0106:1:154,Johannes Bek,1793,1802,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,706,14,620
+spell_kas_doc_0106:1:276,spell_kas_doc_0106:1:276,Christiaan van der Burgh;Christiaan van den Burgh;Christ:n van den Burgh,1793,1823,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,707,15,622
+spell_kas_doc_0107:1:278,spell_kas_doc_0099:1:194,Jacobus Arnoldus van Reenen,1794,1797,transfer,FALSE,repaid in full,Repaid in cash,FALSE,708,2,591
+spell_kas_doc_0107:1:273,spell_kas_doc_0107:1:273,Gustaaf Andriessen,1794,1802,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,709,5,623
+spell_kas_doc_0109:1:294,spell_kas_doc_0109:1:294,Johannes Leuver,1796,1797,transfer,FALSE,repaid in full,Repaid in cash,FALSE,710,1,624
+spell_kas_doc_0109:1:299,spell_kas_doc_0109:1:299,Arend de Waal Pietersz:,1796,1797,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,711,6,625
+spell_kas_doc_0109:1:309,spell_kas_doc_0109:1:309,Siebert Wied,1796,1797,transfer,FALSE,repaid in full,Repaid in cash,FALSE,712,16,626
+spell_kas_doc_0109:1:289,spell_kas_doc_0109:1:289,Johannes Geijer,1796,1800,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,713,17,627
+spell_kas_doc_0109:1:320,spell_kas_doc_0109:1:320,David Malan Davidsz:,1796,1800,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,714,19,633
+spell_kas_doc_0109:1:286,spell_kas_doc_0109:1:286,Johannes Leij,1796,1802,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,715,20,628
+spell_kas_doc_0109:1:306,spell_kas_doc_0109:1:306,Hendrik Greef Mathijsz:,1796,1803,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,716,21,629
+spell_kas_doc_0109:1:302,spell_kas_doc_0109:1:302,Johannes Daniël de Villiers;Joh:s Daniël de Villiers;Johan Daniel de Villiers;Johannes Daniel de Villiers,1796,1816,new cash advance,FALSE,repaid in full,Repaid in cash,TRUE,717,22,630
+spell_kas_doc_0109:1:221,spell_kas_doc_0109:1:221,Jan Pieter Kirsten,1796,1819,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,718,25,631
+spell_kas_doc_0109:1:323,spell_kas_doc_0109:1:323,Johan Fredrik Voges;Johan Frederik Voges;Johannes Fredrik Voges,1796,1820,new cash advance,FALSE,unknown,Unknown,FALSE,719,34,632
+spell_kas_doc_0110:1:336,spell_kas_doc_0110:1:336,Hester Catharina Horak weduwe Blankensteijn,1797,1799,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,720,35,638
+spell_kas_doc_0110:1:332,spell_kas_doc_0104:1:209,Henrij Roselt,1797,1800,transfer,FALSE,repaid in full,Repaid in cash,FALSE,721,45,617
+spell_kas_doc_0110:1:322,spell_kas_doc_0110:1:322,Hendrik Tobias Moller;Hendrik Tobias Möller,1797,1804,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,722,52,636
+spell_kas_doc_0110:1:238,spell_kas_doc_0104:1:281,Maurits Bartels,1797,1805,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,723,59,618
+spell_kas_doc_0110:1:339,spell_kas_doc_0106:1:280,Floris Volsteedt;Floris Volsteed,1797,1808,transfer,FALSE,repaid in full,Repaid in cash,FALSE,724,61,621
+spell_kas_doc_0110:1:241,spell_kas_doc_0110:1:241,Jan Casper Gie,1797,1809,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,725,62,634
+spell_kas_doc_0110:1:317,spell_kas_doc_0110:1:317,Johan Daniël Disant;Johan Daniël Disandt;Joh: Daniël Disandt;Johan Daniel Disandt;Johan Daniel Diesand,1797,1809,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,726,63,635
+spell_kas_doc_0110:1:343,spell_kas_doc_0110:1:343,Fredrik Simon Berning;Fred:k Simon Berning;Frederik Simon Berning,1797,1812,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,727,64,639
+spell_kas_doc_0110:1:329,spell_kas_doc_0110:1:329,Ferdinand Hendrik Schultze;Ferdinand Hend:k Schultze;Ferd:t Hendrik Schultze;Ferd:t Hend:k Schultze;Ferdinand Hendrik Schulze;Ferdinand Hendrik Schultz,1797,1819,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,728,65,637
+spell_kas_doc_0111:1:307,spell_kas_doc_0111:1:307,de weduwe Erich Gustaaf Aspeling,1798,1800,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,729,23,641
+spell_kas_doc_0111:1:318,spell_kas_doc_0111:1:318,Pieter Andries van de Kaap,1798,1800,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,730,24,644
+spell_kas_doc_0111:1:311,spell_kas_doc_0111:1:311,Josias Hofman,1798,1801,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,731,66,640
+spell_kas_doc_0111:1:325,spell_kas_doc_0111:1:325,Jan Hendrik Grijbe;Jan Hendrik Greijbe,1798,1806,new cash advance,FALSE,unknown,Unknown,FALSE,732,67,642
+spell_kas_doc_0111:1:292,spell_kas_doc_0111:1:292,Philip Wagener,1798,1810,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,733,68,643
+spell_kas_doc_0111:1:321,spell_kas_doc_0111:1:321,Gideon Rossouw,1798,1811,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,734,69,645
+spell_kas_doc_0112:1:316,spell_kas_doc_0099:1:217,George Fredrik Goetz,1799,1799,transfer,FALSE,unknown,Unknown,FALSE,735,1,598
+spell_kas_doc_0112:1:337,spell_kas_doc_0099:1:217,Jan Daniël Alders,1799,1802,transfer,FALSE,written off,Written off,FALSE,736,2,598
+spell_kas_doc_0112:1:319,spell_kas_doc_0099:1:217,"Catharina Fick weduwe wijlen Christoffel Heijnoud;Catharina Fick, weduwe wijlen Christoffel Heijnoud",1799,1803,transfer,FALSE,repaid in full,Repaid in cash,FALSE,737,3,598
+spell_kas_doc_0112:1:339,spell_kas_doc_0099:1:217,Jan Willem Zulch,1799,1804,transfer,FALSE,repaid in full,Repaid in cash,FALSE,738,4,598
+spell_kas_doc_0112:1:329,spell_kas_doc_0096:1:297,Johan Diederik Christoph Rijnhard;Johan Died:k Christ:n Rijnhard;Johan Diederik Christoph Rijnhardt;Joh: Died:k Christoph Rijnhardt;Joh: Died:k Christ:h Rijnhardt,1799,1807,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,739,6,567
+spell_kas_doc_0112:1:332,spell_kas_doc_0110:1:336,Jan Janze Oostendorp,1799,1807,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,740,7,638
+spell_kas_doc_0113:1:107,spell_kas_doc_0113:1:107,George Fredrik Goetz,1800,1802,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,741,8,647
+spell_kas_doc_0113:1:302,spell_kas_doc_0113:1:302,Jacobus Alexander Franke,1800,1802,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,742,13,648
+spell_kas_doc_0113:1:322,spell_kas_doc_0111:1:307,Johannes Noordberg,1800,1803,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,743,16,641
+spell_kas_doc_0113:1:327,spell_kas_doc_0113:1:327,Jan Adriaan van Schoor,1800,1803,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,744,18,646
+spell_kas_doc_0113:1:297,spell_kas_doc_0111:1:318,"Dirkje Knoetze weduwe wijlen Matthijs Zondag;Dirkje Knoetze, weduwe wijlen Matthijs Zondag",1800,1804,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,745,27,644
+spell_kas_doc_0113:1:318,spell_kas_doc_0113:1:318,Michiel Pentz,1800,1805,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,746,28,649
+spell_kas_doc_0113:1:306,spell_kas_doc_0109:1:320,Cornelis Jacob Brits Hansz:;Corn:s Jacob Brits Hansz:;Cornelis Jacob Brits H:z:;Cornelis Jacob Brits H: Z:,1800,1825,transfer,FALSE,censored (end of data),Censored,FALSE,747,29,633
+spell_kas_doc_0114:1:318,spell_kas_doc_0114:1:318,Christiaan Veldbron,1801,1803,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,748,1,655
+spell_kas_doc_0114:1:308,spell_kas_doc_0114:1:308,"Arend de Waal Arendsz:;Arend de Waal, Arendsz:;Arend de Waal Arendz:",1801,1808,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,749,9,650
+spell_kas_doc_0114:1:294,spell_kas_doc_0114:1:294,Matthiam Hofman;Matthiam Hoffman,1801,1810,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,750,10,651
+spell_kas_doc_0114:1:315,spell_kas_doc_0114:1:315,Frans Mazijn,1801,1812,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,751,11,654
+spell_kas_doc_0114:1:282,spell_kas_doc_0114:1:282,Johannes Christoffel Ackerman;Johannes Christ:l Ackerman;Joh:s Christoffel Ackerman;Joh:s Christ:l Ackerman;Joh:s Crist:l Ackerman;Joh:s Crist:n Ackerman;Joh:s Cristiaan Ackerman;Johannes Cristiaan Ackerman;Johannes Christiaan Ackerman;Johannis Christiaan Ackerman,1801,1822,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,752,30,652
+spell_kas_doc_0114:1:311,spell_kas_doc_0114:1:311,Hermanus Barend Keijtel,1801,1825,transfer,FALSE,censored (end of data),Censored,FALSE,753,31,653
+spell_kas_doc_0115:1:308,spell_kas_doc_0113:1:107,Alexander Tennant,1802,1803,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,754,17,647
+spell_kas_doc_0115:1:315,spell_kas_doc_0113:1:302,Nicolaas Heinberg,1802,1806,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,755,19,648
+spell_kas_doc_0116:1:285,spell_kas_doc_0116:1:285,"Anna Elisabeth Delport, weduwe wijlen Johan Samuël Fred:k Botha",1803,1803,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,756,23,657
+spell_kas_doc_0116:1:301,spell_kas_doc_0111:1:307,"Anna Rotteveel, weduwe wijlen Jan Casper Loos;Anna Rotterveel, weduwe wijlen Jan Casper Loos",1803,1806,transfer,FALSE,repaid in full,Repaid in cash,FALSE,757,24,641
+spell_kas_doc_0116:1:305,spell_kas_doc_0113:1:107,Fredrik Korsten en Johan Michiel Kiesewetter,1803,1806,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,758,32,647
+spell_kas_doc_0116:1:311,spell_kas_doc_0114:1:318,Gijsbert Henrij Maasdorp,1803,1806,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,759,33,655
+spell_kas_doc_0116:1:297,spell_kas_doc_0109:1:306,"Helena Alberta Laubscher, weduwe wijlen Johannes Lambrechts;Helena Alberta Laubscher, weduwe wijlen Joh:s Lambrechts;Helena Alberta Laubscher, weduwe Johannes Lambrechts;Helena Alberta Laubscher, wed: wijlen Joh: Lambrechts",1803,1808,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,760,35,629
+spell_kas_doc_0116:1:308,spell_kas_doc_0116:1:308,Gabriel Jacobus Vos;Gabriël Jacobus Vos,1803,1811,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,761,36,656
+spell_kas_doc_0116:1:315,spell_kas_doc_0116:1:285,Johan Samuël Fredrik Botha;Johan Samuël Fred:k Botha;Joh:s Samuel Fred:k Botha;Johan Samuel Fredk: Botha;Johan Samuel Frederik Botha;Johan Samuel Fredrik Botha;Joham Samuel Fredrik Botha,1803,1825,transfer,FALSE,censored (end of data),Censored,FALSE,762,38,657
+spell_kas_doc_0117:1:282,spell_kas_doc_0117:1:282,"Rousteen, Eeckhout en Smit van ʼt Zendelings-genoodschap te Rotterdam",1804,1804,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,763,2,658
+spell_kas_doc_0117:1:269,spell_kas_doc_0110:1:322,Johan Godfried Mokke jun:r,1804,1806,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,764,5,636
+spell_kas_doc_0117:1:286,spell_kas_doc_0111:1:318,Frans Diederik Bulter,1804,1806,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,765,8,644
+spell_kas_doc_0117:1:266,spell_kas_doc_0084:1:305,Johan Cristiaan Vogelgesang;Johan Christ:n Vogelgesang;Johan Christiaan Vogelgezang,1804,1812,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,766,13,514
+spell_kas_doc_0117:1:283,spell_kas_doc_0100:1:284,Michiel van Breda Pietersz:;Michiel van Breda P:z:;Michiel van Breda Pieterz:;Michiel van Breda Pieterzoon;Michiel van Breda P: Z:,1804,1825,transfer,FALSE,censored (end of data),Censored,FALSE,767,14,607
+spell_kas_doc_0118:1:276,spell_kas_doc_0104:1:281,Bartholomeus Schonk dʼ oude;Bartholomeus Schonke d’ oude;Bartholomeus Schonken d’oude;Bartholomeus Schonke d’oude;Bartholomeus Schonke de oude,1805,1810,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,768,1,618
+spell_kas_doc_0118:1:287,spell_kas_doc_0118:1:287,"Beatrix Mos, weduwe wijlen Jacob Hector;Beatrix Mos, wed: wijlen Jacob Hector;Beatrix Mos, weed: wijlen Jacob Hector;Beatrix Mos, wed:e Jacob Hector;Beatrix Mos wed:e Jacob Hector;Beatrix Mos, weduwe Jacob Hector",1805,1812,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,769,3,659
+spell_kas_doc_0118:1:291,spell_kas_doc_0100:1:301,Johannes Gijsbertus van Reenen;Joh:s Gijsbertus van Reenen,1805,1815,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,770,16,605
+spell_kas_doc_0118:1:294,spell_kas_doc_0113:1:318,Jacobus Joh:s Vos Jansz:;Jacobus Johannes Vos,1805,1825,transfer,FALSE,censored (end of data),Censored,TRUE,771,17,649
+spell_kas_doc_0119:1:296,spell_kas_doc_0114:1:318,Josua Joubert Gideonsz: en Theunis Dirkse van Schalkwijk,1806,1807,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,772,2,655
+spell_kas_doc_0119:1:320,spell_kas_doc_0113:1:107,Fredrik Korsten,1806,1807,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,773,4,647
+spell_kas_doc_0119:1:302,spell_kas_doc_0119:1:302,Carel David Wentzel sen:r;Carel David Wentsel sen:r;Carel David Wentzel,1806,1811,transfer,FALSE,repaid in full,Repaid in cash,FALSE,774,18,660
+spell_kas_doc_0119:1:315,spell_kas_doc_0119:1:315,Johannes Zorn;Johannis Zorn,1806,1811,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,775,20,664
+spell_kas_doc_0119:1:323,spell_kas_doc_0110:1:322,den Heer Willem Stephanus van Rijneveld;den Heer Willem Steph:s van Rijneveld;Willem Stephanus van Rijneveld,1806,1812,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,776,21,636
+spell_kas_doc_0119:1:278,spell_kas_doc_0111:1:318,"Christina Matthes, weduwe wijlen Johannes Rogiers;Christina Matthes, wed: wijlen Johannes Rogiers;Christina Matthes, weed:e wijlen Joh:s Rogiers;Christina Matthes, wed:e wijlen Johannes Rogiers",1806,1815,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,777,23,644
+spell_kas_doc_0119:1:281,spell_kas_doc_0113:1:302,Petrus Coenraad Sousman,1806,1817,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,778,27,648
+spell_kas_doc_0119:1:316,spell_kas_doc_0119:1:316,Jan Adriaan van Schoor,1806,1820,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,779,37,661
+spell_kas_doc_0119:1:299,spell_kas_doc_0119:1:299,"Fredrik Russouw Nic:sz:;Fredrik Russouw Nicolaasz:;Frederik Russouw Nicolaasz:;Frederik Russouw, N:z:;Fredrik Russouw N:z:;Fredrik Russouw Nic:z:;Fredrik Russouw N: Z:",1806,1825,transfer,FALSE,censored (end of data),Censored,FALSE,780,39,662
+spell_kas_doc_0119:1:312,spell_kas_doc_0119:1:312,Simon Stronck;Simon Stronk,1806,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,781,45,663
+spell_kas_doc_0120:1:176,spell_kas_doc_0120:1:176,Jacobus Johannes Vos Jansz:,1807,1807,opening balance,TRUE,unknown,Unknown,FALSE,782,28,665
+spell_kas_doc_0120:1:204,spell_kas_doc_0096:1:297,Johannes Geijer,1807,1814,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,783,46,567
+spell_kas_doc_0120:1:288,spell_kas_doc_0114:1:318,Theunis Dirkse van Schalkwijk,1807,1825,transfer,FALSE,censored (end of data),Censored,FALSE,784,50,655
+spell_kas_doc_0121:1:294,spell_kas_doc_0121:1:294,Jan Hendrik Loedolph,1808,1808,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,785,5,666
+spell_kas_doc_0121:1:204,spell_kas_doc_0121:1:204,Olof Johannes Jacobus Hemmij,1808,1811,opening balance,TRUE,repaid in full,Repaid in cash,FALSE,786,8,667
+spell_kas_doc_0121:1:114,spell_kas_doc_0110:1:336,"Jan Janze Oostendorp, de w:e;Jan Janze van Oostendorp, de w:;Jan Janze van Oostendorp;Jan Janze van Oostendorp, de w:e",1808,1813,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,787,12,638
+spell_kas_doc_0121:1:307,spell_kas_doc_0121:1:307,"Maria Oelofse, weed: Adriaan Smuts;Maria Oelofse weed:e wijlen Adriaan Smuts;Maria Oelofse, wed:e van wijlen Adriaan Smuts;Maria Oelofse, wed:e wijlen Adriaan Smuts;Maria Oelofse, weduwe wijlen Adriaan Smuts",1808,1816,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,788,19,670
+spell_kas_doc_0121:1:304,spell_kas_doc_0121:1:304,Johan Hendrik von Manger,1808,1818,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,789,24,669
+spell_kas_doc_0121:1:284,spell_kas_doc_0092:1:272,George Frederik Henning;George Frederik Hennig;George Fredrik Hennig;George Fredrik Henning;Georg Fredrik Hennig,1808,1825,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,790,32,550
+spell_kas_doc_0121:1:297,spell_kas_doc_0121:1:297,Everhardus Laubscher Ev:z:;Everhardus Laubscher;Everhardus Laubscher Evertz:;Everhardus Laubscher Evertzoon;Everhardus Laubscher E:z:;Everhardus Laubser E:z:,1808,1825,transfer,FALSE,censored (end of data),Censored,FALSE,791,33,668
+spell_kas_doc_0122:1:311,spell_kas_doc_0122:1:311,"Cath:a Jac:a Steijdler, weed:e M:F: Berning;Catharina Jacoba Steijdler, wed:e M:F: Berning;Catharina Jacoba Steijdler, wed:e M: F: Berning;Catharina Jacob Steijdler, wed:e M:F: Berning",1809,1813,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,792,2,675
+spell_kas_doc_0122:1:288,spell_kas_doc_0122:1:288,Jan Bernard Hoffman;Johan Bernard Hoffman;Jan Bernhard Hoffman,1809,1815,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,793,4,671
+spell_kas_doc_0122:1:304,spell_kas_doc_0122:1:304,George Wolfgang Spengler,1809,1815,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,794,6,674
+spell_kas_doc_0122:1:307,spell_kas_doc_0122:1:307,David Benjamen Kuuhl;David Benjamin Kuuhl,1809,1815,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,795,7,672
+spell_kas_doc_0122:1:291,spell_kas_doc_0094:1:287,Louis Godlieb Biccard,1809,1818,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,796,28,559
+spell_kas_doc_0122:1:284,spell_kas_doc_0122:1:284,Jan Andreas Bam;Jan Andries Bam,1809,1819,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,797,40,673
+spell_kas_doc_0123:1:306,spell_kas_doc_0111:1:292,Michiel Stephanus,1810,1811,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,798,5,643
+spell_kas_doc_0123:1:292,spell_kas_doc_0114:1:294,Baudewijn Homberg de Vries;Bandewijn Homberg de Vries,1810,1815,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,799,9,651
+spell_kas_doc_0123:1:313,spell_kas_doc_0104:1:281,Johan Hendrik Bruchhuijzer;Johan Hendrik Bruchhuijser;Johan Heinrich Bruckheiser;Johan Heinrich Bruckheizer,1810,1821,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,800,35,618
+spell_kas_doc_0123:1:229,spell_kas_doc_0123:1:229,Abraham Pieter de Villiers,1810,1822,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,801,47,676
+spell_kas_doc_0123:1:316,spell_kas_doc_0123:1:316,Carel Albrecht Haupt;Carel Albrecht Haupt D:z:,1810,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,802,52,677
+spell_kas_doc_0124:1:192,spell_kas_doc_0124:1:192,Daniel Johannes de Villiers,1811,1811,transfer,FALSE,unknown,Unknown,FALSE,803,41,678
+spell_kas_doc_0124:1:311,spell_kas_doc_0119:1:315,Maria Jacoba Muller,1811,1812,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,804,43,664
+spell_kas_doc_0124:1:291,spell_kas_doc_0124:1:291,Christiaan Lambertus Pas,1811,1815,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,805,53,679
+spell_kas_doc_0124:1:318,spell_kas_doc_0111:1:292,Balthaser de Roos,1811,1815,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,806,54,643
+spell_kas_doc_0124:1:330,spell_kas_doc_0124:1:330,Hendrik Greef Hendrik Zoon;Hendrik Greef Hendrikz:;Hendrik Greeff Hendrik Z:;Hendrik Greeff Hendrikz:,1811,1816,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,807,56,681
+spell_kas_doc_0124:1:327,spell_kas_doc_0124:1:327,Christiaan Godlieb Hohne;Christiaan Godlieb Höhne,1811,1822,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,808,57,680
+spell_kas_doc_0124:1:314,spell_kas_doc_0100:1:223,Joachim Willem Stoll,1811,1825,transfer,FALSE,censored (end of data),Censored,FALSE,809,59,606
+spell_kas_doc_0125:1:320,spell_kas_doc_0125:1:320,Michiel Fredrik Pentz,1812,1812,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,810,1,682
+spell_kas_doc_0125:1:330,spell_kas_doc_0125:1:320,Coenraad Christoffel Prediger,1812,1814,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,811,10,682
+spell_kas_doc_0125:1:316,spell_kas_doc_0114:1:315,Johannes Mentzer,1812,1816,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,812,61,654
+spell_kas_doc_0125:1:333,spell_kas_doc_0125:1:333,Pieter Fredrik Hammes;Pieter Fredriik Hammes,1812,1822,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,813,62,683
+spell_kas_doc_0125:1:141,spell_kas_doc_0111:1:321,"Gideon Rossouw, de w:e;Gideon Rossouw de w:e",1812,1825,takeover,FALSE,censored (end of data),Censored,FALSE,814,63,645
+spell_kas_doc_0125:1:323,spell_kas_doc_0119:1:315,Johannes Cornelis Torien,1812,1825,transfer,FALSE,censored (end of data),Censored,FALSE,815,66,664
+spell_kas_doc_0126:1:157,spell_kas_doc_0110:1:322,de w:e Willem Stephanus van Rijneveld,1813,1813,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,816,5,636
+spell_kas_doc_0126:1:329,spell_kas_doc_0126:1:329,’t Gebouw der nieuwe Consistorie,1813,1813,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,817,8,684
+spell_kas_doc_0126:1:124,spell_kas_doc_0093:1:276,"Johan Casper Morgendaal, de w:e",1813,1815,takeover,FALSE,taken over by another debtor,Taken over by another debtor,TRUE,818,18,555
+spell_kas_doc_0126:1:217,spell_kas_doc_0084:1:305,"Johan Christiaan Vogelgezang, de w:e herh:d met Jan Hendrik Vogelgezang;Johan Christiaan Vogelgezang, de w:e herhuwd met Jan Hendrik Vogelgezang;Johan Christiaan Vogelgezang, de w:e herh:d met J:H: Vogelgezang",1813,1815,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,819,20,514
+spell_kas_doc_0126:1:325,spell_kas_doc_0110:1:322,Hendrik Cloete senior;Hendrik Cloete sen:r,1813,1816,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,820,36,636
+spell_kas_doc_0126:1:103,spell_kas_doc_0095:1:289,"Augustus Christoffel Kock, de w:e;Augustus Christoffel Kok, de w:e;Augustus Christoffel Kock de w:e;Augustus Christoffel Kock",1813,1825,takeover,FALSE,censored (end of data),Censored,TRUE,821,41,563
+spell_kas_doc_0126:1:319,spell_kas_doc_0110:1:336,Petrus Johannes Redelinghuis,1813,1825,transfer,FALSE,censored (end of data),Censored,FALSE,822,48,638
+spell_kas_doc_0126:1:332,spell_kas_doc_0122:1:311,Hermanus Adriaan Bijleveld,1813,1825,transfer,FALSE,censored (end of data),Censored,FALSE,823,55,675
+spell_kas_doc_0126:1:50,spell_kas_doc_0110:1:343,"de w:e Fredrik Simon Berning;Fredrik Simon Berning, de w:e;Fredrik Simon Berning de w:e",1813,1825,takeover,FALSE,repaid in full,Repaid in cash,FALSE,824,67,639
+spell_kas_doc_0127:1:323,spell_kas_doc_0125:1:320,Jacobus Frederik Gerhardus Pietersen;Jacobus Fredrik Gerhardus Pietersen,1814,1817,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,825,1,682
+spell_kas_doc_0127:1:316,spell_kas_doc_0127:1:316,Frans Grondelaar,1814,1818,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,826,3,685
+spell_kas_doc_0127:1:306,spell_kas_doc_0096:1:297,Robert Row,1814,1820,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,827,11,567
+spell_kas_doc_0128:1:291,spell_kas_doc_0128:1:291,Adriaan Moorrees en Petrus Canzius van Blomenstijn;Adriaan Moorrees en P:C: van Bloemenstijn,1815,1816,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,828,2,687
+spell_kas_doc_0128:1:354,spell_kas_doc_0128:1:354,Carel Godlieb Weideman,1815,1817,transfer,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,829,5,695
+spell_kas_doc_0128:1:329,spell_kas_doc_0128:1:329,Cornelis Brink sen:r;Cornelis Brink senior,1815,1818,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,830,8,689
+spell_kas_doc_0128:1:360,spell_kas_doc_0128:1:360,Cornelia van Laar,1815,1819,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,831,12,686
+spell_kas_doc_0128:1:347,spell_kas_doc_0128:1:347,Jacob van Reenen Jan Zoon;Jacob van Reenen Jansz:;Jacob van Reenen Janz:;Jacob van Reenen J:z:;Jacob van Reenen,1815,1820,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,832,13,693
+spell_kas_doc_0128:1:322,spell_kas_doc_0128:1:322,August Christoffel Kock;Augustus Christoffel Kock,1815,1821,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,833,21,688
+spell_kas_doc_0128:1:344,spell_kas_doc_0128:1:344,Pieter Rossouw F: Z:;Pieter Rossouw Fransz:;Pieter Rossouw F:z:,1815,1823,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,834,26,692
+spell_kas_doc_0128:1:337,spell_kas_doc_0128:1:337,Cornelis Hendrik Smith,1815,1824,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,835,43,691
+spell_kas_doc_0128:1:334,spell_kas_doc_0128:1:334,Petrus Johannes Langeveld,1815,1825,transfer,FALSE,censored (end of data),Censored,FALSE,836,51,690
+spell_kas_doc_0128:1:350,spell_kas_doc_0128:1:350,Paul Roux P: Z:;Paul Roux P:z:;Paul Roux Paulz:;Paul Roux,1815,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,837,64,694
+spell_kas_doc_0129:1:144,spell_kas_doc_0124:1:291,"Christiaan Lambertus Pas, de w:e;Christiaan Lambertus Pas de w:e",1816,1818,takeover,FALSE,repaid in full,Repaid in cash,FALSE,838,10,679
+spell_kas_doc_0129:1:121,spell_kas_doc_0099:1:176,"Willem Godfried Lotter de w:e;Willem Godfried Lotter, de w:e",1816,1819,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,839,46,602
+spell_kas_doc_0129:1:199,spell_kas_doc_0122:1:304,"George Wolfgang Spengler, de w:e;George Wolfgang Spengler de w:e",1816,1820,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,840,68,674
+spell_kas_doc_0129:1:323,spell_kas_doc_0124:1:330,Jan Wentzel Horak,1816,1821,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,841,69,681
+spell_kas_doc_0129:1:327,spell_kas_doc_0110:1:322,Jacobus Johannes Uijs,1816,1822,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,842,70,636
+spell_kas_doc_0129:1:330,spell_kas_doc_0129:1:330,Johannes Leij,1816,1824,new cash advance,FALSE,"taken over by widow, heirs or estate","Passed to widow, heirs or estate",FALSE,843,71,697
+spell_kas_doc_0129:1:242,spell_kas_doc_0114:1:315,Barend Cornelis Berning,1816,1825,transfer,FALSE,censored (end of data),Censored,FALSE,844,72,654
+spell_kas_doc_0129:1:301,spell_kas_doc_0129:1:301,Jan Adam Wahl,1816,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,845,73,696
+spell_kas_doc_0129:1:335,spell_kas_doc_0121:1:307,Robert Philips,1816,1825,transfer,FALSE,censored (end of data),Censored,FALSE,846,74,670
+spell_kas_doc_0130:1:144,spell_kas_doc_0128:1:291,"Adriaan Moorrees, de w:e en P:C: van Bloemenstein",1817,1817,takeover,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,847,4,687
+spell_kas_doc_0130:1:331,spell_kas_doc_0103:1:317,Johan George Steijdler,1817,1818,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,848,6,616
+spell_kas_doc_0130:1:337,spell_kas_doc_0130:1:337,Johan Hendrik Lichtwerk;Johan Hendrik Ligtwerk,1817,1819,transfer,FALSE,repaid in full,Repaid in cash,FALSE,849,7,698
+spell_kas_doc_0130:1:334,spell_kas_doc_0128:1:291,Johannes Wilhelmus Marthinus Wege,1817,1825,transfer,FALSE,censored (end of data),Censored,FALSE,850,9,687
+spell_kas_doc_0130:1:341,spell_kas_doc_0130:1:341,Petrus Michiel Tesselaar en Johan Fredrik Pentz;Petrus Michiel Tesselaar en Joh: Fred:k Pentz;Petrus Michiel Tesselaar en J:F: Pentz,1817,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,851,16,699
+spell_kas_doc_0130:1:344,spell_kas_doc_0130:1:344,Johannes Gijsbertus Blankenberg,1817,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,852,18,700
+spell_kas_doc_0131:1:348,spell_kas_doc_0131:1:348,Nicolaas Russouw N:z:;Nicolaas Russouw N: Z:,1818,1822,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,853,2,701
+spell_kas_doc_0131:1:356,spell_kas_doc_0103:1:317,Michiel Wolff;Michiel Wolf,1818,1822,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,854,19,616
+spell_kas_doc_0131:1:362,spell_kas_doc_0131:1:362,"Johan Coenraad Wahl de w:e;Johan Coenraad Wahl, de w:e",1818,1822,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,855,20,702
+spell_kas_doc_0131:1:245,spell_kas_doc_0128:1:354,"Carel Godlieb Weideman de w:e;Carel Godlieb Weideman, dew:e;Carel Godlieb Weijdeman, de w:e;Carel Godlieb Weideman, de w:e",1818,1825,takeover,FALSE,censored (end of data),Censored,FALSE,856,22,695
+spell_kas_doc_0131:1:267,spell_kas_doc_0127:1:316,Frans Christiaan Grondelaar,1818,1825,transfer,FALSE,censored (end of data),Censored,FALSE,857,23,685
+spell_kas_doc_0131:1:359,spell_kas_doc_0128:1:329,Johan Leonard Wahl;Johannes Leonard Wahl,1818,1825,transfer,FALSE,censored (end of data),Censored,FALSE,858,36,689
+spell_kas_doc_0131:1:366,spell_kas_doc_0121:1:304,Gabriel Christiaan Hanslo,1818,1825,transfer,FALSE,censored (end of data),Censored,FALSE,859,42,669
+spell_kas_doc_0132:1:326,spell_kas_doc_0132:1:326,"Isaac van Biehl de w:e;Isaac van Biel de w:e;Isaac van Biel, de w:e",1819,1822,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,860,1,704
+spell_kas_doc_0132:1:322,spell_kas_doc_0132:1:322,Johannis Henricus Bam;Johannes Henricus Bam,1819,1825,opening balance,TRUE,censored (end of data),Censored,FALSE,861,4,703
+spell_kas_doc_0132:1:332,spell_kas_doc_0132:1:332,Fredrik Heijne,1819,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,862,5,705
+spell_kas_doc_0132:1:336,spell_kas_doc_0132:1:336,Johannes Albertus van Breda,1819,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,863,27,706
+spell_kas_doc_0132:1:339,spell_kas_doc_0099:1:176,Carel David Lotter,1819,1825,transfer,FALSE,censored (end of data),Censored,FALSE,864,53,602
+spell_kas_doc_0132:1:55,spell_kas_doc_0094:1:287,"Louis Godlieb Biccard de w:e;Louis Godlieb Biccard, de w:e",1819,1825,takeover,FALSE,censored (end of data),Censored,FALSE,865,54,559
+spell_kas_doc_0133:1:254,spell_kas_doc_0096:1:297,James Marrison,1820,1821,transfer,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,866,3,567
+spell_kas_doc_0133:1:333,spell_kas_doc_0133:1:333,Johanna Elizabeth Loof,1820,1822,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,867,6,708
+spell_kas_doc_0133:1:363,spell_kas_doc_0133:1:363,"Jan Fredrik Heijdenrijk de w:e;Jan Fredrik Heijdenrijk, de w:e",1820,1822,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,868,8,711
+spell_kas_doc_0133:1:174,spell_kas_doc_0110:1:329,"Ferdinand Hendrik Schultze de w:e;Ferdinand Hendrik Schultze, de w:e",1820,1825,takeover,FALSE,censored (end of data),Censored,FALSE,869,10,637
+spell_kas_doc_0133:1:257,spell_kas_doc_0133:1:257,"de huisvrouw van Willem Kirsten;Willem Kirsten, de huijsvrouw van;de huijsvrouw van Willem Kirsten",1820,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,870,24,707
+spell_kas_doc_0133:1:340,spell_kas_doc_0128:1:347,William Procter,1820,1825,transfer,FALSE,censored (end of data),Censored,FALSE,871,28,693
+spell_kas_doc_0133:1:343,spell_kas_doc_0122:1:304,Jan Daniel de Villiers sen:;Jan Daniel de Villiers Sen:,1820,1825,transfer,FALSE,censored (end of data),Censored,FALSE,872,56,674
+spell_kas_doc_0133:1:346,spell_kas_doc_0133:1:346,Cornelis Cruijwagen,1820,1825,new cash advance,FALSE,repaid in full,Repaid in cash,FALSE,873,58,709
+spell_kas_doc_0133:1:360,spell_kas_doc_0133:1:360,Johannes Marthinus Nieustad,1820,1825,transfer,FALSE,censored (end of data),Censored,FALSE,874,60,710
+spell_kas_doc_0134:1:352,spell_kas_doc_0134:1:352,Cornelis Brink Janz:,1821,1822,new cash advance,FALSE,taken over by another debtor,Taken over by another debtor,FALSE,875,7,714
+spell_kas_doc_0134:1:262,spell_kas_doc_0134:1:262,James Abercrombie,1821,1825,transfer,FALSE,censored (end of data),Censored,FALSE,876,12,712
+spell_kas_doc_0134:1:342,spell_kas_doc_0134:1:342,Johannes Tromp,1821,1825,transfer,FALSE,censored (end of data),Censored,FALSE,877,25,713
+spell_kas_doc_0134:1:345,spell_kas_doc_0124:1:330,Johannes Francois du Toit,1821,1825,transfer,FALSE,censored (end of data),Censored,FALSE,878,40,681
+spell_kas_doc_0134:1:348,spell_kas_doc_0096:1:297,Barnabas Shaw,1821,1825,transfer,FALSE,censored (end of data),Censored,FALSE,879,46,567
+spell_kas_doc_0134:1:355,spell_kas_doc_0099:1:313,Simon Petrus Wolhuter,1821,1825,transfer,FALSE,censored (end of data),Censored,FALSE,880,61,603
+spell_kas_doc_0134:1:363,spell_kas_doc_0128:1:322,Jacobus Johannes Smuts,1821,1825,transfer,FALSE,censored (end of data),Censored,FALSE,881,65,688
+spell_kas_doc_0135:1:344,spell_kas_doc_0133:1:333,Johan Georg Buchling;Johan George Buchling,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,882,11,708
+spell_kas_doc_0135:1:347,spell_kas_doc_0131:1:348,Jacobus Willem Uijs,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,883,13,701
+spell_kas_doc_0135:1:357,spell_kas_doc_0132:1:326,Petrus Jacobus Ziedeman,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,884,34,704
+spell_kas_doc_0135:1:361,spell_kas_doc_0133:1:363,Jan Petrus de Villiers Janz:,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,885,37,711
+spell_kas_doc_0135:1:364,spell_kas_doc_0135:1:364,Marthinus van As Hendrikz:;Marthinus van As H: Z:,1822,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,886,68,715
+spell_kas_doc_0135:1:371,spell_kas_doc_0135:1:371,Christoffel Coetzee,1822,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,887,75,716
+spell_kas_doc_0135:1:379,spell_kas_doc_0110:1:322,Jan Frans Thuijsma,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,888,76,636
+spell_kas_doc_0135:1:383,spell_kas_doc_0131:1:362,Sijbrand Jacobus van der Spuij,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,889,77,702
+spell_kas_doc_0135:1:386,spell_kas_doc_0123:1:229,Jan Daniel de Villiers Janz:,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,890,78,676
+spell_kas_doc_0135:1:389,spell_kas_doc_0103:1:317,Isaac Manuel,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,891,79,616
+spell_kas_doc_0135:1:393,spell_kas_doc_0114:1:282,Christeman Joel Ackerman;Christiaan Joel Ackerman,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,892,80,652
+spell_kas_doc_0135:1:396,spell_kas_doc_0134:1:352,Johanns Mattheas Brink,1822,1825,transfer,FALSE,censored (end of data),Censored,FALSE,893,81,714
+spell_kas_doc_0135:1:61,spell_kas_doc_0104:1:281,"Johan Heinrich Bruckheizer, de w:e",1822,1825,takeover,FALSE,censored (end of data),Censored,FALSE,894,82,618
+spell_kas_doc_0136:1:111,spell_kas_doc_0124:1:327,"Christiaan Godlieb Höhne, de w:e",1823,1825,takeover,FALSE,censored (end of data),Censored,FALSE,895,3,680
+spell_kas_doc_0136:1:115,spell_kas_doc_0125:1:333,"Pieter Fredrik Hammes, de w:e",1823,1825,takeover,FALSE,censored (end of data),Censored,FALSE,896,21,683
+spell_kas_doc_0136:1:326,spell_kas_doc_0136:1:326,Johan Coenraad Gie M:z:;Johan Coenraad Gie Mich:z:;Johan Coenraad Gie Michielz:,1823,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,897,35,717
+spell_kas_doc_0136:1:340,spell_kas_doc_0136:1:340,Johannes Christoffel Berrangé,1823,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,898,44,718
+spell_kas_doc_0136:1:348,spell_kas_doc_0106:1:276,Christiaan Andreas van den Burgh,1823,1825,transfer,FALSE,censored (end of data),Censored,FALSE,899,69,622
+spell_kas_doc_0136:1:355,spell_kas_doc_0136:1:355,Johannes Adriaan Smuts,1823,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,900,83,719
+spell_kas_doc_0136:1:360,spell_kas_doc_0128:1:344,Hendrik Reinhardt,1823,1825,transfer,FALSE,censored (end of data),Censored,FALSE,901,84,692
+spell_kas_doc_0137:1:308,spell_kas_doc_0137:1:308,Hendrik Vos Hendrikz;Hendrik Vos H: Z:,1824,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,902,1,721
+spell_kas_doc_0137:1:355,spell_kas_doc_0135:1:354,Pieter Malang,1824,1825,transfer,FALSE,censored (end of data),Censored,FALSE,903,2,720
+spell_kas_doc_0137:1:358,spell_kas_doc_0137:1:358,Hendrik Heckrood,1824,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,904,6,722
+spell_kas_doc_0137:1:362,spell_kas_doc_0128:1:337,Fredrik Schenk,1824,1825,transfer,FALSE,censored (end of data),Censored,FALSE,905,7,691
+spell_kas_doc_0138:1:155,spell_kas_doc_0129:1:330,"Johannes Leij, de w:e",1825,1825,takeover,FALSE,censored (end of data),Censored,FALSE,906,8,697
+spell_kas_doc_0138:1:349,spell_kas_doc_0092:1:272,Andries Georg Hendrik Teubes,1825,1825,transfer,FALSE,censored (end of data),Censored,FALSE,907,15,550
+spell_kas_doc_0138:1:357,spell_kas_doc_0138:1:357,Petrus Johannes Pentz,1825,1825,new cash advance,FALSE,censored (end of data),Censored,FALSE,908,19,723

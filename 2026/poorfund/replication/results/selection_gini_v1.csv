@@ -1,0 +1,9 @@
+variant,group,households,gini,median_wealth,tier,metric,value
+all_households,never_recipient,26452,0.7771149440947169,257.4775,descriptive_selection,gini,0.7771149440947169
+all_households,recipient,200,0.624437059446109,784.0763839285714,descriptive_selection,gini,0.624437059446109
+excluding_documented_cloete_outlier,never_recipient,26452,0.7771149440947169,257.4775,descriptive_selection,gini,0.7771149440947169
+excluding_documented_cloete_outlier,recipient,199,0.6216327657080021,777.91,descriptive_selection,gini,0.6216327657080021
+all_households,recipient,200,,,descriptive_selection,median_percentile_in_never_recipient_distribution,0.6733706336004839
+all_households,recipient,200,,,descriptive_selection,share_below_never_recipient_p25,0.055
+all_households,recipient,200,,,descriptive_selection,share_between_never_recipient_p25_p75,0.615
+all_households,recipient,200,,,descriptive_selection,share_above_never_recipient_p75,0.33

@@ -1,0 +1,274 @@
+protocol_version: "1.1"
+frozen_date: "2026-07-12"
+status: "design_frozen_no_effect_estimates"
+
+analysis_authorization:
+  primary_estimation_authorized: true
+  authorized_date: "2026-07-12"
+  authorization_basis: "user_instruction_after_prespecified_simulation_gate_passed"
+
+inputs:
+  panel: "output/data/v0/opgaaf_panel_with_jacques_treatment_v0.csv.gz"
+  loan_events: "output/data/v0/loan_events_with_panel_linkage_v0.csv"
+  structural_missingness: "output/data/v0/structural_missingness_v0.csv.gz"
+  entry_codebook: "output/data/v0/entry_codebook_v0.csv"
+  outcome_harmonization: "config/outcome_harmonization_v1.yml"
+
+treatment:
+  definition: "first_manually_verified_church_loan"
+  absorbing_access_regime: true
+  subsequent_loans_part_of_primary_regime: true
+  exact_dates_available: false
+  loan_year_primary_status: "exclude"
+  post_treatment_starts: "strictly_after_first_loan_year"
+  not_yet_treated_controls_allowed: true
+  already_treated_controls_allowed: false
+  random_pseudo_dates_for_controls: false
+
+estimand:
+  type: "ATT"
+  population: "linked_recipients_with_pre_post_support_and_common_support"
+  comparison: "no_church_loan_through_followup_year"
+  aggregation_weight: "equal_total_weight_per_treated_household"
+  primary_post_horizon_years: [1, 6]
+  dynamic_post_bins:
+    - [1, 2]
+    - [3, 4]
+    - [5, 6]
+
+timing:
+  primary_baseline: "latest_available_source_year_strictly_before_loan"
+  maximum_primary_baseline_gap_years: 6
+  no_interpolation: true
+  event_time_unit: "calendar_year"
+  sensitivity_windows_years: [3, 10]
+  anticipation_donut_years: 1
+
+units:
+  observation_unit: "conservative_safe_panel_segment"
+  treatment_unit: "manually_verified_household"
+  inference_cluster_treated: "jacques_manual_household_id"
+  inference_cluster_control: "panel_id_safe_seed"
+  join_split_segments_across_gaps: false
+
+controls:
+  primary: "never_and_not_yet_treated"
+  sensitivity: "never_treated_only"
+  require_same_baseline_and_followup_source_years: true
+  require_compatible_outcome_schema: true
+  manual_rejections_remain_untreated_primary: true
+  contamination_sensitivity_excludes_plausible_unverified_borrowers: true
+
+covariates:
+  pretreatment_only: true
+  include_baseline_outcome: true
+  include_prior_outcome_change_when_available: true
+  include_family_structure: true
+  include_productive_holdings: true
+  include_place_or_field_cornet_when_comparable: true
+  include_observation_history: true
+  include_schema_regime: true
+  allow_post_treatment_covariates: false
+  primary_nuisance_model: "parsimonious_prespecified"
+  machine_learning_role: "sensitivity_only"
+
+overlap:
+  standardized_difference_target: 0.10
+  standardized_difference_primary_maximum: 0.20
+  report_propensity_overlap: true
+  report_control_effective_sample_size: true
+  report_maximum_weights: true
+  nearest_control_candidates: [5, 10, 20, 50]
+  neighbor_selection_rule: "largest_effective_sample_size_with_max_abs_smd_at_most_0.10_else_at_most_0.20_else_smallest_max_abs_smd"
+  entropy_refinement_if_knn_fails_0_20: true
+  entropy_refinement_pool_k: 50
+  primary_risk_set_minimum_control_ess: 10
+  primary_risk_set_maximum_control_weight_share: 0.25
+  relaxed_risk_set_minimum_control_ess: 5
+  relaxed_risk_set_maximum_control_weight_share: 0.50
+
+outcomes:
+  paired_primary_domains:
+    - "agricultural_production"
+    - "productive_capacity_and_valued_holdings"
+  legacy_fixed_price_basket_role: "secondary"
+  productivity_ratios_role: "secondary"
+  total_factor_productivity_claim_allowed_without_complete_inputs: false
+  structural_nonrecording_value: "NA"
+  unresolved_cell_value: "NA"
+  context_dependent_cell_value: "NA"
+  within_schema_blank_to_zero_requires_documented_blank_means_none: true
+  primary_enumerated_blank_policy: "quality_screened_zero"
+  quality_screened_zero_requires:
+    - "field_recorded_by_schema"
+    - "no_unparsed_numeric"
+    - "no_row_review"
+    - "no_high_severity_flag"
+    - "no_conservative_correction"
+    - "no_overlapping_numeric_target"
+  strict_all_blanks_missing_role: "required_sensitivity"
+  legacy_global_zero_role: "required_sensitivity"
+  transformations:
+    - "levels"
+    - "inverse_hyperbolic_sine"
+  support_thresholds_treated_clusters:
+    primary_minimum: 30
+    secondary_minimum: 20
+    below_secondary: "exploratory_only"
+
+estimation:
+  primary_family: "nonnegative_weight_risk_set_doubly_robust_did"
+  preferred_packages:
+    - "did"
+    - "DRDID"
+  singleton_cell_strategy: "pooled_nuisance_models_with_treated_specific_aipw_scores"
+  singleton_strategy_requires_simulation_validation: true
+  conventional_twfe_role: "benchmark_only"
+  sun_abraham_role: "benchmark_only"
+  imputation_did_role: "benchmark_only"
+  efficient_all_periods_did_role: "balanced_panel_stronger_assumption_robustness"
+  continuous_loan_amount_role: "exploratory"
+
+parallel_trends:
+  pretrend_nonrejection_validates_design: false
+  use_simultaneous_bands: true
+  conduct_power_analysis: true
+  conduct_honest_did_sensitivity: true
+  relative_magnitude_grid: [0.5, 1.0, 1.5, 2.0]
+  select_window_using_pretrend_pvalue: false
+
+selection_and_composition:
+  distinguish_common_source_gaps_from_household_nonobservation: true
+  retention_is_outcome: true
+  balanced_composition_primary_dynamic_plot: true
+  inverse_probability_observation_sensitivity: true
+  partial_identification_bounds_where_feasible: true
+
+inference:
+  cluster_level: "underlying_household"
+  primary_method: "household_block_multiplier_bootstrap"
+  development_bootstrap_draws: 1999
+  final_bootstrap_draws: 9999
+  confidence_level: 0.95
+  simultaneous_event_study_bands: true
+  wild_cluster_sensitivity: true
+  leave_one_treated_out: true
+  randomization_inference_enabled: false
+  random_seed: 20260712
+
+repeated_loans:
+  primary: "subsequent_loans_in_treatment_regime"
+  sensitivities:
+    - "censor_at_second_loan"
+    - "single_loan_households_only"
+
+linkage_sensitivities:
+  - "direct_manual_observations_only"
+  - "exclude_split_treated_segments"
+  - "stricter_safe_seed_score"
+  - "exclude_plausible_unverified_borrowers_from_controls"
+stricter_linkage_sensitivity:
+  minimum_observation_score: 0.80
+  direct_manual_observation_always_qualifies: true
+  operationalization_date: "2026-07-12"
+  role: "sensitivity_only_not_frozen_before_primary_effects"
+
+outlier_sensitivities:
+  primary_includes_documented_cloete_outlier: true
+  report_excluding_documented_cloete_outlier: true
+  automatic_outcome_based_deletion: false
+
+component_mechanisms:
+  frozen_date: "2026-07-12"
+  production_components:
+    - "grain_output"
+    - "wine"
+    - "brandy"
+  capacity_components:
+    - "grain_seed"
+    - "cattle"
+    - "horses"
+    - "transport"
+    - "sheep"
+    - "goats"
+    - "pigs"
+    - "vines"
+  separate_labour_components:
+    - "enslaved_people"
+  targets:
+    - "overall_1_6"
+    - "years_1_2"
+    - "years_3_4"
+    - "years_5_6"
+  scales:
+    - "standardized_ihs_change"
+    - "original_unit_level_change"
+  multiplicity:
+    component_family: "domain_by_target_by_scale"
+    pointwise_p_adjustments:
+      - "holm_fwer"
+      - "benjamini_hochberg_fdr"
+    simultaneous_component_bands: true
+    simultaneous_full_dynamic_family_bands: true
+  common_component_production_decomposition: true
+  no_component_selected_by_unadjusted_p_value: true
+
+validation:
+  simulate_actual_calendar: true
+  simulate_actual_cohort_sizes: true
+  simulate_actual_missingness: true
+  assess_bias: true
+  assess_pointwise_coverage: true
+  assess_uniform_band_coverage: true
+  assess_false_positive_rate: true
+  calculate_minimum_detectable_effects: true
+  effect_estimation_before_validation_passes: false
+  development_simulation_repetitions: 1000
+  scalar_coverage_acceptance_interval: [0.925, 0.975]
+  maximum_null_rejection_rate: 0.075
+  maximum_absolute_null_bias_sd_units: 0.05
+  mde_power_target: 0.80
+
+planned_outputs:
+  analysis_panel: "output/data/v1/econometric_analysis_panel_v1.csv.gz"
+  risk_sets: "output/data/v1/econometric_risk_sets_v1.csv.gz"
+  outcome_support: "output/data/v1/econometric_outcome_support_v1.csv"
+  sample_flow: "output/data/v1/econometric_sample_flow_v1.csv"
+  design_diagnostics: "output/data/v1/econometric_design_diagnostics_v1.csv"
+  session_manifest: "output/data/v1/econometric_session_manifest_v1.txt"
+  harmonized_panel: "output/data/v1/econometric_harmonized_panel_v1.csv.gz"
+  harmonized_outcome_support: "output/data/v1/econometric_harmonized_outcome_support_v1.csv"
+  baseline_covariates: "output/data/v1/econometric_baseline_covariates_v1.csv.gz"
+  preliminary_weights: "output/data/v1/econometric_preliminary_design_weights_v1.csv.gz"
+  overlap_diagnostics: "output/data/v1/econometric_overlap_diagnostics_v1.csv"
+  geographic_support: "output/data/v1/econometric_geographic_support_v1.csv"
+  risk_set_outcomes: "output/data/v1/econometric_risk_set_outcomes_v1.csv.gz"
+  domain_index_support: "output/data/v1/econometric_domain_index_support_v1.csv"
+  estimator_simulation_summary: "output/data/v1/econometric_estimator_simulation_summary_v1.csv"
+  minimum_detectable_effects: "output/data/v1/econometric_minimum_detectable_effects_v1.csv"
+  primary_effects: "output/data/v1/econometric_primary_effects_v1.csv"
+  dynamic_effects: "output/data/v1/econometric_dynamic_effects_v1.csv"
+  primary_covariance: "output/data/v1/econometric_primary_covariance_v1.csv"
+  primary_event_study_pdf: "output/figures/v1/primary_paired_domain_event_study_v1.pdf"
+  primary_event_study_png: "output/figures/v1/primary_paired_domain_event_study_v1.png"
+  balanced_event_study: "output/data/v1/econometric_balanced_event_study_v1.csv"
+  balanced_event_covariance: "output/data/v1/econometric_balanced_event_covariance_v1.csv"
+  pretrend_support: "output/data/v1/econometric_pretrend_support_v1.csv"
+  honestdid_relative_magnitude: "output/data/v1/econometric_honestdid_relative_magnitude_v1.csv"
+  identification_sensitivities: "output/data/v1/econometric_identification_sensitivities_v1.csv"
+  leave_one_treated_out: "output/data/v1/econometric_leave_one_treated_out_v1.csv"
+  sensitivity_sample_flow: "output/data/v1/econometric_sensitivity_sample_flow_v1.csv"
+  missing_value_sensitivities: "output/data/v1/econometric_missing_value_sensitivities_v1.csv"
+  missing_value_sensitivity_support: "output/data/v1/econometric_missing_value_sensitivity_support_v1.csv"
+  retention_effects: "output/data/v1/econometric_retention_effects_v1.csv"
+  retention_risk_sets: "output/data/v1/econometric_retention_risk_sets_v1.csv.gz"
+  retention_sample_flow: "output/data/v1/econometric_retention_sample_flow_v1.csv"
+  observation_weighted_sensitivities: "output/data/v1/econometric_observation_weighted_sensitivities_v1.csv"
+  observation_weight_diagnostics: "output/data/v1/econometric_observation_weight_diagnostics_v1.csv"
+  component_effects: "output/data/v1/econometric_component_effects_v1.csv"
+  component_support: "output/data/v1/econometric_component_support_v1.csv"
+  component_covariance: "output/data/v1/econometric_component_covariance_v1.csv"
+  production_component_figure_pdf: "output/figures/v1/production_component_dynamics_v1.pdf"
+  production_component_figure_png: "output/figures/v1/production_component_dynamics_v1.png"
+  mechanism_forest_figure_pdf: "output/figures/v1/component_mechanism_forest_years_3_4_v1.pdf"
+  mechanism_forest_figure_png: "output/figures/v1/component_mechanism_forest_years_3_4_v1.png"

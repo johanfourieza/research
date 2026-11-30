@@ -1,0 +1,29 @@
+group,block,sub,claims,schepenkennis,kustingbrief,obligatie,weesmeesterkennis,note,none,security,surety,sk_share
+banks,1790-1807,all,8,0,0,0,0,0,2,0,0,0
+deaconry,1730-1789,all,48,19,0,5,0,0,24,0,0,0.3958333333333333
+deaconry,1790-1807,all,9,8,0,0,0,0,1,1,0,0.8888888888888888
+orphan_chamber,1730-1789,all,104,2,3,15,40,0,44,8,0,0.019230769230769232
+orphan_chamber,1790-1807,all,49,1,2,1,22,2,21,2,1,0.02040816326530612
+private,1730-1789,all,2763,114,21,246,6,62,2314,42,6,0.04125950054288816
+private,1790-1807,all,1581,44,1,183,0,31,1322,2,4,0.027830487033523088
+banks,1790-1807,bond-like (instrument or interest),7,0,0,0,0,0,1,0,0,0
+deaconry,1730-1789,bond-like (instrument or interest),31,19,0,5,0,0,7,0,0,0.6129032258064516
+deaconry,1790-1807,bond-like (instrument or interest),8,8,0,0,0,0,0,1,0,1
+orphan_chamber,1730-1789,bond-like (instrument or interest),72,2,3,15,40,0,12,7,0,0.027777777777777776
+orphan_chamber,1790-1807,bond-like (instrument or interest),30,1,2,1,22,2,2,2,0,0.03333333333333333
+private,1730-1789,bond-like (instrument or interest),532,114,21,246,6,62,83,37,1,0.21428571428571427
+private,1790-1807,bond-like (instrument or interest),291,44,1,183,0,31,32,2,0,0.15120274914089346
+banks,1790-1807,>= 300 rd,8,0,0,0,0,0,2,0,0,0
+deaconry,1730-1789,>= 300 rd,33,16,0,4,0,0,13,0,0,0.48484848484848486
+deaconry,1790-1807,>= 300 rd,9,8,0,0,0,0,1,1,0,0.8888888888888888
+orphan_chamber,1730-1789,>= 300 rd,64,2,2,7,33,0,20,6,0,0.03125
+orphan_chamber,1790-1807,>= 300 rd,31,1,2,0,22,1,5,2,0,0.03225806451612903
+private,1730-1789,>= 300 rd,528,101,16,128,4,13,266,33,1,0.19128787878787878
+private,1790-1807,>= 300 rd,350,44,1,120,0,11,174,2,1,0.12571428571428572
+banks,1790-1807,bond-like and >= 300 rd,7,0,0,0,0,0,1,0,0,0
+deaconry,1730-1789,bond-like and >= 300 rd,24,16,0,4,0,0,4,0,0,0.6666666666666666
+deaconry,1790-1807,bond-like and >= 300 rd,8,8,0,0,0,0,0,1,0,1
+orphan_chamber,1730-1789,bond-like and >= 300 rd,52,2,2,7,33,0,8,5,0,0.038461538461538464
+orphan_chamber,1790-1807,bond-like and >= 300 rd,27,1,2,0,22,1,1,2,0,0.037037037037037035
+private,1730-1789,bond-like and >= 300 rd,301,101,16,128,4,13,39,29,1,0.33554817275747506
+private,1790-1807,bond-like and >= 300 rd,195,44,1,120,0,11,19,2,0,0.22564102564102564

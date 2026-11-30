@@ -1,0 +1,165 @@
+harmonization_version: "1.1"
+frozen_date: "2026-07-12"
+anchor_missing_policy: "quality_screened_zero"
+sensitivity_missing_policies:
+  - "strict_all_recorded_partition_cells_nonmissing"
+  - "legacy_within_schema_blank_zero"
+
+derived_outcomes:
+  grain_output_total_volume:
+    domain: "agricultural_production"
+    method: "direct_or_partition_sum"
+    direct:
+      - "aggregate_grain_output_volume"
+    components:
+      - "wheat_output_volume"
+      - "grain_koorn_output_volume"
+      - "barley_output_volume"
+      - "rye_output_volume"
+      - "oat_output_volume"
+      - "maize_output_volume"
+    unit: "muiden_as_transcribed"
+    interpretation: "Total recorded grain harvest; crop mix can vary by schema."
+
+  grain_seed_total_volume:
+    domain: "productive_capacity_and_valued_holdings"
+    method: "partition_sum"
+    components:
+      - "wheat_seed_volume"
+      - "grain_koorn_seed_volume"
+      - "barley_seed_volume"
+      - "rye_seed_volume"
+      - "oat_seed_volume"
+    unit: "muiden_as_transcribed"
+    interpretation: "Total recorded grain seed/input volume."
+
+  cattle_total_harmonized:
+    domain: "productive_capacity_and_valued_holdings"
+    method: "direct_or_partition_sum"
+    direct:
+      - "cattle_total"
+    components:
+      - "cattle_cows_total"
+      - "cattle_heifers_total"
+      - "cattle_calves_total"
+      - "cattle_breeding_total"
+      - "cattle_work_oxen_total"
+    unit: "count"
+    interpretation: "Direct total where recorded; otherwise sum of the exhaustive recorded cattle partition."
+
+  horses_total_harmonized:
+    domain: "productive_capacity_and_valued_holdings"
+    method: "direct_or_partition_sum"
+    direct:
+      - "horses_total"
+    components:
+      - "horses_breeding_total"
+      - "horses_riding_or_carriage_total"
+      - "horses_trade_or_agriculture_total"
+    unit: "count"
+    interpretation: "Direct total where recorded; otherwise sum of recorded horse-use categories."
+
+  transport_vehicles_total_harmonized:
+    domain: "productive_capacity_and_valued_holdings"
+    method: "partition_sum"
+    components:
+      - "wagons_total"
+      - "carts_total"
+      - "carriages_four_wheel_total"
+      - "carriages_two_wheel_total"
+      - "pleasure_carriages_four_wheel_total"
+      - "pleasure_carriages_two_wheel_total"
+      - "trade_agriculture_carriages_four_wheel_total"
+      - "trade_agriculture_carriages_two_wheel_total"
+    unit: "count"
+    interpretation: "Count of vehicles across the mutually exclusive categories recorded by each schema."
+
+  enslaved_people_total_harmonized:
+    domain: "productive_capacity_coerced_labour_separate"
+    method: "partition_sum"
+    components:
+      - "enslaved_male_adult_or_unspecified_threshold"
+      - "enslaved_female_adult_or_unspecified_threshold"
+      - "enslaved_male_child_unspecified_threshold"
+      - "enslaved_female_child_unspecified_threshold"
+      - "enslaved_both_or_unspecified_child_unspecified_threshold"
+      - "enslaved_NA_adult_or_unspecified_threshold"
+      - "enslaved_NA_child_unspecified_threshold"
+      - "enslaved_male_over_16"
+      - "enslaved_male_under_16"
+      - "enslaved_female_over_14"
+      - "enslaved_female_under_14"
+      - "enslaved_female_over_20"
+      - "enslaved_female_under_20"
+    unit: "count"
+    interpretation: "Total enslaved people across the exhaustive sex/age partition present on each form."
+
+  settler_household_members_form_specific:
+    domain: "baseline_family_structure"
+    method: "partition_sum"
+    components:
+      - "settler_male_adult_or_unspecified_threshold"
+      - "settler_female_adult_or_unspecified_threshold"
+      - "settler_male_child_unspecified_threshold"
+      - "settler_female_child_unspecified_threshold"
+      - "settler_both_or_unspecified_child_unspecified_threshold"
+      - "settler_male_over_16"
+      - "settler_male_under_16"
+      - "settler_female_over_14"
+      - "settler_female_under_14"
+      - "settler_female_under_20"
+      - "settler_male_all_ages"
+      - "settler_female_all_ages"
+    unit: "count"
+    interpretation: "Form-specific sum of the recorded settler household partition; used only for within-risk-set baseline balance because named-person inclusion varies across forms."
+
+  khoe_people_total_form_specific:
+    domain: "baseline_family_structure"
+    method: "partition_sum"
+    components:
+      - "khoe_male_adult_or_unspecified_threshold"
+      - "khoe_female_adult_or_unspecified_threshold"
+      - "khoe_male_child_unspecified_threshold"
+      - "khoe_female_child_unspecified_threshold"
+      - "khoe_male_over_16"
+      - "khoe_male_under_16"
+      - "khoe_female_over_14"
+      - "khoe_female_under_14"
+      - "khoe_female_over_20"
+      - "khoe_female_under_20"
+    unit: "count"
+    interpretation: "Form-specific sum of the recorded Khoe household/labour partition; used only for within-risk-set baseline balance."
+
+  livestock_species_index_components:
+    domain: "productive_capacity_and_valued_holdings"
+    method: "component_bundle_only"
+    components:
+      - "cattle_total_harmonized"
+      - "horses_total_harmonized"
+      - "sheep_total"
+      - "goats_total"
+      - "pigs_total"
+    interpretation: "Component bundle for a later standardized index; counts are not summed across species."
+
+  production_index_components:
+    domain: "agricultural_production"
+    method: "component_bundle_only"
+    components:
+      - "grain_output_total_volume"
+      - "wine_volume_leggers"
+      - "brandy_volume"
+    interpretation: "Component bundle for a risk-set-specific standardized production index; unlike units are not summed."
+
+  capacity_index_components:
+    domain: "productive_capacity_and_valued_holdings"
+    method: "component_bundle_only"
+    components:
+      - "cattle_total_harmonized"
+      - "horses_total_harmonized"
+      - "sheep_total"
+      - "goats_total"
+      - "pigs_total"
+      - "vines_total"
+      - "grain_seed_total_volume"
+      - "transport_vehicles_total_harmonized"
+    interpretation: "Component bundle for a risk-set-specific standardized capacity index."

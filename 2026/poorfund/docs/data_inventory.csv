@@ -1,0 +1,111 @@
+file,source,rows,excluded_rows,dropped_columns
+data/compiled_borrower_linkage_decisions_v0.csv,output/data/v0/compiled_borrower_linkage_decisions_v0.csv,743,0,
+data/jacques_treated_safe_seed_crosswalk_v0.csv,output/data/v0/jacques_treated_safe_seed_crosswalk_v0.csv,330,0,
+data/loan_event_linkage_status_summary_v0.csv,output/data/v0/loan_event_linkage_status_summary_v0.csv,5,0,
+data/loan_events_with_panel_linkage_v0.csv,output/data/v0/loan_events_with_panel_linkage_v0.csv,800,0,alternate_names_raw | takes_over_debt_of_raw | debt_taken_over_by_raw | notes_raw | probate_reference_raw | ...17 | FRIST NAMES | SURNAME (PATRONYM) | HUSBAND'S NAME | YEAR | AMOUNT (f) | TAKES OVER DEBT OF ? | DEBT TAKEN OVER BY | ALT. SPELLING/NAMES | NOTES | MOOC 8 | REF | archive_reference_raw
+replication/results/panel_seed_summary_v0.csv,output/data/v0/panel_seed_summary_v0.csv,1,0,
+replication/results/selection_general_trajectories_v1.csv,output/data/v1/selection_general_trajectories_v1.csv,17,0,
+replication/results/selection_gini_v1.csv,output/data/v1/selection_gini_v1.csv,8,0,
+data/debtor_account_years_v3.csv.gz,output/data/v3/debtor_account_years_v3.csv,7679,0,source_document | parsed_lines_json | transfer_counterparties | instrument_words | parsed_lines_transcribed_json | own_total_evidence | receipt_allocation_reason | balance_check_note | checked_lines_json | journal_1770_evidence
+data/debtor_arrears_by_period_v3.csv,output/data/v3/debtor_arrears_by_period_v3.csv,6,0,
+data/debtor_continuity_links_v3.csv,output/data/v3/debtor_continuity_links_v3.csv,6806,0,
+data/debtor_debt_chains_v3.csv,output/data/v3/debtor_debt_chains_v3.csv,747,0,
+data/debtor_duration_sensitivity_v3.csv,output/data/v3/debtor_duration_sensitivity_v3.csv,57,0,
+data/debtor_spells_v3.csv.gz,output/data/v3/debtor_spells_v3.csv,933,0,exit_evidence | entry_counterparty | exit_counterparty
+data/debtor_takeover_events_v3.csv,output/data/v3/debtor_takeover_events_v3.csv,207,0,evidence
+data/fund_accrued_interest_stock_v3.csv,output/data/v3/fund_accrued_interest_stock_v3.csv,117,0,
+data/fund_annual_payment_measures_v3.csv,output/data/v3/fund_annual_payment_measures_v3.csv,3,0,
+data/fund_annual_shortfall_return_rates_v3.csv,output/data/v3/fund_annual_shortfall_return_rates_v3.csv,3,0,
+data/fund_arrears_episode_outcomes_v3.csv,output/data/v3/fund_arrears_episode_outcomes_v3.csv,715,0,
+data/fund_arrears_takeover_test_v3.csv,output/data/v3/fund_arrears_takeover_test_v3.csv,3,0,
+data/fund_collection_by_cohort_v3.csv,output/data/v3/fund_collection_by_cohort_v3.csv,4,0,
+data/fund_collection_rates_v3.csv,output/data/v3/fund_collection_rates_v3.csv,4,0,
+data/fund_collection_spell_audit_v3.csv,output/data/v3/fund_collection_spell_audit_v3.csv,909,0,exit_evidence
+data/fund_concentration_v3.csv,output/data/v3/fund_concentration_v3.csv,117,0,
+data/fund_deaconry_loans_v3.csv,output/data/v3/fund_deaconry_loans_v3.csv,237,0,receipt_allocation_reason
+data/fund_irr_face_value_spells_v3.csv,output/data/v3/fund_irr_face_value_spells_v3.csv,220,0,
+data/fund_irr_face_value_summary_v3.csv,output/data/v3/fund_irr_face_value_summary_v3.csv,8,0,
+data/fund_irr_selection_v3.csv,output/data/v3/fund_irr_selection_v3.csv,8,0,
+data/fund_lifetime_chains_v3.csv,output/data/v3/fund_lifetime_chains_v3.csv,724,0,
+data/fund_lifetime_stockflow_bounds_v3.csv,output/data/v3/fund_lifetime_stockflow_bounds_v3.csv,4,0,
+data/fund_loss_cash_timing_v3.csv,output/data/v3/fund_loss_cash_timing_v3.csv,18,0,
+data/fund_loss_rates_v3.csv,output/data/v3/fund_loss_rates_v3.csv,4,0,
+data/fund_loss_upper_bounds_v3.csv,output/data/v3/fund_loss_upper_bounds_v3.csv,12,0,
+data/fund_new_lending_by_decade_v3.csv,output/data/v3/fund_new_lending_by_decade_v3.csv,15,0,
+data/fund_new_lending_by_year_v3.csv,output/data/v3/fund_new_lending_by_year_v3.csv,117,0,
+data/fund_overdue_before_exit_detail_v3.csv,output/data/v3/fund_overdue_before_exit_detail_v3.csv,418,0,
+data/fund_principal_recovery_spells_v3.csv,output/data/v3/fund_principal_recovery_spells_v3.csv,605,0,exit_evidence
+data/fund_real_change_draws_v3.csv,output/data/v3/fund_real_change_draws_v3.csv,3000,0,source_file
+data/fund_realised_irr_cashflows_v3.csv,output/data/v3/fund_realised_irr_cashflows_v3.csv,649,0,index_point
+data/fund_realised_irr_spells_v3.csv,output/data/v3/fund_realised_irr_spells_v3.csv,909,0,
+data/fund_realised_irr_summary_v3.csv,output/data/v3/fund_realised_irr_summary_v3.csv,4,0,
+data/fund_series_real_by_regime_v3.csv,output/data/v3/fund_series_real_by_regime_v3.csv,168,0,
+data/fund_series_real_timing_sensitivity_v3.csv,output/data/v3/fund_series_real_timing_sensitivity_v3.csv,3,0,
+data/fund_series_real_v3.csv,output/data/v3/fund_series_real_v3.csv,145,0,wheat_price_rixdollars | quality_reason | capital_check_note | income_other_note | profit_loss_note | variant_id | index_point | index_q05 | index_draw_median | index_q95 | inflation_pct | inflation_q05 | inflation_draw_median | inflation_q95 | annual_cost_rd | interval_scope | observed_level_weight_share | observed_change_weight_share | market_level_weight_share | market_change_weight_share | flat_official_change_weight_share | weighted_anchor_distance | beyond_anchor_weight | dated_quote_change_weight_share | support_class | release_status | index_lag
+data/fund_shortfall_trace25_hand_reading_v3.csv,output/data/v3/fund_shortfall_trace25_hand_reading_v3.csv,5,0,
+data/fund_writeoffs_v3.csv,output/data/v3/fund_writeoffs_v3.csv,239,0,description_raw | counterparty | note | raw_text
+data/ledger_1770_openings_v3.csv,output/data/v3/ledger_1770_openings_v3.csv,51,0,
+data/ledger_round4_47_relink_recheck_v3.csv,output/data/v3/ledger_round4_47_relink_recheck_v3.csv,61,0,year | name | verifier_candidate | verifier_exact_matches | verifier_fuzzy_matches | recovered | same_debtor_continuation | institutional | current_spell | continued_to | continuation_evidence | original_candidates
+data/ledger_round4_trace25_recheck_v3.csv,output/data/v3/ledger_round4_trace25_recheck_v3.csv,25,0,verifier_evidence
+data/linkage_scope_comparison_v3.csv,output/data/v3/linkage_scope_comparison_v3.csv,996,0,source_text | source_file | notes_raw | probate_reference_raw | archive_reference_raw
+data/loans_real_by_period_v3.csv,output/data/v3/loans_real_by_period_v3.csv,23,0,
+data/loans_real_v3.csv,output/data/v3/loans_real_v3.csv,800,0,wheat_price_rixdollars | ...1 | TAKES OVER DEBT OF ? | DEBT TAKEN OVER BY | ALT. SPELLING/NAMES | NOTES | MOOC 8 | variant_id | index_point | index_q05 | index_draw_median | index_q95 | inflation_pct | inflation_q05 | inflation_draw_median | inflation_q95 | annual_cost_rd | interval_scope | observed_level_weight_share | observed_change_weight_share | market_level_weight_share | market_change_weight_share | flat_official_change_weight_share | weighted_anchor_distance | beyond_anchor_weight | dated_quote_change_weight_share | support_class | release_status | index_lag | REF
+data/probate_claims_v3.csv.gz,output/data/v3/probate_claims_v3.csv,9579,140,claim_text
+data/probate_ledger_coverage_v3.csv,output/data/v3/probate_ledger_coverage_v3.csv,4,0,
+data/probate_ledger_inventory_matches_v3.csv,output/data/v3/probate_ledger_inventory_matches_v3.csv,93,0,
+data/probate_liability_coverage_v3.csv,output/data/v3/probate_liability_coverage_v3.csv,17,0,
+data/probate_register_links_v3.csv,output/data/v3/probate_register_links_v3.csv,67,0,alternate_names | hand_reference | refs | link_evidence | deceased_names | spouse_names | principal_basis | register_ref
+data/recipient_farm_profile_v3.csv,output/data/v3/recipient_farm_profile_v3.csv,125,0,
+data/register_entry_classification_v3.csv,output/data/v3/register_entry_classification_v3.csv,800,0,takes_over_debt_of | debt_taken_over_by | classification_reason | evidence_rows_json | register_amount_evidence | reference
+data/timing_rule_attrition_v3.csv,output/data/v3/timing_rule_attrition_v3.csv,282,0,
+data/traced_household_candidates_v3.csv,output/data/v3/traced_household_candidates_v3.csv,1057,0,source_file | takeover_notes | transfer_notes | source_text | probate_reference | primary_source_row | account | archive_reference | credit_amount_raw | credit_date_raw | date_raw | evidence_status
+replication/results/verification/farm_profile_year_adjusted.csv,output/data/v3/verification/farm_profile_year_adjusted.csv,4,0,
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,output/data/v3/verification/round2_probate/r2p_linkage_loan_size_rd.csv,15,0,
+replication/results/verification/round3/r3_arrears_by_decade.csv,output/data/v3/verification/round3/r3_arrears_by_decade.csv,12,0,
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,output/data/v3/verification/round3/r3_arrears_by_period_ci.csv,9,0,
+replication/results/verification/round3/r3_arrears_long_runs.csv,output/data/v3/verification/round3/r3_arrears_long_runs.csv,44,0,exit_counterparty | raw_check
+replication/results/verification/round3/r3_arrears_runs_corrected.csv,output/data/v3/verification/round3/r3_arrears_runs_corrected.csv,1059,0,
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,output/data/v3/verification/round3/r3_exit_distribution_reweighted.csv,81,0,
+replication/results/verification/round3/r3_km_input_relinked.csv,output/data/v3/verification/round3/r3_km_input_relinked.csv,996,0,
+replication/results/verification/round3/r3_km_results.csv,output/data/v3/verification/round3/r3_km_results.csv,30,0,
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,output/data/v3/verification/round3_probate/r3p_arrears_durations.csv,3,0,
+replication/results/verification/round3_probate/r3p_deaconry_estates_by_congregation.csv,output/data/v3/verification/round3_probate/r3p_deaconry_estates_by_congregation.csv,4,0,
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,output/data/v3/verification/round3_probate/r3p_deaconry_estates_final.csv,109,9,note
+replication/results/confirmed_estate_counts.csv,output/data/v3/verification/round3_probate/r3p_deaconry_estates_final.csv,2,0,document_id | archive_ref_raw | year | source | creditor_class | amount_rd | status | found_by | note | decade | congregation
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,output/data/v3/verification/round3_probate/r3p_incidence_by_decade_period.csv,202,0,
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,output/data/v3/verification/round3_probate/r3p_instruments_by_class_block.csv,28,0,
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,output/data/v3/verification/round3_probate/r3p_interest_owing_by_class.csv,8,0,
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,output/data/v3/verification/round3_probate/r3p_share_ranges_final.csv,24,0,
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,output/data/v3/verification/round4_collection/accrued_before_exit_by_mode.csv,3,0,
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,output/data/v3/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,208,0,
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,output/data/v3/verification/round4_collection/takeover_arrears_passed.csv,31,0,exit_counterparty
+replication/results/verification/round4_collection/trace25_classified.csv,output/data/v3/verification/round4_collection/trace25_classified.csv,25,0,exit_counterparty | exit_evidence
+replication/results/verification/yield_decomposition.csv,output/data/v3/verification/yield_decomposition.csv,5,0,
+replication/results/inputs_report_values.csv,updates/fhr_revision/exhibits/code/inputs_report_values.csv,12,0,
+replication/results/figure1_series.csv,updates/fhr_revision/exhibits/code/values/figure1_series.csv,125,0,
+replication/results/figure2_lines.csv,updates/fhr_revision/exhibits/code/values/figure2_lines.csv,908,0,
+replication/results/figure2_marks.csv,updates/fhr_revision/exhibits/code/values/figure2_marks.csv,1007,0,
+data/fund_arrears_episode_summary_v3.csv,output/data/v3/fund_arrears_episode_summary_v3.csv,26,0,
+data/fund_at_risk_by_decade_v3.csv,output/data/v3/fund_at_risk_by_decade_v3.csv,12,0,
+data/fund_at_risk_by_year_v3.csv,output/data/v3/fund_at_risk_by_year_v3.csv,90,0,
+data/fund_collection_year_audit_v3.csv.gz,output/data/v3/fund_collection_year_audit_v3.csv,7393,0,allocation_basis | checked_lines_json
+data/fund_initial_shortfall_outcomes_v3.csv,output/data/v3/fund_initial_shortfall_outcomes_v3.csv,43,0,
+data/fund_interest_lifetime_attribution_by_period_v3.csv,output/data/v3/fund_interest_lifetime_attribution_by_period_v3.csv,53,0,
+data/fund_interest_lifetime_attribution_v3.csv.gz,output/data/v3/fund_interest_lifetime_attribution_v3.csv,18289,0,evidence
+data/fund_interest_lifetime_distribution_v3.csv,output/data/v3/fund_interest_lifetime_distribution_v3.csv,18,0,
+data/fund_lifetime_by_entry_period_v3.csv,output/data/v3/fund_lifetime_by_entry_period_v3.csv,4,0,
+data/fund_lifetime_cash_trace_bounds_v3.csv,output/data/v3/fund_lifetime_cash_trace_bounds_v3.csv,6,0,
+data/fund_lifetime_chain_outcomes_v3.csv,output/data/v3/fund_lifetime_chain_outcomes_v3.csv,3564,0,
+data/fund_lifetime_spells_v3.csv,output/data/v3/fund_lifetime_spells_v3.csv,909,0,
+data/fund_lifetime_spell_outcomes_v3.csv,output/data/v3/fund_lifetime_spell_outcomes_v3.csv,3976,0,
+data/fund_shortfall_all_accounts_decomposition_v3.csv,output/data/v3/fund_shortfall_all_accounts_decomposition_v3.csv,18,0,basis
+data/fund_shortfall_trace25_decomposition_v3.csv,output/data/v3/fund_shortfall_trace25_decomposition_v3.csv,16,0,basis
+data/fund_shortfall_trace25_lots_v3.csv,output/data/v3/fund_shortfall_trace25_lots_v3.csv,606,0,evidence
+data/fund_turnover_by_decade_v3.csv,output/data/v3/fund_turnover_by_decade_v3.csv,15,0,
+data/fund_turnover_by_year_v3.csv,output/data/v3/fund_turnover_by_year_v3.csv,117,0,
+data/fund_writeoff_reconciliation_v3.csv,output/data/v3/fund_writeoff_reconciliation_v3.csv,1,0,
+data/fund_suspected_losses_v3.csv.gz,output/data/v3/fund_suspected_losses_v3.csv,151,0,opening_balance_const_unit | opening_balance_rixdollars | opening_balance_checked_const_unit | closing_balance_const_unit | closing_balance_rixdollars | closing_balance_checked_const_unit | interest_charged_const_unit | interest_charged_rixdollars | interest_paid_checked_const_unit | interest_paid_checked_rixdollars | principal_repaid_checked_const_unit | principal_repaid_checked_rixdollars | transferred_in_const_unit | transferred_in_rixdollars | transferred_out_const_unit | transferred_out_rixdollars | new_advance_const_unit | new_advance_rixdollars | additional_capital_postings_const_unit | additional_capital_postings_rixdollars | arrears_observed_cumulative_const_unit | arrears_observed_cumulative_rixdollars | arrears_stock_checked_const_unit | arrears_stock_checked_rixdollars | opening_arrears_stock_checked_const_unit | opening_arrears_stock_checked_rixdollars | opening_principal_checked_const_unit | opening_principal_checked_rixdollars | closing_principal_checked_const_unit | closing_principal_checked_rixdollars | interest_charged_checked_const_unit | interest_charged_checked_rixdollars | journal_1770_opening_rixdollars | standard_account_name | account_type | institutional_debtor | document_id | source_document | table_index | header_row_index | opening_balance | total_debits | total_credits | closing_balance | closing_basis | stated_debit_total | stated_credit_total | debit_credit_difference | source_row_ids | parsed_lines_json | opening_principal | opening_principal_basis | interest_charged | interest_paid | principal_repaid | mixed_or_unallocated_receipts | transferred_in | transferred_out | transfer_counterparties | new_advance | implied_interest_rate | charge_to_opening_balance_ratio | arrears_flag | arrears_basis | instrument_words | has_parse_or_check_issue | opening_balance_transcribed | closing_balance_transcribed | interest_charged_transcribed | interest_paid_transcribed | principal_repaid_transcribed | new_advance_transcribed | transferred_in_transcribed | transferred_out_transcribed | debit_credit_difference_transcribed | parsed_lines_transcribed_json | own_total_evidence | own_total_debit_residual | own_total_credit_residual | normalised_name_key | interest_paid_checked | principal_repaid_checked | receipt_allocation_reason | opening_balance_checked | closing_balance_checked | balance_check_note | additional_capital_postings | checked_lines_json | interest_bearing | explicit_rate_percent | sonder_intrest | explicit_arrears_wording | doubtful_debt_wording | previous_account_id | link_basis | crosses_missing_ledger_gap | unpaid_interest_current | arrears_observed_cumulative | arrears_stock_checked | opening_arrears_stock_checked | opening_principal_checked | closing_principal_checked | unit_regime | constant_unit_factor | primary_monetary_columns | ledger_fragment | arrears_observed_cumulative_use | principal_repaid_checked_use | interest_charged_checked | takeover_event | identity_link_status | identity_segment_id | no_interest_posted_category | journal_1770_source_row | journal_1770_opening_checked | journal_1770_evidence | cash_received_checked | previous_observed_year | previous_interest_charge | previous_opening | previous_funding | first_observation | part_year_due | arrears_assessable | interest_due_checked | missed_whole_year_flag | unpaid_interest_current_legacy | unit | period | decade | charge | interest | cash | advance | book | unknown_posting | missing_posting | explicit_interest | balanced | allocation_unsafe | identified | interest_lower | unidentified_cash | interest_upper | run_length | first_year | last_year | prev_year | next_year | pch | nch | stable | full | P | A | overdue | Pprev | Pnext | Popen | Pclose | interest_reconstructed | allocation_basis | interest_cash_lower | interest_cash_upper | last_P | last_assessed_accrued | last_assessed_overdue | stock_assessment_year | poverty_history | evidence
+data/fund_gap_charge_imputation_v3.csv,output/data/v3/fund_gap_charge_imputation_v3.csv,107,0,
+data/fund_interest_successor_edges_v3.csv,output/data/v3/fund_interest_successor_edges_v3.csv,186,0,evidence
+data/fund_posting_interest_allocations_v3.csv.gz,output/data/v3/fund_posting_interest_allocations_v3.csv,5758,0,description_raw | basis
+data/fund_annual_identified_cash_charge_ratios_v3.csv,output/data/v3/fund_annual_identified_cash_charge_ratios_v3.csv,15,0,

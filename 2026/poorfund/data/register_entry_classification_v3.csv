@@ -1,0 +1,801 @@
+year,raw_name,amount_rixdollars,amount_const_unit,raw_loan_row_id,register_row,first_names,surname,year_raw,amount_raw,matched_spell_id,matched_account_id,classification,candidate_account_ids,classification_legacy,register_amount_checked
+1786,Harmen Aartz,1540,3696,loan_raw_alpha_0001,2,Harmen,Aartz,1786,3696,spell_kas_doc_0099:1:73,kas_doc_0099:1:73,opening balance carried from an earlier book,,opening balance,3696
+1821,James Abercrombie,2680,6432,loan_raw_alpha_0002,3,James,Abercrombie,1821,6432,spell_kas_doc_0134:1:262,kas_doc_0134:1:262,takeover of an existing debt,,takeover-transfer,6432
+1717,Martinus Ackerman,666.6666666666666,1599.9999999999998,loan_raw_alpha_0003,4,Martinus,Ackerman,1717,2000,spell_kas_doc_0046:1:332,kas_doc_0046:1:332,new advance,,new advance,2000
+1801,Johannes Christoffel Ackerman,2000,4800,loan_raw_alpha_0004,5,Johannes Christoffel,Ackerman,1801,4800,spell_kas_doc_0114:1:282,kas_doc_0114:1:282,takeover of an existing debt,,takeover-transfer,4800
+1822,Christeman Joel Ackerman,2000,4800,loan_raw_alpha_0005,6,Christeman Joel,Ackerman,1822,4800,spell_kas_doc_0135:1:393,kas_doc_0135:1:393,takeover of an existing debt,,takeover-transfer,4800
+1788,Oltman Ahlers,1393.75,3345,loan_raw_alpha_0006,7,Oltman,Ahlers,1788,3345,spell_kas_doc_0101:1:296,kas_doc_0101:1:296,takeover of an existing debt,,takeover-transfer,3345
+1799,Jan Daniël Alders,768.75,1845,loan_raw_alpha_0007,8,Jan Daniël,Alders,1799,1845,spell_kas_doc_0112:1:337,kas_doc_0112:1:337,takeover of an existing debt,,takeover-transfer,1845
+1763,Justus Ameloo,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0008,9,Justus,Ameloo,1763,3200,spell_kas_doc_0084:1:248,kas_doc_0084:1:248,opening balance carried from an earlier book,,opening balance,3200
+1763,Johan Deowald Andreas,2666.666666666667,6400.000000000001,loan_raw_alpha_0009,10,Johan Deowald,Andreas,1763,6400,spell_kas_doc_0084:1:298,kas_doc_0084:1:298,new advance,,new advance,6400
+1794,Gustaaf Andriessen,1666.6666666666667,4000,loan_raw_alpha_0010,11,Gustaaf,Andriessen,1794,4000,spell_kas_doc_0107:1:273,kas_doc_0107:1:273,new advance,,new advance,4000
+1789,Anthonij Anrieth,1500,3600,loan_raw_alpha_0011,12,Anthonij,Anrieth,1789,3600 (Jun.),spell_kas_doc_0102:1:286,kas_doc_0102:1:286,new advance,kas_doc_0102:1:286,unclear,3600
+1789,Anthonij Anrieth,600,1440,loan_raw_alpha_0012,13,Anthonij,Anrieth,1789,1440 (May),spell_kas_doc_0102:1:286,kas_doc_0102:1:286,new advance,kas_doc_0102:1:286,unclear,1440
+1798,(Weduwee) Aspeling,2000,4800,loan_raw_alpha_0013,14,(Weduwee),Aspeling,1798,4800,,,unclear,,unclear,4800
+1786,Andries Auret,2415,5796,loan_raw_alpha_0014,15,Andries,Auret,1786,5796,spell_kas_doc_0099:1:46,kas_doc_0099:1:46,opening balance carried from an earlier book,,opening balance,5796
+1763,Maarten Baartman,2333.3333333333335,5600,loan_raw_alpha_0015,16,Maarten,Baartman,1763,5600,spell_kas_doc_0084:1:262,kas_doc_0084:1:262,opening balance carried from an earlier book,,opening balance,5600
+1809,Jan Andreas Bam,1000,2400,loan_raw_alpha_0016,17,Jan Andreas,Bam,1809,2400,spell_kas_doc_0122:1:284,kas_doc_0122:1:284,new advance,,new advance,2400
+1770,Jan Bantjes,500,1200,loan_raw_alpha_0017,18,Jan,Bantjes,1770,1200,,,unclear,,ledger year missing,1200
+1819,Johannes Hendricus Bantjes,1000,2400,loan_raw_alpha_0018,19,Johannes Hendricus,Bantjes,1819,2400,,,unclear,kas_doc_0132:1:322,unclear,2400
+1789,Dominique Michael Barbier,3888.3333333333335,9332,loan_raw_alpha_0019,20,Dominique Michael,Barbier,1789,9332,spell_kas_doc_0102:1:304,kas_doc_0102:1:304,takeover of an existing debt,,takeover-transfer,9332
+1688,Albert Barentz,200,480,loan_raw_alpha_0020,21,Albert,Barentz,1688,600,spell_kas_doc_0017:1:108,kas_doc_0017:1:108,opening balance carried from an earlier book,,opening balance,600
+1797,Maurits Bartels,5249.166666666667,12598,loan_raw_alpha_0021,22,Maurits,Bartels,1797,12598,spell_kas_doc_0110:1:238,kas_doc_0110:1:238,takeover of an existing debt,,takeover-transfer,12598
+1708,Michiel Basson,500,1200,loan_raw_alpha_0022,23,Michiel,Basson,1708,1500,spell_kas_doc_0035:1:185,kas_doc_0035:1:185,new advance,,new advance,1500
+1710,Willem Basson,266.6666666666667,640,loan_raw_alpha_0023,24,Willem,Basson,1710,800,spell_kas_doc_0037:1:204,kas_doc_0037:1:204,new advance,,new advance,800
+1741,Michiel Basson,722,1732.8,loan_raw_alpha_0024,25,Michiel,Basson,1741,2166,spell_kas_doc_0065:1:400,kas_doc_0065:1:400,takeover of an existing debt,,takeover-transfer,2166
+1724,Martinus Basteroo,666.6666666666666,1599.9999999999998,loan_raw_alpha_0025,26,Martinus,Basteroo,1724,2000,spell_kas_doc_0053:1:294,kas_doc_0053:1:294,new advance,,new advance,2000
+1748,Lourens Basteroo,866.6666666666667,2080,loan_raw_alpha_0026,27,Lourens,Basteroo,1748,2080,spell_kas_doc_0072:1:362,kas_doc_0072:1:362,new advance,,new advance,2080
+1717,Johannes Bastiaensz,166.66666666666666,399.99999999999994,loan_raw_alpha_0027,28,Johannes,Bastiaensz,1717,500,spell_kas_doc_0046:1:309,kas_doc_0046:1:309,new advance,,new advance,500
+1714,Casper en Frans Batenhorst,400,960,loan_raw_alpha_0028,29,Casper en Frans,Batenhorst,1714,1200,spell_kas_doc_0043:1:301,kas_doc_0043:1:301,new advance,,new advance,1200
+1731,Jan Nicolaas Beegel,1666.6666666666667,4000,loan_raw_alpha_0029,30,Jan Nicolaas,Beegel,1731,5000,spell_kas_doc_0055:1:297,kas_doc_0055:1:297,new advance,,new advance,5000
+1739,Paulus Beek,433.3333333333333,1040,loan_raw_alpha_0030,31,Paulus,Beek,1739,1300,spell_kas_doc_0063:1:390,kas_doc_0063:1:390,new advance,,unclear,1300
+1763,Paulus Beek,1000,2400,loan_raw_alpha_0031,32,Paulus,Beek,1763,2400,spell_kas_doc_0084:1:318,kas_doc_0084:1:318,new advance,,new advance,2400
+1790,Johnees Bek,247.91666666666669,595,loan_raw_alpha_0032,33,Johnees,Bek,1790,595,spell_kas_doc_0103:1:326,kas_doc_0103:1:326,takeover of an existing debt,kas_doc_0103:1:326,unclear,595
+1731,Albert Berg,2333.3333333333335,5600,loan_raw_alpha_0033,34,Albert,Berg,1731,7000,spell_kas_doc_0055:1:124,kas_doc_0055:1:124,opening balance carried from an earlier book,,opening balance,7000
+1732,Simon Petrus Berg,566.6666666666666,1359.9999999999998,loan_raw_alpha_0034,35,Simon Petrus,Berg,1732,1700,spell_kas_doc_0056:1:346,kas_doc_0056:1:346,new advance,kas_doc_0056:1:346,unclear,1700
+1755,Oloff Berg,1766.6666666666667,4240,loan_raw_alpha_0035,36,Oloff,Berg,1755,4240,spell_kas_doc_0079:1:348,kas_doc_0079:1:348,takeover of an existing debt,kas_doc_0079:1:348,unclear,4240
+1771,Oloff Abraham Berg,1740,4176,loan_raw_alpha_0036,37,Oloff Abraham,Berg,1771,4176,spell_kas_doc_0089:1:235,kas_doc_0089:1:235,opening balance carried from an earlier book,kas_doc_0089:1:235,unclear,4176
+1786,Oloff Abraham Berg,2000,4800,loan_raw_alpha_0037,38,Oloff Abraham,Berg,1786,4800,spell_kas_doc_0099:1:299,kas_doc_0099:1:299,new advance,kas_doc_0099:1:299,unclear,4800
+1790,Carel Christiaan Bernhardi,2000,4800,loan_raw_alpha_0038,39,Carel Christiaan,Bernhardi,1790,4800,spell_kas_doc_0103:1:210,kas_doc_0103:1:210,new advance,,new advance,4800
+1786,Frederik Jacob Bernhardie,3438.3333333333335,8252,loan_raw_alpha_0039,40,Frederik Jacob,Bernhardie,1786,8252,spell_kas_doc_0099:1:190,kas_doc_0099:1:190,opening balance carried from an earlier book,kas_doc_0099:1:190,unclear,8252
+1786,Michiel Cornelis Berning,1408.75,3381,loan_raw_alpha_0040,41,Michiel Cornelis,Berning,1786,3381,spell_kas_doc_0099:1:183,kas_doc_0099:1:183,opening balance carried from an earlier book,,opening balance,3381
+1786,Christiaan Valentijn Berning,333.33333333333337,800.0000000000001,loan_raw_alpha_0041,42,Christiaan Valentijn,Berning,1786,800,spell_kas_doc_0099:1:291,kas_doc_0099:1:291,new advance,,new advance,800
+1797,Frederik Simon Berning,2333.3333333333335,5600,loan_raw_alpha_0042,43,Frederik Simon,Berning,1797,5600,spell_kas_doc_0110:1:343,kas_doc_0110:1:343,new advance,kas_doc_0110:1:343,unclear,5600
+1816,Barend Cornelius Berning,2333.3333333333335,5600,loan_raw_alpha_0043,44,Barend Cornelius,Berning,1816,5600,spell_kas_doc_0129:1:242,kas_doc_0129:1:242,takeover of an existing debt,kas_doc_0129:1:242,unclear,5600
+1823,Johannes Christoffel Berrangé,3333.3333333333335,8000,loan_raw_alpha_0044,45,Johannes Christoffel,Berrangé,1823,8000,spell_kas_doc_0136:1:340,kas_doc_0136:1:340,new advance,,new advance,8000
+1732,Andries Bester,333.3333333333333,799.9999999999999,loan_raw_alpha_0045,46,Andries,Bester,1732,1000,spell_kas_doc_0056:1:336,kas_doc_0056:1:336,new advance,,new advance,1000
+1774,Pauwel Bester,666.6666666666667,1600.0000000000002,loan_raw_alpha_0046,47,Pauwel,Bester,1774,1600,spell_kas_doc_0092:1:280,kas_doc_0092:1:280,new advance,,new advance,1600
+1693,Didolf Bibout,100,240,loan_raw_alpha_0047,48,Didolf,Bibout,1693,300,spell_kas_doc_0022:1:329,kas_doc_0022:1:329,new advance,kas_doc_0022:1:329,unclear,300
+1809,Louis Godlieb Biccard,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0048,49,Louis Godlieb,Biccard,1809,3200,spell_kas_doc_0122:1:291,kas_doc_0122:1:291,takeover of an existing debt,,takeover-transfer,3200
+1747,Laurens Bielt,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0049,50,Laurens,Bielt,1747,3200,spell_kas_doc_0071:1:340,kas_doc_0071:1:340,new advance,,new advance,3200
+1724,Christiaen Biezel,666.6666666666666,1599.9999999999998,loan_raw_alpha_0050,51,Christiaen,Biezel,1724,2000,spell_kas_doc_0053:1:324,kas_doc_0053:1:324,new advance,,new advance,2000
+1813,Hermanus Adriaan Bijleveld,333.33333333333337,800.0000000000001,loan_raw_alpha_0051,52,Hermanus Adriaan,Bijleveld,1813,800,spell_kas_doc_0126:1:332,kas_doc_0126:1:332,takeover of an existing debt,,takeover-transfer,800
+1720,Jacob Bisseux,333.3333333333333,799.9999999999999,loan_raw_alpha_0052,53,Jacob,Bisseux,1720,1000,spell_kas_doc_0049:1:361,kas_doc_0049:1:361,new advance,,new advance,1000
+1686,Alexander Blancq,200,480,loan_raw_alpha_0053,54,Alexander,Blancq,1686,600,spell_kas_doc_0015:1:110,kas_doc_0015:1:110,opening balance carried from an earlier book,,opening balance,600
+1757,Johannes Hendricus Blankenberg,1000,2400,loan_raw_alpha_0054,55,Johannes Hendricus,Blankenberg,1757,2400,,,unclear,kas_doc_0081:1:374,unclear,2400
+1757,Johannes Hendricus Blankenberg,416.6666666666667,1000,loan_raw_alpha_0055,56,Johannes Hendricus,Blankenberg,1757,1000,spell_kas_doc_0081:1:374,kas_doc_0081:1:374,takeover of an existing debt,kas_doc_0081:1:374,unclear,1000
+1817,Johannes Gijsbertus Blankenberg,4333.333333333334,10400.000000000002,loan_raw_alpha_0056,57,Johannes Gijsbertus,Blankenberg,1817,10400,spell_kas_doc_0130:1:344,kas_doc_0130:1:344,new advance,,new advance,10400
+1724,Abraham Blusee,500,1200,loan_raw_alpha_0057,58,Abraham,Blusee,1724,1500,spell_kas_doc_0053:1:311,kas_doc_0053:1:311,takeover of an existing debt,,takeover-transfer,1500
+1731,Susanna Bockelenberg,200,480,loan_raw_alpha_0058,59,Susanna,Bockelenberg,1731,600,spell_kas_doc_0055:1:323,kas_doc_0055:1:323,new advance,,new advance,600
+1694,Boij Boijse,166.66666666666666,399.99999999999994,loan_raw_alpha_0059,60,Boij,Boijse,1694,500,spell_kas_doc_0023:1:337,kas_doc_0023:1:337,new advance,,new advance,500
+1721,Boij Boijsz,300,720,loan_raw_alpha_0060,61,Boij,Boijsz,1721,900,spell_kas_doc_0050:1:338,kas_doc_0050:1:338,new advance,,new advance,900
+1742,Hendrik Boijsz,1000,2400,loan_raw_alpha_0061,62,Hendrik,Boijsz,1742,3000,spell_kas_doc_0066:1:403,kas_doc_0066:1:403,new advance,kas_doc_0066:1:403,unclear,3000
+1733,Michiel Bok,800,1920,loan_raw_alpha_0062,63,Michiel,Bok,1733,2400,spell_kas_doc_0057:1:329,kas_doc_0057:1:329,unclear,,unclear,2400
+1748,Johannes Booijens,1000,2400,loan_raw_alpha_0063,64,Johannes,Booijens,1748,2400,spell_kas_doc_0072:1:379,kas_doc_0072:1:379,new advance,,new advance,2400
+1695,Barent Borger,200,480,loan_raw_alpha_0064,65,Barent,Borger,1695,600,spell_kas_doc_0023:1:358,kas_doc_0024:1:81,opening balance carried from an earlier book,kas_doc_0024:1:81,unclear,600
+1772,Hendrik Hermanus Bos,666.6666666666667,1600.0000000000002,loan_raw_alpha_0065,66,Hendrik Hermanus,Bos,1772,1600,spell_kas_doc_0090:1:281,kas_doc_0090:1:281,new advance,,new advance,1600
+1750,Harmanus (de jonge) Bosman,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0066,67,Harmanus (de jonge),Bosman,1750,3200,spell_kas_doc_0074:1:393,kas_doc_0074:1:393,new advance,,unclear,3200
+1779,Abraham Bosman (Isaacsz),1000,2400,loan_raw_alpha_0067,68,Abraham,Bosman (Isaacsz),1779,2400,spell_kas_doc_0097:1:302,kas_doc_0097:1:302,new advance,kas_doc_0097:1:302,unclear,2400
+1721,Theunis Bota,666.6666666666666,1599.9999999999998,loan_raw_alpha_0068,69,Theunis,Bota,1721,2000,spell_kas_doc_0050:1:318,kas_doc_0050:1:318,new advance,,new advance,2000
+1803,Johan Samuël Fredrik Botha,2000,4800,loan_raw_alpha_0069,70,Johan Samuël Fredrik,Botha,1803,4800,spell_kas_doc_0116:1:315,kas_doc_0116:1:315,takeover of an existing debt,,takeover-transfer,4800
+1692,Borgert Brand,200,480,loan_raw_alpha_0070,71,Borgert,Brand,1692,600,spell_kas_doc_0021:1:300,kas_doc_0021:1:300,new advance,,new advance,600
+1732,Jan Brand,1100,2640,loan_raw_alpha_0071,72,Jan,Brand,1732,3300,spell_kas_doc_0056:1:323,kas_doc_0056:1:323,new advance,,new advance,3300
+1736,Floris Brand,141.33333333333334,339.2,loan_raw_alpha_0072,73,Floris,Brand,1736,424,spell_kas_doc_0060:1:350,kas_doc_0060:1:350,takeover of an existing debt,,takeover-transfer,424
+1766,Christiaan Pieter Brand,400,960,loan_raw_alpha_0073,74,Christiaan Pieter,Brand,1766,960,spell_kas_doc_0086:1:297,kas_doc_0086:1:297,takeover of an existing debt,,takeover-transfer,960
+1766,Jan Christiaan Brasler,702.5,1686,loan_raw_alpha_0074,75,Jan Christiaan,Brasler,1766,1686,spell_kas_doc_0086:1:227,kas_doc_0086:1:227,opening balance carried from an earlier book,,opening balance,1686
+1701,Johannes Brink,200,480,loan_raw_alpha_0075,76,Johannes,Brink,1701,600,spell_kas_doc_0025:1:311,kas_doc_0025:1:311,opening balance carried from an earlier book,,opening balance,600
+1790,Arend Brink,4000,9600,loan_raw_alpha_0076,77,Arend,Brink,1790,9600,spell_kas_doc_0103:1:282,kas_doc_0103:1:282,takeover of an existing debt,,takeover-transfer,9600
+1815,Conrnelis (snr) Brink,2000,4800,loan_raw_alpha_0077,78,Conrnelis (snr),Brink,1815,4800,spell_kas_doc_0128:1:329,kas_doc_0128:1:329,takeover of an existing debt,,unclear,4800
+1822,Johannes Mattheas Brink,2000,4800,loan_raw_alpha_0078,79,Johannes Mattheas,Brink,1822,4800,spell_kas_doc_0135:1:396,kas_doc_0135:1:396,takeover of an existing debt,kas_doc_0135:1:396,unclear,4800
+1821,Cornelius Brink (Jansz),2000,4800,loan_raw_alpha_0079,80,Cornelius,Brink (Jansz),1821,4800,spell_kas_doc_0134:1:352,kas_doc_0134:1:352,new advance,kas_doc_0134:1:352,unclear,4800
+1800,Cornelis Jacob Brits (Hansz),2333.3333333333335,5600,loan_raw_alpha_0080,81,Cornelis Jacob,Brits (Hansz),1800,5600,spell_kas_doc_0113:1:306,kas_doc_0113:1:306,takeover of an existing debt,,takeover-transfer,5600
+1686,Jan P Broertjens,100,240,loan_raw_alpha_0081,82,Jan P,Broertjens,1686,300,spell_kas_doc_0015:1:67,kas_doc_0015:1:67,unclear,,unclear,300
+1763,Johannes Brounholkers,1024.1666666666667,2458,loan_raw_alpha_0082,83,Johannes,Brounholkers,1763,2458,spell_kas_doc_0084:1:255,kas_doc_0084:1:255,opening balance carried from an earlier book,,opening balance,2458
+1694,Jacob Aartsz: Brouwer,78.33333333333333,187.99999999999997,loan_raw_alpha_0083,84,Jacob Aartsz:,Brouwer,1694,235,spell_kas_doc_0023:1:314,kas_doc_0023:1:314,new advance,,new advance,235
+,Jacob Aarse Brouwer,,,loan_raw_alpha_0084,85,Jacob Aarse,Brouwer,1685(?),200,,,unclear,,ledger year missing,200
+1810,Johan Hendrik Bruchhuijzer,5000,12000,loan_raw_alpha_0085,86,Johan Hendrik,Bruchhuijzer,1810,12000,spell_kas_doc_0123:1:313,kas_doc_0123:1:313,takeover of an existing debt,,takeover-transfer,12000
+1739,Johannes Bruijns,333.3333333333333,799.9999999999999,loan_raw_alpha_0086,87,Johannes,Bruijns,1739,1000,spell_kas_doc_0063:1:363,kas_doc_0063:1:363,new advance,,new advance,1000
+1822,Johan Georg Buchling,2666.666666666667,6400.000000000001,loan_raw_alpha_0087,88,Johan Georg,Buchling,1822,6400,spell_kas_doc_0135:1:344,kas_doc_0135:1:344,takeover of an existing debt,,takeover-transfer,6400
+1790,Johannes Bernardus Buijs,1000,2400,loan_raw_alpha_0088,89,Johannes Bernardus,Buijs,1790,2400,spell_kas_doc_0103:1:310,kas_doc_0103:1:310,new advance,,new advance,2400
+1786,Willem Buissine,3813.3333333333335,9152,loan_raw_alpha_0089,90,Willem,Buissine,1786,9152,spell_kas_doc_0099:1:173,kas_doc_0099:1:173,opening balance carried from an earlier book,,opening balance,9152
+1804,Frans Diederik Butler,2333.3333333333335,5600,loan_raw_alpha_0090,91,Frans Diederik,Butler,1804,5600,spell_kas_doc_0117:1:286,kas_doc_0117:1:286,takeover of an existing debt,kas_doc_0117:1:286,unclear,5600
+1731,Willem Leendertsz Camerling,666.6666666666666,1599.9999999999998,loan_raw_alpha_0091,92,Willem Leendertsz,Camerling,1731,2000,spell_kas_doc_0055:1:283,kas_doc_0055:1:283,opening balance carried from an earlier book,,opening balance,2000
+1745,Nicolaas Cartensz,666.6666666666667,1600.0000000000002,loan_raw_alpha_0092,93,Nicolaas,Cartensz,1745,1600,spell_kas_doc_0069:1:379,kas_doc_0069:1:379,new advance,,new advance,1600
+1758,Nicolaas Cartensz,343.33333333333337,824.0000000000001,loan_raw_alpha_0093,94,Nicolaas,Cartensz,1758,824,spell_kas_doc_0082:1:419,kas_doc_0082:1:419,new advance,kas_doc_0082:1:306;kas_doc_0082:1:419,unclear,824
+,Carel Christoffel Chrommert,,,loan_raw_alpha_0094,95,Carel Christoffel,Chrommert,,,,,unclear,,ledger year missing,
+1686,Nicolaes Cleeff,66.66666666666667,160,loan_raw_alpha_0095,96,Nicolaes,Cleeff,1686,200,spell_kas_doc_0015:1:181,kas_doc_0015:1:181,opening balance carried from an earlier book,,opening balance,200
+1813,Hendrik (snr) Cloete,4666.666666666667,11200,loan_raw_alpha_0096,97,Hendrik (snr),Cloete,1813,11200,spell_kas_doc_0126:1:325,kas_doc_0126:1:325,takeover of an existing debt,,unclear,11200
+1733,Jacob Cloppenburg,1833.3333333333333,4400,loan_raw_alpha_0097,98,Jacob,Cloppenburg,1733,5500,spell_kas_doc_0057:1:336,kas_doc_0057:1:336,new advance,,new advance,5500
+1715,Hendrik Fredriksz: Clopper,200,480,loan_raw_alpha_0098,99,Hendrik Fredriksz:,Clopper,1715,600,spell_kas_doc_0044:1:282,kas_doc_0044:1:282,new advance,,new advance,600
+1725,Jacobus Coetse,200,480,loan_raw_alpha_0099,100,Jacobus,Coetse,1725,600,spell_kas_doc_0054:1:302,kas_doc_0054:1:302,new advance,,new advance,600
+1758,Dirk (de oude) Coetse,333.33333333333337,800.0000000000001,loan_raw_alpha_0100,101,Dirk (de oude),Coetse,1758,800,spell_kas_doc_0082:1:390,kas_doc_0082:1:390,new advance,,unclear,800
+1756,Johannis Coetse (Dirk zoon),333.33333333333337,800.0000000000001,loan_raw_alpha_0101,102,Johannis,Coetse (Dirk zoon),1756,800,spell_kas_doc_0080:1:379,kas_doc_0080:1:379,new advance,,new advance,800
+1734,Jan Coetse (Hans Jurgens zoon),666.6666666666666,1599.9999999999998,loan_raw_alpha_0102,103,Jan,Coetse (Hans Jurgens zoon),1734,2000,spell_kas_doc_0058:1:354,kas_doc_0058:1:354,new advance,,new advance,2000
+1755,Wednsel Christoffel Coetser,1471.6666666666667,3532,loan_raw_alpha_0103,104,Wednsel Christoffel,Coetser,1755,3532,spell_kas_doc_0079:1:352,kas_doc_0079:1:352,takeover of an existing debt,kas_doc_0079:1:352,unclear,3532
+1711,Jan Jurgen Coetzee,500,1200,loan_raw_alpha_0104,105,Jan Jurgen,Coetzee,1711,1500,spell_kas_doc_0038:1:207,kas_doc_0038:1:207,new advance,,new advance,1500
+1763,Gerrit Coetzee,1000,2400,loan_raw_alpha_0105,106,Gerrit,Coetzee,1763,2400,spell_kas_doc_0084:1:184,kas_doc_0084:1:184,opening balance carried from an earlier book,,opening balance,2400
+1822,Christoffel Coetzee,600,1440,loan_raw_alpha_0106,107,Christoffel,Coetzee,1822,1440,spell_kas_doc_0135:1:371,kas_doc_0135:1:371,new advance,,new advance,1440
+1771,Carel Colbee,666.6666666666667,1600.0000000000002,loan_raw_alpha_0107,108,Carel,Colbee,1771,1600,spell_kas_doc_0089:1:260,kas_doc_0089:1:260,new advance,,new advance,1600
+1719,"Johanna, Maria en Evert Colijn",700,1680,loan_raw_alpha_0108,109,"Johanna, Maria en Evert",Colijn,1719,2100,spell_kas_doc_0048:1:327,kas_doc_0048:1:327,new advance,,new advance,2100
+1739,Harmon Combrink,1000,2400,loan_raw_alpha_0109,110,Harmon,Combrink,1739,3000,spell_kas_doc_0063:1:356,kas_doc_0063:1:356,new advance,,new advance,3000
+1757,Hermanus Combrink,333.33333333333337,800.0000000000001,loan_raw_alpha_0110,111,Hermanus,Combrink,1757,800,spell_kas_doc_0081:1:357,kas_doc_0081:1:357,new advance,,new advance,800
+1715,Philip Constant,666.6666666666666,1599.9999999999998,loan_raw_alpha_0111,112,Philip,Constant,1715,2000,spell_kas_doc_0044:1:292,kas_doc_0044:1:292,new advance,,new advance,2000
+1686,Hendrik Cornelisz,141.33333333333334,339.2,loan_raw_alpha_0112,113,Hendrik,Cornelisz,1686,424,spell_kas_doc_0015:1:58,kas_doc_0015:1:58,opening balance carried from an earlier book,,opening balance,424
+1686,Willem Cornelisz,100,240,loan_raw_alpha_0113,114,Willem,Cornelisz,1686,300,spell_kas_doc_0015:1:204,kas_doc_0015:1:204,opening balance carried from an earlier book,,opening balance,300
+1693,Jan Cotze,200,480,loan_raw_alpha_0114,115,Jan,Cotze,1693,600,spell_kas_doc_0022:1:297,kas_doc_0022:1:297,new advance,,new advance,600
+1686,Dirk Coutse,200,480,loan_raw_alpha_0115,116,Dirk,Coutse,1686,600,spell_kas_doc_0015:1:77,kas_doc_0015:1:77,opening balance carried from an earlier book,,opening balance,600
+,Dirk Coutse,,,loan_raw_alpha_0116,117,Dirk,Coutse,1685(?),203,,,unclear,,ledger year missing,203
+1731,Johannes Craa,1198.6666666666667,2876.8,loan_raw_alpha_0117,118,Johannes,Craa,1731,3596,spell_kas_doc_0055:1:249,kas_doc_0055:1:249,opening balance carried from an earlier book,,opening balance,3596
+1740,Jan Jacob Crause,333.3333333333333,799.9999999999999,loan_raw_alpha_0118,119,Jan Jacob,Crause,1740,1000,spell_kas_doc_0064:1:388,kas_doc_0064:1:388,new advance,,new advance,1000
+1763,Hermanus Lucas Crause,1066.6666666666667,2560,loan_raw_alpha_0119,120,Hermanus Lucas,Crause,1763,2560,spell_kas_doc_0084:1:324,kas_doc_0084:1:324,new advance,,new advance,2560
+1763,Hermanus Lucas Crause,666.6666666666667,1600.0000000000002,loan_raw_alpha_0120,121,Hermanus Lucas,Crause,1763,1600,spell_kas_doc_0084:1:324,kas_doc_0084:1:324,new advance,,new advance,1600
+1736,Willem Adolf Crego,1666.6666666666667,4000,loan_raw_alpha_0121,122,Willem Adolf,Crego,1736,5000,spell_kas_doc_0060:1:357,kas_doc_0060:1:357,new advance,,new advance,5000
+1763,Jan Michiel Cromhout,3000,7200,loan_raw_alpha_0122,123,Jan Michiel,Cromhout,1763,7200,spell_kas_doc_0084:1:227,kas_doc_0084:1:227,opening balance carried from an earlier book,,opening balance,7200
+1774,Johannes Crugo,666.6666666666667,1600.0000000000002,loan_raw_alpha_0123,124,Johannes,Crugo,1774,1600,spell_kas_doc_0092:1:262,kas_doc_0092:1:262,new advance,,new advance,1600
+1820,Cornelis Cruijwagen,1000,2400,loan_raw_alpha_0124,125,Cornelis,Cruijwagen,1820,2400,spell_kas_doc_0133:1:346,kas_doc_0133:1:346,new advance,,new advance,2400
+1766,Jan Crul,1351.25,3243,loan_raw_alpha_0125,126,Jan,Crul,1766,3243,spell_kas_doc_0086:1:231,kas_doc_0086:1:231,opening balance carried from an earlier book,,opening balance,3243
+1740,Jacobus Cuijlets,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0126,127,Jacobus,Cuijlets,1740,4000,spell_kas_doc_0064:1:401,kas_doc_0064:1:401,new advance,,new advance,4000
+1745,Johannis Coenradus d' Craamer,666.6666666666667,1600.0000000000002,loan_raw_alpha_0127,128,Johannis Coenradus,d' Craamer,1745,1600,spell_kas_doc_0069:1:368,kas_doc_0069:1:368,opening balance carried from an earlier book,,opening balance,1600
+1746,Johannis Coenradus d' Craamer,333.33333333333337,800.0000000000001,loan_raw_alpha_0128,129,Johannis Coenradus,d' Craamer,1746,800,spell_kas_doc_0069:1:368,kas_doc_0070:1:332,new advance,,unclear,800
+1786,Willem Marthinus Dafel,4105.833333333334,9854.000000000002,loan_raw_alpha_0129,130,Willem Marthinus,Dafel,1786,9854,spell_kas_doc_0099:1:180,kas_doc_0099:1:180,opening balance carried from an earlier book,,opening balance,9854
+1731,Isaac Dalje,636,1526.3999999999999,loan_raw_alpha_0130,131,Isaac,Dalje,1731,1908,spell_kas_doc_0055:1:236,kas_doc_0055:1:236,opening balance carried from an earlier book,,opening balance,1908
+1693,Pieter Dammes,50,120,loan_raw_alpha_0131,132,Pieter,Dammes,1693,150,spell_kas_doc_0022:1:311,kas_doc_0022:1:311,new advance,,new advance,150
+1763,Johannes Daniel,2060.8333333333335,4946,loan_raw_alpha_0132,133,Johannes,Daniel,1763,4946,spell_kas_doc_0084:1:245,kas_doc_0084:1:245,opening balance carried from an earlier book,,opening balance,4946
+1748,Zacharias de Beer,333.33333333333337,800.0000000000001,loan_raw_alpha_0133,134,Zacharias,de Beer,1748,800,spell_kas_doc_0072:1:349,kas_doc_0072:1:349,new advance,,new advance,800
+1686,Simon de Groot,100,240,loan_raw_alpha_0134,135,Simon,de Groot,1686,300,spell_kas_doc_0015:1:197,kas_doc_0015:1:197,opening balance carried from an earlier book,,opening balance,300
+1778,Hendrik de Jong,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0135,136,Hendrik,de Jong,1778,3200,spell_kas_doc_0096:1:287,kas_doc_0096:1:287,new advance,,new advance,3200
+1686,Hendrik de Lange,100,240,loan_raw_alpha_0136,137,Hendrik,de Lange,1686,300,spell_kas_doc_0015:1:138,kas_doc_0015:1:138,opening balance carried from an earlier book,,opening balance,300
+1757,Jan De Minnaar,400,960,loan_raw_alpha_0137,138,Jan,De Minnaar,1757,960,spell_kas_doc_0081:1:378,kas_doc_0081:1:378,opening balance carried from an earlier book,,opening balance,960
+1750,Pieter De Nicker,988.3333333333334,2372,loan_raw_alpha_0138,139,Pieter,De Nicker,1750,2372,spell_kas_doc_0074:1:397,kas_doc_0074:1:397,takeover of an existing debt,,takeover-transfer,2372
+1731,Alletta De Nijs,200,480,loan_raw_alpha_0139,140,Alletta,De Nijs,1731,600,spell_kas_doc_0055:1:300,kas_doc_0055:1:300,new advance,,new advance,600
+1811,Balthaser de Roos,4000,9600,loan_raw_alpha_0140,141,Balthaser,de Roos,1811,9600,spell_kas_doc_0124:1:318,kas_doc_0124:1:318,takeover of an existing debt,,takeover-transfer,9600
+1691,Jacques de Savoije,200,480,loan_raw_alpha_0141,142,Jacques,de Savoije,1691,600,spell_kas_doc_0020:1:254,kas_doc_0020:1:254,new advance,kas_doc_0020:1:254,unclear,600
+1686,Matthijs de Sweedt,200,480,loan_raw_alpha_0142,143,Matthijs,de Sweedt,1686,600,spell_kas_doc_0015:1:74,kas_doc_0015:1:74,opening balance carried from an earlier book,,opening balance,600
+1731,Jacob (de jonge) De Villiers,353.3333333333333,847.9999999999999,loan_raw_alpha_0143,144,Jacob (de jonge),De Villiers,1731,1060,spell_kas_doc_0055:1:246,kas_doc_0055:1:246,opening balance carried from an earlier book,,unclear,1060
+1744,David De Villiers,1400,3360,loan_raw_alpha_0144,145,David,De Villiers,1744,3360,spell_kas_doc_0068:1:371,kas_doc_0068:1:371,takeover of an existing debt,,takeover-transfer,3360
+1796,Johannes Daniël De Villiers,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0145,146,Johannes Daniël,De Villiers,1796,3200,spell_kas_doc_0109:1:302,kas_doc_0109:1:302,new advance,,new advance,3200
+1810,Abraham Pieter De Villiers,2000,4800,loan_raw_alpha_0146,147,Abraham Pieter,De Villiers,1810,4800,spell_kas_doc_0123:1:229,kas_doc_0123:1:229,new advance,,new advance,4800
+1810,Abraham Pieter De Villiers,2000,4800,loan_raw_alpha_0147,148,Abraham Pieter,De Villiers,1810,4800,spell_kas_doc_0123:1:229,kas_doc_0123:1:229,new advance,,new advance,4800
+1829,Jan Daniel De Villiers,2009.5833333333335,4823,loan_raw_alpha_0148,149,Jan Daniel,De Villiers,1829,4823,,,unclear,,ledger year missing,4823
+1822,Jan Petrus de Villiers (Jansz),1666.6666666666667,4000,loan_raw_alpha_0149,150,Jan Petrus,de Villiers (Jansz),1822,4000,spell_kas_doc_0135:1:361,kas_doc_0135:1:361,takeover of an existing debt,kas_doc_0135:1:361;kas_doc_0135:1:386,unclear,4000
+1822,Jan David de Villiers (Jansz),1000,2400,loan_raw_alpha_0150,151,Jan David,de Villiers (Jansz),1822,2400,spell_kas_doc_0135:1:386,kas_doc_0135:1:386,takeover of an existing debt,kas_doc_0135:1:232;kas_doc_0135:1:361;kas_doc_0135:1:386,unclear,2400
+1756,Dirk De Vos,1183.3333333333335,2840.0000000000005,loan_raw_alpha_0151,152,Dirk,De Vos,1756,2840,spell_kas_doc_0080:1:374,kas_doc_0080:1:374,takeover of an existing debt,,takeover-transfer,2840
+1763,Philip Wouter De Vos,5333.333333333334,12800.000000000002,loan_raw_alpha_0152,153,Philip Wouter,De Vos,1763,12800,spell_kas_doc_0084:1:332,kas_doc_0084:1:332,new advance,,new advance,12800
+1731,Jacob De Vries,1766.6666666666667,4240,loan_raw_alpha_0153,154,Jacob,De Vries,1731,5300,spell_kas_doc_0055:1:252,kas_doc_0055:1:252,opening balance carried from an earlier book,,opening balance,5300
+1740,Hendrik De Vries,333.3333333333333,799.9999999999999,loan_raw_alpha_0154,155,Hendrik,De Vries,1740,1000,spell_kas_doc_0064:1:408,kas_doc_0064:1:408,new advance,,new advance,1000
+1758,Johannes De Vries,666.6666666666667,1600.0000000000002,loan_raw_alpha_0155,156,Johannes,De Vries,1758,1600,spell_kas_doc_0082:1:408,kas_doc_0082:1:408,new advance,,new advance,1600
+1810,Baudewijn Homberg De Vries,2666.666666666667,6400.000000000001,loan_raw_alpha_0156,157,Baudewijn Homberg,De Vries,1810,6400,spell_kas_doc_0123:1:292,kas_doc_0123:1:292,takeover of an existing debt,,takeover-transfer,6400
+1731,Jan de Waal,1060,2544,loan_raw_alpha_0157,158,Jan,de Waal,1731,3180,spell_kas_doc_0055:1:239,kas_doc_0055:1:239,opening balance carried from an earlier book,,opening balance,3180
+1748,Cornelis De Waal,1666.6666666666667,4000,loan_raw_alpha_0158,159,Cornelis,De Waal,1748,4000,spell_kas_doc_0072:1:366,kas_doc_0072:1:366,new advance,,new advance,4000
+1758,Jan de Waal,1005,2412,loan_raw_alpha_0159,160,Jan,de Waal,1758,2412,spell_kas_doc_0082:1:416,kas_doc_0082:1:416,opening balance carried from an earlier book,,opening balance,2412
+1766,Jan (de oude) de Waal,1638.3333333333335,3932,loan_raw_alpha_0160,161,Jan (de oude),de Waal,1766,3932,,,unclear,,unclear,3932
+1787,Daniël De Waal,3666.666666666667,8800,loan_raw_alpha_0161,162,Daniël,De Waal,1787,8800 (Jan.),spell_kas_doc_0100:1:223,kas_doc_0100:1:223,new advance,,new advance,8800
+1787,Daniël De Waal,2000,4800,loan_raw_alpha_0162,163,Daniël,De Waal,1787,4800 (Feb.),spell_kas_doc_0100:1:223,kas_doc_0100:1:223,new advance,,new advance,4800
+1801,Arend De Waal (Arendz),1000,2400,loan_raw_alpha_0163,164,Arend,De Waal (Arendz),1801,2400,spell_kas_doc_0114:1:308,kas_doc_0114:1:308,new advance,kas_doc_0114:1:308,unclear,2400
+1796,Arent De Waal (Pietersz),1000,2400,loan_raw_alpha_0164,165,Arent,De Waal (Pietersz),1796,2400,spell_kas_doc_0109:1:299,kas_doc_0109:1:299,new advance,kas_doc_0109:1:299,unclear,2400
+1734,Matthijs De Wulf,333.3333333333333,799.9999999999999,loan_raw_alpha_0165,166,Matthijs,De Wulf,1734,1000,spell_kas_doc_0058:1:341,kas_doc_0058:1:341,new advance,,new advance,1000
+1721,Jacques Del Port,333.3333333333333,799.9999999999999,loan_raw_alpha_0166,167,Jacques,Del Port,1721,1000,spell_kas_doc_0050:1:321,kas_doc_0050:1:321,new advance,,new advance,1000
+1725,Jan Frederik Delitz,1000,2400,loan_raw_alpha_0167,168,Jan Frederik,Delitz,1725,3000,spell_kas_doc_0054:1:285,kas_doc_0054:1:285,new advance,kas_doc_0054:1:285,unclear,3000
+1763,Jan Christoffel Dell,1748.3333333333335,4196,loan_raw_alpha_0168,169,Jan Christoffel,Dell,1763,4196,spell_kas_doc_0084:1:242,kas_doc_0084:1:242,opening balance carried from an earlier book,,opening balance,4196
+1792,Philip Dhiel,5000,12000,loan_raw_alpha_0169,170,Philip,Dhiel,1792,12000,spell_kas_doc_0105:1:281,kas_doc_0105:1:281,takeover of an existing debt,,takeover-transfer,12000
+1706,Mathuijs Diedriksz,66.66666666666667,160,loan_raw_alpha_0170,171,Mathuijs,Diedriksz,1706,200,,,unclear,kas_doc_0032:1:151,unclear,200
+1797,Johan Daniël Disant,2000,4800,loan_raw_alpha_0171,172,Johan Daniël,Disant,1797,4800,spell_kas_doc_0110:1:317,kas_doc_0110:1:317,new advance,,new advance,4800
+1710,Gabriel Doman,666.6666666666666,1599.9999999999998,loan_raw_alpha_0172,173,Gabriel,Doman,1710,2000,spell_kas_doc_0037:1:200,kas_doc_0037:1:200,new advance,,new advance,2000
+1757,Andries Dreijer,666.6666666666667,1600.0000000000002,loan_raw_alpha_0173,174,Andries,Dreijer,1757,1600,spell_kas_doc_0081:1:367,kas_doc_0081:1:367,new advance,,new advance,1600
+1721,Carle du Plessis,266.6666666666667,640,loan_raw_alpha_0174,175,Carle,du Plessis,1721,800,spell_kas_doc_0049:1:159,kas_doc_0050:1:136,opening balance carried from an earlier book,,opening balance,800
+1732,Pieter du Plessis,333.3333333333333,799.9999999999999,loan_raw_alpha_0175,176,Pieter,du Plessis,1732,1000,spell_kas_doc_0056:1:313,kas_doc_0056:1:313,new advance,,new advance,1000
+1739,Jan Louis du Plessis,666.6666666666666,1599.9999999999998,loan_raw_alpha_0176,177,Jan Louis,du Plessis,1739,2000,spell_kas_doc_0063:1:353,kas_doc_0063:1:353,new advance,,new advance,2000
+1742,Charl du Plessis (Jansz),333.3333333333333,799.9999999999999,loan_raw_alpha_0177,178,Charl,du Plessis (Jansz),1742,1000,spell_kas_doc_0066:1:406,kas_doc_0066:1:406,new advance,,new advance,1000
+1691,Herkules du Pree,133.33333333333334,320,loan_raw_alpha_0178,179,Herkules,du Pree,1691,400,spell_kas_doc_0020:1:261,kas_doc_0020:1:261,new advance,,new advance,400
+1688,Guilliam Du Toit,133.33333333333334,320,loan_raw_alpha_0179,180,Guilliam,Du Toit,1688,400,spell_kas_doc_0016:1:28,kas_doc_0017:1:209,unclear,,composite,400
+1691,Fransois Du Toit,66.66666666666667,160,loan_raw_alpha_0180,181,Fransois,Du Toit,1691,200,spell_kas_doc_0020:1:235,kas_doc_0020:1:235,new advance,,new advance,200
+1821,Johannes Francois Du Toit,800,1920,loan_raw_alpha_0181,182,Johannes Francois,Du Toit,1821,1920,spell_kas_doc_0134:1:345,kas_doc_0134:1:345,takeover of an existing debt,,takeover-transfer,1920
+1731,Anthonij Duif,533.3333333333334,1280,loan_raw_alpha_0182,183,Anthonij,Duif,1731,1600,spell_kas_doc_0055:1:303,kas_doc_0055:1:303,new advance,kas_doc_0055:1:303,unclear,1600
+1694,Willem Duijser,200,480,loan_raw_alpha_0183,184,Willem,Duijser,1694,600,spell_kas_doc_0023:1:361,kas_doc_0023:1:361,new advance,,new advance,600
+1763,Jan Hendrik Eckert,2000,4800,loan_raw_alpha_0184,185,Jan Hendrik,Eckert,1763,4800,spell_kas_doc_0084:1:312,kas_doc_0084:1:312,new advance,,new advance,4800
+1736,Zacharias Eijkenstroom,666.6666666666666,1599.9999999999998,loan_raw_alpha_0185,186,Zacharias,Eijkenstroom,1736,2000,spell_kas_doc_0060:1:360,kas_doc_0060:1:360,new advance,,new advance,2000
+1686,Hendrik Elbertz,133.33333333333334,320,loan_raw_alpha_0186,187,Hendrik,Elbertz,1686,400,spell_kas_doc_0015:1:131,kas_doc_0015:1:131,opening balance carried from an earlier book,,opening balance,400
+1693,Christian Ellers,200,480,loan_raw_alpha_0187,188,Christian,Ellers,1693,600,spell_kas_doc_0022:1:332,kas_doc_0022:1:332,takeover of an existing debt,,takeover-transfer,600
+1750,Jurgen Hendrik Engela,1000,2400,loan_raw_alpha_0188,189,Jurgen Hendrik,Engela,1750,2400,spell_kas_doc_0074:1:400,kas_doc_0074:1:400,new advance,,new advance,2400
+1763,Willem Engels,1060,2544,loan_raw_alpha_0189,190,Willem,Engels,1763,2544,spell_kas_doc_0084:1:295,kas_doc_0084:1:295,opening balance carried from an earlier book,,opening balance,2544
+1777,Johan Adam Ensselink,1000,2400,loan_raw_alpha_0190,191,Johan Adam,Ensselink,1777,2400,spell_kas_doc_0095:1:293,kas_doc_0095:1:293,new advance,,new advance,2400
+1759,Jan Esselaar,666.6666666666667,1600.0000000000002,loan_raw_alpha_0191,192,Jan,Esselaar,1759,1600,spell_kas_doc_0083:1:380,kas_doc_0083:1:380,new advance,,new advance,1600
+1721,Isaak Esser,1666.6666666666667,4000,loan_raw_alpha_0192,193,Isaak,Esser,1721,5000,spell_kas_doc_0050:1:328,kas_doc_0050:1:328,new advance,,new advance,5000
+1715,Christoffel Esterhuijs,333.3333333333333,799.9999999999999,loan_raw_alpha_0193,194,Christoffel,Esterhuijs,1715,1000,spell_kas_doc_0044:1:298,kas_doc_0044:1:298,new advance,,new advance,1000
+1692,Casper Etlig,133.33333333333334,320,loan_raw_alpha_0194,195,Casper,Etlig,1692,400,spell_kas_doc_0021:1:279,kas_doc_0021:1:279,new advance,,new advance,400
+1701,Abraham Evertsz,100,240,loan_raw_alpha_0195,196,Abraham,Evertsz,1701,300,spell_kas_doc_0025:1:130,kas_doc_0025:1:130,opening balance carried from an earlier book,,opening balance,300
+1717,Maria Evertsz,666.6666666666666,1599.9999999999998,loan_raw_alpha_0196,197,Maria,Evertsz,1717,2000,spell_kas_doc_0046:1:316,kas_doc_0046:1:316,new advance,,unclear,2000
+1740,Nicolaas Faase,333.3333333333333,799.9999999999999,loan_raw_alpha_0197,198,Nicolaas,Faase,1740,1000,spell_kas_doc_0064:1:392,kas_doc_0064:1:392,new advance,,new advance,1000
+1799,Catharina Fick,633.75,1521,loan_raw_alpha_0198,199,Catharina,Fick,1799,1521,spell_kas_doc_0112:1:319,kas_doc_0112:1:319,takeover of an existing debt,,takeover-transfer,1521
+1718,Coenraed Fiet,333.3333333333333,799.9999999999999,loan_raw_alpha_0199,200,Coenraed,Fiet,1718,1000,spell_kas_doc_0047:1:304,kas_doc_0047:1:304,new advance,,new advance,1000
+1711,Anthonij Fik,200,480,loan_raw_alpha_0200,201,Anthonij,Fik,1711,600,spell_kas_doc_0038:1:210,kas_doc_0038:1:210,new advance,,new advance,600
+1740,Christoffel Flek,333.3333333333333,799.9999999999999,loan_raw_alpha_0201,202,Christoffel,Flek,1740,1000,spell_kas_doc_0064:1:405,kas_doc_0064:1:405,new advance,,new advance,1000
+1733,Jan Jurgen Fox,666.6666666666666,1599.9999999999998,loan_raw_alpha_0202,203,Jan Jurgen,Fox,1733,2000,spell_kas_doc_0057:1:339,kas_doc_0057:1:339,new advance,,new advance,2000
+1750,Dirk Franke,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0203,204,Dirk,Franke,1750,3200,spell_kas_doc_0074:1:387,kas_doc_0074:1:387,new advance,kas_doc_0074:1:387,unclear,3200
+1800,Jacobus Alexander Franke,2333.3333333333335,5600,loan_raw_alpha_0204,205,Jacobus Alexander,Franke,1800,5600,spell_kas_doc_0113:1:302,kas_doc_0113:1:302,new advance,,new advance,5600
+1692,Guilliam Frisnet,133.33333333333334,320,loan_raw_alpha_0205,206,Guilliam,Frisnet,1692,400,spell_kas_doc_0021:1:272,kas_doc_0021:1:272,new advance,,new advance,400
+1691,Jan Fuber,166.66666666666666,399.99999999999994,loan_raw_alpha_0206,207,Jan,Fuber,1691,500,spell_kas_doc_0020:1:239,kas_doc_0020:1:239,new advance,,new advance,500
+1691,Andre Gausche,66.66666666666667,160,loan_raw_alpha_0207,208,Andre,Gausche,1691,200,spell_kas_doc_0020:1:174,kas_doc_0020:1:174,new advance,,new advance,200
+1694,Jan Geel,200,480,loan_raw_alpha_0208,209,Jan,Geel,1694,600,spell_kas_doc_0023:1:354,kas_doc_0023:1:354,new advance,,new advance,600
+1686,Barbara Geens,200,480,loan_raw_alpha_0209,210,Barbara,Geens,1686,600,spell_kas_doc_0015:1:102,kas_doc_0015:1:102,opening balance carried from an earlier book,,opening balance,600
+1796,Johannes Geijer,333.33333333333337,800.0000000000001,loan_raw_alpha_0210,211,Johannes,Geijer,1796,800 (May),spell_kas_doc_0109:1:289,kas_doc_0109:1:289,new advance,,new advance,800
+1796,Johannes Geijer,666.6666666666667,1600.0000000000002,loan_raw_alpha_0211,212,Johannes,Geijer,1796,1600 (Mar.),spell_kas_doc_0109:1:289,kas_doc_0109:1:289,new advance,,new advance,1600
+1807,Johannes Geijer,1352.0833333333335,3245.0000000000005,loan_raw_alpha_0212,213,Johannes,Geijer,1807,3245,spell_kas_doc_0120:1:204,kas_doc_0120:1:204,takeover of an existing debt,,takeover-transfer,3245
+1770,Johan Godfried Geneke,666.6666666666667,1600.0000000000002,loan_raw_alpha_0213,214,Johan Godfried,Geneke,1770,1600,spell_kas_doc_0089:1:197,kas_doc_0089:1:197,opening balance carried from an earlier book,,ledger year missing,1600
+1779,Anthonij Gerber,2333.3333333333335,5600,loan_raw_alpha_0214,215,Anthonij,Gerber,1779,5600,spell_kas_doc_0097:1:315,kas_doc_0097:1:315,new advance,,new advance,5600
+1717,Jan Gerritsz,308.3333333333333,739.9999999999999,loan_raw_alpha_0215,216,Jan,Gerritsz,1717,925,spell_kas_doc_0046:1:303,kas_doc_0046:1:303,new advance,,new advance,925
+1797,Jan Casper Gie,2000,4800,loan_raw_alpha_0216,217,Jan Casper,Gie,1797,4800,spell_kas_doc_0110:1:241,kas_doc_0110:1:241,new advance,,new advance,4800
+1823,Johan Coenraad Gie,3021.25,7251,loan_raw_alpha_0217,218,Johan Coenraad,Gie,1823,7251,spell_kas_doc_0136:1:326,kas_doc_0136:1:326,new advance,kas_doc_0136:1:326,unclear,7251
+1713,Hendrik Gildenhuijse,2000,4800,loan_raw_alpha_0218,219,Hendrik,Gildenhuijse,1713,6000,spell_kas_doc_0042:1:277,kas_doc_0042:1:277,new advance,,new advance,6000
+1799,George Frederik Goetz,1300,3120,loan_raw_alpha_0219,220,George Frederik,Goetz,1799,3120,spell_kas_doc_0112:1:316,kas_doc_0112:1:316,takeover of an existing debt,kas_doc_0112:1:316,unclear,3120
+1753,(weduwe) Goosen,566.6666666666667,1360.0000000000002,loan_raw_alpha_0220,221,(weduwe),Goosen,1753,1360,spell_kas_doc_0077:1:372,kas_doc_0077:1:372,new advance,,new advance,1360
+1790,Johannes Jacobus Graaff,1666.6666666666667,4000,loan_raw_alpha_0221,222,Johannes Jacobus,Graaff,1790,4000,spell_kas_doc_0103:1:314,kas_doc_0103:1:314,new advance,kas_doc_0103:1:314,unclear,4000
+1736,Jan Jacob Graandam,1060,2544,loan_raw_alpha_0222,223,Jan Jacob,Graandam,1736,3180,spell_kas_doc_0060:1:347,kas_doc_0060:1:347,takeover of an existing debt,,takeover-transfer,3180
+1775,Johan Valentijn Grebel,1433.3333333333335,3440.0000000000005,loan_raw_alpha_0223,224,Johan Valentijn,Grebel,1775,3440,spell_kas_doc_0093:1:286,kas_doc_0093:1:286,new advance,,new advance,3440
+1748,Jan Adolff Greef,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0224,225,Jan Adolff,Greef,1748,3200,spell_kas_doc_0072:1:342,kas_doc_0072:1:342,new advance,kas_doc_0072:1:342,unclear,3200
+1749,Pieter Greef,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0225,226,Pieter,Greef,1749,3200,spell_kas_doc_0073:1:382,kas_doc_0073:1:382,new advance,kas_doc_0073:1:382,unclear,3200
+1811,Hendrik Greef (Hendrik zoon),835.8333333333334,2006,loan_raw_alpha_0226,227,Hendrik,Greef (Hendrik zoon),1811,2006,spell_kas_doc_0124:1:330,kas_doc_0124:1:330,takeover of an existing debt,,takeover-transfer,2006
+1776,Jacob Greijvenstijn,1000,2400,loan_raw_alpha_0227,228,Jacob,Greijvenstijn,1776,2400,spell_kas_doc_0094:1:290,kas_doc_0094:1:290,new advance,,new advance,2400
+1686,Matthijs Greve,150,360,loan_raw_alpha_0228,229,Matthijs,Greve,1686,450,spell_kas_doc_0015:1:86,kas_doc_0015:1:86,opening balance carried from an earlier book,,opening balance,450
+1798,Jan Hendrik Grijbe,1666.6666666666667,4000,loan_raw_alpha_0229,230,Jan Hendrik,Grijbe,1798,4000,spell_kas_doc_0111:1:325,kas_doc_0111:1:325,new advance,,new advance,4000
+1763,Jan Grijling,333.33333333333337,800.0000000000001,loan_raw_alpha_0230,231,Jan,Grijling,1763,800,spell_kas_doc_0084:1:333,kas_doc_0084:1:333,new advance,,new advance,800
+1686,Hans Jurgen Grim,66.66666666666667,160,loan_raw_alpha_0231,232,Hans Jurgen,Grim,1686,200,spell_kas_doc_0015:1:128,kas_doc_0015:1:128,opening balance carried from an earlier book,,unclear,200
+1778,Dirk Groeneboom,2666.666666666667,6400.000000000001,loan_raw_alpha_0232,233,Dirk,Groeneboom,1778,6400,spell_kas_doc_0096:1:294,kas_doc_0096:1:294,new advance,,new advance,6400
+1693,Christophel Groenewald,166.66666666666666,399.99999999999994,loan_raw_alpha_0233,234,Christophel,Groenewald,1693,500,spell_kas_doc_0022:1:315,kas_doc_0022:1:315,new advance,,new advance,500
+1720,Christoffel Groenewald,500,1200,loan_raw_alpha_0234,235,Christoffel,Groenewald,1720,1500,spell_kas_doc_0049:1:358,kas_doc_0049:1:358,new advance,,new advance,1500
+1722,Coenraadt Groenewald,333.3333333333333,799.9999999999999,loan_raw_alpha_0235,236,Coenraadt,Groenewald,1722,1000,spell_kas_doc_0051:1:306,kas_doc_0051:1:306,new advance,,new advance,1000
+1742,Jan Groenewalt,277.3333333333333,665.5999999999999,loan_raw_alpha_0236,237,Jan,Groenewalt,1742,832,spell_kas_doc_0066:1:398,kas_doc_0066:1:398,takeover of an existing debt,,takeover-transfer,832
+1748,Johannes Hendrik Groenewalt,166.66666666666669,400.00000000000006,loan_raw_alpha_0237,238,Johannes Hendrik,Groenewalt,1748,400,spell_kas_doc_0072:1:389,kas_doc_0072:1:389,new advance,kas_doc_0072:1:389,unclear,400
+1814,Frans Grondelaar,2333.3333333333335,5600,loan_raw_alpha_0238,239,Frans,Grondelaar,1814,5600,spell_kas_doc_0127:1:316,kas_doc_0127:1:316,new advance,,new advance,5600
+1758,Jan Christiaan Grondelingh,433.33333333333337,1040,loan_raw_alpha_0239,240,Jan Christiaan,Grondelingh,1758,1040,spell_kas_doc_0082:1:404,kas_doc_0082:1:404,new advance,,new advance,1040
+1757,Susanna Guarde,200,480,loan_raw_alpha_0240,241,Susanna,Guarde,1757,480,spell_kas_doc_0081:1:385,kas_doc_0081:1:385,opening balance carried from an earlier book,,opening balance,480
+1771,Jan Jurgen Haman,500,1200,loan_raw_alpha_0241,242,Jan Jurgen,Haman,1771,1200,spell_kas_doc_0089:1:256,kas_doc_0089:1:256,takeover of an existing debt,,takeover-transfer,1200
+1790,Johannes Nicolaas Haman,500,1200,loan_raw_alpha_0242,243,Johannes Nicolaas,Haman,1790,1200,spell_kas_doc_0103:1:321,kas_doc_0103:1:321,takeover of an existing debt,,takeover-transfer,1200
+1812,Pieter Frederik Hammes,3000,7200,loan_raw_alpha_0243,244,Pieter Frederik,Hammes,1812,7200,spell_kas_doc_0125:1:333,kas_doc_0125:1:333,new advance,kas_doc_0125:1:333,unclear,7200
+1818,Gabriel Christiaan Hanslo,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0244,245,Gabriel Christiaan,Hanslo,1818,3200,spell_kas_doc_0131:1:366,kas_doc_0131:1:366,takeover of an existing debt,,takeover-transfer,3200
+1711,Abraham Hartog,666.6666666666666,1599.9999999999998,loan_raw_alpha_0245,246,Abraham,Hartog,1711,2000,spell_kas_doc_0038:1:204,kas_doc_0038:1:204,new advance,,new advance,2000
+1786,Jan Frederik Hartong,4210,10104,loan_raw_alpha_0246,247,Jan Frederik,Hartong,1786,10104,spell_kas_doc_0099:1:119,kas_doc_0099:1:119,opening balance carried from an earlier book,kas_doc_0099:1:119,unclear,10104
+1686,Abraham Hartoogh,50,120,loan_raw_alpha_0247,248,Abraham,Hartoogh,1686,150,spell_kas_doc_0015:1:192,kas_doc_0015:1:192,opening balance carried from an earlier book,,opening balance,150
+1689,Hendrik Harts,100,240,loan_raw_alpha_0248,249,Hendrik,Harts,1689,300,spell_kas_doc_0017:1:322,kas_doc_0018:1:236,opening balance carried from an earlier book,,opening balance,300
+1690,Hendrik Harts,100,240,loan_raw_alpha_0249,250,Hendrik,Harts,1690,300,spell_kas_doc_0017:1:322,kas_doc_0019:1:190,opening balance carried from an earlier book,,composite,300
+1695,Christoffel Hasewinkel,200,480,loan_raw_alpha_0250,251,Christoffel,Hasewinkel,1695,600,spell_kas_doc_0024:1:121,kas_doc_0024:1:121,new advance,,new advance,600
+1739,Jan Hassing,500,1200,loan_raw_alpha_0251,252,Jan,Hassing,1739,1500,spell_kas_doc_0063:1:360,kas_doc_0063:1:360,new advance,,new advance,1500
+1748,Jan Hassing,333.33333333333337,800.0000000000001,loan_raw_alpha_0252,253,Jan,Hassing,1748,800,spell_kas_doc_0063:1:360,kas_doc_0072:1:262,opening balance carried from an earlier book,kas_doc_0072:1:262,unclear,800
+1790,Daniël Petrus Haupt,4000,9600,loan_raw_alpha_0253,254,Daniël Petrus,Haupt,1790,9600,spell_kas_doc_0103:1:317,kas_doc_0103:1:317,new advance,,new advance,9600
+1810,Carel Albrecht Haupt,1666.6666666666667,4000,loan_raw_alpha_0254,255,Carel Albrecht,Haupt,1810,4000,spell_kas_doc_0123:1:316,kas_doc_0123:1:316,new advance,,new advance,4000
+1824,Hendrik Heckrood,3333.3333333333335,8000,loan_raw_alpha_0255,256,Hendrik,Heckrood,1824,8000,spell_kas_doc_0137:1:358,kas_doc_0137:1:358,new advance,,new advance,8000
+1771,(widow) Heems,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0256,257,(widow),Heems,1771,3200,,,unclear,,unclear,3200
+1820,(widow) Heijdenrijk,1666.6666666666667,4000,loan_raw_alpha_0257,258,(widow),Heijdenrijk,1820,4000,spell_kas_doc_0133:1:363,kas_doc_0133:1:363,new advance,,unclear,4000
+1738,Catharina Heijlon,166.66666666666666,399.99999999999994,loan_raw_alpha_0258,259,Catharina,Heijlon,1738,500,spell_kas_doc_0062:1:348,kas_doc_0062:1:348,new advance,kas_doc_0062:1:348,unclear,500
+1819,Frederik Heijne,2666.666666666667,6400.000000000001,loan_raw_alpha_0259,260,Frederik,Heijne,1819,6400,spell_kas_doc_0132:1:332,kas_doc_0132:1:332,new advance,kas_doc_0132:1:332,unclear,6400
+1716,Nicolaes Heijning,555.3333333333334,1332.8,loan_raw_alpha_0260,261,Nicolaes,Heijning,1716,1666,spell_kas_doc_0045:1:293,kas_doc_0045:1:293,new advance,,new advance,1666
+1712,Jan Jeronimus Heijns,666.6666666666666,1599.9999999999998,loan_raw_alpha_0261,262,Jan Jeronimus,Heijns,1712,2000,spell_kas_doc_0041:1:266,kas_doc_0041:1:266,new advance,,new advance,2000
+1715,Johannes Heijns,666.6666666666666,1599.9999999999998,loan_raw_alpha_0262,263,Johannes,Heijns,1715,2000,spell_kas_doc_0044:1:295,kas_doc_0044:1:295,new advance,,new advance,2000
+1731,Jan Heijns,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0263,264,Jan,Heijns,1731,4000,spell_kas_doc_0055:1:293,kas_doc_0055:1:293,new advance,,new advance,4000
+1786,Johan Andries Heijse,1005.8333333333334,2414,loan_raw_alpha_0264,265,Johan Andries,Heijse,1786,2414,spell_kas_doc_0099:1:197,kas_doc_0099:1:197,opening balance carried from an earlier book,,opening balance,2414
+1802,Nicolaas Heinberg,2666.666666666667,6400.000000000001,loan_raw_alpha_0265,266,Nicolaas,Heinberg,1802,6400,spell_kas_doc_0115:1:315,kas_doc_0115:1:315,takeover of an existing debt,,takeover-transfer,6400
+1701,Paul Heins,333.3333333333333,799.9999999999999,loan_raw_alpha_0266,267,Paul,Heins,1701,1000,spell_kas_doc_0025:1:366,kas_doc_0025:1:366,opening balance carried from an earlier book,,opening balance,1000
+1776,Jacob Helbeek,1777.0833333333335,4265,loan_raw_alpha_0267,268,Jacob,Helbeek,1776,4265,spell_kas_doc_0094:1:279,kas_doc_0094:1:279,takeover of an existing debt,,takeover-transfer,4265
+1786,Jan Hendrik Helberg,4044.5833333333335,9707,loan_raw_alpha_0268,269,Jan Hendrik,Helberg,1786,*9707,spell_kas_doc_0099:1:194,kas_doc_0099:1:194,opening balance carried from an earlier book,,opening balance,9707
+1808,Olof Johannes Jacobus Hemmij,1765,4236,loan_raw_alpha_0269,270,Olof Johannes Jacobus,Hemmij,1808,* 4236,spell_kas_doc_0121:1:204,kas_doc_0121:1:204,opening balance carried from an earlier book,,opening balance,4236
+1691,Frans Hendriksz,200,480,loan_raw_alpha_0270,271,Frans,Hendriksz,1691,600,spell_kas_doc_0020:1:242,kas_doc_0020:1:242,new advance,kas_doc_0020:1:242,unclear,600
+1721,Jacobus Hendriksz,266.6666666666667,640,loan_raw_alpha_0271,272,Jacobus,Hendriksz,1721,800,spell_kas_doc_0050:1:334,kas_doc_0050:1:334,new advance,,new advance,800
+1748,Jonas Hendriksz,333.33333333333337,800.0000000000001,loan_raw_alpha_0272,273,Jonas,Hendriksz,1748,800,spell_kas_doc_0072:1:372,kas_doc_0072:1:372,new advance,,new advance,800
+1822,Marthinus van As Hendriksz,500,1200,loan_raw_alpha_0273,274,Marthinus van As,Hendriksz,1822,1200,spell_kas_doc_0135:1:364,kas_doc_0135:1:364,new advance,kas_doc_0135:1:364,unclear,1200
+1824,Hendrik Vos Hendriksz,2000,4800,loan_raw_alpha_0274,275,Hendrik Vos,Hendriksz,1824,4800,spell_kas_doc_0137:1:308,kas_doc_0137:1:308,new advance,kas_doc_0137:1:308,unclear,4800
+1686,Barent Hendrikz,53,127.19999999999999,loan_raw_alpha_0275,276,Barent,Hendrikz,1686,159,spell_kas_doc_0015:1:63,kas_doc_0015:1:63,opening balance carried from an earlier book,,opening balance,159
+1773,Jurgen Hennig,666.6666666666667,1600.0000000000002,loan_raw_alpha_0276,277,Jurgen,Hennig,1773,1600,,,unclear,,unclear,1600
+1775,Jurgen Hennig,666.6666666666667,1600.0000000000002,loan_raw_alpha_0277,278,Jurgen,Hennig,1775,1600,spell_kas_doc_0092:1:272,kas_doc_0093:1:199,new advance,kas_doc_0093:1:199,unclear,1600
+1808,George Frederik Henning,2040.8333333333335,4898,loan_raw_alpha_0278,279,George Frederik,Henning,1808,4898,spell_kas_doc_0121:1:284,kas_doc_0121:1:284,takeover of an existing debt,,takeover-transfer,4898
+1763,Christiaan Frederik Herbst,1666.6666666666667,4000,loan_raw_alpha_0279,280,Christiaan Frederik,Herbst,1763,4000,spell_kas_doc_0084:1:146,kas_doc_0084:1:146,opening balance carried from an earlier book,kas_doc_0084:1:146,unclear,4000
+1759,Albregt Herholt,1666.6666666666667,4000,loan_raw_alpha_0280,281,Albregt,Herholt,1759,4000,spell_kas_doc_0083:1:390,kas_doc_0083:1:390,new advance,,new advance,4000
+1742,Hendrik Pieter Hesse,1000,2400,loan_raw_alpha_0281,282,Hendrik Pieter,Hesse,1742,3000,spell_kas_doc_0066:1:413,kas_doc_0066:1:413,new advance,,new advance,3000
+1757,Godfriedt Hijdenrijk,500,1200,loan_raw_alpha_0282,283,Godfriedt,Hijdenrijk,1757,1200,spell_kas_doc_0081:1:354,kas_doc_0081:1:354,new advance,,new advance,1200
+1776,Michiel Hoebert,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0283,284,Michiel,Hoebert,1776,3200,spell_kas_doc_0094:1:287,kas_doc_0094:1:287,new advance,,new advance,3200
+1717,Anthonij Hoesemans,666.6666666666666,1599.9999999999998,loan_raw_alpha_0284,285,Anthonij,Hoesemans,1717,2000,spell_kas_doc_0046:1:306,kas_doc_0046:1:306,new advance,,new advance,2000
+1786,Johan Carel Godlieb Höffer,2368.3333333333335,5684,loan_raw_alpha_0285,286,Johan Carel Godlieb,Höffer,1786,5684,spell_kas_doc_0099:1:133,kas_doc_0099:1:133,opening balance carried from an earlier book,,opening balance,5684
+1809,Jan Bernard Hoffman,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0286,287,Jan Bernard,Hoffman,1809,3200,spell_kas_doc_0122:1:288,kas_doc_0122:1:288,new advance,,new advance,3200
+1798,Josias Hofman,2000,4800,loan_raw_alpha_0287,288,Josias,Hofman,1798,4800,spell_kas_doc_0111:1:311,kas_doc_0111:1:311,new advance,,new advance,4800
+1801,Matthiam Hofman,2666.666666666667,6400.000000000001,loan_raw_alpha_0288,289,Matthiam,Hofman,1801,6400,spell_kas_doc_0114:1:294,kas_doc_0114:1:294,takeover of an existing debt,,takeover-transfer,6400
+1811,Christiaan Godlieb Hohne,1666.6666666666667,4000,loan_raw_alpha_0289,290,Christiaan Godlieb,Hohne,1811,4000,spell_kas_doc_0124:1:327,kas_doc_0124:1:327,takeover of an existing debt,,takeover-transfer,4000
+1763,Johan Daniel Holts,333.33333333333337,800.0000000000001,loan_raw_alpha_0290,291,Johan Daniel,Holts,1763,800,spell_kas_doc_0084:1:321,kas_doc_0084:1:321,new advance,,new advance,800
+1736,Hans Jurgen Honk,212,508.79999999999995,loan_raw_alpha_0291,292,Hans Jurgen,Honk,1736,636,spell_kas_doc_0060:1:344,kas_doc_0060:1:344,takeover of an existing debt,,takeover-transfer,636
+1777,Johannes Marthinus Horak,1166.6666666666667,2800,loan_raw_alpha_0292,293,Johannes Marthinus,Horak,1777,2800,spell_kas_doc_0095:1:299,kas_doc_0095:1:299,new advance,,new advance,2800
+1797,Hester Catharina Horak,2666.666666666667,6400.000000000001,loan_raw_alpha_0293,294,Hester Catharina,Horak,1797,6400,spell_kas_doc_0110:1:336,kas_doc_0110:1:336,new advance,,new advance,6400
+1916,Jan Wentzel Horak,800,1920,loan_raw_alpha_0294,295,Jan Wentzel,Horak,1916,1920,,,unclear,,ledger year missing,1920
+1758,Jan Hendrik Hurlingh,833.3333333333334,2000,loan_raw_alpha_0295,296,Jan Hendrik,Hurlingh,1758,2000,spell_kas_doc_0082:1:385,kas_doc_0082:1:385,takeover of an existing debt,kas_doc_0082:1:385,unclear,2000
+1688,Hendrik Jacobz,116.66666666666667,280,loan_raw_alpha_0296,297,Hendrik,Jacobz,1688,350,spell_kas_doc_0017:1:67,kas_doc_0017:1:67,opening balance carried from an earlier book,,opening balance,350
+1734,Jan Jacobz,333.3333333333333,799.9999999999999,loan_raw_alpha_0297,298,Jan,Jacobz,1734,1000,spell_kas_doc_0058:1:344,kas_doc_0058:1:344,new advance,kas_doc_0058:1:344,unclear,1000
+1787,Adam Jacobz,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0298,299,Adam,Jacobz,1787,3200,spell_kas_doc_0100:1:301,kas_doc_0100:1:301,new advance,kas_doc_0100:1:301,unclear,3200
+1786,Hendrina Jansen,2756.25,6615,loan_raw_alpha_0299,300,Hendrina,Jansen,1786,6615,spell_kas_doc_0099:1:69,kas_doc_0099:1:69,opening balance carried from an earlier book,,unclear,6615
+1688,Arnout Jansz,66.66666666666667,160,loan_raw_alpha_0300,301,Arnout,Jansz,1688,200,spell_kas_doc_0015:1:170,kas_doc_0017:1:234,opening balance carried from an earlier book,,opening balance,200
+1754,Bartel Jansz,333.33333333333337,800.0000000000001,loan_raw_alpha_0301,302,Bartel,Jansz,1754,800,spell_kas_doc_0078:1:350,kas_doc_0078:1:350,new advance,,new advance,800
+1758,Sirke Jansz,333.33333333333337,800.0000000000001,loan_raw_alpha_0302,303,Sirke,Jansz,1758,800,spell_kas_doc_0082:1:401,kas_doc_0082:1:401,new advance,,new advance,800
+1767,Joseph Jonie,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0303,304,Joseph,Jonie,1767,3200,spell_kas_doc_0087:1:299,kas_doc_0087:1:299,new advance,,new advance,3200
+1806,Josua Joubert (Gideonsz),7333.333333333334,17600,loan_raw_alpha_0304,305,Josua,Joubert (Gideonsz),1806,17600,spell_kas_doc_0119:1:296,kas_doc_0119:1:296,takeover of an existing debt,,unclear,17600
+1756,Frans Jurgen,1000,2400,loan_raw_alpha_0305,306,Frans,Jurgen,1756,2400,spell_kas_doc_0080:1:357,kas_doc_0080:1:357,new advance,,new advance,2400
+1786,Frans Jurgens,333.33333333333337,800.0000000000001,loan_raw_alpha_0306,307,Frans,Jurgens,1786,800,spell_kas_doc_0099:1:294,kas_doc_0099:1:294,new advance,,new advance,800
+1747,Charl Titus Just,666.6666666666667,1600.0000000000002,loan_raw_alpha_0307,308,Charl Titus,Just,1747,1600,spell_kas_doc_0071:1:350,kas_doc_0071:1:350,new advance,kas_doc_0071:1:172;kas_doc_0071:1:350,unclear,1600
+1763,Ernest Philip Kap,400,960,loan_raw_alpha_0308,309,Ernest Philip,Kap,1763,960,spell_kas_doc_0084:1:308,kas_doc_0084:1:308,new advance,,new advance,960
+1801,Hermanus Barend Keijtel,2000,4800,loan_raw_alpha_0309,310,Hermanus Barend,Keijtel,1801,4800,spell_kas_doc_0114:1:311,kas_doc_0114:1:311,takeover of an existing debt,,takeover-transfer,4800
+1774,Marthinus Kette,733.3333333333334,1760,loan_raw_alpha_0310,311,Marthinus,Kette,1774,1760,spell_kas_doc_0092:1:266,kas_doc_0092:1:266,new advance,,new advance,1760
+1803,Johan Michiel Kiesewetter,1666.6666666666667,4000,loan_raw_alpha_0311,312,Johan Michiel,Kiesewetter,1803,4000,spell_kas_doc_0116:1:305,kas_doc_0116:1:305,takeover of an existing debt,,unclear,4000
+1763,Jacob David Kirsten,1727.5,4146,loan_raw_alpha_0312,313,Jacob David,Kirsten,1763,4146,spell_kas_doc_0084:1:234,kas_doc_0084:1:234,opening balance carried from an earlier book,kas_doc_0084:1:234,unclear,4146
+1796,Jan Pieter Kirsten,3333.3333333333335,8000,loan_raw_alpha_0313,314,Jan Pieter,Kirsten,1796,8000,spell_kas_doc_0109:1:221,kas_doc_0109:1:221,new advance,,new advance,8000
+1820,(Unknown) Kirsten,1000,2400,loan_raw_alpha_0314,315,(Unknown),Kirsten,1820,2400,spell_kas_doc_0133:1:257,kas_doc_0133:1:257,new advance,,unclear,2400
+1800,Dirkje Knoetze,2333.3333333333335,5600,loan_raw_alpha_0315,316,Dirkje,Knoetze,1800,5600,spell_kas_doc_0113:1:297,kas_doc_0113:1:297,takeover of an existing debt,,takeover-transfer,5600
+1777,August Christoffel Kock,666.6666666666667,1600.0000000000002,loan_raw_alpha_0316,317,August Christoffel,Kock,1777,1600,spell_kas_doc_0095:1:289,kas_doc_0095:1:289,new advance,,new advance,1600
+1815,August Christoffel Kock,2000,4800,loan_raw_alpha_0317,318,August Christoffel,Kock,1815,4800,spell_kas_doc_0128:1:322,kas_doc_0128:1:322,new advance,,new advance,4800
+1732,Arnoldus Koevoet,733.3333333333334,1760,loan_raw_alpha_0318,319,Arnoldus,Koevoet,1732,2200,spell_kas_doc_0056:1:306,kas_doc_0056:1:306,new advance,,new advance,2200
+1803,Frederik Korsten,1666.6666666666667,4000,loan_raw_alpha_0319,320,Frederik,Korsten,1803,4000,spell_kas_doc_0116:1:305,kas_doc_0116:1:305,takeover of an existing debt,,unclear,4000
+1806,Frederik Korsten,1666.6666666666667,4000,loan_raw_alpha_0320,321,Frederik,Korsten,1806,4000,spell_kas_doc_0119:1:320,kas_doc_0119:1:320,takeover of an existing debt,kas_doc_0119:1:320,unclear,4000
+1714,Andires Kreugel,200,480,loan_raw_alpha_0321,322,Andires,Kreugel,1714,600,spell_kas_doc_0043:1:295,kas_doc_0043:1:295,new advance,kas_doc_0043:1:295,unclear,600
+1742,Pieter Kris,666.6666666666666,1599.9999999999998,loan_raw_alpha_0322,323,Pieter,Kris,1742,2000,spell_kas_doc_0066:1:409,kas_doc_0066:1:409,new advance,,new advance,2000
+1750,Johannes Krugel,1470.4166666666667,3529,loan_raw_alpha_0323,324,Johannes,Krugel,1750,3529,spell_kas_doc_0074:1:390,kas_doc_0074:1:390,new advance,,new advance,3529
+1779,Joachim Frederik Kruger,2000,4800,loan_raw_alpha_0324,325,Joachim Frederik,Kruger,1779,4800,spell_kas_doc_0097:1:272,kas_doc_0097:1:272,new advance,,new advance,4800
+1738,Judit Kuijp,166.66666666666666,399.99999999999994,loan_raw_alpha_0325,326,Judit,Kuijp,1738,500,spell_kas_doc_0062:1:345,kas_doc_0062:1:345,new advance,,new advance,500
+1809,David Benjamin Kuuhl,2000,4800,loan_raw_alpha_0326,327,David Benjamin,Kuuhl,1809,4800,spell_kas_doc_0122:1:307,kas_doc_0122:1:307,takeover of an existing debt,kas_doc_0122:1:307,unclear,4800
+1737,Matthuijs Lakenberg,500,1200,loan_raw_alpha_0327,328,Matthuijs,Lakenberg,1737,1500,spell_kas_doc_0061:1:331,kas_doc_0061:1:331,new advance,kas_doc_0061:1:331,unclear,1500
+1736,Jan Christiaan Lamprecht,373.3333333333333,895.9999999999999,loan_raw_alpha_0328,329,Jan Christiaan,Lamprecht,1736,1120,spell_kas_doc_0060:1:354,kas_doc_0060:1:354,takeover of an existing debt,,takeover-transfer,1120
+1815,Petrus Johannes Langeveld,2333.3333333333335,5600,loan_raw_alpha_0329,330,Petrus Johannes,Langeveld,1815,5600,spell_kas_doc_0128:1:334,kas_doc_0128:1:334,takeover of an existing debt,,takeover-transfer,5600
+1756,Jan Harmen Lategaan,333.33333333333337,800.0000000000001,loan_raw_alpha_0330,331,Jan Harmen,Lategaan,1756,800,spell_kas_doc_0080:1:375,kas_doc_0080:1:375,new advance,,new advance,800
+1803,Helena Alberta Laubscher,4666.666666666667,11200,loan_raw_alpha_0331,332,Helena Alberta,Laubscher,1803,11200,spell_kas_doc_0116:1:297,kas_doc_0116:1:297,takeover of an existing debt,,takeover-transfer,11200
+1808,Everhardus Laubscher (Ev:z),5333.333333333334,12800.000000000002,loan_raw_alpha_0332,333,Everhardus,Laubscher (Ev:z),1808,12800,spell_kas_doc_0121:1:297,kas_doc_0121:1:297,takeover of an existing debt,,takeover-transfer,12800
+1758,Pieter Laubser,205,492,loan_raw_alpha_0333,334,Pieter,Laubser,1758,492,spell_kas_doc_0082:1:411,kas_doc_0082:1:411,takeover of an existing debt,,takeover-transfer,492
+1763,Christiaan Laurentius,706.6666666666667,1696.0000000000002,loan_raw_alpha_0334,335,Christiaan,Laurentius,1763,1696,spell_kas_doc_0083:1:154,kas_doc_0084:1:136,opening balance carried from an earlier book,,opening balance,1696
+1692,Pierre Le Feuvre,133.33333333333334,320,loan_raw_alpha_0335,336,Pierre,Le Feuvre,1692,400,spell_kas_doc_0021:1:297,kas_doc_0021:1:297,new advance,,new advance,400
+1713,Louis Le Riche,400,960,loan_raw_alpha_0336,337,Louis,Le Riche,1713,1200,spell_kas_doc_0042:1:271,kas_doc_0042:1:271,new advance,,new advance,1200
+1756,Pieter le Roux (Jansz),333.33333333333337,800.0000000000001,loan_raw_alpha_0337,338,Pieter,le Roux (Jansz),1756,800,spell_kas_doc_0080:1:380,kas_doc_0080:1:380,new advance,kas_doc_0080:1:380,unclear,800
+1719,Jan Le Sage,1000,2400,loan_raw_alpha_0338,339,Jan,Le Sage,1719,3000,spell_kas_doc_0048:1:317,kas_doc_0048:1:317,new advance,,new advance,3000
+1796,Johannes Leij,2000,4800,loan_raw_alpha_0339,340,Johannes,Leij,1796,4800,spell_kas_doc_0109:1:286,kas_doc_0109:1:286,new advance,,new advance,4800
+1816,Johannes Leij,2000,4800,loan_raw_alpha_0340,341,Johannes,Leij,1816,4800,spell_kas_doc_0129:1:330,kas_doc_0129:1:330,new advance,,new advance,4800
+1732,Jan (de jonge) Leroux,833.3333333333334,2000,loan_raw_alpha_0341,342,Jan (de jonge),Leroux,1732,2500,spell_kas_doc_0056:1:343,kas_doc_0056:1:343,new advance,,unclear,2500
+1739,Pieter Leroux,133.33333333333334,320,loan_raw_alpha_0342,343,Pieter,Leroux,1739,400,spell_kas_doc_0063:1:376,kas_doc_0063:1:376,takeover of an existing debt,,takeover-transfer,400
+1748,Anna Leroux,100,240,loan_raw_alpha_0343,344,Anna,Leroux,1748,240,spell_kas_doc_0072:1:376,kas_doc_0072:1:376,new advance,,new advance,240
+1759,Matthiam Leroux,333.33333333333337,800.0000000000001,loan_raw_alpha_0344,345,Matthiam,Leroux,1759,800,spell_kas_doc_0083:1:383,kas_doc_0083:1:383,new advance,,new advance,800
+1786,Johannes Leuver,5572.083333333334,13373.000000000002,loan_raw_alpha_0345,346,Johannes,Leuver,1786,13373,spell_kas_doc_0099:1:126,kas_doc_0099:1:126,opening balance carried from an earlier book,kas_doc_0099:1:126,unclear,13373
+1796,Johannes Leuver,7333.333333333334,17600,loan_raw_alpha_0346,347,Johannes,Leuver,1796,17600,spell_kas_doc_0109:1:294,kas_doc_0109:1:294,takeover of an existing debt,,takeover-transfer,17600
+1724,Abraham Lever,1666.6666666666667,4000,loan_raw_alpha_0347,348,Abraham,Lever,1724,5000,spell_kas_doc_0053:1:321,kas_doc_0053:1:321,new advance,,new advance,5000
+1817,Johan Hendrik Lichtwerk,3333.3333333333335,8000,loan_raw_alpha_0348,349,Johan Hendrik,Lichtwerk,1817,8000,spell_kas_doc_0130:1:337,kas_doc_0130:1:337,takeover of an existing debt,,takeover-transfer,8000
+1763,Christiaan Lievenberg,1801.25,4323,loan_raw_alpha_0349,350,Christiaan,Lievenberg,1763,4323,spell_kas_doc_0056:1:333,kas_doc_0084:1:129,opening balance carried from an earlier book,,opening balance,4323
+1789,Sebastiaan Lijbrand,3333.3333333333335,8000,loan_raw_alpha_0350,351,Sebastiaan,Lijbrand,1789,8000,spell_kas_doc_0102:1:211,kas_doc_0102:1:211,takeover of an existing debt,,takeover-transfer,8000
+1745,Pieter Lindeblat,1000,2400,loan_raw_alpha_0351,352,Pieter,Lindeblat,1745,2400,spell_kas_doc_0069:1:382,kas_doc_0069:1:382,new advance,,new advance,2400
+1808,Jan Hendrik Loedolph,6000,14400,loan_raw_alpha_0352,353,Jan Hendrik,Loedolph,1808,14400,spell_kas_doc_0121:1:294,kas_doc_0121:1:294,new advance,,new advance,14400
+1763,Johan Adam Loekhoup,1829.5833333333335,4391,loan_raw_alpha_0353,354,Johan Adam,Loekhoup,1763,4391,spell_kas_doc_0084:1:231,kas_doc_0084:1:231,opening balance carried from an earlier book,,opening balance,4391
+1820,Johanna Elizabeth Loof,2666.666666666667,6400.000000000001,loan_raw_alpha_0354,355,Johanna Elizabeth,Loof,1820,6400,spell_kas_doc_0133:1:333,kas_doc_0133:1:333,new advance,,new advance,6400
+1739,Matthijs Lotter,200,480,loan_raw_alpha_0355,356,Matthijs,Lotter,1739,600,spell_kas_doc_0063:1:393,kas_doc_0063:1:393,new advance,,new advance,600
+1786,Willem Godfried Lotter,3794.166666666667,9106,loan_raw_alpha_0356,357,Willem Godfried,Lotter,1786,9106,spell_kas_doc_0099:1:176,kas_doc_0099:1:176,opening balance carried from an earlier book,,opening balance,9106
+1819,Carel David Lotter,3666.666666666667,8800,loan_raw_alpha_0357,358,Carel David,Lotter,1819,8800,spell_kas_doc_0132:1:339,kas_doc_0132:1:339,takeover of an existing debt,,takeover-transfer,8800
+1709,Lourens Lourensz,500,1200,loan_raw_alpha_0358,359,Lourens,Lourensz,1709,1500,spell_kas_doc_0036:1:190,kas_doc_0036:1:190,new advance,kas_doc_0036:1:190,unclear,1500
+1748,Wijand Louw,282.5,678,loan_raw_alpha_0359,360,Wijand,Louw,1748,678,spell_kas_doc_0069:1:149,kas_doc_0072:1:339,opening balance carried from an earlier book,,opening balance,678
+1739,Jacobus Louw (Pieterszoon),666.6666666666666,1599.9999999999998,loan_raw_alpha_0360,361,Jacobus,Louw (Pieterszoon),1739,2000,spell_kas_doc_0063:1:383,kas_doc_0063:1:383,new advance,,new advance,2000
+1686,Lambert Louwrenz,100,240,loan_raw_alpha_0361,362,Lambert,Louwrenz,1686,300,spell_kas_doc_0015:1:156,kas_doc_0015:1:156,opening balance carried from an earlier book,,opening balance,300
+1689,Jan Luij,23.333333333333332,55.99999999999999,loan_raw_alpha_0362,363,Jan,Luij,1689,70,spell_kas_doc_0017:1:355,kas_doc_0018:1:247,opening balance carried from an earlier book,,opening balance,70
+1741,Helmut Luttig,200,480,loan_raw_alpha_0363,364,Helmut,Luttig,1741,600,spell_kas_doc_0065:1:385,kas_doc_0065:1:385,opening balance carried from an earlier book,,opening balance,600
+1749,Helmoet Luttig,666.6666666666667,1600.0000000000002,loan_raw_alpha_0364,365,Helmoet,Luttig,1749,1600,spell_kas_doc_0073:1:378,kas_doc_0073:1:378,new advance,,new advance,1600
+1724,Cristiaan Maasdorp,266.6666666666667,640,loan_raw_alpha_0365,366,Cristiaan,Maasdorp,1724,800,spell_kas_doc_0053:1:308,kas_doc_0053:1:308,takeover of an existing debt,,takeover-transfer,800
+1803,Gijsbert Henrij Maasdorp,7333.333333333334,17600,loan_raw_alpha_0366,367,Gijsbert Henrij,Maasdorp,1803,17600,spell_kas_doc_0116:1:311,kas_doc_0116:1:311,takeover of an existing debt,,takeover-transfer,17600
+1714,Antonij Maertens,100,240,loan_raw_alpha_0367,368,Antonij,Maertens,1714,300,spell_kas_doc_0043:1:298,kas_doc_0043:1:298,new advance,kas_doc_0043:1:298,unclear,300
+1701,Jan Magni,100,240,loan_raw_alpha_0368,369,Jan,Magni,1701,300,spell_kas_doc_0025:1:315,kas_doc_0025:1:315,opening balance carried from an earlier book,,opening balance,300
+1719,Jan Mahieu,666.6666666666666,1599.9999999999998,loan_raw_alpha_0369,370,Jan,Mahieu,1719,2000,spell_kas_doc_0048:1:320,kas_doc_0048:1:320,new advance,,new advance,2000
+1745,Daniel Malaan,477.08333333333337,1145,loan_raw_alpha_0370,371,Daniel,Malaan,1745,1145,spell_kas_doc_0069:1:374,kas_doc_0069:1:374,takeover of an existing debt,,takeover-transfer,1145
+1796,David Malan (Davidsz),2333.3333333333335,5600,loan_raw_alpha_0371,372,David,Malan (Davidsz),1796,5600,spell_kas_doc_0109:1:320,kas_doc_0109:1:320,new advance,,new advance,5600
+1824,Pieter Malang,1000,2400,loan_raw_alpha_0372,373,Pieter,Malang,1824,2400,spell_kas_doc_0137:1:355,kas_doc_0137:1:355,takeover of an existing debt,,takeover-transfer,2400
+1786,David Malangh (Davidsz),1000,2400,loan_raw_alpha_0373,374,David,Malangh (Davidsz),1786,2400,spell_kas_doc_0099:1:306,kas_doc_0099:1:306,new advance,,new advance,2400
+1712,H Gidion Malerbe,200,480,loan_raw_alpha_0374,375,H Gidion,Malerbe,1712,600,spell_kas_doc_0041:1:257,kas_doc_0041:1:257,new advance,,new advance,600
+1822,Isaac Manuel,9333.333333333334,22400,loan_raw_alpha_0375,376,Isaac,Manuel,1822,22400,spell_kas_doc_0135:1:389,kas_doc_0135:1:389,takeover of an existing debt,,takeover-transfer,22400
+1718,Claude Marais,300,720,loan_raw_alpha_0376,377,Claude,Marais,1718,900,spell_kas_doc_0047:1:301,kas_doc_0047:1:301,new advance,,new advance,900
+1694,Jan Margara,100,240,loan_raw_alpha_0377,378,Jan,Margara,1694,300,spell_kas_doc_0023:1:318,kas_doc_0023:1:318,new advance,,new advance,300
+1752,Christiaan Marick,1166.6666666666667,2800,loan_raw_alpha_0378,379,Christiaan,Marick,1752,2800,spell_kas_doc_0076:1:362,kas_doc_0076:1:362,new advance,,new advance,2800
+1709,Philip Markel,666.6666666666666,1599.9999999999998,loan_raw_alpha_0379,380,Philip,Markel,1709,2000,spell_kas_doc_0036:1:193,kas_doc_0036:1:193,new advance,,new advance,2000
+1694,Pouwel Maron,533.3333333333334,1280,loan_raw_alpha_0380,381,Pouwel,Maron,1694,1600,spell_kas_doc_0023:1:347,kas_doc_0023:1:347,new advance,,new advance,1600
+1739,Charl (de jonge) Marrais,200,480,loan_raw_alpha_0381,382,Charl (de jonge),Marrais,1739,600,,,unclear,,unclear,600
+1739,Ignatius Marrais,166.66666666666666,399.99999999999994,loan_raw_alpha_0382,383,Ignatius,Marrais,1739,500,spell_kas_doc_0063:1:370,kas_doc_0063:1:370,takeover of an existing debt,,takeover-transfer,500
+1741,Johannes Marrais (Charls soon),500,1200,loan_raw_alpha_0383,384,Johannes,Marrais (Charls soon),1741,1500,spell_kas_doc_0065:1:401,kas_doc_0065:1:401,new advance,kas_doc_0065:1:401,unclear,1500
+1820,James Marrison,1403.3333333333335,3368.0000000000005,loan_raw_alpha_0384,385,James,Marrison,1820,3368,spell_kas_doc_0133:1:254,kas_doc_0133:1:254,takeover of an existing debt,,takeover-transfer,3368
+1806,Christina Matthes,2333.3333333333335,5600,loan_raw_alpha_0385,386,Christina,Matthes,1806,5600,spell_kas_doc_0119:1:278,kas_doc_0119:1:278,takeover of an existing debt,,takeover-transfer,5600
+1796,Hendrik Greef Matthuijsz,4666.666666666667,11200,loan_raw_alpha_0386,387,Hendrik Greef,Matthuijsz,1796,11200,spell_kas_doc_0109:1:306,kas_doc_0109:1:306,new advance,kas_doc_0109:1:306,unclear,11200
+1801,Frans Mazijn,2333.3333333333335,5600,loan_raw_alpha_0387,388,Frans,Mazijn,1801,5600,spell_kas_doc_0114:1:315,kas_doc_0114:1:315,takeover of an existing debt,,takeover-transfer,5600
+1775,Anthonij Meegel,1338.3333333333335,3212.0000000000005,loan_raw_alpha_0388,389,Anthonij,Meegel,1775,3212,spell_kas_doc_0093:1:272,kas_doc_0093:1:272,takeover of an existing debt,,composite,3212
+1775,Anthonij Meegel,366.6666666666667,880,loan_raw_alpha_0389,390,Anthonij,Meegel,1775,880,spell_kas_doc_0093:1:272,kas_doc_0093:1:272,new advance,,new advance,880
+1747,Jacobus Meijburgh,1000,2400,loan_raw_alpha_0390,391,Jacobus,Meijburgh,1747,2400,spell_kas_doc_0071:1:354,kas_doc_0071:1:354,new advance,,new advance,2400
+1749,Willem Meijburgh,833.3333333333334,2000,loan_raw_alpha_0391,392,Willem,Meijburgh,1749,2000,spell_kas_doc_0073:1:385,kas_doc_0073:1:385,takeover of an existing debt,,takeover-transfer,2000
+1693,Gerrit Meijer,100,240,loan_raw_alpha_0392,393,Gerrit,Meijer,1693,300,spell_kas_doc_0022:1:319,kas_doc_0022:1:319,new advance,,new advance,300
+1713,Gerrit Meijer,666.6666666666666,1599.9999999999998,loan_raw_alpha_0393,394,Gerrit,Meijer,1713,2000,spell_kas_doc_0042:1:261,kas_doc_0042:1:261,new advance,,new advance,2000
+1715,Pieter Meijer,1000,2400,loan_raw_alpha_0394,395,Pieter,Meijer,1715,3000,spell_kas_doc_0044:1:285,kas_doc_0044:1:285,new advance,,new advance,3000
+1724,Catharina Elisabeth Meijer,1500,3600,loan_raw_alpha_0395,396,Catharina Elisabeth,Meijer,1724,4500,spell_kas_doc_0053:1:301,kas_doc_0053:1:301,new advance,,new advance,4500
+1740,Lucas Meijer,166.66666666666666,399.99999999999994,loan_raw_alpha_0396,397,Lucas,Meijer,1740,500,spell_kas_doc_0064:1:395,kas_doc_0064:1:395,new advance,,new advance,500
+1686,Willem Meijert,253.33333333333334,608,loan_raw_alpha_0397,398,Willem,Meijert,1686,760,spell_kas_doc_0015:1:70,kas_doc_0015:1:70,opening balance carried from an earlier book,,opening balance,760
+1688,Godfrid Meijhuijsen,333.3333333333333,799.9999999999999,loan_raw_alpha_0398,399,Godfrid,Meijhuijsen,1688,1000,spell_kas_doc_0017:1:334,kas_doc_0017:1:334,opening balance carried from an earlier book,,opening balance,1000
+1712,Philip Menard,500,1200,loan_raw_alpha_0399,400,Philip,Menard,1712,1500,spell_kas_doc_0041:1:263,kas_doc_0041:1:263,new advance,,new advance,1500
+1695,Rutgard Mentsing,1000,2400,loan_raw_alpha_0400,401,Rutgard,Mentsing,1695,3000,spell_kas_doc_0024:1:422,kas_doc_0024:1:422,new advance,,new advance,3000
+1812,Johannes Mentzer,2708.3333333333335,6500,loan_raw_alpha_0401,402,Johannes,Mentzer,1812,6500,spell_kas_doc_0125:1:316,kas_doc_0125:1:316,takeover of an existing debt,,takeover-transfer,6500
+1763,Johan Hendrik Merklijn,1416.6666666666667,3400,loan_raw_alpha_0402,403,Johan Hendrik,Merklijn,1763,3400,spell_kas_doc_0084:1:238,kas_doc_0084:1:238,opening balance carried from an earlier book,,opening balance,3400
+1701,Jesias Michielsz,266.6666666666667,640,loan_raw_alpha_0403,404,Jesias,Michielsz,1701,800,spell_kas_doc_0025:1:306,kas_doc_0025:1:306,opening balance carried from an earlier book,,opening balance,800
+1732,Andries Milet,1166.6666666666667,2800,loan_raw_alpha_0404,405,Andries,Milet,1732,3500,spell_kas_doc_0056:1:339,kas_doc_0056:1:339,new advance,,new advance,3500
+1758,Philip (de jonge) Minnaar,333.33333333333337,800.0000000000001,loan_raw_alpha_0405,406,Philip (de jonge),Minnaar,1758,800,spell_kas_doc_0082:1:393,kas_doc_0082:1:393,new advance,,unclear,800
+1763,Frederik Siegesmond Modeman,1407.9166666666667,3379,loan_raw_alpha_0406,407,Frederik Siegesmond,Modeman,1763,3379,spell_kas_doc_0084:1:179,kas_doc_0084:1:179,opening balance carried from an earlier book,kas_doc_0084:1:179,unclear,3379
+1804,Johan Godfried (jnr) Mokke,4127.916666666667,9907,loan_raw_alpha_0407,408,Johan Godfried (jnr),Mokke,1804,9907,spell_kas_doc_0117:1:269,kas_doc_0117:1:269,takeover of an existing debt,,unclear,9907
+1797,Hendrik Tobias Moller,4000,9600,loan_raw_alpha_0408,409,Hendrik Tobias,Moller,1797,9600,spell_kas_doc_0110:1:322,kas_doc_0110:1:322,new advance,,new advance,9600
+1763,Hans Didrik Moor,269.1666666666667,646,loan_raw_alpha_0409,410,Hans Didrik,Moor,1763,646,spell_kas_doc_0084:1:188,kas_doc_0084:1:188,opening balance carried from an earlier book,,opening balance,646
+1771,Hans Diederik Moor,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0410,411,Hans Diederik,Moor,1771,3200,spell_kas_doc_0089:1:266,kas_doc_0089:1:266,new advance,,new advance,3200
+1815,Adriaan Moorrees,2666.666666666667,6400.000000000001,loan_raw_alpha_0411,412,Adriaan,Moorrees,1815,6400,spell_kas_doc_0128:1:291,kas_doc_0128:1:291,takeover of an existing debt,,unclear,6400
+1775,Jan Casper Morgendaal,1666.6666666666667,4000,loan_raw_alpha_0412,413,Jan Casper,Morgendaal,1775,4000,spell_kas_doc_0093:1:276,kas_doc_0093:1:276,new advance,,new advance,4000
+1805,Beatrix Mos,100,240,loan_raw_alpha_0413,414,Beatrix,Mos,1805,240,spell_kas_doc_0118:1:287,kas_doc_0118:1:287,new advance,,new advance,240
+1749,Eva Alida Mos,666.6666666666667,1600.0000000000002,loan_raw_alpha_0414,415,Eva Alida,Mos,1749,1600,spell_kas_doc_0073:1:386,kas_doc_0073:1:386,new advance,,new advance,1600
+1686,Jan Mostert,36.666666666666664,87.99999999999999,loan_raw_alpha_0415,416,Jan,Mostert,1686,110,spell_kas_doc_0015:1:188,kas_doc_0015:1:188,opening balance carried from an earlier book,,opening balance,110
+1741,Gerrit Mostert,333.3333333333333,799.9999999999999,loan_raw_alpha_0416,417,Gerrit,Mostert,1741,1000,,,unclear,,unclear,1000
+1744,Gerrit Mostert,400,960,loan_raw_alpha_0417,418,Gerrit,Mostert,1744,960,spell_kas_doc_0066:1:399,kas_doc_0068:1:367,new advance,,new advance,960
+1748,Louis Mostert,1000,2400,loan_raw_alpha_0418,419,Louis,Mostert,1748,2400,spell_kas_doc_0072:1:369,kas_doc_0072:1:369,new advance,,unclear,2400
+1787,Bernardus Mostert,2000,4800,loan_raw_alpha_0419,420,Bernardus,Mostert,1787,4800,spell_kas_doc_0100:1:291,kas_doc_0100:1:291,new advance,,new advance,4800
+1686,Joan Mulder,200,480,loan_raw_alpha_0420,421,Joan,Mulder,1686,600,spell_kas_doc_0015:1:177,kas_doc_0015:1:177,opening balance carried from an earlier book,,opening balance,600
+1689,Hendrik Mulder,200,480,loan_raw_alpha_0421,422,Hendrik,Mulder,1689,600,spell_kas_doc_0017:1:318,kas_doc_0018:1:232,opening balance carried from an earlier book,,opening balance,600
+1691,Joan Mulder,666.6666666666666,1599.9999999999998,loan_raw_alpha_0422,423,Joan,Mulder,1691,2000,spell_kas_doc_0015:1:177,kas_doc_0020:1:135,new advance,,new advance,2000
+1731,Johannes Mulder,866.6666666666666,2080,loan_raw_alpha_0423,424,Johannes,Mulder,1731,2600,spell_kas_doc_0015:1:177,kas_doc_0055:1:193,opening balance carried from an earlier book,,opening balance,2600
+1738,Diederik Mulder,1066.6666666666667,2560,loan_raw_alpha_0424,425,Diederik,Mulder,1738,3200,spell_kas_doc_0062:1:350,kas_doc_0062:1:350,new advance,,new advance,3200
+1786,Jan Theunis Mulder,1425.8333333333335,3422.0000000000005,loan_raw_alpha_0425,426,Jan Theunis,Mulder,1786,3422,spell_kas_doc_0099:1:137,kas_doc_0099:1:137,opening balance carried from an earlier book,,opening balance,3422
+1747,Johannes Muller,666.6666666666667,1600.0000000000002,loan_raw_alpha_0426,427,Johannes,Muller,1747,1600,spell_kas_doc_0071:1:357,kas_doc_0071:1:357,new advance,,new advance,1600
+1811,Maria Jacoba Muller,2266.666666666667,5440.000000000001,loan_raw_alpha_0427,428,Maria Jacoba,Muller,1811,5440,spell_kas_doc_0124:1:311,kas_doc_0124:1:311,takeover of an existing debt,,takeover-transfer,5440
+1718,Jan Hendrik Munnik,666.6666666666666,1599.9999999999998,loan_raw_alpha_0428,429,Jan Hendrik,Munnik,1718,2000,spell_kas_doc_0047:1:308,kas_doc_0047:1:308,new advance,,new advance,2000
+1786,Jan Jacob Nahé,1666.6666666666667,4000,loan_raw_alpha_0429,430,Jan Jacob,Nahé,1786,4000,spell_kas_doc_0099:1:310,kas_doc_0099:1:310,new advance,,new advance,4000
+1701,Reijnier Laurensz: Nauta,333.3333333333333,799.9999999999999,loan_raw_alpha_0430,431,Reijnier Laurensz:,Nauta,1701,1000,spell_kas_doc_0025:1:370,kas_doc_0025:1:370,opening balance carried from an earlier book,,opening balance,1000
+1732,Geertruij Nauta,1000,2400,loan_raw_alpha_0431,432,Geertruij,Nauta,1732,3000,spell_kas_doc_0056:1:316,kas_doc_0056:1:316,new advance,,new advance,3000
+1694,Willem Nel,133.33333333333334,320,loan_raw_alpha_0432,433,Willem,Nel,1694,400,spell_kas_doc_0023:1:330,kas_doc_0023:1:330,new advance,,new advance,400
+1725,Jan Nel,333.3333333333333,799.9999999999999,loan_raw_alpha_0433,434,Jan,Nel,1725,1000,spell_kas_doc_0054:1:305,kas_doc_0054:1:305,new advance,,new advance,1000
+1731,Adriaan Nel,2016.6666666666667,4840,loan_raw_alpha_0434,435,Adriaan,Nel,1731,6050,spell_kas_doc_0055:1:121,kas_doc_0055:1:121,opening balance carried from an earlier book,kas_doc_0055:1:121;kas_doc_0055:1:310,unclear,6050
+1731,Adriaan Nel,666.6666666666666,1599.9999999999998,loan_raw_alpha_0435,436,Adriaan,Nel,1731,2000,spell_kas_doc_0055:1:310,kas_doc_0055:1:310,new advance,kas_doc_0055:1:121;kas_doc_0055:1:310,unclear,2000
+1731,Elias Nel,533.3333333333334,1280,loan_raw_alpha_0436,437,Elias,Nel,1731,1600,spell_kas_doc_0055:1:287,kas_doc_0055:1:287,new advance,,new advance,1600
+1757,Ferdinandus Nel,266.6666666666667,640,loan_raw_alpha_0437,438,Ferdinandus,Nel,1757,640,spell_kas_doc_0081:1:360,kas_doc_0081:1:360,new advance,,new advance,640
+1820,Johannes Marthinus Nieustad,2000,4800,loan_raw_alpha_0438,439,Johannes Marthinus,Nieustad,1820,4800,spell_kas_doc_0133:1:360,kas_doc_0133:1:360,takeover of an existing debt,,takeover-transfer,4800
+1732,Christiaan Nieuwhuijsen,3333.3333333333335,8000,loan_raw_alpha_0439,440,Christiaan,Nieuwhuijsen,1732,10000,spell_kas_doc_0056:1:333,kas_doc_0056:1:333,new advance,,unclear,10000
+1732,Jan Nieuwhuijsen,1000,2400,loan_raw_alpha_0440,441,Jan,Nieuwhuijsen,1732,3000,spell_kas_doc_0056:1:326,kas_doc_0056:1:326,new advance,,new advance,3000
+1800,Johannes Noordberg,2000,4800,loan_raw_alpha_0441,442,Johannes,Noordberg,1800,4800,spell_kas_doc_0113:1:322,kas_doc_0113:1:322,takeover of an existing debt,,takeover-transfer,4800
+1778,Johan Adam Nopak,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0442,443,Johan Adam,Nopak,1778,3200,spell_kas_doc_0096:1:290,kas_doc_0096:1:290,new advance,,new advance,3200
+1723,Anthonij Nortje,333.3333333333333,799.9999999999999,loan_raw_alpha_0443,444,Anthonij,Nortje,1723,1000,spell_kas_doc_0052:1:289,kas_doc_0052:1:289,opening balance carried from an earlier book,,opening balance,1000
+1724,Jan Nortje,400,960,loan_raw_alpha_0444,445,Jan,Nortje,1724,1200,spell_kas_doc_0053:1:314,kas_doc_0053:1:314,new advance,,new advance,1200
+1752,Willem Nusser,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0445,446,Willem,Nusser,1752,3200,spell_kas_doc_0076:1:369,kas_doc_0076:1:369,new advance,,new advance,3200
+1694,Cornelis Obitsz:,100,240,loan_raw_alpha_0446,447,Cornelis,Obitsz:,1694,300,spell_kas_doc_0023:1:321,kas_doc_0023:1:321,new advance,,new advance,300
+1745,Jan Odendaal,333.33333333333337,800.0000000000001,loan_raw_alpha_0447,448,Jan,Odendaal,1745,800,,,unclear,,unclear,800
+1717,Willem Odendael,333.3333333333333,799.9999999999999,loan_raw_alpha_0448,449,Willem,Odendael,1717,1000,spell_kas_doc_0046:1:329,kas_doc_0046:1:329,new advance,,new advance,1000
+1808,Maria Oelofse,6000,14400,loan_raw_alpha_0449,450,Maria,Oelofse,1808,14400,spell_kas_doc_0121:1:307,kas_doc_0121:1:307,takeover of an existing debt,,takeover-transfer,14400
+1692,Andries Oelofsz:,133.33333333333334,320,loan_raw_alpha_0450,451,Andries,Oelofsz:,1692,400,spell_kas_doc_0021:1:276,kas_doc_0021:1:276,new advance,,new advance,400
+1709,(Weduwe) Oelofsz:,200,480,loan_raw_alpha_0451,452,(Weduwe),Oelofsz:,1709,600 + 180,,,unclear,,unclear,600
+1758,Leendert Oloffsz,666.6666666666667,1600.0000000000002,loan_raw_alpha_0452,453,Leendert,Oloffsz,1758,1600,spell_kas_doc_0082:1:386,kas_doc_0082:1:386,new advance,,new advance,1600
+1799,Jan Janze Oostendorp,3333.3333333333335,8000,loan_raw_alpha_0453,454,Jan Janze,Oostendorp,1799,8000,spell_kas_doc_0112:1:332,kas_doc_0112:1:332,takeover of an existing debt,,takeover-transfer,8000
+1739,Urbanus Ouwerman,333.3333333333333,799.9999999999999,loan_raw_alpha_0454,455,Urbanus,Ouwerman,1739,1000,spell_kas_doc_0063:1:380,kas_doc_0063:1:380,takeover of an existing debt,,takeover-transfer,1000
+1692,Helmert Paal,50,120,loan_raw_alpha_0455,456,Helmert,Paal,1692,150,spell_kas_doc_0021:1:283,kas_doc_0021:1:283,new advance,,new advance,150
+1709,Jacob Paassen,100,240,loan_raw_alpha_0456,457,Jacob,Paassen,1709,300,spell_kas_doc_0036:1:184,kas_doc_0036:1:184,new advance,,new advance,300
+1731,Laurens Paling,116.66666666666667,280,loan_raw_alpha_0457,458,Laurens,Paling,1731,350,spell_kas_doc_0036:1:190,kas_doc_0055:1:256,opening balance carried from an earlier book,,opening balance,350
+1713,Harme Palmer,333.3333333333333,799.9999999999999,loan_raw_alpha_0458,459,Harme,Palmer,1713,1000,spell_kas_doc_0042:1:267,kas_doc_0042:1:267,new advance,,new advance,1000
+1701,Herman Palmers,100,240,loan_raw_alpha_0459,460,Herman,Palmers,1701,300,spell_kas_doc_0022:1:332,kas_doc_0025:1:224,opening balance carried from an earlier book,,opening balance,300
+1811,Christiaan Lambertus Pas,1000,2400,loan_raw_alpha_0460,461,Christiaan Lambertus,Pas,1811,2400,spell_kas_doc_0124:1:291,kas_doc_0124:1:291,takeover of an existing debt,,takeover-transfer,2400
+1786,Willem Paulsen,333.33333333333337,800.0000000000001,loan_raw_alpha_0461,462,Willem,Paulsen,1786,800,spell_kas_doc_0099:1:303,kas_doc_0099:1:303,new advance,,new advance,800
+1791,Christiaan Hendrik Paulsen,333.33333333333337,800.0000000000001,loan_raw_alpha_0462,463,Christiaan Hendrik,Paulsen,1791,800,spell_kas_doc_0104:1:277,kas_doc_0104:1:277,takeover of an existing debt,,takeover-transfer,800
+1694,Marten Pausion,466.6666666666667,1120,loan_raw_alpha_0463,464,Marten,Pausion,1694,1400,spell_kas_doc_0023:1:325,kas_doc_0023:1:325,new advance,,new advance,1400
+1747,Michiel Pens,1500,3600,loan_raw_alpha_0464,465,Michiel,Pens,1747,3600,spell_kas_doc_0071:1:344,kas_doc_0071:1:344,new advance,,new advance,3600
+1800,Michiel Pentz,3333.3333333333335,8000,loan_raw_alpha_0465,466,Michiel,Pentz,1800,8000,spell_kas_doc_0113:1:318,kas_doc_0113:1:318,new advance,,new advance,8000
+1812,Michiel Frederik Pentz,3333.3333333333335,8000,loan_raw_alpha_0466,467,Michiel Frederik,Pentz,1812,8000,spell_kas_doc_0125:1:320,kas_doc_0125:1:320,new advance,kas_doc_0125:1:320,unclear,8000
+1817,Johan Frederik Pentz,3333.3333333333335,8000,loan_raw_alpha_0467,468,Johan Frederik,Pentz,1817,8000,,,unclear,,unclear,8000
+1825,Petrus Johannes Pentz,3333.3333333333335,8000,loan_raw_alpha_0468,469,Petrus Johannes,Pentz,1825,8000,spell_kas_doc_0138:1:357,kas_doc_0138:1:357,new advance,,new advance,8000
+1693,Hendrik Percijn,200,480,loan_raw_alpha_0469,470,Hendrik,Percijn,1693,600,spell_kas_doc_0022:1:326,kas_doc_0022:1:326,takeover of an existing debt,,takeover-transfer,600
+1772,Christiaan Daniel Persoon,2000,4800,loan_raw_alpha_0470,471,Christiaan Daniel,Persoon,1772,4800,spell_kas_doc_0090:1:294,kas_doc_0090:1:294,new advance,,new advance,4800
+1776,Christiaan Daniel Persoon,1000,2400,loan_raw_alpha_0471,472,Christiaan Daniel,Persoon,1776,2400,spell_kas_doc_0094:1:280,kas_doc_0094:1:280,new advance,,new advance,2400
+1816,Robert Philips,4000,9600,loan_raw_alpha_0472,473,Robert,Philips,1816,9600,spell_kas_doc_0129:1:335,kas_doc_0129:1:335,takeover of an existing debt,,takeover-transfer,9600
+1764,Philip Phoks,1010.4166666666667,2425,loan_raw_alpha_0473,474,Philip,Phoks,1764,2425,spell_kas_doc_0085:1:315,kas_doc_0085:1:315,takeover of an existing debt,,takeover-transfer,2425
+1814,Jacobus Frederik Gerhardus Pietersen,3333.3333333333335,8000,loan_raw_alpha_0474,475,Jacobus Frederik Gerhardus,Pietersen,1814,8000,spell_kas_doc_0127:1:323,kas_doc_0127:1:323,takeover of an existing debt,,takeover-transfer,8000
+1693,Joost en Borgert Pietersz,200,480,loan_raw_alpha_0475,476,Joost en Borgert,Pietersz,1693,600,spell_kas_doc_0022:1:301,kas_doc_0022:1:301,new advance,,new advance,600
+1745,Barend Pietersz,466.6666666666667,1120,loan_raw_alpha_0476,477,Barend,Pietersz,1745,1120,spell_kas_doc_0069:1:386,kas_doc_0069:1:386,new advance,,new advance,1120
+1763,Barend Pietersz,700,1680,loan_raw_alpha_0477,478,Barend,Pietersz,1763,1680,spell_kas_doc_0084:1:316,kas_doc_0084:1:316,new advance,,new advance,1680
+1692,Johannes Pijffer,133.33333333333334,320,loan_raw_alpha_0478,479,Johannes,Pijffer,1692,400,spell_kas_doc_0021:1:304,kas_doc_0021:1:304,new advance,,new advance,400
+1747,Jeromius Pirman,706.6666666666667,1696.0000000000002,loan_raw_alpha_0479,480,Jeromius,Pirman,1747,1696,spell_kas_doc_0070:1:299,kas_doc_0071:1:281,opening balance carried from an earlier book,kas_doc_0071:1:281,unclear,1696
+1711,Johannes Pithius,66.66666666666667,160,loan_raw_alpha_0480,481,Johannes,Pithius,1711,200,,,unclear,,unclear,200
+1692,Jacob Plenius,200,480,loan_raw_alpha_0481,482,Jacob,Plenius,1692,600,spell_kas_doc_0021:1:290,kas_doc_0021:1:290,new advance,,new advance,600
+1716,Hendrik Plooij,500,1200,loan_raw_alpha_0482,483,Hendrik,Plooij,1716,1500,spell_kas_doc_0045:1:295,kas_doc_0045:1:295,new advance,,new advance,1500
+1741,Willem Pool,666.6666666666666,1599.9999999999998,loan_raw_alpha_0483,484,Willem,Pool,1741,2000,spell_kas_doc_0065:1:396,kas_doc_0065:1:396,new advance,,new advance,2000
+1724,Beatrix Potgieter,333.3333333333333,799.9999999999999,loan_raw_alpha_0484,485,Beatrix,Potgieter,1724,1000,spell_kas_doc_0053:1:304,kas_doc_0053:1:304,takeover of an existing debt,,takeover-transfer,1000
+1688,Diderik Potter,150,360,loan_raw_alpha_0485,486,Diderik,Potter,1688,450,spell_kas_doc_0017:1:104,kas_doc_0017:1:104,opening balance carried from an earlier book,,opening balance,450
+1812,Coenraad Christoffel Prediger,3333.3333333333335,8000,loan_raw_alpha_0486,487,Coenraad Christoffel,Prediger,1812,8000,spell_kas_doc_0125:1:330,kas_doc_0125:1:330,takeover of an existing debt,,takeover-transfer,8000
+1686,Joan Pretorius,266.6666666666667,640,loan_raw_alpha_0487,488,Joan,Pretorius,1686,800,spell_kas_doc_0015:1:145,kas_doc_0015:1:145,opening balance carried from an earlier book,,opening balance,800
+1731,Hendrik Pretorius,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0488,489,Hendrik,Pretorius,1731,4000,spell_kas_doc_0055:1:307,kas_doc_0055:1:307,new advance,,new advance,4000
+1733,Geertruij Pretorius,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0489,490,Geertruij,Pretorius,1733,4000,spell_kas_doc_0057:1:333,kas_doc_0057:1:333,takeover of an existing debt,,takeover-transfer,4000
+1820,Willem Procter,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0490,491,Willem,Procter,1820,3200,spell_kas_doc_0133:1:340,kas_doc_0133:1:340,takeover of an existing debt,kas_doc_0133:1:340,unclear,3200
+1713,Jasper Raats,200,480,loan_raw_alpha_0491,492,Jasper,Raats,1713,600,spell_kas_doc_0042:1:258,kas_doc_0042:1:258,new advance,,new advance,600
+1716,Jasper Raats,200,480,loan_raw_alpha_0492,493,Jasper,Raats,1716,600,spell_kas_doc_0045:1:298,kas_doc_0045:1:298,new advance,kas_doc_0045:1:237;kas_doc_0045:1:298,unclear,600
+1735,Christiaan Rabe,2333.3333333333335,5600,loan_raw_alpha_0493,494,Christiaan,Rabe,1735,7000,spell_kas_doc_0059:1:352,kas_doc_0059:1:352,new advance,,new advance,7000
+1718,Jurgen Radijn,200,480,loan_raw_alpha_0494,495,Jurgen,Radijn,1718,600,spell_kas_doc_0047:1:298,kas_doc_0047:1:298,takeover of an existing debt,,takeover-transfer,600
+1759,Jan Arend Redecker,600,1440,loan_raw_alpha_0495,496,Jan Arend,Redecker,1759,1440,spell_kas_doc_0083:1:393,kas_doc_0083:1:393,new advance,,new advance,1440
+1775,August Redel,2000,4800,loan_raw_alpha_0496,497,August,Redel,1775,4800,spell_kas_doc_0093:1:283,kas_doc_0093:1:283,new advance,,unclear,4800
+1813,Petrus Johannes Redelinghuis,3333.3333333333335,8000,loan_raw_alpha_0497,498,Petrus Johannes,Redelinghuis,1813,8000,spell_kas_doc_0126:1:319,kas_doc_0126:1:319,takeover of an existing debt,,takeover-transfer,8000
+1823,Hendrik Reinhardt,1666.6666666666667,4000,loan_raw_alpha_0498,499,Hendrik,Reinhardt,1823,4000,spell_kas_doc_0136:1:360,kas_doc_0136:1:360,takeover of an existing debt,,takeover-transfer,4000
+1714,Francois Retief,166.66666666666666,399.99999999999994,loan_raw_alpha_0499,500,Francois,Retief,1714,500,spell_kas_doc_0043:1:305,kas_doc_0043:1:305,new advance,,new advance,500
+1686,Jan Rigman,100,240,loan_raw_alpha_0500,501,Jan,Rigman,1686,300,spell_kas_doc_0015:1:200,kas_doc_0015:1:200,opening balance carried from an earlier book,,opening balance,300
+1756,Jochem Rijkheer,1166.6666666666667,2800,loan_raw_alpha_0501,502,Jochem,Rijkheer,1756,2800,spell_kas_doc_0080:1:361,kas_doc_0080:1:361,new advance,,new advance,2800
+1748,Charl Christoff Rijkvoet,1000,2400,loan_raw_alpha_0502,503,Charl Christoff,Rijkvoet,1748,2400,spell_kas_doc_0072:1:346,kas_doc_0072:1:346,new advance,kas_doc_0072:1:346,unclear,2400
+1799,Johan Diederik Christoph Rijnhard,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0503,504,Johan Diederik Christoph,Rijnhard,1799,3200,spell_kas_doc_0112:1:329,kas_doc_0112:1:329,takeover of an existing debt,,takeover-transfer,3200
+1770,Johannes Rode,2000,4800,loan_raw_alpha_0504,505,Johannes,Rode,1770,4800,spell_kas_doc_0089:1:193,kas_doc_0089:1:193,opening balance carried from an earlier book,,ledger year missing,4800
+1774,Johannes Roep,1133.3333333333335,2720.0000000000005,loan_raw_alpha_0505,506,Johannes,Roep,1774,2720,spell_kas_doc_0092:1:276,kas_doc_0092:1:276,takeover of an existing debt,,takeover-transfer,2720
+1715,Gerrit Romont,666.6666666666666,1599.9999999999998,loan_raw_alpha_0506,507,Gerrit,Romont,1715,2000,spell_kas_doc_0044:1:288,kas_doc_0044:1:288,new advance,,unclear,2000
+1758,Jan Christiaan Roode,1200,2880,loan_raw_alpha_0507,508,Jan Christiaan,Roode,1758,2880,spell_kas_doc_0082:1:396,kas_doc_0082:1:396,opening balance carried from an earlier book,,opening balance,2880
+1758,Gijsbert Roos,888.3333333333334,2132,loan_raw_alpha_0508,509,Gijsbert,Roos,1758,2132,spell_kas_doc_0082:1:384,kas_doc_0082:1:384,takeover of an existing debt,,takeover-transfer,2132
+1750,Otto Willem Rootenburgh,186.66666666666669,448.00000000000006,loan_raw_alpha_0509,510,Otto Willem,Rootenburgh,1750,448,spell_kas_doc_0074:1:356,kas_doc_0074:1:356,opening balance carried from an earlier book,,opening balance,448
+1774,Domingo Rosa,333.33333333333337,800.0000000000001,loan_raw_alpha_0510,511,Domingo,Rosa,1774,800,spell_kas_doc_0092:1:269,kas_doc_0092:1:269,new advance,,new advance,800
+1797,Henrij Roselt,2000,4800,loan_raw_alpha_0511,512,Henrij,Roselt,1797,4800,spell_kas_doc_0110:1:332,kas_doc_0110:1:332,takeover of an existing debt,,takeover-transfer,4800
+1752,Gabriel Rossouw,400,960,loan_raw_alpha_0512,513,Gabriel,Rossouw,1752,960,spell_kas_doc_0076:1:366,kas_doc_0076:1:366,new advance,,new advance,960
+1798,Gideon Rossouw,1666.6666666666667,4000,loan_raw_alpha_0513,514,Gideon,Rossouw,1798,4000,spell_kas_doc_0111:1:321,kas_doc_0111:1:321,new advance,,new advance,4000
+1815,Pieter Rossouw,1666.6666666666667,4000,loan_raw_alpha_0514,515,Pieter,Rossouw,1815,4000,spell_kas_doc_0128:1:344,kas_doc_0128:1:344,takeover of an existing debt,kas_doc_0128:1:344,unclear,4000
+1803,Anna Rotteveel,2000,4800,loan_raw_alpha_0515,516,Anna,Rotteveel,1803,4800,spell_kas_doc_0116:1:301,kas_doc_0116:1:301,takeover of an existing debt,,takeover-transfer,4800
+1690,Barbara Rottinga,200,480,loan_raw_alpha_0516,517,Barbara,Rottinga,1690,600,spell_kas_doc_0018:1:338,kas_doc_0019:1:202,opening balance carried from an earlier book,,opening balance,600
+1731,Pieter Roux,470.6666666666667,1129.6,loan_raw_alpha_0517,518,Pieter,Roux,1731,1412,spell_kas_doc_0055:1:269,kas_doc_0055:1:269,opening balance carried from an earlier book,,opening balance,1412
+1732,Paul Roux,1000,2400,loan_raw_alpha_0518,519,Paul,Roux,1732,3000,spell_kas_doc_0056:1:329,kas_doc_0056:1:329,new advance,,new advance,3000
+1815,Paul Roux,5000,12000,loan_raw_alpha_0519,520,Paul,Roux,1815,12000,spell_kas_doc_0128:1:350,kas_doc_0128:1:350,new advance,,unclear,12000
+1814,Robert Row,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0520,521,Robert,Row,1814,3200,spell_kas_doc_0127:1:306,kas_doc_0127:1:306,takeover of an existing debt,,takeover-transfer,3200
+1734,Willem Rubeeck,666.6666666666666,1599.9999999999998,loan_raw_alpha_0521,522,Willem,Rubeeck,1734,2000,spell_kas_doc_0058:1:338,kas_doc_0058:1:338,new advance,kas_doc_0058:1:338,unclear,2000
+1695,P:r Rupenaar,66.66666666666667,160,loan_raw_alpha_0522,523,P:r,Rupenaar,1695,200,spell_kas_doc_0024:1:414,kas_doc_0024:1:414,new advance,,new advance,200
+1748,Abraham Russouw,1666.6666666666667,4000,loan_raw_alpha_0523,524,Abraham,Russouw,1748,4000,spell_kas_doc_0072:1:382,kas_doc_0072:1:382,new advance,,new advance,4000
+1818,Nicolaas Russouw,2333.3333333333335,5600,loan_raw_alpha_0524,525,Nicolaas,Russouw,1818,5600,spell_kas_doc_0131:1:348,kas_doc_0131:1:348,takeover of an existing debt,kas_doc_0131:1:348,unclear,5600
+1806,Fredrik Russouw (Nic:sz),2333.3333333333335,5600,loan_raw_alpha_0525,526,Fredrik,Russouw (Nic:sz),1806,5600,spell_kas_doc_0119:1:299,kas_doc_0119:1:299,takeover of an existing debt,,takeover-transfer,5600
+1786,Jan Jurgen Sausman,3987.5,9570,loan_raw_alpha_0526,527,Jan Jurgen,Sausman,1786,9570,spell_kas_doc_0099:1:115,kas_doc_0099:1:115,opening balance carried from an earlier book,,opening balance,9570
+1719,Pieter Andries Sax,100,240,loan_raw_alpha_0527,528,Pieter Andries,Sax,1719,300,spell_kas_doc_0047:1:312,kas_doc_0048:1:291,opening balance carried from an earlier book,kas_doc_0048:1:291,unclear,300
+1686,Willem Schalk,133.33333333333334,320,loan_raw_alpha_0528,529,Willem,Schalk,1686,400,spell_kas_doc_0015:1:152,kas_doc_0015:1:152,opening balance carried from an earlier book,,opening balance,400
+1718,Hendrik Scheffer,200,480,loan_raw_alpha_0529,530,Hendrik,Scheffer,1718,600,spell_kas_doc_0047:1:313,kas_doc_0047:1:313,new advance,,new advance,600
+1715,Joost Schenk,666.6666666666666,1599.9999999999998,loan_raw_alpha_0530,531,Joost,Schenk,1715,2000,spell_kas_doc_0044:1:279,kas_doc_0044:1:279,new advance,,new advance,2000
+1824,Frederik Schenk,4000,9600,loan_raw_alpha_0531,532,Frederik,Schenk,1824,9600,spell_kas_doc_0137:1:362,kas_doc_0137:1:362,takeover of an existing debt,kas_doc_0137:1:362,unclear,9600
+1740,Jurgen Schoeman,3280,7872,loan_raw_alpha_0532,533,Jurgen,Schoeman,1740,9840,spell_kas_doc_0064:1:411,kas_doc_0064:1:411,takeover of an existing debt,,takeover-transfer,9840
+1805,Bartholomeus (de oude) Schonk,5000,12000,loan_raw_alpha_0533,534,Bartholomeus (de oude),Schonk,1805,12000,spell_kas_doc_0118:1:276,kas_doc_0118:1:276,takeover of an existing debt,kas_doc_0118:1:276,unclear,12000
+1772,Bartholomeus Schonke,2666.666666666667,6400.000000000001,loan_raw_alpha_0534,535,Bartholomeus,Schonke,1772,6400,spell_kas_doc_0090:1:291,kas_doc_0090:1:291,new advance,,new advance,6400
+1734,Jan Jurgen Schreuder,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0535,536,Jan Jurgen,Schreuder,1734,4000,spell_kas_doc_0058:1:351,kas_doc_0058:1:351,new advance,,new advance,4000
+1755,Jan Frederik Schreuder,1000,2400,loan_raw_alpha_0536,537,Jan Frederik,Schreuder,1755,2400,spell_kas_doc_0079:1:356,kas_doc_0079:1:356,new advance,kas_doc_0079:1:356,unclear,2400
+,Ferdinand Hendrik Schultzer,,,loan_raw_alpha_0537,538,Ferdinand Hendrik,Schultzer,,,,,unclear,,ledger year missing,
+1740,George Schuster,910.6666666666666,2185.6,loan_raw_alpha_0538,539,George,Schuster,1740,2732,spell_kas_doc_0064:1:391,kas_doc_0064:1:391,takeover of an existing debt,kas_doc_0064:1:391,unclear,2732
+1786,Johan Albrecht Schuts,2067.916666666667,4963.000000000001,loan_raw_alpha_0539,540,Johan Albrecht,Schuts,1786,4963,spell_kas_doc_0099:1:123,kas_doc_0099:1:123,opening balance carried from an earlier book,,opening balance,4963
+1772,Nicolaas Serteijn,1666.6666666666667,4000,loan_raw_alpha_0540,541,Nicolaas,Serteijn,1772,4000,spell_kas_doc_0090:1:277,kas_doc_0090:1:277,new advance,,new advance,4000
+1721,Daniel Sevenhoven,133.33333333333334,320,loan_raw_alpha_0541,542,Daniel,Sevenhoven,1721,400,spell_kas_doc_0045:1:301,kas_doc_0050:1:172,opening balance carried from an earlier book,,opening balance,400
+1821,Barnabus Shaw,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0542,543,Barnabus,Shaw,1821,3200,spell_kas_doc_0134:1:348,kas_doc_0134:1:348,takeover of an existing debt,kas_doc_0134:1:348,unclear,3200
+1693,Jan Siek,66.66666666666667,160,loan_raw_alpha_0543,544,Jan,Siek,1693,200,spell_kas_doc_0022:1:308,kas_doc_0022:1:308,new advance,,new advance,200
+1717,Sebastiaen Sigismund,333.3333333333333,799.9999999999999,loan_raw_alpha_0544,545,Sebastiaen,Sigismund,1717,1000,spell_kas_doc_0046:1:300,kas_doc_0046:1:300,takeover of an existing debt,,takeover-transfer,1000
+1718,Floris Slabbarts,233.33333333333334,560,loan_raw_alpha_0545,546,Floris,Slabbarts,1718,700,spell_kas_doc_0047:1:317,kas_doc_0047:1:317,new advance,,new advance,700
+1751,Jan Jurgen Smal,2310.416666666667,5545.000000000001,loan_raw_alpha_0546,547,Jan Jurgen,Smal,1751,5545,spell_kas_doc_0075:1:392,kas_doc_0075:1:392,takeover of an existing debt,,takeover-transfer,5545
+1757,Jan Marten Smalberger,500,1200,loan_raw_alpha_0547,548,Jan Marten,Smalberger,1757,1200,spell_kas_doc_0081:1:370,kas_doc_0081:1:370,new advance,,unclear,1200
+1739,Baarent Smit,433.3333333333333,1040,loan_raw_alpha_0548,549,Baarent,Smit,1739,1300,spell_kas_doc_0063:1:390,kas_doc_0063:1:390,new advance,,unclear,1300
+1763,Marthinus Laurens Smit,1336.6666666666667,3208,loan_raw_alpha_0549,550,Marthinus Laurens,Smit,1763,*3208,spell_kas_doc_0084:1:265,kas_doc_0084:1:265,opening balance carried from an earlier book,,opening balance,3208
+1789,Daniël Hendrik Smit,727.5,1746,loan_raw_alpha_0550,551,Daniël Hendrik,Smit,1789,1746,spell_kas_doc_0102:1:301,kas_doc_0102:1:301,takeover of an existing debt,,takeover-transfer,1746
+1792,Marthinus Laurens Smit,2333.3333333333335,5600,loan_raw_alpha_0551,552,Marthinus Laurens,Smit,1792,5600,spell_kas_doc_0105:1:272,kas_doc_0105:1:272,new advance,,new advance,5600
+1711,Lambert Smit,233.33333333333334,560,loan_raw_alpha_0552,553,Lambert,Smit,1711,700,,,unclear,,unclear,700
+1691,Hans Hendrik Smith,100,240,loan_raw_alpha_0553,554,Hans Hendrik,Smith,1691,300,spell_kas_doc_0020:1:244,kas_doc_0020:1:244,takeover of an existing debt,kas_doc_0020:1:244,unclear,300
+1745,Barend Smith,1000,2400,loan_raw_alpha_0554,555,Barend,Smith,1745,2400,spell_kas_doc_0069:1:389,kas_doc_0069:1:389,new advance,,new advance,2400
+1815,Cornelis Hendrik Smith,4000,9600,loan_raw_alpha_0555,556,Cornelis Hendrik,Smith,1815,9600,spell_kas_doc_0128:1:337,kas_doc_0128:1:337,takeover of an existing debt,,takeover-transfer,9600
+1742,Nicolaas Smuts,333.3333333333333,799.9999999999999,loan_raw_alpha_0556,557,Nicolaas,Smuts,1742,1000,spell_kas_doc_0066:1:395,kas_doc_0066:1:395,new advance,,new advance,1000
+1747,Michiel Smuts,833.3333333333334,2000,loan_raw_alpha_0557,558,Michiel,Smuts,1747,2000,spell_kas_doc_0071:1:347,kas_doc_0071:1:347,new advance,,new advance,2000
+1821,Jacobus Johannes Smuts,2000,4800,loan_raw_alpha_0558,559,Jacobus Johannes,Smuts,1821,4800,spell_kas_doc_0134:1:363,kas_doc_0134:1:363,takeover of an existing debt,,takeover-transfer,4800
+1823,Johannes Adriaan Smuts,3333.3333333333335,8000,loan_raw_alpha_0559,560,Johannes Adriaan,Smuts,1823,8000,spell_kas_doc_0136:1:355,kas_doc_0136:1:355,new advance,,new advance,8000
+1686,Hendrik Sneewint,340,816,loan_raw_alpha_0560,561,Hendrik,Sneewint,1686,1020,spell_kas_doc_0015:1:90,kas_doc_0015:1:90,opening balance carried from an earlier book,,opening balance,1020
+1759,Jan Hendrik Snijder,333.33333333333337,800.0000000000001,loan_raw_alpha_0561,562,Jan Hendrik,Snijder,1759,800,spell_kas_doc_0083:1:376,kas_doc_0083:1:376,new advance,kas_doc_0083:1:376,unclear,800
+1806,Petrus Coenrad Sousman,2666.666666666667,6400.000000000001,loan_raw_alpha_0562,563,Petrus Coenrad,Sousman,1806,6400,spell_kas_doc_0119:1:281,kas_doc_0119:1:281,takeover of an existing debt,kas_doc_0119:1:281,unclear,6400
+1809,George Wolfgang Spengler,2000,4800,loan_raw_alpha_0563,564,George Wolfgang,Spengler,1809,4800,spell_kas_doc_0122:1:304,kas_doc_0122:1:304,takeover of an existing debt,,takeover-transfer,4800
+1778,Philip Peter Spies,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0564,565,Philip Peter,Spies,1778,3200,spell_kas_doc_0096:1:297,kas_doc_0096:1:297,new advance,,new advance,3200
+1766,Nicolaas Springer,1013.3333333333334,2432,loan_raw_alpha_0565,566,Nicolaas,Springer,1766,2432,spell_kas_doc_0086:1:252,kas_doc_0086:1:252,opening balance carried from an earlier book,,opening balance,2432
+1766,Jurg Wolfgang Springler,421.6666666666667,1012,loan_raw_alpha_0566,567,Jurg Wolfgang,Springler,1766,1012,spell_kas_doc_0086:1:295,kas_doc_0086:1:295,unclear,,unclear,1012
+1764,Johan George Staadelaar,3000,7200,loan_raw_alpha_0567,568,Johan George,Staadelaar,1764,7200,spell_kas_doc_0085:1:316,kas_doc_0085:1:316,new advance,,new advance,7200
+1739,Cornelis Pietersz Stapper,666.6666666666666,1599.9999999999998,loan_raw_alpha_0568,569,Cornelis Pietersz,Stapper,1739,2000,spell_kas_doc_0063:1:386,kas_doc_0063:1:386,new advance,,new advance,2000
+1777,Johan Gotlob Stegman,2333.3333333333335,5600,loan_raw_alpha_0569,570,Johan Gotlob,Stegman,1777,5600,spell_kas_doc_0095:1:296,kas_doc_0095:1:296,new advance,kas_doc_0095:1:296,unclear,5600
+1817,Johan George Steidler,9333.333333333334,22400,loan_raw_alpha_0570,571,Johan George,Steidler,1817,22400,spell_kas_doc_0130:1:331,kas_doc_0130:1:331,takeover of an existing debt,kas_doc_0130:1:331,unclear,22400
+1809,Catharina Johanna? Steijdler,333.33333333333337,800.0000000000001,loan_raw_alpha_0571,572,Catharina Johanna?,Steijdler,1809,800,spell_kas_doc_0122:1:311,kas_doc_0122:1:311,takeover of an existing debt,kas_doc_0122:1:311,unclear,800
+1686,Douwes Gerbrantz Steijn,50,120,loan_raw_alpha_0572,573,Douwes Gerbrantz,Steijn,1686,150,,,unclear,,unclear,150
+1712,Jacobus Steijn,500,1200,loan_raw_alpha_0573,574,Jacobus,Steijn,1712,1500,spell_kas_doc_0041:1:260,kas_doc_0041:1:260,new advance,,new advance,1500
+1731,Jacobus Steijn,1260,3024,loan_raw_alpha_0574,575,Jacobus,Steijn,1731,3780,spell_kas_doc_0041:1:260,kas_doc_0055:1:197,opening balance carried from an earlier book,,opening balance,3780
+1810,Michiel Stephanus,4000,9600,loan_raw_alpha_0575,576,Michiel,Stephanus,1810,9600,spell_kas_doc_0123:1:306,kas_doc_0123:1:306,takeover of an existing debt,,takeover-transfer,9600
+1687,Jan Stevensz,200,480,loan_raw_alpha_0576,577,Jan,Stevensz,1687,600,spell_kas_doc_0016:1:55,kas_doc_0016:1:55,new advance,,new advance,600
+1711,Jan Cornelisz Stip,133.33333333333334,320,loan_raw_alpha_0577,578,Jan Cornelisz,Stip,1711,400,spell_kas_doc_0038:1:200,kas_doc_0038:1:200,new advance,,new advance,400
+1722,Jan Jacob Stokvliet,1000,2400,loan_raw_alpha_0578,579,Jan Jacob,Stokvliet,1722,3000,spell_kas_doc_0051:1:303,kas_doc_0051:1:303,new advance,,new advance,3000
+1724,Jan Jacob Stokvliet,2666.6666666666665,6399.999999999999,loan_raw_alpha_0579,580,Jan Jacob,Stokvliet,1724,8000,spell_kas_doc_0051:1:303,kas_doc_0053:1:250,new advance,,new advance,8000
+1786,Johanna Dorothea Stol,5333.333333333334,12800.000000000002,loan_raw_alpha_0580,581,Johanna Dorothea,Stol,1786,12800,spell_kas_doc_0099:1:313,kas_doc_0099:1:313,new advance,,new advance,12800
+1811,Joachim Willem Stoll,8000,19200,loan_raw_alpha_0581,582,Joachim Willem,Stoll,1811,19200,spell_kas_doc_0124:1:314,kas_doc_0124:1:314,takeover of an existing debt,,takeover-transfer,19200
+1721,Jan Gerritsz stoots,1000,2400,loan_raw_alpha_0582,583,Jan Gerritsz,stoots,1721,3000,spell_kas_doc_0050:1:324,kas_doc_0050:1:324,new advance,,new advance,3000
+1775,Pieter Streijdom,1666.6666666666667,4000,loan_raw_alpha_0583,584,Pieter,Streijdom,1775,4000,spell_kas_doc_0093:1:280,kas_doc_0093:1:280,new advance,,new advance,4000
+1691,Joost Strijdom,200,480,loan_raw_alpha_0584,585,Joost,Strijdom,1691,600,spell_kas_doc_0020:1:247,kas_doc_0020:1:247,new advance,,new advance,600
+1712,Mathijs Strijdom,333.3333333333333,799.9999999999999,loan_raw_alpha_0585,586,Mathijs,Strijdom,1712,1000,spell_kas_doc_0041:1:253,kas_doc_0041:1:253,new advance,,new advance,1000
+1739,Matthuijs Strijdom,233.33333333333334,560,loan_raw_alpha_0586,587,Matthuijs,Strijdom,1739,700,spell_kas_doc_0063:1:366,kas_doc_0063:1:366,takeover of an existing debt,kas_doc_0063:1:366,unclear,700
+1740,Daniel Strijdom,166.66666666666666,399.99999999999994,loan_raw_alpha_0587,588,Daniel,Strijdom,1740,500,spell_kas_doc_0064:1:398,kas_doc_0064:1:398,new advance,,new advance,500
+1748,Hendrik Strijdom,1000,2400,loan_raw_alpha_0588,589,Hendrik,Strijdom,1748,2400,spell_kas_doc_0072:1:369,kas_doc_0072:1:369,new advance,,unclear,2400
+1779,Christiaan Andreas Strom,2666.666666666667,6400.000000000001,loan_raw_alpha_0589,590,Christiaan Andreas,Strom,1779,6400,spell_kas_doc_0097:1:307,kas_doc_0097:1:307,new advance,kas_doc_0097:1:307,unclear,6400
+1806,Simon Stronk,3333.3333333333335,8000,loan_raw_alpha_0590,591,Simon,Stronk,1806,8000,spell_kas_doc_0119:1:312,kas_doc_0119:1:312,new advance,kas_doc_0119:1:312,unclear,8000
+1756,Roelof Andriesz Suijdhof,918.3333333333334,2204,loan_raw_alpha_0591,592,Roelof Andriesz,Suijdhof,1756,2204,spell_kas_doc_0080:1:278,kas_doc_0080:1:278,opening balance carried from an earlier book,,opening balance,2204
+1747,Isaacq Sultania,666.6666666666667,1600.0000000000002,loan_raw_alpha_0592,593,Isaacq,Sultania,1747,1600,spell_kas_doc_0071:1:337,kas_doc_0071:1:337,new advance,,new advance,1600
+1717,Ernst Frederik Swart,1000,2400,loan_raw_alpha_0593,594,Ernst Frederik,Swart,1717,3000,spell_kas_doc_0046:1:319,kas_doc_0046:1:319,new advance,kas_doc_0046:1:319,unclear,3000
+1745,Pieter Paulus Tamé,186.66666666666669,448.00000000000006,loan_raw_alpha_0594,595,Pieter Paulus,Tamé,1745,448,spell_kas_doc_0069:1:392,kas_doc_0069:1:392,new advance,,new advance,448
+1736,Jan Marten Tank,833.3333333333334,2000,loan_raw_alpha_0595,596,Jan Marten,Tank,1736,2500,spell_kas_doc_0060:1:364,kas_doc_0060:1:364,new advance,,new advance,2500
+1709,Jacobus Ten Damme,200,480,loan_raw_alpha_0596,597,Jacobus,Ten Damme,1709,600,spell_kas_doc_0036:1:187,kas_doc_0036:1:187,new advance,,new advance,600
+1741,Steven Ten Holder,1666.6666666666667,4000,loan_raw_alpha_0597,598,Steven,Ten Holder,1741,5000,spell_kas_doc_0065:1:392,kas_doc_0065:1:392,new advance,,new advance,5000
+1802,Alexander Tennant,1600,3840,loan_raw_alpha_0598,599,Alexander,Tennant,1802,3840,spell_kas_doc_0115:1:308,kas_doc_0115:1:308,takeover of an existing debt,,takeover-transfer,3840
+1720,Steven Ter Blanche,140,336,loan_raw_alpha_0599,600,Steven,Ter Blanche,1720,420,spell_kas_doc_0049:1:341,kas_doc_0049:1:341,opening balance carried from an earlier book,,opening balance,420
+1725,Jacob Terron,433.3333333333333,1040,loan_raw_alpha_0600,601,Jacob,Terron,1725,1300,spell_kas_doc_0054:1:288,kas_doc_0054:1:288,opening balance carried from an earlier book,,opening balance,1300
+1817,Petrus Michiel Tesselaar,3333.3333333333335,8000,loan_raw_alpha_0601,602,Petrus Michiel,Tesselaar,1817,8000,spell_kas_doc_0130:1:341,kas_doc_0130:1:341,new advance,,unclear,8000
+1825,Andries Georg Hendrik Teubes,2000,4800,loan_raw_alpha_0602,603,Andries Georg Hendrik,Teubes,1825,4800,spell_kas_doc_0138:1:349,kas_doc_0138:1:349,takeover of an existing debt,,takeover-transfer,4800
+1732,Jan Hendrik Tewis,666.6666666666666,1599.9999999999998,loan_raw_alpha_0603,604,Jan Hendrik,Tewis,1732,2000,spell_kas_doc_0056:1:319,kas_doc_0056:1:319,new advance,,new advance,2000
+1687,Guilliam Thauw,66.66666666666667,160,loan_raw_alpha_0604,605,Guilliam,Thauw,1687,200,spell_kas_doc_0016:1:28,kas_doc_0016:1:28,new advance,,new advance,200
+1786,Johannes Joachim Theron,1378.3333333333335,3308.0000000000005,loan_raw_alpha_0605,606,Johannes Joachim,Theron,1786,3308,spell_kas_doc_0099:1:187,kas_doc_0099:1:187,opening balance carried from an earlier book,,opening balance,3308
+1719,Jacob Thomson,1000,2400,loan_raw_alpha_0606,607,Jacob,Thomson,1719,3000,spell_kas_doc_0048:1:313,kas_doc_0048:1:313,new advance,,new advance,3000
+1822,Jan Frans Thuijsma,2333.3333333333335,5600,loan_raw_alpha_0607,608,Jan Frans,Thuijsma,1822,5600,spell_kas_doc_0135:1:379,kas_doc_0135:1:379,takeover of an existing debt,,takeover-transfer,5600
+1774,Wentzel Tiggie,333.33333333333337,800.0000000000001,loan_raw_alpha_0608,609,Wentzel,Tiggie,1774,800,spell_kas_doc_0092:1:277,kas_doc_0092:1:277,new advance,,new advance,800
+1763,Jan Rudolph Tim,683.3333333333334,1640,loan_raw_alpha_0609,610,Jan Rudolph,Tim,1763,1640,spell_kas_doc_0084:1:252,kas_doc_0084:1:252,opening balance carried from an earlier book,,opening balance,1640
+1786,Daniël Hendrik Toenius,2773.3333333333335,6656,loan_raw_alpha_0610,611,Daniël Hendrik,Toenius,1786,6656,spell_kas_doc_0099:1:61,kas_doc_0099:1:61,opening balance carried from an earlier book,,opening balance,6656
+1748,Hans Hendrik Tomasz,333.33333333333337,800.0000000000001,loan_raw_alpha_0611,612,Hans Hendrik,Tomasz,1748,800,,,unclear,kas_doc_0072:1:356,unclear,800
+1812,Johannes Cornelis Torien,2266.666666666667,5440.000000000001,loan_raw_alpha_0612,613,Johannes Cornelis,Torien,1812,5440,spell_kas_doc_0125:1:323,kas_doc_0125:1:323,takeover of an existing debt,,takeover-transfer,5440
+1821,Johannes Tromp,4000,9600,loan_raw_alpha_0613,614,Johannes,Tromp,1821,9600,spell_kas_doc_0134:1:342,kas_doc_0134:1:342,takeover of an existing debt,,takeover-transfer,9600
+1711,Hans Tulke,233.33333333333334,560,loan_raw_alpha_0614,615,Hans,Tulke,1711,700,,,unclear,,unclear,700
+1731,Dirk Conrnelisz Uijs,769.3333333333334,1846.4,loan_raw_alpha_0615,616,Dirk Conrnelisz,Uijs,1731,2308,spell_kas_doc_0055:1:153,kas_doc_0055:1:153,opening balance carried from an earlier book,kas_doc_0055:1:153,unclear,2308
+1816,Jacobus Johannes Uijs,4666.666666666667,11200,loan_raw_alpha_0616,617,Jacobus Johannes,Uijs,1816,11200,spell_kas_doc_0129:1:327,kas_doc_0129:1:327,takeover of an existing debt,,takeover-transfer,11200
+1822,Jacobus Willem Uijs,2333.3333333333335,5600,loan_raw_alpha_0617,618,Jacobus Willem,Uijs,1822,5600,spell_kas_doc_0135:1:347,kas_doc_0135:1:347,takeover of an existing debt,,takeover-transfer,5600
+1686,Catharina Ustingh,56,134.4,loan_raw_alpha_0618,619,Catharina,Ustingh,1686,168,spell_kas_doc_0015:1:135,kas_doc_0015:1:135,opening balance carried from an earlier book,,opening balance,168
+1725,Gerrit Van Aart,333.3333333333333,799.9999999999999,loan_raw_alpha_0619,620,Gerrit,Van Aart,1725,1000,spell_kas_doc_0054:1:308,kas_doc_0054:1:308,new advance,,new advance,1000
+1734,Theunis Van Aart,353.3333333333333,847.9999999999999,loan_raw_alpha_0620,621,Theunis,Van Aart,1734,1060,spell_kas_doc_0058:1:358,kas_doc_0058:1:358,takeover of an existing debt,,takeover-transfer,1060
+1694,Francis Van Armenties,166.66666666666666,399.99999999999994,loan_raw_alpha_0621,622,Francis,Van Armenties,1694,500,spell_kas_doc_0023:1:340,kas_doc_0023:1:340,new advance,kas_doc_0023:1:340,unclear,500
+1773,Nicolaas Van As,2166.666666666667,5200.000000000001,loan_raw_alpha_0622,623,Nicolaas,Van As,1773,5200,spell_kas_doc_0091:1:249,kas_doc_0091:1:249,new advance,,new advance,5200
+1757,Johannes Van Bengaalen,466.6666666666667,1120,loan_raw_alpha_0623,624,Johannes,Van Bengaalen,1757,1120,spell_kas_doc_0081:1:364,kas_doc_0081:1:364,new advance,,new advance,1120
+1686,Louis van Bengalen,166.66666666666666,399.99999999999994,loan_raw_alpha_0624,625,Louis,van Bengalen,1686,500,spell_kas_doc_0015:1:166,kas_doc_0015:1:166,opening balance carried from an earlier book,,opening balance,500
+1693,Domingo van Bengalen,100,240,loan_raw_alpha_0625,626,Domingo,van Bengalen,1693,300,spell_kas_doc_0022:1:304,kas_doc_0022:1:304,new advance,,new advance,300
+1694,Louwies van Bengalen,133.33333333333334,320,loan_raw_alpha_0626,627,Louwies,van Bengalen,1694,400,spell_kas_doc_0023:1:333,kas_doc_0023:1:333,new advance,,new advance,400
+1701,Louis Van Bengalen,100,240,loan_raw_alpha_0627,628,Louis,Van Bengalen,1701,300,spell_kas_doc_0025:1:324,kas_doc_0025:1:324,opening balance carried from an earlier book,kas_doc_0025:1:324,unclear,300
+1712,Hendrik Albertsz Van Berlijn,500,1200,loan_raw_alpha_0628,629,Hendrik Albertsz,Van Berlijn,1712,1500,spell_kas_doc_0041:1:250,kas_doc_0041:1:250,new advance,,new advance,1500
+1819,(widow) Van Biehl,4000,9600,loan_raw_alpha_0629,630,(widow),Van Biehl,1819,9600,spell_kas_doc_0132:1:326,kas_doc_0132:1:326,new advance,,unclear,9600
+1742,Nicolaas Van Blerk,333.3333333333333,799.9999999999999,loan_raw_alpha_0630,631,Nicolaas,Van Blerk,1742,1000,spell_kas_doc_0066:1:416,kas_doc_0066:1:416,new advance,kas_doc_0066:1:416,unclear,1000
+1772,Simon Petrus Van Blerk,2000,4800,loan_raw_alpha_0631,632,Simon Petrus,Van Blerk,1772,4800,spell_kas_doc_0090:1:284,kas_doc_0090:1:284,new advance,,new advance,4800
+1815,Petrus Canzius Van Blomenstijn,2666.666666666667,6400.000000000001,loan_raw_alpha_0632,633,Petrus Canzius,Van Blomenstijn,1815,6400,spell_kas_doc_0128:1:291,kas_doc_0128:1:291,takeover of an existing debt,,unclear,6400
+1738,Susanna Van Boven,1000,2400,loan_raw_alpha_0633,634,Susanna,Van Boven,1738,3000,spell_kas_doc_0062:1:341,kas_doc_0062:1:341,new advance,,new advance,3000
+1686,Adriaen van Brakel,100,240,loan_raw_alpha_0634,635,Adriaen,van Brakel,1686,300,spell_kas_doc_0015:1:97,kas_doc_0015:1:97,opening balance carried from an earlier book,,opening balance,300
+1741,Adriaan van Brakel,1000,2400,loan_raw_alpha_0635,636,Adriaan,van Brakel,1741,3000,spell_kas_doc_0065:1:389,kas_doc_0065:1:389,new advance,,new advance,3000
+1819,Johannes Albertus Van Breda,3000,7200,loan_raw_alpha_0636,637,Johannes Albertus,Van Breda,1819,7200,spell_kas_doc_0132:1:336,kas_doc_0132:1:336,new advance,,new advance,7200
+1804,Michiel van Breda (Pietersz),2000,4800,loan_raw_alpha_0637,638,Michiel,van Breda (Pietersz),1804,4800,spell_kas_doc_0117:1:283,kas_doc_0117:1:283,takeover of an existing debt,,takeover-transfer,4800
+1686,Jan van Breenen,300,720,loan_raw_alpha_0638,639,Jan,van Breenen,1686,900,,,unclear,kas_doc_0015:1:159,unclear,900
+1686,Jan van Breijne,300,720,loan_raw_alpha_0639,640,Jan,van Breijne,1686,900,spell_kas_doc_0015:1:159,kas_doc_0015:1:159,opening balance carried from an earlier book,,opening balance,900
+1706,Jan Van Brienen,200,480,loan_raw_alpha_0640,641,Jan,Van Brienen,1706,600,spell_kas_doc_0026:1:237,kas_doc_0032:1:112,opening balance carried from an earlier book,,opening balance,600
+1798,Pieter Andries Van de Kaap,2333.3333333333335,5600,loan_raw_alpha_0641,642,Pieter Andries,Van de Kaap,1798,5600,spell_kas_doc_0111:1:318,kas_doc_0111:1:318,new advance,,new advance,5600
+1686,Piter van de Westhuijsen,100,240,loan_raw_alpha_0642,643,Piter,van de Westhuijsen,1686,300,spell_kas_doc_0015:1:149,kas_doc_0015:1:149,opening balance carried from an earlier book,kas_doc_0015:1:149,unclear,300
+1718,Claes van de Westhuijsen,266.6666666666667,640,loan_raw_alpha_0643,644,Claes,van de Westhuijsen,1718,800,spell_kas_doc_0047:1:316,kas_doc_0047:1:316,new advance,,new advance,800
+1687,Barent van den Brink,116.66666666666667,280,loan_raw_alpha_0644,645,Barent,van den Brink,1687,350,spell_kas_doc_0016:1:51,kas_doc_0016:1:51,unclear,,composite,350
+1692,Barent van den Brink,233.33333333333334,560,loan_raw_alpha_0645,646,Barent,van den Brink,1692,700,spell_kas_doc_0021:1:53,kas_doc_0021:1:53,new advance,,new advance,700
+1703,Wernard van den Brink,233.33333333333334,560,loan_raw_alpha_0646,647,Wernard,van den Brink,1703,700,spell_kas_doc_0027:1:334,kas_doc_0027:1:334,opening balance carried from an earlier book,kas_doc_0027:1:334,unclear,700
+1793,Christiaan Van den Burgh,2666.666666666667,6400.000000000001,loan_raw_alpha_0647,648,Christiaan,Van den Burgh,1793,6400,spell_kas_doc_0106:1:276,kas_doc_0106:1:276,new advance,kas_doc_0106:1:276,unclear,6400
+1724,Frans Van den Es,1000,2400,loan_raw_alpha_0648,649,Frans,Van den Es,1724,3000,spell_kas_doc_0053:1:298,kas_doc_0053:1:298,new advance,,new advance,3000
+1731,Nicolaas Van den Heuvel,3512.6666666666665,8430.4,loan_raw_alpha_0649,650,Nicolaas,Van den Heuvel,1731,10538,spell_kas_doc_0055:1:262,kas_doc_0055:1:262,opening balance carried from an earlier book,,opening balance,10538
+1758,Alletta Van den Heuvel,1666.6666666666667,4000,loan_raw_alpha_0650,651,Alletta,Van den Heuvel,1758,4000,spell_kas_doc_0082:1:398,kas_doc_0082:1:398,new advance,,new advance,4000
+1704,Harman Jansz:e van den Uijthoorn,100,240,loan_raw_alpha_0651,652,Harman Jansz:e,van den Uijthoorn,1704,300,spell_kas_doc_0015:1:124,kas_doc_0029:1:146,opening balance carried from an earlier book,kas_doc_0029:1:146,unclear,300
+1772,Pieter Hendrik Van der Lith,3333.3333333333335,8000,loan_raw_alpha_0652,653,Pieter Hendrik,Van der Lith,1772,8000,spell_kas_doc_0090:1:287,kas_doc_0090:1:287,new advance,,new advance,8000
+1693,Pieter Van der Poel,133.33333333333334,320,loan_raw_alpha_0653,654,Pieter,Van der Poel,1693,400,spell_kas_doc_0022:1:322,kas_doc_0022:1:322,new advance,,new advance,400
+1721,Jonas Van der Poel,2666.6666666666665,6399.999999999999,loan_raw_alpha_0654,655,Jonas,Van der Poel,1721,8000,spell_kas_doc_0050:1:341,kas_doc_0050:1:341,new advance,,new advance,8000
+1725,Jonas Van der Poel,333.3333333333333,799.9999999999999,loan_raw_alpha_0655,656,Jonas,Van der Poel,1725,1000,spell_kas_doc_0054:1:298,kas_doc_0054:1:298,new advance,kas_doc_0054:1:250;kas_doc_0054:1:298,unclear,1000
+1756,Petrus Van der Poel,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0656,657,Petrus,Van der Poel,1756,3200,spell_kas_doc_0080:1:371,kas_doc_0080:1:371,new advance,,new advance,3200
+1756,Albertus Van der Poel,1166.6666666666667,2800,loan_raw_alpha_0657,658,Albertus,Van der Poel,1756,2800,spell_kas_doc_0080:1:364,kas_doc_0080:1:364,new advance,,new advance,2800
+1786,Jonas Albertus Van der Poel,2435.8333333333335,5846,loan_raw_alpha_0658,659,Jonas Albertus,Van der Poel,1786,5846,spell_kas_doc_0099:1:130,kas_doc_0099:1:130,opening balance carried from an earlier book,,opening balance,5846
+1713,Lammert van der Schelde,16.666666666666668,40,loan_raw_alpha_0659,660,Lammert,van der Schelde,1713,50,spell_kas_doc_0042:1:287,kas_doc_0042:1:287,new advance,,new advance,50
+1822,Sijbrand Jacobus Van der Spuij,3000,7200,loan_raw_alpha_0660,661,Sijbrand Jacobus,Van der Spuij,1822,7200,spell_kas_doc_0135:1:383,kas_doc_0135:1:383,takeover of an existing debt,,takeover-transfer,7200
+1694,Gerrit Jansz Van Deventer,266.6666666666667,640,loan_raw_alpha_0661,662,Gerrit Jansz,Van Deventer,1694,800,spell_kas_doc_0023:1:351,kas_doc_0023:1:351,new advance,kas_doc_0023:1:351,unclear,800
+1721,Hendrik Van Dijk,333.3333333333333,799.9999999999999,loan_raw_alpha_0662,663,Hendrik,Van Dijk,1721,1000,spell_kas_doc_0050:1:331,kas_doc_0050:1:331,new advance,,new advance,1000
+1756,Christiaan Burgert Van Dijk,669.1666666666667,1606.0000000000002,loan_raw_alpha_0663,664,Christiaan Burgert,Van Dijk,1756,1606,spell_kas_doc_0080:1:367,kas_doc_0080:1:367,new advance,,new advance,1606
+1767,Thobias Van Dijk,1671.6666666666667,4012,loan_raw_alpha_0664,665,Thobias,Van Dijk,1767,4012,spell_kas_doc_0087:1:302,kas_doc_0087:1:302,takeover of an existing debt,,takeover-transfer,4012
+1692,Jacob van Dornijk,100,240,loan_raw_alpha_0665,666,Jacob,van Dornijk,1692,300,spell_kas_doc_0021:1:286,kas_doc_0021:1:286,new advance,,new advance,300
+1786,Casparus Van Eerten,4180.833333333334,10034.000000000002,loan_raw_alpha_0666,667,Casparus,Van Eerten,1786,10034,spell_kas_doc_0099:1:49,kas_doc_0099:1:49,opening balance carried from an earlier book,,opening balance,10034
+1731,Cornelis Van Ek,353.3333333333333,847.9999999999999,loan_raw_alpha_0667,668,Cornelis,Van Ek,1731,1060,,,unclear,kas_doc_0055:1:137,unclear,1060
+1731,Tobias Van Ek [Nek],554.3333333333334,1330.4,loan_raw_alpha_0668,669,Tobias,Van Ek [Nek],1731,1663,spell_kas_doc_0055:1:277,kas_doc_0055:1:277,opening balance carried from an earlier book,,opening balance,1663
+1753,Hendrik Van Elwe,671.6666666666667,1612.0000000000002,loan_raw_alpha_0669,670,Hendrik,Van Elwe,1753,1612,spell_kas_doc_0077:1:375,kas_doc_0077:1:375,takeover of an existing debt,,takeover-transfer,1612
+1725,Isaak Van ES,733.3333333333334,1760,loan_raw_alpha_0670,671,Isaak,Van ES,1725,2200,spell_kas_doc_0054:1:295,kas_doc_0054:1:295,new advance,,new advance,2200
+1686,Leendert Van Gijselen,1000,2400,loan_raw_alpha_0671,672,Leendert,Van Gijselen,1686,3000,spell_kas_doc_0015:1:59,kas_doc_0015:1:59,opening balance carried from an earlier book,,opening balance,3000
+1689,Leendert Van Gijselen,75,180,loan_raw_alpha_0672,673,Leendert,Van Gijselen,1689,225,spell_kas_doc_0015:1:59,kas_doc_0018:1:63,opening balance carried from an earlier book,,opening balance,225
+1745,Pieter Van Grol,1000,2400,loan_raw_alpha_0673,674,Pieter,Van Grol,1745,2400,spell_kas_doc_0069:1:376,kas_doc_0069:1:376,opening balance carried from an earlier book,,opening balance,2400
+1686,Evert van Guinea,66.66666666666667,160,loan_raw_alpha_0674,675,Evert,van Guinea,1686,200,spell_kas_doc_0015:1:114,kas_doc_0015:1:114,opening balance carried from an earlier book,,opening balance,200
+1724,Jan van Helsdingen,1000,2400,loan_raw_alpha_0675,676,Jan,van Helsdingen,1724,3000,spell_kas_doc_0053:1:318,kas_doc_0053:1:318,new advance,,new advance,3000
+1737,Johanna Van Hoorn,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0676,677,Johanna,Van Hoorn,1737,4000,spell_kas_doc_0061:1:328,kas_doc_0061:1:328,new advance,,new advance,4000
+1718,Bernardus Van Hoven,133.33333333333334,320,loan_raw_alpha_0677,678,Bernardus,Van Hoven,1718,400,spell_kas_doc_0047:1:311,kas_doc_0047:1:311,new advance,,new advance,400
+1731,Baarent Van Hoven,133.33333333333334,320,loan_raw_alpha_0678,679,Baarent,Van Hoven,1731,400,,,unclear,kas_doc_0055:1:127,unclear,400
+1701,Joost Pietersz: van IJsenb:g,200,480,loan_raw_alpha_0679,680,Joost Pietersz:,van IJsenb:g,1701,600,spell_kas_doc_0025:1:289,kas_doc_0025:1:289,opening balance carried from an earlier book,kas_doc_0025:1:289,unclear,600
+1731,Gerrit Van Kerken,282.6666666666667,678.4,loan_raw_alpha_0680,681,Gerrit,Van Kerken,1731,848,spell_kas_doc_0055:1:182,kas_doc_0055:1:182,opening balance carried from an earlier book,,opening balance,848
+1694,Jan Ripkens van Koningswinter,200,480,loan_raw_alpha_0681,682,Jan Ripkens,van Koningswinter,1694,600,spell_kas_doc_0023:1:328,kas_doc_0023:1:328,new advance,,new advance,600
+1731,Jan Ultje Van Laar,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0682,683,Jan Ultje,Van Laar,1731,4000,spell_kas_doc_0055:1:313,kas_doc_0055:1:313,new advance,,new advance,4000
+1737,Jan Ultje Van Laar,666.6666666666666,1599.9999999999998,loan_raw_alpha_0683,684,Jan Ultje,Van Laar,1737,2000,spell_kas_doc_0061:1:335,kas_doc_0061:1:335,new advance,kas_doc_0061:1:335,unclear,2000
+1791,Helperus Ritzema Van Lier,4000,9600,loan_raw_alpha_0684,685,Helperus Ritzema,Van Lier,1791,9600,spell_kas_doc_0104:1:281,kas_doc_0104:1:281,new advance,kas_doc_0104:1:281,unclear,9600
+1692,Matthijs Diederik van Luxemburg,66.66666666666667,160,loan_raw_alpha_0685,686,Matthijs Diederik,van Luxemburg,1692,200,spell_kas_doc_0021:1:293,kas_doc_0021:1:293,new advance,kas_doc_0021:1:293,unclear,200
+1716,Moses Van Macasser,100,240,loan_raw_alpha_0686,687,Moses,Van Macasser,1716,300,spell_kas_doc_0045:1:304,kas_doc_0045:1:304,new advance,,new advance,300
+1691,Hans Pieterse van Malchien,100,240,loan_raw_alpha_0687,688,Hans Pieterse,van Malchien,1691,300,spell_kas_doc_0020:1:258,kas_doc_0020:1:258,new advance,,new advance,300
+1731,Claas Van Mallebaar,100,240,loan_raw_alpha_0688,689,Claas,Van Mallebaar,1731,300,spell_kas_doc_0055:1:147,kas_doc_0055:1:147,opening balance carried from an earlier book,,opening balance,300
+1731,Harmen Van Marlo,1097.3333333333333,2633.6,loan_raw_alpha_0689,690,Harmen,Van Marlo,1731,3292,spell_kas_doc_0055:1:190,kas_doc_0055:1:190,opening balance carried from an earlier book,,opening balance,3292
+1686,Piter Jansz Van Marseveen,8.333333333333334,20,loan_raw_alpha_0690,691,Piter Jansz,Van Marseveen,1686,25,spell_kas_doc_0015:1:195,kas_doc_0015:1:195,opening balance carried from an earlier book,kas_doc_0015:1:195,unclear,25
+1692,Piter Jansz Van Marseveen,133.33333333333334,320,loan_raw_alpha_0691,692,Piter Jansz,Van Marseveen,1692,400,spell_kas_doc_0021:1:265,kas_doc_0021:1:265,new advance,,unclear,400
+1701,Cornelis Van Nek,66.66666666666667,160,loan_raw_alpha_0692,693,Cornelis,Van Nek,1701,200,spell_kas_doc_0025:1:401,kas_doc_0025:1:401,opening balance carried from an earlier book,,opening balance,200
+1713,Cornelis Van Nek,133.33333333333334,320,loan_raw_alpha_0693,694,Cornelis,Van Nek,1713,400,spell_kas_doc_0042:1:264,kas_doc_0042:1:264,new advance,,new advance,400
+1731,Anna Van Nek [Ek],400,960,loan_raw_alpha_0694,695,Anna,Van Nek [Ek],1731,1200,spell_kas_doc_0055:1:320,kas_doc_0055:1:320,new advance,,new advance,1200
+1713,Adam van Nieuwenbroek,100,240,loan_raw_alpha_0695,696,Adam,van Nieuwenbroek,1713,300,spell_kas_doc_0042:1:284,kas_doc_0042:1:284,new advance,,new advance,300
+1694,Cornelis Van Nieuwkerken,166.66666666666666,399.99999999999994,loan_raw_alpha_0696,697,Cornelis,Van Nieuwkerken,1694,500,spell_kas_doc_0023:1:344,kas_doc_0023:1:344,new advance,kas_doc_0023:1:344,unclear,500
+1701,Pieter Jansz: van Nimwegen,100,240,loan_raw_alpha_0697,698,Pieter Jansz:,van Nimwegen,1701,300,spell_kas_doc_0025:1:396,kas_doc_0025:1:396,opening balance carried from an earlier book,,opening balance,300
+1686,Hermen Van Noorthoorn,100,240,loan_raw_alpha_0698,699,Hermen,Van Noorthoorn,1686,300,spell_kas_doc_0015:1:124,kas_doc_0015:1:124,opening balance carried from an earlier book,kas_doc_0015:1:124,unclear,300
+1686,Jan van Oldenburgh,100,240,loan_raw_alpha_0699,700,Jan,van Oldenburgh,1686,300,spell_kas_doc_0015:1:224,kas_doc_0015:1:224,new advance,,new advance,300
+1790,Neeltje Van Os,2266.666666666667,5440.000000000001,loan_raw_alpha_0700,701,Neeltje,Van Os,1790,5440,spell_kas_doc_0103:1:300,kas_doc_0103:1:300,takeover of an existing debt,,takeover-transfer,5440
+1686,Jan Van Outbeijerlandt,50,120,loan_raw_alpha_0701,702,Jan,Van Outbeijerlandt,1686,150,spell_kas_doc_0015:1:142,kas_doc_0015:1:142,opening balance carried from an earlier book,kas_doc_0015:1:142,unclear,150
+1694,Arij Gerritsz: van Princelo,133.33333333333334,320,loan_raw_alpha_0702,703,Arij Gerritsz:,van Princelo,1694,400,spell_kas_doc_0023:1:311,kas_doc_0023:1:311,new advance,,new advance,400
+1791,Sebastiaan Valentijn Van Reenen,2000,4800,loan_raw_alpha_0703,704,Sebastiaan Valentijn,Van Reenen,1791,4800,spell_kas_doc_0104:1:209,kas_doc_0104:1:209,unclear,,unclear,4800
+1794,Jacobus Arnoldus Van Reenen,4666.666666666667,11200,loan_raw_alpha_0704,705,Jacobus Arnoldus,Van Reenen,1794,11200,spell_kas_doc_0107:1:278,kas_doc_0107:1:278,takeover of an existing debt,,takeover-transfer,11200
+1805,Johannes Gijsbertus Van Reenen,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0705,706,Johannes Gijsbertus,Van Reenen,1805,3200,spell_kas_doc_0118:1:291,kas_doc_0118:1:291,takeover of an existing debt,,takeover-transfer,3200
+1815,Jacob Van Reenen,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0706,707,Jacob,Van Reenen,1815,3200,spell_kas_doc_0128:1:347,kas_doc_0128:1:347,takeover of an existing debt,,unclear,3200
+1718,Joost Hendriksz: van Rheenen,200,480,loan_raw_alpha_0707,708,Joost Hendriksz:,van Rheenen,1718,600,spell_kas_doc_0047:1:315,kas_doc_0047:1:315,new advance,,new advance,600
+1806,Willem Stephanus Van Rijneveld,4666.666666666667,11200,loan_raw_alpha_0708,709,Willem Stephanus,Van Rijneveld,1806,11200,spell_kas_doc_0119:1:323,kas_doc_0119:1:323,takeover of an existing debt,kas_doc_0119:1:323,unclear,11200
+1721,Cornelis Van Roijen,2666.6666666666665,6399.999999999999,loan_raw_alpha_0709,710,Cornelis,Van Roijen,1721,8000,spell_kas_doc_0050:1:342,kas_doc_0050:1:342,new advance,,new advance,8000
+1710,Reijnier Van Sande,333.3333333333333,799.9999999999999,loan_raw_alpha_0710,711,Reijnier,Van Sande,1710,1000,spell_kas_doc_0037:1:207,kas_doc_0037:1:207,new advance,,new advance,1000
+1806,Theunis Dirkse Van Schalkwijk,7333.333333333334,17600,loan_raw_alpha_0711,712,Theunis Dirkse,Van Schalkwijk,1806,17600,spell_kas_doc_0119:1:296,kas_doc_0119:1:296,takeover of an existing debt,,unclear,17600
+1800,Jan Adriaan Van Schoor,2666.666666666667,6400.000000000001,loan_raw_alpha_0712,713,Jan Adriaan,Van Schoor,1800,6400,spell_kas_doc_0113:1:327,kas_doc_0113:1:327,new advance,,new advance,6400
+1686,Maerten Van Staden,100,240,loan_raw_alpha_0713,714,Maerten,Van Staden,1686,300,,,unclear,kas_doc_0015:1:54,unclear,300
+1731,Willem Van Staden,333.3333333333333,799.9999999999999,loan_raw_alpha_0714,715,Willem,Van Staden,1731,1000,spell_kas_doc_0055:1:317,kas_doc_0055:1:317,new advance,,new advance,1000
+1687,Joris van Stralen,100,240,loan_raw_alpha_0715,716,Joris,van Stralen,1687,300,spell_kas_doc_0016:1:31,kas_doc_0016:1:31,new advance,,new advance,300
+1688,Joris van Stralen,133.33333333333334,320,loan_raw_alpha_0716,717,Joris,van Stralen,1688,400,spell_kas_doc_0016:1:31,kas_doc_0017:1:213,takeover of an existing debt,,takeover-transfer,400
+1691,Jan Van Uijtreht,133.33333333333334,320,loan_raw_alpha_0717,718,Jan,Van Uijtreht,1691,400,spell_kas_doc_0019:1:291,kas_doc_0020:1:166,opening balance carried from an earlier book,,opening balance,400
+1741,Harmanus Van Wielengen,1166.6666666666667,2800,loan_raw_alpha_0718,719,Harmanus,Van Wielengen,1741,3500,spell_kas_doc_0065:1:404,kas_doc_0065:1:404,new advance,kas_doc_0065:1:404,unclear,3500
+1766,Nicolaas Van Wieligh,336.25,807,loan_raw_alpha_0719,720,Nicolaas,Van Wieligh,1766,807,spell_kas_doc_0086:1:255,kas_doc_0086:1:255,opening balance carried from an earlier book,kas_doc_0086:1:255,unclear,807
+1686,Willem van Wijk,100,240,loan_raw_alpha_0720,721,Willem,van Wijk,1686,300,spell_kas_doc_0015:1:208,kas_doc_0015:1:208,opening balance carried from an earlier book,,opening balance,300
+,Gerrit van Wijnegom,,,loan_raw_alpha_0721,722,Gerrit,van Wijnegom,1686(?),400,,,unclear,,ledger year missing,400
+1759,Pieter Van Zijl,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0722,723,Pieter,Van Zijl,1759,3200,spell_kas_doc_0083:1:386,kas_doc_0083:1:386,new advance,,new advance,3200
+1801,Christiaan Veldbron,4000,9600,loan_raw_alpha_0723,724,Christiaan,Veldbron,1801,9600,spell_kas_doc_0114:1:318,kas_doc_0114:1:318,takeover of an existing debt,,takeover-transfer,9600
+1691,Hendrik Venter,200,480,loan_raw_alpha_0724,725,Hendrik,Venter,1691,600,spell_kas_doc_0020:1:251,kas_doc_0020:1:251,new advance,,new advance,600
+1723,(Weduwe) Verdeaux,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0725,726,(Weduwe),Verdeaux,1723,4000,spell_kas_doc_0052:1:292,kas_doc_0052:1:292,new advance,,unclear,4000
+1745,Hermanus Vermaak,500,1200,loan_raw_alpha_0726,727,Hermanus,Vermaak,1745,1200,spell_kas_doc_0069:1:371,kas_doc_0069:1:371,opening balance carried from an earlier book,,opening balance,1200
+1692,Steven Vermeij,200,480,loan_raw_alpha_0727,728,Steven,Vermeij,1692,600,spell_kas_doc_0021:1:269,kas_doc_0021:1:269,new advance,,new advance,600
+1756,Sijbrand Vermeulen,333.33333333333337,800.0000000000001,loan_raw_alpha_0728,729,Sijbrand,Vermeulen,1756,800,spell_kas_doc_0080:1:381,kas_doc_0080:1:381,new advance,,new advance,800
+1787,(Weduwe) Versveld,2000,4800,loan_raw_alpha_0729,730,(Weduwe),Versveld,1787,4800,spell_kas_doc_0100:1:284,kas_doc_0100:1:284,new advance,,unclear,4800
+1771,Daniel Verweij,500,1200,loan_raw_alpha_0730,731,Daniel,Verweij,1771,1200,spell_kas_doc_0089:1:270,kas_doc_0089:1:270,new advance,,new advance,1200
+1732,Anthonij Vicq,100,240,loan_raw_alpha_0731,732,Anthonij,Vicq,1732,300,spell_kas_doc_0056:1:309,kas_doc_0056:1:309,new advance,,new advance,300
+1686,Gerrit Victor,500,1200,loan_raw_alpha_0732,733,Gerrit,Victor,1686,1500,spell_kas_doc_0015:1:121,kas_doc_0015:1:121,opening balance carried from an earlier book,,opening balance,1500
+1701,Cornelis Victor,266.6666666666667,640,loan_raw_alpha_0733,734,Cornelis,Victor,1701,800,spell_kas_doc_0025:1:151,kas_doc_0025:1:151,opening balance carried from an earlier book,,opening balance,800
+1690,Piter Vileers,150,360,loan_raw_alpha_0734,735,Piter,Vileers,1690,450,spell_kas_doc_0019:1:208,kas_doc_0019:1:208,new advance,,new advance,450
+1686,Francois Viljon,166.66666666666666,399.99999999999994,loan_raw_alpha_0735,736,Francois,Viljon,1686,500,spell_kas_doc_0015:1:117,kas_doc_0015:1:117,opening balance carried from an earlier book,,opening balance,500
+1757,David (de jonge) Villiers,200,480,loan_raw_alpha_0736,737,David (de jonge),Villiers,1757,480,spell_kas_doc_0081:1:382,kas_doc_0081:1:382,opening balance carried from an earlier book,,unclear,480
+1714,Estienne Viret,333.3333333333333,799.9999999999999,loan_raw_alpha_0737,738,Estienne,Viret,1714,1000,spell_kas_doc_0043:1:292,kas_doc_0043:1:292,new advance,,new advance,1000
+1701,Guilliam Visage,533.3333333333334,1280,loan_raw_alpha_0738,739,Guilliam,Visage,1701,1600,spell_kas_doc_0025:1:207,kas_doc_0025:1:207,opening balance carried from an earlier book,,opening balance,1600
+1686,Jan C Visser,66.66666666666667,160,loan_raw_alpha_0739,740,Jan C,Visser,1686,200,spell_kas_doc_0015:1:163,kas_doc_0015:1:163,opening balance carried from an earlier book,kas_doc_0015:1:163,unclear,200
+1748,Jacomina Visser,333.33333333333337,800.0000000000001,loan_raw_alpha_0740,741,Jacomina,Visser,1748,800,spell_kas_doc_0072:1:386,kas_doc_0072:1:386,new advance,,new advance,800
+1754,Gerrit (de oude) Visser,666.6666666666667,1600.0000000000002,loan_raw_alpha_0741,742,Gerrit (de oude),Visser,1754,1600,spell_kas_doc_0078:1:353,kas_doc_0078:1:353,new advance,,unclear,1600
+1686,Jan Hendrik Vlok,133.33333333333334,320,loan_raw_alpha_0742,743,Jan Hendrik,Vlok,1686,400,spell_kas_doc_0015:1:93,kas_doc_0015:1:93,opening balance carried from an earlier book,,unclear,400
+1717,Arent Vlok,333.3333333333333,799.9999999999999,loan_raw_alpha_0743,744,Arent,Vlok,1717,1000,spell_kas_doc_0046:1:326,kas_doc_0046:1:326,new advance,,new advance,1000
+1731,Baarend Vlotman,333.3333333333333,799.9999999999999,loan_raw_alpha_0744,745,Baarend,Vlotman,1731,1000,spell_kas_doc_0055:1:290,kas_doc_0055:1:290,new advance,,new advance,1000
+1713,Jacob Vogel,1333.3333333333333,3199.9999999999995,loan_raw_alpha_0745,746,Jacob,Vogel,1713,4000,spell_kas_doc_0042:1:274,kas_doc_0042:1:274,new advance,,new advance,4000
+1763,Jan Martin Vogel,655,1572,loan_raw_alpha_0746,747,Jan Martin,Vogel,1763,1572,spell_kas_doc_0084:1:315,kas_doc_0084:1:315,new advance,,new advance,1572
+1804,Johan Christiaan Vogelgesang,3666.666666666667,8800,loan_raw_alpha_0747,748,Johan Christiaan,Vogelgesang,1804,8800,spell_kas_doc_0117:1:266,kas_doc_0117:1:266,takeover of an existing debt,kas_doc_0117:1:266,unclear,8800
+1763,Jan Pieter Voges,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0748,749,Jan Pieter,Voges,1763,3200,spell_kas_doc_0084:1:305,kas_doc_0084:1:305,new advance,,new advance,3200
+1796,Johan Fredrik Voges,2000,4800,loan_raw_alpha_0749,750,Johan Fredrik,Voges,1796,4800,spell_kas_doc_0109:1:323,kas_doc_0109:1:323,new advance,,new advance,4800
+1797,Floris Volsteedt,4000,9600,loan_raw_alpha_0750,751,Floris,Volsteedt,1797,9600,spell_kas_doc_0110:1:339,kas_doc_0110:1:339,takeover of an existing debt,,takeover-transfer,9600
+1808,Johan Hendrik Von Manger,1200,2880,loan_raw_alpha_0751,752,Johan Hendrik,Von Manger,1808,2880,spell_kas_doc_0121:1:304,kas_doc_0121:1:304,takeover of an existing debt,,takeover-transfer,2880
+1780,Jan Elias Vooberg,2666.666666666667,6400.000000000001,loan_raw_alpha_0752,753,Jan Elias,Vooberg,1780,6400,spell_kas_doc_0098:1:313,kas_doc_0098:1:313,new advance,,new advance,6400
+1793,Johan Hendrik Vos,4000,9600,loan_raw_alpha_0753,754,Johan Hendrik,Vos,1793,9600,spell_kas_doc_0106:1:280,kas_doc_0106:1:280,new advance,,new advance,9600
+1803,Gabriel Jacobus Vos,1000,2400,loan_raw_alpha_0754,755,Gabriel Jacobus,Vos,1803,2400,spell_kas_doc_0116:1:308,kas_doc_0116:1:308,new advance,,new advance,2400
+1805,Jacobus Johannes Vos (Jansz),3333.3333333333335,8000,loan_raw_alpha_0755,756,Jacobus Johannes,Vos (Jansz),1805,8000,spell_kas_doc_0118:1:294,kas_doc_0118:1:294,takeover of an existing debt,kas_doc_0118:1:294,unclear,8000
+1773,Jacobus Frederik Wagenaar,1333.3333333333335,3200.0000000000005,loan_raw_alpha_0756,757,Jacobus Frederik,Wagenaar,1773,3200,spell_kas_doc_0091:1:252,kas_doc_0091:1:252,new advance,kas_doc_0091:1:252,unclear,3200
+1798,Philip Wagenaar,4000,9600,loan_raw_alpha_0757,758,Philip,Wagenaar,1798,9600,spell_kas_doc_0111:1:292,kas_doc_0111:1:292,new advance,kas_doc_0111:1:154;kas_doc_0111:1:292,unclear,9600
+1816,Jan Adam Wahl,3666.666666666667,8800,loan_raw_alpha_0758,759,Jan Adam,Wahl,1816,8800,spell_kas_doc_0129:1:301,kas_doc_0129:1:301,new advance,,new advance,8800
+1816,Jan Adam Wahl,3666.666666666667,8800,loan_raw_alpha_0759,760,Jan Adam,Wahl,1816,8800,spell_kas_doc_0129:1:301,kas_doc_0129:1:301,new advance,,new advance,8800
+1818,(weduwe) Wahl,3000,7200,loan_raw_alpha_0760,761,(weduwe),Wahl,1818,7200,,,unclear,,unclear,7200
+1818,Johan Leonard Wahl,2000,4800,loan_raw_alpha_0761,762,Johan Leonard,Wahl,1818,4800,spell_kas_doc_0131:1:359,kas_doc_0131:1:359,takeover of an existing debt,,takeover-transfer,4800
+1734,Hendrik Walboom,1000,2400,loan_raw_alpha_0762,763,Hendrik,Walboom,1734,3000,spell_kas_doc_0058:1:331,kas_doc_0058:1:331,new advance,,new advance,3000
+1767,Leonard Walpot,2000,4800,loan_raw_alpha_0763,764,Leonard,Walpot,1767,4800,spell_kas_doc_0087:1:295,kas_doc_0087:1:295,new advance,,new advance,4800
+1774,Samuel Walters,1000,2400,loan_raw_alpha_0764,765,Samuel,Walters,1774,2400,spell_kas_doc_0092:1:259,kas_doc_0092:1:259,new advance,,new advance,2400
+1777,Samuel Walters,833.3333333333334,2000,loan_raw_alpha_0765,766,Samuel,Walters,1777,2000,spell_kas_doc_0092:1:259,kas_doc_0095:1:282,opening balance carried from an earlier book,,opening balance,2000
+1734,Dirk Weesbrug,1666.6666666666667,4000,loan_raw_alpha_0766,767,Dirk,Weesbrug,1734,5000,spell_kas_doc_0058:1:334,kas_doc_0058:1:334,new advance,kas_doc_0058:1:334,unclear,5000
+1817,Johannes Wilhelmus Marthinus Wege,2746.666666666667,6592.000000000001,loan_raw_alpha_0767,768,Johannes Wilhelmus Marthinus,Wege,1817,6592,spell_kas_doc_0130:1:334,kas_doc_0130:1:334,takeover of an existing debt,,takeover-transfer,6592
+1815,Carel Godlieb Weideman,3666.666666666667,8800,loan_raw_alpha_0768,769,Carel Godlieb,Weideman,1815,8800,spell_kas_doc_0128:1:354,kas_doc_0128:1:354,takeover of an existing debt,,takeover-transfer,8800
+1806,Carel David (snr) Wentzel,191.66666666666669,460.00000000000006,loan_raw_alpha_0769,770,Carel David (snr),Wentzel,1806,460,spell_kas_doc_0119:1:302,kas_doc_0119:1:302,takeover of an existing debt,,unclear,460
+1687,Willem J: Werelt,66.66666666666667,160,loan_raw_alpha_0770,771,Willem J:,Werelt,1687,200,spell_kas_doc_0016:1:35,kas_doc_0016:1:35,new advance,,new advance,200
+1780,Johan Coenraad Werner,2666.666666666667,6400.000000000001,loan_raw_alpha_0771,772,Johan Coenraad,Werner,1780,6400,spell_kas_doc_0098:1:235,kas_doc_0098:1:235,new advance,,new advance,6400
+1717,Johannes Wessels,288.6666666666667,692.8000000000001,loan_raw_alpha_0772,773,Johannes,Wessels,1717,866,spell_kas_doc_0046:1:313,kas_doc_0046:1:313,new advance,,new advance,866
+1796,Siebert Wied,2233.3333333333335,5360,loan_raw_alpha_0773,774,Siebert,Wied,1796,5360,spell_kas_doc_0109:1:309,kas_doc_0109:1:309,takeover of an existing debt,,takeover-transfer,5360
+1717,Willem Wiederholt,400,960,loan_raw_alpha_0774,775,Willem,Wiederholt,1717,1200,spell_kas_doc_0046:1:322,kas_doc_0046:1:322,new advance,,new advance,1200
+1731,Estienne Wierets,338.6666666666667,812.8000000000001,loan_raw_alpha_0775,776,Estienne,Wierets,1731,1016,spell_kas_doc_0055:1:160,kas_doc_0055:1:160,opening balance carried from an earlier book,,opening balance,1016
+1763,Mattheus Wigt,500,1200,loan_raw_alpha_0776,777,Mattheus,Wigt,1763,1200,spell_kas_doc_0084:1:302,kas_doc_0084:1:302,new advance,,new advance,1200
+1693,Matthijs Wigtman,200,480,loan_raw_alpha_0777,778,Matthijs,Wigtman,1693,600,spell_kas_doc_0022:1:294,kas_doc_0022:1:294,new advance,,new advance,600
+1763,Pieter Wijdeman,1666.6666666666667,4000,loan_raw_alpha_0778,779,Pieter,Wijdeman,1763,4000,spell_kas_doc_0084:1:329,kas_doc_0084:1:329,new advance,,new advance,4000
+1764,Pieter Wijdeman,333.33333333333337,800.0000000000001,loan_raw_alpha_0779,780,Pieter,Wijdeman,1764,800,,,unclear,kas_doc_0085:1:311,unclear,800
+1786,Andries Christiaan Wijdeman,668.75,1605,loan_raw_alpha_0780,781,Andries Christiaan,Wijdeman,1786,1605,spell_kas_doc_0099:1:42,kas_doc_0099:1:42,opening balance carried from an earlier book,,opening balance,1605
+1740,Dirk Wijdenaar,1060,2544,loan_raw_alpha_0781,782,Dirk,Wijdenaar,1740,3180,spell_kas_doc_0064:1:413,kas_doc_0064:1:413,takeover of an existing debt,,takeover-transfer,3180
+1763,Jan Casper Wijfenbagh,1433.3333333333335,3440.0000000000005,loan_raw_alpha_0782,783,Jan Casper,Wijfenbagh,1763,3440,spell_kas_doc_0084:1:224,kas_doc_0084:1:224,opening balance carried from an earlier book,kas_doc_0084:1:224,unclear,3440
+1734,Christiaan Wijnands,1666.6666666666667,4000,loan_raw_alpha_0783,784,Christiaan,Wijnands,1734,5000,spell_kas_doc_0058:1:348,kas_doc_0058:1:348,new advance,,new advance,5000
+1750,Christiaan Wijnstrauch,1000,2400,loan_raw_alpha_0784,785,Christiaan,Wijnstrauch,1750,2400,spell_kas_doc_0074:1:383,kas_doc_0074:1:383,new advance,,new advance,2400
+1757,Carel Willem,500,1200,loan_raw_alpha_0785,786,Carel,Willem,1757,1200,spell_kas_doc_0081:1:370,kas_doc_0081:1:370,new advance,,unclear,1200
+1686,Arnout Willemz,66.66666666666667,160,loan_raw_alpha_0786,787,Arnout,Willemz,1686,200,spell_kas_doc_0015:1:170,kas_doc_0015:1:170,opening balance carried from an earlier book,,opening balance,200
+1690,Maria Wilma,333.3333333333333,799.9999999999999,loan_raw_alpha_0787,788,Maria,Wilma,1690,1000,spell_kas_doc_0019:1:207,kas_doc_0019:1:207,opening balance carried from an earlier book,kas_doc_0019:1:207,unclear,1000
+1689,Christoffel Wirth,66.66666666666667,160,loan_raw_alpha_0788,789,Christoffel,Wirth,1689,200,spell_kas_doc_0017:1:325,kas_doc_0018:1:239,opening balance carried from an earlier book,,opening balance,200
+1792,Jacob Wispeler,4133.333333333334,9920.000000000002,loan_raw_alpha_0789,790,Jacob,Wispeler,1792,9920,spell_kas_doc_0105:1:284,kas_doc_0105:1:284,takeover of an existing debt,,takeover-transfer,9920
+1818,Michiel Wolff,9333.333333333334,22400,loan_raw_alpha_0790,791,Michiel,Wolff,1818,22400,spell_kas_doc_0131:1:356,kas_doc_0131:1:356,takeover of an existing debt,,takeover-transfer,22400
+1821,Simon Petrus Wolhuter,3333.3333333333335,8000,loan_raw_alpha_0791,792,Simon Petrus,Wolhuter,1821,8000,spell_kas_doc_0134:1:355,kas_doc_0134:1:355,takeover of an existing debt,,takeover-transfer,8000
+1776,Joseph Wolmarans,2000,4800,loan_raw_alpha_0792,793,Joseph,Wolmarans,1776,4800,spell_kas_doc_0094:1:284,kas_doc_0094:1:284,new advance,kas_doc_0094:1:284,unclear,4800
+1686,Hans Wuber,133.33333333333334,320,loan_raw_alpha_0793,794,Hans,Wuber,1686,400,spell_kas_doc_0015:1:185,kas_doc_0015:1:185,opening balance carried from an earlier book,,opening balance,400
+1713,Daniel Zaeijman,100,240,loan_raw_alpha_0794,795,Daniel,Zaeijman,1713,300,spell_kas_doc_0042:1:280,kas_doc_0042:1:280,new advance,,new advance,300
+1718,Pieter Andriesz Zax,100,240,loan_raw_alpha_0795,796,Pieter Andriesz,Zax,1718,300,spell_kas_doc_0047:1:312,kas_doc_0047:1:312,new advance,,new advance,300
+1758,Pieter Andriesz Zax,400,960,loan_raw_alpha_0796,797,Pieter Andriesz,Zax,1758,960,spell_kas_doc_0082:1:412,kas_doc_0082:1:412,new advance,kas_doc_0082:1:412,unclear,960
+1716,Daniel Zevenhoven,133.33333333333334,320,loan_raw_alpha_0797,798,Daniel,Zevenhoven,1716,400,spell_kas_doc_0045:1:301,kas_doc_0045:1:301,new advance,,new advance,400
+1822,Petrus Jacobus Ziedeman,4000,9600,loan_raw_alpha_0798,799,Petrus Jacobus,Ziedeman,1822,9600,spell_kas_doc_0135:1:357,kas_doc_0135:1:357,takeover of an existing debt,,takeover-transfer,9600
+1806,Johannes Zorn,2266.666666666667,5440.000000000001,loan_raw_alpha_0799,800,Johannes,Zorn,1806,5440,spell_kas_doc_0119:1:315,kas_doc_0119:1:315,takeover of an existing debt,,takeover-transfer,5440
+1799,Jan Willem Zulch,836.6666666666667,2008,loan_raw_alpha_0800,801,Jan Willem,Zulch,1799,2008,spell_kas_doc_0112:1:339,kas_doc_0112:1:339,takeover of an existing debt,,takeover-transfer,2008

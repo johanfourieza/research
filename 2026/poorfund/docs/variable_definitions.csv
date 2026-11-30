@@ -1,0 +1,1744 @@
+file,variable,definition,unit,type
+data/compiled_borrower_linkage_decisions_v0.csv,loan_event_id,loan event id,,character
+data/compiled_borrower_linkage_decisions_v0.csv,borrower_name_raw,borrower name raw,,character
+data/compiled_borrower_linkage_decisions_v0.csv,loan_year,loan year,,double
+data/compiled_borrower_linkage_decisions_v0.csv,loan_amount_raw,loan amount raw,,character
+data/compiled_borrower_linkage_decisions_v0.csv,jacques_verified_borrower,jacques verified borrower,,logical
+data/compiled_borrower_linkage_decisions_v0.csv,supported_manual_positive,supported manual positive,,logical
+data/compiled_borrower_linkage_decisions_v0.csv,jacques_household_ids,jacques household ids,,character
+data/compiled_borrower_linkage_decisions_v0.csv,jacques_safe_seed_ids,jacques safe seed ids,,character
+data/compiled_borrower_linkage_decisions_v0.csv,manual_mapping_statuses,manual mapping statuses,,character
+data/compiled_borrower_linkage_decisions_v0.csv,manual_label_class,manual label class,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_top_panel_id,algorithm top panel id,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_top_primary_name,algorithm top primary name,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_top_spouse_name,algorithm top spouse name,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_name_variant_source,algorithm name variant source,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_linkage_score,algorithm linkage score,,double
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_top_margin,algorithm top margin,,double
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_primary_similarity,algorithm primary similarity,,double
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_closest_year_distance,algorithm closest year distance,,double
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_exact_primary_token,algorithm exact primary token,,logical
+data/compiled_borrower_linkage_decisions_v0.csv,strict_high_precision_rule,strict high precision rule,,logical
+data/compiled_borrower_linkage_decisions_v0.csv,strict_rule_basis,strict rule basis,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_agrees_with_jacques,algorithm agrees with jacques,,logical
+data/compiled_borrower_linkage_decisions_v0.csv,final_linkage_status,final linkage status,,character
+data/compiled_borrower_linkage_decisions_v0.csv,final_panel_safe_seed_ids,final panel safe seed ids,,character
+data/compiled_borrower_linkage_decisions_v0.csv,algorithm_only_addition_authorized,algorithm only addition authorized,,logical
+data/compiled_borrower_linkage_decisions_v0.csv,final_decision_basis,final decision basis,,character
+data/jacques_treated_safe_seed_crosswalk_v0.csv,panel_id_safe_seed,panel id safe seed,,character
+data/jacques_treated_safe_seed_crosswalk_v0.csv,jacques_manual_household_ids,jacques manual household ids,,character
+data/jacques_treated_safe_seed_crosswalk_v0.csv,jacques_manual_household_count,jacques manual household count,,double
+data/jacques_treated_safe_seed_crosswalk_v0.csv,loan_names,loan names,,character
+data/jacques_treated_safe_seed_crosswalk_v0.csv,first_loan_year,first loan year,,double
+data/jacques_treated_safe_seed_crosswalk_v0.csv,first_loan_amounts,first loan amounts,,character
+data/jacques_treated_safe_seed_crosswalk_v0.csv,second_loan_years,second loan years,,double
+data/jacques_treated_safe_seed_crosswalk_v0.csv,directly_matched_tax_units,directly matched tax units,,double
+data/jacques_treated_safe_seed_crosswalk_v0.csv,treated_seed_collision_flag,treated seed collision flag,,logical
+data/loan_event_linkage_status_summary_v0.csv,final_event_treatment_status,final event treatment status,,character
+data/loan_event_linkage_status_summary_v0.csv,raw_events,raw events,,double
+data/loan_event_linkage_status_summary_v0.csv,share,Proportion of the indicated group or denominator,,double
+data/loan_events_with_panel_linkage_v0.csv,raw_loan_row_id,raw loan row id,,character
+data/loan_events_with_panel_linkage_v0.csv,borrower_name_constructed,borrower name constructed,,character
+data/loan_events_with_panel_linkage_v0.csv,borrower_name_ordered_key,borrower name ordered key,,character
+data/loan_events_with_panel_linkage_v0.csv,borrower_name_token_key,borrower name token key,,character
+data/loan_events_with_panel_linkage_v0.csv,first_names_raw,first names raw,,character
+data/loan_events_with_panel_linkage_v0.csv,surname_patronym_raw,surname patronym raw,,character
+data/loan_events_with_panel_linkage_v0.csv,loan_year,loan year,,double
+data/loan_events_with_panel_linkage_v0.csv,loan_amount_raw,loan amount raw,,character
+data/loan_events_with_panel_linkage_v0.csv,loan_amount_numeric,loan amount numeric,,double
+data/loan_events_with_panel_linkage_v0.csv,husband_name_raw,husband name raw,,character
+data/loan_events_with_panel_linkage_v0.csv,loan_event_id,loan event id,,character
+data/loan_events_with_panel_linkage_v0.csv,event_to_borrower_method,event to borrower method,,character
+data/loan_events_with_panel_linkage_v0.csv,event_borrower_score,event borrower score,,double
+data/loan_events_with_panel_linkage_v0.csv,event_score_margin,event score margin,,character
+data/loan_events_with_panel_linkage_v0.csv,ordered_name_jw,ordered name jw,,double
+data/loan_events_with_panel_linkage_v0.csv,token_name_jw,token name jw,,double
+data/loan_events_with_panel_linkage_v0.csv,year_match,year match,,logical
+data/loan_events_with_panel_linkage_v0.csv,amount_match,amount match,,logical
+data/loan_events_with_panel_linkage_v0.csv,compiled_borrower_name,compiled borrower name,,character
+data/loan_events_with_panel_linkage_v0.csv,final_linkage_status,final linkage status,,character
+data/loan_events_with_panel_linkage_v0.csv,final_panel_safe_seed_ids,final panel safe seed ids,,character
+data/loan_events_with_panel_linkage_v0.csv,jacques_household_ids,jacques household ids,,character
+data/loan_events_with_panel_linkage_v0.csv,final_decision_basis,final decision basis,,character
+data/loan_events_with_panel_linkage_v0.csv,raw_event_period_status,raw event period status,,character
+data/loan_events_with_panel_linkage_v0.csv,raw_event_to_compiled_status,raw event to compiled status,,character
+data/loan_events_with_panel_linkage_v0.csv,final_event_treatment_status,final event treatment status,,character
+replication/results/panel_seed_summary_v0.csv,tax_units,tax units,,double
+replication/results/panel_seed_summary_v0.csv,tax_units_with_safe_seed,tax units with safe seed,,double
+replication/results/panel_seed_summary_v0.csv,tax_units_without_safe_seed,tax units without safe seed,,double
+replication/results/panel_seed_summary_v0.csv,safe_seed_coverage,safe seed coverage,,double
+replication/results/panel_seed_summary_v0.csv,distinct_safe_seed_clusters,distinct safe seed clusters,,double
+replication/results/panel_seed_summary_v0.csv,clusters_with_duplicate_years,clusters with duplicate years,,double
+replication/results/panel_seed_summary_v0.csv,maximum_cluster_observations,maximum cluster observations,,double
+replication/results/panel_seed_summary_v0.csv,clusters_with_gap_above_six_years,clusters with gap above six years,,double
+replication/results/panel_seed_summary_v0.csv,scored_links,scored links,,double
+replication/results/panel_seed_summary_v0.csv,median_link_score,median link score,,double
+replication/results/panel_seed_summary_v0.csv,p05_link_score,p05 link score,,double
+replication/results/panel_seed_summary_v0.csv,minimum_link_score,minimum link score,,double
+replication/results/selection_general_trajectories_v1.csv,coefficient,coefficient,,character
+replication/results/selection_general_trajectories_v1.csv,event_time,Years relative to the register entry,,double
+replication/results/selection_general_trajectories_v1.csv,estimate,estimate,,double
+replication/results/selection_general_trajectories_v1.csv,std_error,std error,,double
+replication/results/selection_general_trajectories_v1.csv,conf_low,conf low,,double
+replication/results/selection_general_trajectories_v1.csv,conf_high,conf high,,double
+replication/results/selection_general_trajectories_v1.csv,statistic_type,statistic type,,character
+replication/results/selection_general_trajectories_v1.csv,outcome,outcome,,character
+replication/results/selection_general_trajectories_v1.csv,recipient_households,recipient households,,double
+replication/results/selection_general_trajectories_v1.csv,never_recipient_households,never recipient households,,double
+replication/results/selection_general_trajectories_v1.csv,tier,tier,,character
+replication/results/selection_gini_v1.csv,variant,variant,,character
+replication/results/selection_gini_v1.csv,group,group,,character
+replication/results/selection_gini_v1.csv,households,households,,double
+replication/results/selection_gini_v1.csv,gini,gini,,double
+replication/results/selection_gini_v1.csv,median_wealth,median wealth,,double
+replication/results/selection_gini_v1.csv,tier,tier,,character
+replication/results/selection_gini_v1.csv,metric,metric,,character
+replication/results/selection_gini_v1.csv,value,value,,double
+data/debtor_account_years_v3.csv.gz,year,Calendar year of the observation,,double
+data/debtor_account_years_v3.csv.gz,account_id,Identifier of the annual ledger account,,character
+data/debtor_account_years_v3.csv.gz,spell_id,Identifier of a continuous debtor spell,,character
+data/debtor_account_years_v3.csv.gz,debt_chain_id,Identifier linking spells across accepted transfers,,character
+data/debtor_account_years_v3.csv.gz,raw_debtor_name,raw debtor name,,character
+data/debtor_account_years_v3.csv.gz,opening_balance_const_unit,Opening balance expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,opening_balance_rixdollars,Opening balance expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,opening_balance_checked_const_unit,Opening balance checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,opening_balance_checked_rixdollars,Opening balance checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,closing_balance_const_unit,Closing balance expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,closing_balance_rixdollars,Closing balance expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,closing_balance_checked_const_unit,Closing balance checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,closing_balance_checked_rixdollars,Closing balance checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,interest_charged_const_unit,Interest charged expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,interest_charged_rixdollars,Interest charged expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,interest_paid_checked_const_unit,Interest paid checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,interest_paid_checked_rixdollars,Interest paid checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,principal_repaid_checked_const_unit,Principal repaid checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,principal_repaid_checked_rixdollars,Principal repaid checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,transferred_in_const_unit,Transferred in expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,transferred_in_rixdollars,Transferred in expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,transferred_out_const_unit,Transferred out expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,transferred_out_rixdollars,Transferred out expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,new_advance_const_unit,New advance expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,new_advance_rixdollars,New advance expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,additional_capital_postings_const_unit,Additional capital postings expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,additional_capital_postings_rixdollars,Additional capital postings expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,arrears_observed_cumulative_const_unit,Arrears observed cumulative expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,arrears_observed_cumulative_rixdollars,Arrears observed cumulative expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,arrears_stock_checked_const_unit,Arrears stock checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,arrears_stock_checked_rixdollars,Arrears stock checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,opening_arrears_stock_checked_const_unit,Opening arrears stock checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,opening_arrears_stock_checked_rixdollars,Opening arrears stock checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,opening_principal_checked_const_unit,Opening principal checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,opening_principal_checked_rixdollars,Opening principal checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,closing_principal_checked_const_unit,Closing principal checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,closing_principal_checked_rixdollars,Closing principal checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,interest_charged_checked_const_unit,Interest charged checked expressed in post-1744 guilders,post-1744 guilders,double
+data/debtor_account_years_v3.csv.gz,interest_charged_checked_rixdollars,Interest charged checked expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,journal_1770_opening_rixdollars,Journal 1770 opening expressed in rixdollars,rixdollars,double
+data/debtor_account_years_v3.csv.gz,standard_account_name,standard account name,,character
+data/debtor_account_years_v3.csv.gz,account_type,account type,,character
+data/debtor_account_years_v3.csv.gz,institutional_debtor,institutional debtor,,logical
+data/debtor_account_years_v3.csv.gz,document_id,document id,,character
+data/debtor_account_years_v3.csv.gz,table_index,table index,,double
+data/debtor_account_years_v3.csv.gz,header_row_index,header row index,,double
+data/debtor_account_years_v3.csv.gz,opening_balance,opening balance,,double
+data/debtor_account_years_v3.csv.gz,total_debits,total debits,,double
+data/debtor_account_years_v3.csv.gz,total_credits,total credits,,double
+data/debtor_account_years_v3.csv.gz,closing_balance,closing balance,,double
+data/debtor_account_years_v3.csv.gz,closing_basis,closing basis,,character
+data/debtor_account_years_v3.csv.gz,stated_debit_total,stated debit total,,double
+data/debtor_account_years_v3.csv.gz,stated_credit_total,stated credit total,,double
+data/debtor_account_years_v3.csv.gz,debit_credit_difference,debit credit difference,,double
+data/debtor_account_years_v3.csv.gz,source_row_ids,source row ids,,character
+data/debtor_account_years_v3.csv.gz,opening_principal,opening principal,,double
+data/debtor_account_years_v3.csv.gz,opening_principal_basis,opening principal basis,,character
+data/debtor_account_years_v3.csv.gz,interest_charged,Interest charged in the account year in historical ledger units,,double
+data/debtor_account_years_v3.csv.gz,interest_paid,interest paid,,double
+data/debtor_account_years_v3.csv.gz,principal_repaid,principal repaid,,double
+data/debtor_account_years_v3.csv.gz,mixed_or_unallocated_receipts,mixed or unallocated receipts,,double
+data/debtor_account_years_v3.csv.gz,transferred_in,transferred in,,double
+data/debtor_account_years_v3.csv.gz,transferred_out,transferred out,,double
+data/debtor_account_years_v3.csv.gz,new_advance,new advance,,double
+data/debtor_account_years_v3.csv.gz,implied_interest_rate,implied interest rate,,double
+data/debtor_account_years_v3.csv.gz,charge_to_opening_balance_ratio,charge to opening balance ratio,,double
+data/debtor_account_years_v3.csv.gz,arrears_flag,arrears flag,,logical
+data/debtor_account_years_v3.csv.gz,arrears_basis,arrears basis,,character
+data/debtor_account_years_v3.csv.gz,has_parse_or_check_issue,has parse or check issue,,logical
+data/debtor_account_years_v3.csv.gz,opening_balance_transcribed,opening balance transcribed,,double
+data/debtor_account_years_v3.csv.gz,closing_balance_transcribed,closing balance transcribed,,double
+data/debtor_account_years_v3.csv.gz,interest_charged_transcribed,interest charged transcribed,,double
+data/debtor_account_years_v3.csv.gz,interest_paid_transcribed,interest paid transcribed,,double
+data/debtor_account_years_v3.csv.gz,principal_repaid_transcribed,principal repaid transcribed,,double
+data/debtor_account_years_v3.csv.gz,new_advance_transcribed,new advance transcribed,,double
+data/debtor_account_years_v3.csv.gz,transferred_in_transcribed,transferred in transcribed,,double
+data/debtor_account_years_v3.csv.gz,transferred_out_transcribed,transferred out transcribed,,double
+data/debtor_account_years_v3.csv.gz,debit_credit_difference_transcribed,debit credit difference transcribed,,double
+data/debtor_account_years_v3.csv.gz,own_total_debit_residual,own total debit residual,,double
+data/debtor_account_years_v3.csv.gz,own_total_credit_residual,own total credit residual,,double
+data/debtor_account_years_v3.csv.gz,normalised_name_key,normalised name key,,character
+data/debtor_account_years_v3.csv.gz,interest_paid_checked,interest paid checked,,double
+data/debtor_account_years_v3.csv.gz,principal_repaid_checked,principal repaid checked,,double
+data/debtor_account_years_v3.csv.gz,opening_balance_checked,opening balance checked,,double
+data/debtor_account_years_v3.csv.gz,closing_balance_checked,closing balance checked,,double
+data/debtor_account_years_v3.csv.gz,additional_capital_postings,additional capital postings,,double
+data/debtor_account_years_v3.csv.gz,interest_bearing,interest bearing,,logical
+data/debtor_account_years_v3.csv.gz,explicit_rate_percent,explicit rate percent,,double
+data/debtor_account_years_v3.csv.gz,sonder_intrest,sonder intrest,,logical
+data/debtor_account_years_v3.csv.gz,explicit_arrears_wording,explicit arrears wording,,logical
+data/debtor_account_years_v3.csv.gz,doubtful_debt_wording,doubtful debt wording,,logical
+data/debtor_account_years_v3.csv.gz,previous_account_id,previous account id,,character
+data/debtor_account_years_v3.csv.gz,link_basis,link basis,,character
+data/debtor_account_years_v3.csv.gz,crosses_missing_ledger_gap,crosses missing ledger gap,,logical
+data/debtor_account_years_v3.csv.gz,unpaid_interest_current,unpaid interest current,,double
+data/debtor_account_years_v3.csv.gz,arrears_observed_cumulative,arrears observed cumulative,,double
+data/debtor_account_years_v3.csv.gz,arrears_stock_checked,arrears stock checked,,double
+data/debtor_account_years_v3.csv.gz,opening_arrears_stock_checked,opening arrears stock checked,,double
+data/debtor_account_years_v3.csv.gz,opening_principal_checked,opening principal checked,,double
+data/debtor_account_years_v3.csv.gz,closing_principal_checked,closing principal checked,,double
+data/debtor_account_years_v3.csv.gz,unit_regime,unit regime,,character
+data/debtor_account_years_v3.csv.gz,constant_unit_factor,constant unit factor,,double
+data/debtor_account_years_v3.csv.gz,primary_monetary_columns,primary monetary columns,,character
+data/debtor_account_years_v3.csv.gz,ledger_fragment,Indicator for a fragmentary surviving ledger,,logical
+data/debtor_account_years_v3.csv.gz,arrears_observed_cumulative_use,arrears observed cumulative use,,character
+data/debtor_account_years_v3.csv.gz,principal_repaid_checked_use,principal repaid checked use,,character
+data/debtor_account_years_v3.csv.gz,interest_charged_checked,interest charged checked,,double
+data/debtor_account_years_v3.csv.gz,takeover_event,Indicator of a transfer of a prior debt into this account,,logical
+data/debtor_account_years_v3.csv.gz,identity_link_status,identity link status,,character
+data/debtor_account_years_v3.csv.gz,identity_segment_id,identity segment id,,character
+data/debtor_account_years_v3.csv.gz,no_interest_posted_category,no interest posted category,,character
+data/debtor_account_years_v3.csv.gz,journal_1770_source_row,journal 1770 source row,,character
+data/debtor_account_years_v3.csv.gz,journal_1770_opening_checked,journal 1770 opening checked,,double
+data/debtor_account_years_v3.csv.gz,cash_received_checked,cash received checked,,double
+data/debtor_account_years_v3.csv.gz,previous_observed_year,previous observed year,,double
+data/debtor_account_years_v3.csv.gz,previous_interest_charge,previous interest charge,,double
+data/debtor_account_years_v3.csv.gz,previous_opening,previous opening,,double
+data/debtor_account_years_v3.csv.gz,previous_funding,previous funding,,double
+data/debtor_account_years_v3.csv.gz,first_observation,first observation,,logical
+data/debtor_account_years_v3.csv.gz,part_year_due,part year due,,logical
+data/debtor_account_years_v3.csv.gz,arrears_assessable,Account-year eligible for the annual arrears measure,,logical
+data/debtor_account_years_v3.csv.gz,interest_due_checked,interest due checked,,double
+data/debtor_account_years_v3.csv.gz,missed_whole_year_flag,Indicator of nonpayment for one full assessable year,,logical
+data/debtor_account_years_v3.csv.gz,unpaid_interest_current_legacy,unpaid interest current legacy,,double
+data/debtor_account_years_v3.csv.gz,posting_codes_json,"Array of posting side, category and amount, in ledger order",,character
+data/debtor_arrears_by_period_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/debtor_arrears_by_period_v3.csv,measure,measure,,character
+data/debtor_arrears_by_period_v3.csv,accounts,accounts,,double
+data/debtor_arrears_by_period_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/debtor_arrears_by_period_v3.csv,lower95,lower95,,double
+data/debtor_arrears_by_period_v3.csv,upper95,upper95,,double
+data/debtor_continuity_links_v3.csv,year,Calendar year of the observation,,double
+data/debtor_continuity_links_v3.csv,account_id,Identifier of the annual ledger account,,character
+data/debtor_continuity_links_v3.csv,raw_name,raw name,,character
+data/debtor_continuity_links_v3.csv,previous_account_id,previous account id,,character
+data/debtor_continuity_links_v3.csv,previous_closing,previous closing,,double
+data/debtor_continuity_links_v3.csv,opening,opening,,double
+data/debtor_continuity_links_v3.csv,unit_factor,unit factor,,double
+data/debtor_continuity_links_v3.csv,difference,difference,,double
+data/debtor_continuity_links_v3.csv,link_basis,link basis,,character
+data/debtor_continuity_links_v3.csv,missing_ledger_gap,missing ledger gap,,logical
+data/debtor_debt_chains_v3.csv,debt_chain_id,Identifier linking spells across accepted transfers,,character
+data/debtor_debt_chains_v3.csv,first_year,first year,,double
+data/debtor_debt_chains_v3.csv,last_year,last year,,double
+data/debtor_debt_chains_v3.csv,start_year_identified,start year identified,,double
+data/debtor_debt_chains_v3.csv,delayed_entry,delayed entry,,double
+data/debtor_debt_chains_v3.csv,duration_end,duration end,,double
+data/debtor_debt_chains_v3.csv,duration_eligible,duration eligible,,logical
+data/debtor_debt_chains_v3.csv,event_observed,Indicator that the spell or chain ends in an observed event,,logical
+data/debtor_debt_chains_v3.csv,entry_decade,entry decade,,double
+data/debtor_debt_chains_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/debtor_debt_chains_v3.csv,spells,spells,,double
+data/debtor_debt_chains_v3.csv,branching,branching,,logical
+data/debtor_duration_sensitivity_v3.csv,variant,variant,,character
+data/debtor_duration_sensitivity_v3.csv,unit,unit,,character
+data/debtor_duration_sensitivity_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/debtor_duration_sensitivity_v3.csv,n,n,,double
+data/debtor_duration_sensitivity_v3.csv,events,events,,double
+data/debtor_duration_sensitivity_v3.csv,delayed_entries,delayed entries,,double
+data/debtor_duration_sensitivity_v3.csv,q25,25th percentile,,double
+data/debtor_duration_sensitivity_v3.csv,median,median,,double
+data/debtor_duration_sensitivity_v3.csv,median_lower95,median lower95,,double
+data/debtor_duration_sensitivity_v3.csv,median_upper95,median upper95,,double
+data/debtor_duration_sensitivity_v3.csv,q75,75th percentile,,double
+data/debtor_duration_sensitivity_v3.csv,s10_surv,s10 surv,,double
+data/debtor_duration_sensitivity_v3.csv,s10_lower,s10 lower,,double
+data/debtor_duration_sensitivity_v3.csv,s10_upper,s10 upper,,double
+data/debtor_duration_sensitivity_v3.csv,s20_surv,s20 surv,,double
+data/debtor_duration_sensitivity_v3.csv,s20_lower,s20 lower,,double
+data/debtor_duration_sensitivity_v3.csv,s20_upper,s20 upper,,double
+data/debtor_spells_v3.csv.gz,spell_id,Identifier of a continuous debtor spell,,character
+data/debtor_spells_v3.csv.gz,debt_chain_id,Identifier linking spells across accepted transfers,,character
+data/debtor_spells_v3.csv.gz,normalised_name_key,normalised name key,,character
+data/debtor_spells_v3.csv.gz,raw_names,Names on accounts assigned to this spell,,character
+data/debtor_spells_v3.csv.gz,first_year,first year,,double
+data/debtor_spells_v3.csv.gz,last_year,last year,,double
+data/debtor_spells_v3.csv.gz,years_observed,years observed,,double
+data/debtor_spells_v3.csv.gz,duration_calendar,Calendar length of the observed spell,,double
+data/debtor_spells_v3.csv.gz,entry_decade,entry decade,,double
+data/debtor_spells_v3.csv.gz,start_censored_missing_ledger,start censored missing ledger,,logical
+data/debtor_spells_v3.csv.gz,end_censored_missing_ledger,end censored missing ledger,,logical
+data/debtor_spells_v3.csv.gz,crosses_missing_ledger_gap,crosses missing ledger gap,,logical
+data/debtor_spells_v3.csv.gz,right_censored,Indicator for a spell still open at its observation limit,,logical
+data/debtor_spells_v3.csv.gz,start_at_corpus_boundary,start at corpus boundary,,logical
+data/debtor_spells_v3.csv.gz,end_at_corpus_boundary,end at corpus boundary,,logical
+data/debtor_spells_v3.csv.gz,entry_mode,entry mode,,character
+data/debtor_spells_v3.csv.gz,exit_mode,exit mode,,character
+data/debtor_spells_v3.csv.gz,source_account_ids,source account ids,,character
+data/debtor_spells_v3.csv.gz,source_row_ids,source row ids,,character
+data/debtor_spells_v3.csv.gz,identity_unresolved,identity unresolved,,logical
+data/debtor_spells_v3.csv.gz,identity_segments,identity segments,,double
+data/debtor_spells_v3.csv.gz,person_count_lower,person count lower,,double
+data/debtor_spells_v3.csv.gz,person_count_upper,person count upper,,double
+data/debtor_spells_v3.csv.gz,spell_interpretation,spell interpretation,,character
+data/debtor_spells_v3.csv.gz,start_year_identified,start year identified,,double
+data/debtor_spells_v3.csv.gz,debt_origin_identified,debt origin identified,,logical
+data/debtor_spells_v3.csv.gz,origin_basis,origin basis,,character
+data/debtor_spells_v3.csv.gz,delayed_entry,delayed entry,,double
+data/debtor_spells_v3.csv.gz,duration_end,duration end,,double
+data/debtor_spells_v3.csv.gz,duration_eligible,duration eligible,,logical
+data/debtor_spells_v3.csv.gz,duration_exclusion,duration exclusion,,character
+data/debtor_spells_v3.csv.gz,event_observed,Indicator that the spell or chain ends in an observed event,,logical
+data/debtor_spells_v3.csv.gz,entry_period,Reporting period containing the start of the spell or chain,,character
+data/debtor_takeover_events_v3.csv,year,Calendar year of the observation,,double
+data/debtor_takeover_events_v3.csv,from_account,from account,,character
+data/debtor_takeover_events_v3.csv,to_account,to account,,character
+data/debtor_takeover_events_v3.csv,from_spell,from spell,,character
+data/debtor_takeover_events_v3.csv,to_spell,to spell,,character
+data/debtor_takeover_events_v3.csv,type,type,,character
+data/debtor_takeover_events_v3.csv,chain_link_accepted,chain link accepted,,logical
+data/fund_accrued_interest_stock_v3.csv,year,Calendar year of the observation,,double
+data/fund_accrued_interest_stock_v3.csv,accounts,accounts,,double
+data/fund_accrued_interest_stock_v3.csv,book_rd,Book expressed in rixdollars,rixdollars,double
+data/fund_accrued_interest_stock_v3.csv,covered_accounts,covered accounts,,double
+data/fund_accrued_interest_stock_v3.csv,covered_book_rd,Covered book expressed in rixdollars,rixdollars,double
+data/fund_accrued_interest_stock_v3.csv,accrued_rd,Accrued expressed in rixdollars,rixdollars,double
+data/fund_accrued_interest_stock_v3.csv,overdue_rd,Overdue expressed in rixdollars,rixdollars,double
+data/fund_accrued_interest_stock_v3.csv,coverage,coverage,,double
+data/fund_accrued_interest_stock_v3.csv,accrued_share,accrued share,,double
+data/fund_accrued_interest_stock_v3.csv,overdue_share,overdue share,,double
+data/fund_accrued_interest_stock_v3.csv,implied_accrued_whole_book,implied accrued whole book,,double
+data/fund_accrued_interest_stock_v3.csv,implied_overdue_whole_book,implied overdue whole book,,double
+data/fund_annual_payment_measures_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_annual_payment_measures_v3.csv,assessed_years,assessed years,,double
+data/fund_annual_payment_measures_v3.csv,shortfall_years,shortfall years,,double
+data/fund_annual_payment_measures_v3.csv,shortfall_share,shortfall share,,double
+data/fund_annual_payment_measures_v3.csv,original_identified_cash_charge_ratio,original identified cash charge ratio,,double
+data/fund_annual_payment_measures_v3.csv,reconstructed_cash_charge_ratio,reconstructed cash charge ratio,,double
+data/fund_annual_payment_measures_v3.csv,reconstructed_excluding_entry,reconstructed excluding entry,,double
+data/fund_annual_payment_measures_v3.csv,aligned_years,aligned years,,double
+data/fund_annual_payment_measures_v3.csv,cash_t1,cash t1,,double
+data/fund_annual_payment_measures_v3.csv,charge_t,charge t,,double
+data/fund_annual_payment_measures_v3.csv,aligned_ratio,aligned ratio,,double
+data/fund_annual_payment_measures_v3.csv,aligned_excluding_initial,aligned excluding initial,,double
+data/fund_annual_shortfall_return_rates_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_annual_shortfall_return_rates_v3.csv,episodes,episodes,,double
+data/fund_annual_shortfall_return_rates_v3.csv,returned,returned,,double
+data/fund_annual_shortfall_return_rates_v3.csv,within_one,within one,,double
+data/fund_annual_shortfall_return_rates_v3.csv,return_share,return share,,double
+data/fund_annual_shortfall_return_rates_v3.csv,within_one_share,within one share,,double
+data/fund_annual_shortfall_return_rates_v3.csv,median_years,median years,,double
+data/fund_arrears_episode_outcomes_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_arrears_episode_outcomes_v3.csv,start_year,start year,,double
+data/fund_arrears_episode_outcomes_v3.csv,end_year,end year,,double
+data/fund_arrears_episode_outcomes_v3.csv,run_length,Consecutive missed years in this observed arrears run,,double
+data/fund_arrears_episode_outcomes_v3.csv,time_to_current,time to current,,double
+data/fund_arrears_episode_outcomes_v3.csv,outcome,outcome,,character
+data/fund_arrears_episode_outcomes_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_arrears_takeover_test_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_arrears_takeover_test_v3.csv,n,n,,double
+data/fund_arrears_takeover_test_v3.csv,arrears_takeovers,arrears takeovers,,double
+data/fund_arrears_takeover_test_v3.csv,arrears_exits,arrears exits,,double
+data/fund_arrears_takeover_test_v3.csv,current_takeovers,current takeovers,,double
+data/fund_arrears_takeover_test_v3.csv,current_exits,current exits,,double
+data/fund_arrears_takeover_test_v3.csv,p_value,p value,,double
+data/fund_arrears_takeover_test_v3.csv,odds_ratio,odds ratio,,double
+data/fund_collection_by_cohort_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_collection_by_cohort_v3.csv,spells,spells,,double
+data/fund_collection_by_cohort_v3.csv,known_exits,known exits,,double
+data/fund_collection_by_cohort_v3.csv,lifetime_interest_spells,lifetime interest spells,,double
+data/fund_collection_by_cohort_v3.csv,lifetime_interest_rd,Lifetime interest expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,lifetime_charge_rd,Lifetime charge expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,principal_identified_spells,principal identified spells,,double
+data/fund_collection_by_cohort_v3.csv,principal_advanced_identified_rd,Principal advanced identified expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,principal_cash_recovered_rd,Principal cash recovered expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,principal_transferred_full_value_rd,Principal transferred full value expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,principal_written_off_rd,Principal written off expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,known_exit_advance_rd,Known exit advance expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,known_exit_transferred_claim_rd,Known exit transferred claim expressed in rixdollars,rixdollars,double
+data/fund_collection_by_cohort_v3.csv,lifetime_interest_rate,lifetime interest rate,,double
+data/fund_collection_by_cohort_v3.csv,principal_cash_recovery_rate,principal cash recovery rate,,double
+data/fund_collection_by_cohort_v3.csv,principal_recovery_rate,principal recovery rate,,double
+data/fund_collection_by_cohort_v3.csv,principal_spell_coverage,principal spell coverage,,double
+data/fund_collection_by_cohort_v3.csv,principal_amount_coverage,principal amount coverage,,double
+data/fund_collection_rates_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_collection_rates_v3.csv,observed_charge_rd,Observed charge expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,imputed_gap_charge_rd,Imputed gap charge expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,total_charge_rd,Total charge expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,opening_accrued_estimate_rd,Opening accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,closing_accrued_estimate_rd,Closing accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,closing_overdue_estimate_rd,Closing overdue estimate expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,vanished_accrued_estimate_rd,Vanished accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,all_claim_losses_as_interest_rd,All claim losses as interest expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,unread_gap_claims_rd,Unread gap claims expressed in rixdollars,rixdollars,double
+data/fund_collection_rates_v3.csv,lower_if_unread_gap_claims_all_interest,lower if unread gap claims all interest,,double
+data/fund_collection_rates_v3.csv,conditional_cash_lower,Lower lifetime collection bound under the stated allocation assumptions,,double
+data/fund_collection_rates_v3.csv,conditional_eventual_upper,Upper lifetime collection bound allowing eventual collection,,double
+data/fund_collection_rates_v3.csv,qualification,qualification,,character
+data/fund_collection_spell_audit_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_collection_spell_audit_v3.csv,first_year,first year,,double
+data/fund_collection_spell_audit_v3.csv,last_year,last year,,double
+data/fund_collection_spell_audit_v3.csv,n_years,n years,,double
+data/fund_collection_spell_audit_v3.csv,first_opening,first opening,,double
+data/fund_collection_spell_audit_v3.csv,last_closing,last closing,,double
+data/fund_collection_spell_audit_v3.csv,first_funding,first funding,,double
+data/fund_collection_spell_audit_v3.csv,continuous,continuous,,logical
+data/fund_collection_spell_audit_v3.csv,all_cash_known,all cash known,,logical
+data/fund_collection_spell_audit_v3.csv,carry_consistent,carry consistent,,logical
+data/fund_collection_spell_audit_v3.csv,all_interest_known,all interest known,,logical
+data/fund_collection_spell_audit_v3.csv,advance_rd,Advance expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,additional_funding_rd,Additional funding expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,cash_rd,Identified cash receipts in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,charge_rd,Charge expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,interest_rd,Interest expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,transfer_in_rd,Transfer in expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,transfer_out_rd,Transfer out expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,explicit_principal_rd,Explicit principal expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,entry_book_rd,Entry book expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,exit_book_rd,Exit book expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,debt_chain_id,Identifier linking spells across accepted transfers,,character
+data/fund_collection_spell_audit_v3.csv,exit_mode,exit mode,,character
+data/fund_collection_spell_audit_v3.csv,entry_mode,entry mode,,character
+data/fund_collection_spell_audit_v3.csv,raw_names,Names on accounts assigned to this spell,,character
+data/fund_collection_spell_audit_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_collection_spell_audit_v3.csv,known_exit,known exit,,logical
+data/fund_collection_spell_audit_v3.csv,origin_cash,origin cash,,logical
+data/fund_collection_spell_audit_v3.csv,complete_cash,complete cash,,logical
+data/fund_collection_spell_audit_v3.csv,lifetime_cash_identity,lifetime cash identity,,logical
+data/fund_collection_spell_audit_v3.csv,lifetime_explicit,lifetime explicit,,logical
+data/fund_collection_spell_audit_v3.csv,lifetime_interest_eligible,lifetime interest eligible,,logical
+data/fund_collection_spell_audit_v3.csv,lifetime_interest_received_rd,Lifetime interest received expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,lifetime_interest_rate,lifetime interest rate,,double
+data/fund_collection_spell_audit_v3.csv,interest_bin,interest bin,,character
+data/fund_collection_spell_audit_v3.csv,principal_cash_rd,Principal cash expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,principal_recovery_rate,principal recovery rate,,double
+data/fund_collection_spell_audit_v3.csv,qualification,qualification,,character
+data/fund_collection_spell_audit_v3.csv,booked_loss_rd,Booked loss expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,principal_split_identified,principal split identified,,logical
+data/fund_collection_spell_audit_v3.csv,principal_transferred_full_value_rd,Principal transferred full value expressed in rixdollars,rixdollars,double
+data/fund_collection_spell_audit_v3.csv,principal_written_off_rd,Principal written off expressed in rixdollars,rixdollars,double
+data/fund_concentration_v3.csv,year,Calendar year of the observation,,double
+data/fund_concentration_v3.csv,total_rixdollars,Total expressed in rixdollars,rixdollars,double
+data/fund_concentration_v3.csv,mean_rixdollars,Mean expressed in rixdollars,rixdollars,double
+data/fund_concentration_v3.csv,median_rixdollars,Median expressed in rixdollars,rixdollars,double
+data/fund_concentration_v3.csv,total_const_unit,Total expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_concentration_v3.csv,mean_const_unit,Mean expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_concentration_v3.csv,median_const_unit,Median expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_concentration_v3.csv,private_debtors,private debtors,,double
+data/fund_concentration_v3.csv,top5_share,top5 share,,double
+data/fund_concentration_v3.csv,top10_share,top10 share,,double
+data/fund_deaconry_loans_v3.csv,year,Calendar year of the observation,,double
+data/fund_deaconry_loans_v3.csv,account_id,Identifier of the annual ledger account,,character
+data/fund_deaconry_loans_v3.csv,opening_balance_checked_const_unit,Opening balance checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,opening_balance_checked_rixdollars,Opening balance checked expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,closing_balance_checked_const_unit,Closing balance checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,closing_balance_checked_rixdollars,Closing balance checked expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,interest_charged_const_unit,Interest charged expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,interest_charged_rixdollars,Interest charged expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,new_advance_const_unit,New advance expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,new_advance_rixdollars,New advance expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,principal_repaid_checked_const_unit,Principal repaid checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,principal_repaid_checked_rixdollars,Principal repaid checked expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,transferred_in_const_unit,Transferred in expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,transferred_in_rixdollars,Transferred in expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,transferred_out_const_unit,Transferred out expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_deaconry_loans_v3.csv,transferred_out_rixdollars,Transferred out expressed in rixdollars,rixdollars,double
+data/fund_deaconry_loans_v3.csv,institution,institution,,character
+data/fund_deaconry_loans_v3.csv,opening_balance_checked,opening balance checked,,double
+data/fund_deaconry_loans_v3.csv,closing_balance_checked,closing balance checked,,double
+data/fund_deaconry_loans_v3.csv,interest_charged,Interest charged in the account year in historical ledger units,,double
+data/fund_deaconry_loans_v3.csv,new_advance,new advance,,double
+data/fund_deaconry_loans_v3.csv,principal_repaid_checked,principal repaid checked,,double
+data/fund_deaconry_loans_v3.csv,transferred_in,transferred in,,double
+data/fund_deaconry_loans_v3.csv,transferred_out,transferred out,,double
+data/fund_deaconry_loans_v3.csv,known_loan_book,known loan book,,double
+data/fund_deaconry_loans_v3.csv,missing_closings,missing closings,,double
+data/fund_deaconry_loans_v3.csv,share_of_known_loan_book,share of known loan book,,double
+data/fund_deaconry_loans_v3.csv,share_complete_book,share complete book,,double
+data/fund_deaconry_loans_v3.csv,share_bound,share bound,,character
+data/fund_deaconry_loans_v3.csv,interest_was_charged,interest was charged,,logical
+data/fund_deaconry_loans_v3.csv,unit_regime,unit regime,,character
+data/fund_deaconry_loans_v3.csv,constant_unit_factor,constant unit factor,,double
+data/fund_deaconry_loans_v3.csv,primary_monetary_columns,primary monetary columns,,character
+data/fund_irr_face_value_spells_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_irr_face_value_spells_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_irr_face_value_spells_v3.csv,exit_mode,exit mode,,character
+data/fund_irr_face_value_spells_v3.csv,qualified_cash,qualified cash,,logical
+data/fund_irr_face_value_spells_v3.csv,nominal_irr,Annualised internal rate of return on nominal cash flows,,double
+data/fund_irr_face_value_spells_v3.csv,real_irr,Annualised internal rate of return on deflated cash flows,,double
+data/fund_irr_face_value_spells_v3.csv,qualification,qualification,,character
+data/fund_irr_face_value_summary_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_irr_face_value_summary_v3.csv,qualified_cash,qualified cash,,logical
+data/fund_irr_face_value_summary_v3.csv,spells,spells,,double
+data/fund_irr_face_value_summary_v3.csv,identified,identified,,double
+data/fund_irr_face_value_summary_v3.csv,nominal_median,nominal median,,double
+data/fund_irr_face_value_summary_v3.csv,real_median,real median,,double
+data/fund_irr_selection_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_irr_selection_v3.csv,eligible,eligible,,logical
+data/fund_irr_selection_v3.csv,spells,spells,,double
+data/fund_irr_selection_v3.csv,median_duration,median duration,,double
+data/fund_irr_selection_v3.csv,median_advance,median advance,,double
+data/fund_irr_selection_v3.csv,known_exits,known exits,,double
+data/fund_irr_selection_v3.csv,gap_spells,gap spells,,double
+data/fund_lifetime_chains_v3.csv,debt_chain_id,Identifier linking spells across accepted transfers,,character
+data/fund_lifetime_chains_v3.csv,first_year,first year,,double
+data/fund_lifetime_chains_v3.csv,last_year,last year,,double
+data/fund_lifetime_chains_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_lifetime_chains_v3.csv,spells,spells,,double
+data/fund_lifetime_chains_v3.csv,charge_observed_rd,Charge observed expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,charge_missing_years,charge missing years,,double
+data/fund_lifetime_chains_v3.csv,calendar_gaps,calendar gaps,,double
+data/fund_lifetime_chains_v3.csv,cash_interest_lower_rd,Cash interest lower expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,cash_interest_upper_rd,Cash interest upper expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,initial_inherited_interest_rd,Initial inherited interest expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,collected_own_charge_lower_rd,Collected own charge lower expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,collected_own_charge_upper_rd,Collected own charge upper expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,closing_claim_rd,Closing claim expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,closing_accrued_estimate_rd,Closing accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,transfer_claim_out_rd,Transfer claim out expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,booked_claim_loss_rd,Booked claim loss expressed in rixdollars,rixdollars,double
+data/fund_lifetime_chains_v3.csv,exact_cash_identity,exact cash identity,,logical
+data/fund_lifetime_chains_v3.csv,unresolved_allocations,unresolved allocations,,double
+data/fund_lifetime_chains_v3.csv,exit_modes,exit modes,,character
+data/fund_lifetime_chains_v3.csv,qualification,qualification,,character
+data/fund_lifetime_stockflow_bounds_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_lifetime_stockflow_bounds_v3.csv,observed_charge_rd,Observed charge expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,imputed_gap_charge_rd,Imputed gap charge expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,total_charge_rd,Total charge expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,opening_accrued_estimate_rd,Opening accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,closing_accrued_estimate_rd,Closing accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,closing_overdue_estimate_rd,Closing overdue estimate expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,vanished_accrued_estimate_rd,Vanished accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,all_claim_losses_as_interest_rd,All claim losses as interest expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,unread_gap_claims_rd,Unread gap claims expressed in rixdollars,rixdollars,double
+data/fund_lifetime_stockflow_bounds_v3.csv,lower_if_unread_gap_claims_all_interest,lower if unread gap claims all interest,,double
+data/fund_lifetime_stockflow_bounds_v3.csv,conditional_cash_lower,Lower lifetime collection bound under the stated allocation assumptions,,double
+data/fund_lifetime_stockflow_bounds_v3.csv,conditional_eventual_upper,Upper lifetime collection bound allowing eventual collection,,double
+data/fund_lifetime_stockflow_bounds_v3.csv,qualification,qualification,,character
+data/fund_loss_cash_timing_v3.csv,year,Calendar year of the observation,,double
+data/fund_loss_cash_timing_v3.csv,source_row_id,source row id,,character
+data/fund_loss_cash_timing_v3.csv,loss_rd,Loss expressed in rixdollars,rixdollars,double
+data/fund_loss_cash_timing_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_loss_rates_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_loss_rates_v3.csv,observed_years,observed years,,double
+data/fund_loss_rates_v3.csv,book_years_rd,Sum of observed annual private loan-book values in rixdollars,rixdollars,double
+data/fund_loss_rates_v3.csv,average_private_book_rd,Average private book expressed in rixdollars,rixdollars,double
+data/fund_loss_rates_v3.csv,principal_advanced_rd,Principal advanced expressed in rixdollars,rixdollars,double
+data/fund_loss_rates_v3.csv,missing_closings,missing closings,,double
+data/fund_loss_rates_v3.csv,net_loss_rd,Net loss expressed in rixdollars,rixdollars,double
+data/fund_loss_rates_v3.csv,loss_postings,loss postings,,double
+data/fund_loss_rates_v3.csv,calendar_years,calendar years,,double
+data/fund_loss_rates_v3.csv,observed_year_coverage,observed year coverage,,double
+data/fund_loss_rates_v3.csv,loss_per_observed_book_year,loss per observed book year,,double
+data/fund_loss_rates_v3.csv,annual_loss_over_average_book,annual loss over average book,,double
+data/fund_loss_rates_v3.csv,loss_over_advances,loss over advances,,double
+data/fund_loss_upper_bounds_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_loss_upper_bounds_v3.csv,loss_rd,Loss expressed in rixdollars,rixdollars,double
+data/fund_loss_upper_bounds_v3.csv,book_years_rd,Sum of observed annual private loan-book values in rixdollars,rixdollars,double
+data/fund_loss_upper_bounds_v3.csv,advances_rd,Advances expressed in rixdollars,rixdollars,double
+data/fund_loss_upper_bounds_v3.csv,bound,bound,,character
+data/fund_loss_upper_bounds_v3.csv,loss_per_book_year,loss per book year,,double
+data/fund_loss_upper_bounds_v3.csv,loss_per_advance,loss per advance,,double
+data/fund_new_lending_by_decade_v3.csv,new_rixdollars,New expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_decade_v3.csv,takeover_rixdollars,Takeover expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_decade_v3.csv,new_real_rixdollars,New real expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_decade_v3.csv,takeover_real_rixdollars,Takeover real expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_decade_v3.csv,register_new_rixdollars,Register new expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_decade_v3.csv,register_takeover_rixdollars,Register takeover expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_decade_v3.csv,new_const_unit,New expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_new_lending_by_decade_v3.csv,takeover_const_unit,Takeover expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_new_lending_by_decade_v3.csv,decade,decade,,double
+data/fund_new_lending_by_decade_v3.csv,ledger_years,ledger years,,double
+data/fund_new_lending_by_decade_v3.csv,unread_takeover_n,unread takeover n,,double
+data/fund_new_lending_by_decade_v3.csv,unread_takeover_names,unread takeover names,,character
+data/fund_new_lending_by_decade_v3.csv,new_n,new n,,double
+data/fund_new_lending_by_decade_v3.csv,takeover_n,takeover n,,double
+data/fund_new_lending_by_decade_v3.csv,new_lending_share_book,new lending share book,,double
+data/fund_new_lending_by_decade_v3.csv,register_new_n,register new n,,double
+data/fund_new_lending_by_decade_v3.csv,register_takeover_n,register takeover n,,double
+data/fund_new_lending_by_decade_v3.csv,register_unclear_n,register unclear n,,double
+data/fund_new_lending_by_decade_v3.csv,register_takeover_share_n,register takeover share n,,double
+data/fund_new_lending_by_decade_v3.csv,register_takeover_share_value,register takeover share value,,double
+data/fund_new_lending_by_decade_v3.csv,quality,quality,,character
+data/fund_new_lending_by_year_v3.csv,year,Calendar year of the observation,,double
+data/fund_new_lending_by_year_v3.csv,new_rixdollars,New expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_year_v3.csv,takeover_rixdollars,Takeover expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_year_v3.csv,new_real_rixdollars,New real expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_year_v3.csv,takeover_real_rixdollars,Takeover real expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_year_v3.csv,private_book_rixdollars,Private book expressed in rixdollars,rixdollars,double
+data/fund_new_lending_by_year_v3.csv,unread_takeover_n,unread takeover n,,double
+data/fund_new_lending_by_year_v3.csv,unread_takeover_names,unread takeover names,,character
+data/fund_new_lending_by_year_v3.csv,new_n,new n,,double
+data/fund_new_lending_by_year_v3.csv,takeover_n,takeover n,,double
+data/fund_new_lending_by_year_v3.csv,new_lending_share_book,new lending share book,,double
+data/fund_new_lending_by_year_v3.csv,decade,decade,,double
+data/fund_overdue_before_exit_detail_v3.csv,account_id,Identifier of the annual ledger account,,character
+data/fund_overdue_before_exit_detail_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_overdue_before_exit_detail_v3.csv,year,Calendar year of the observation,,double
+data/fund_overdue_before_exit_detail_v3.csv,mode,mode,,character
+data/fund_overdue_before_exit_detail_v3.csv,A,Accrued interest stock on the account (see historical construction),,double
+data/fund_overdue_before_exit_detail_v3.csv,overdue,overdue,,double
+data/fund_overdue_before_exit_detail_v3.csv,charge,charge,,double
+data/fund_overdue_before_exit_detail_v3.csv,overdue_years,overdue years,,double
+data/fund_principal_recovery_spells_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_principal_recovery_spells_v3.csv,first_year,first year,,double
+data/fund_principal_recovery_spells_v3.csv,last_year,last year,,double
+data/fund_principal_recovery_spells_v3.csv,n_years,n years,,double
+data/fund_principal_recovery_spells_v3.csv,first_opening,first opening,,double
+data/fund_principal_recovery_spells_v3.csv,last_closing,last closing,,double
+data/fund_principal_recovery_spells_v3.csv,first_funding,first funding,,double
+data/fund_principal_recovery_spells_v3.csv,continuous,continuous,,logical
+data/fund_principal_recovery_spells_v3.csv,all_cash_known,all cash known,,logical
+data/fund_principal_recovery_spells_v3.csv,carry_consistent,carry consistent,,logical
+data/fund_principal_recovery_spells_v3.csv,all_interest_known,all interest known,,logical
+data/fund_principal_recovery_spells_v3.csv,advance_rd,Advance expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,additional_funding_rd,Additional funding expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,cash_rd,Identified cash receipts in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,charge_rd,Charge expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,interest_rd,Interest expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,transfer_in_rd,Transfer in expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,transfer_out_rd,Transfer out expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,explicit_principal_rd,Explicit principal expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,entry_book_rd,Entry book expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,exit_book_rd,Exit book expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,debt_chain_id,Identifier linking spells across accepted transfers,,character
+data/fund_principal_recovery_spells_v3.csv,exit_mode,exit mode,,character
+data/fund_principal_recovery_spells_v3.csv,entry_mode,entry mode,,character
+data/fund_principal_recovery_spells_v3.csv,raw_names,Names on accounts assigned to this spell,,character
+data/fund_principal_recovery_spells_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_principal_recovery_spells_v3.csv,known_exit,known exit,,logical
+data/fund_principal_recovery_spells_v3.csv,origin_cash,origin cash,,logical
+data/fund_principal_recovery_spells_v3.csv,complete_cash,complete cash,,logical
+data/fund_principal_recovery_spells_v3.csv,lifetime_cash_identity,lifetime cash identity,,logical
+data/fund_principal_recovery_spells_v3.csv,lifetime_explicit,lifetime explicit,,logical
+data/fund_principal_recovery_spells_v3.csv,lifetime_interest_eligible,lifetime interest eligible,,logical
+data/fund_principal_recovery_spells_v3.csv,lifetime_interest_received_rd,Lifetime interest received expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,lifetime_interest_rate,lifetime interest rate,,double
+data/fund_principal_recovery_spells_v3.csv,interest_bin,interest bin,,character
+data/fund_principal_recovery_spells_v3.csv,principal_cash_rd,Principal cash expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,principal_recovery_rate,principal recovery rate,,double
+data/fund_principal_recovery_spells_v3.csv,qualification,qualification,,character
+data/fund_principal_recovery_spells_v3.csv,booked_loss_rd,Booked loss expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,principal_split_identified,principal split identified,,logical
+data/fund_principal_recovery_spells_v3.csv,principal_transferred_full_value_rd,Principal transferred full value expressed in rixdollars,rixdollars,double
+data/fund_principal_recovery_spells_v3.csv,principal_written_off_rd,Principal written off expressed in rixdollars,rixdollars,double
+data/fund_real_change_draws_v3.csv,draw_id,Joint price-draw identifier linking years within a simulation,,double
+data/fund_real_change_draws_v3.csv,metric,metric,,character
+data/fund_real_change_draws_v3.csv,start_year,start year,,double
+data/fund_real_change_draws_v3.csv,end_year,end year,,double
+data/fund_real_change_draws_v3.csv,start_value,start value,,double
+data/fund_real_change_draws_v3.csv,end_value,end value,,double
+data/fund_real_change_draws_v3.csv,change_pct,change pct,,double
+data/fund_real_change_draws_v3.csv,source_columns,source columns,,character
+data/fund_realised_irr_cashflows_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_realised_irr_cashflows_v3.csv,year,Calendar year of the observation,,double
+data/fund_realised_irr_cashflows_v3.csv,advance,advance,,double
+data/fund_realised_irr_cashflows_v3.csv,cash,cash,,double
+data/fund_realised_irr_cashflows_v3.csv,net_cash_rd,Net cash expressed in rixdollars,rixdollars,double
+data/fund_realised_irr_cashflows_v3.csv,real_cash_rd,Real cash expressed in rixdollars,rixdollars,double
+data/fund_realised_irr_spells_v3.csv,spell_id,Identifier of a continuous debtor spell,,character
+data/fund_realised_irr_spells_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_realised_irr_spells_v3.csv,eligible,eligible,,logical
+data/fund_realised_irr_spells_v3.csv,years,years,,double
+data/fund_realised_irr_spells_v3.csv,cash_out_rd,Cash out expressed in rixdollars,rixdollars,double
+data/fund_realised_irr_spells_v3.csv,cash_in_rd,Cash in expressed in rixdollars,rixdollars,double
+data/fund_realised_irr_spells_v3.csv,nominal_irr,Annualised internal rate of return on nominal cash flows,,double
+data/fund_realised_irr_spells_v3.csv,real_irr,Annualised internal rate of return on deflated cash flows,,double
+data/fund_realised_irr_spells_v3.csv,reason,reason,,character
+data/fund_realised_irr_summary_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_realised_irr_summary_v3.csv,all_spells,all spells,,double
+data/fund_realised_irr_summary_v3.csv,qualified,qualified,,double
+data/fund_realised_irr_summary_v3.csv,nominal_identified,nominal identified,,double
+data/fund_realised_irr_summary_v3.csv,real_identified,real identified,,double
+data/fund_realised_irr_summary_v3.csv,qualification_share,qualification share,,double
+data/fund_realised_irr_summary_v3.csv,nominal_median,nominal median,,double
+data/fund_realised_irr_summary_v3.csv,real_median,real median,,double
+data/fund_realised_irr_summary_v3.csv,nominal_q25,nominal q25,,double
+data/fund_realised_irr_summary_v3.csv,nominal_q75,nominal q75,,double
+data/fund_realised_irr_summary_v3.csv,real_q25,real q25,,double
+data/fund_realised_irr_summary_v3.csv,real_q75,real q75,,double
+data/fund_realised_irr_summary_v3.csv,below_contract,below contract,,double
+data/fund_realised_irr_summary_v3.csv,contractual_rate,contractual rate,,double
+data/fund_series_real_by_regime_v3.csv,regime,regime,,character
+data/fund_series_real_by_regime_v3.csv,start,start,,double
+data/fund_series_real_by_regime_v3.csv,end,end,,double
+data/fund_series_real_by_regime_v3.csv,unit_treatment,unit treatment,,character
+data/fund_series_real_by_regime_v3.csv,metric,metric,,character
+data/fund_series_real_by_regime_v3.csv,point,point,,double
+data/fund_series_real_by_regime_v3.csv,n_years,n years,,double
+data/fund_series_real_by_regime_v3.csv,q05,5th percentile,,double
+data/fund_series_real_by_regime_v3.csv,q50,q50,,double
+data/fund_series_real_by_regime_v3.csv,q95,95th percentile,,double
+data/fund_series_real_timing_sensitivity_v3.csv,metric,metric,,character
+data/fund_series_real_timing_sensitivity_v3.csv,start,start,,double
+data/fund_series_real_timing_sensitivity_v3.csv,end,end,,double
+data/fund_series_real_timing_sensitivity_v3.csv,change_pct,change pct,,double
+data/fund_series_real_timing_sensitivity_v3.csv,q05,5th percentile,,double
+data/fund_series_real_timing_sensitivity_v3.csv,q50,q50,,double
+data/fund_series_real_timing_sensitivity_v3.csv,q95,95th percentile,,double
+data/fund_series_real_v3.csv,year,Calendar year of the observation,,double
+data/fund_series_real_v3.csv,capital_opening_const_unit,Capital opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_opening_rixdollars,Capital opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_closing_const_unit,Capital closing expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_rixdollars,Capital closing expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_closing_candidate_const_unit,Capital closing candidate expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_candidate_rixdollars,Capital closing candidate expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_control_const_unit,Capital control expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_control_rixdollars,Capital control expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_stated_debit_total_const_unit,Capital stated debit total expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_stated_debit_total_rixdollars,Capital stated debit total expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,cash_const_unit,Cash expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,cash_rixdollars,Cash expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,houses_const_unit,Houses expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,houses_rixdollars,Houses expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,ornaments_const_unit,Ornaments expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,ornaments_rixdollars,Ornaments expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,other_nonloan_assets_const_unit,Other nonloan assets expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,other_nonloan_assets_rixdollars,Other nonloan assets expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,nonloan_assets_const_unit,Nonloan assets expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,nonloan_assets_rixdollars,Nonloan assets expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,pooled_doubtful_debts_const_unit,Pooled doubtful debts expressed in post-1744 guilders,post-1744 guilders,character
+data/fund_series_real_v3.csv,pooled_doubtful_debts_rixdollars,Pooled doubtful debts expressed in rixdollars,rixdollars,character
+data/fund_series_real_v3.csv,loan_book_debtor_sum_const_unit,Loan book debtor sum expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,loan_book_debtor_sum_rixdollars,Loan book debtor sum expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,known_debtor_subtotal_const_unit,Known debtor subtotal expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,known_debtor_subtotal_rixdollars,Known debtor subtotal expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,loan_book_noninstitutional_sum_const_unit,Loan book noninstitutional sum expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,loan_book_noninstitutional_sum_rixdollars,Loan book noninstitutional sum expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,loan_book_institutional_sum_const_unit,Loan book institutional sum expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,loan_book_institutional_sum_rixdollars,Loan book institutional sum expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,loan_book_capital_residual_const_unit,Loan book capital residual expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,loan_book_capital_residual_rixdollars,Loan book capital residual expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,loan_book_difference_const_unit,Loan book difference expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,loan_book_difference_rixdollars,Loan book difference expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_alms_const_unit,Income alms expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_alms_rixdollars,Income alms expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_interest_const_unit,Income interest expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_interest_rixdollars,Income interest expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_graves_const_unit,Income graves expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_graves_rixdollars,Income graves expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_poor_boxes_const_unit,Income poor boxes expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_poor_boxes_rixdollars,Income poor boxes expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_legacies_const_unit,Income legacies expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_legacies_rixdollars,Income legacies expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_seat_rent_const_unit,Income seat rent expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_seat_rent_rixdollars,Income seat rent expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_fines_const_unit,Income fines expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_fines_rixdollars,Income fines expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_house_rent_const_unit,Income house rent expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_house_rent_rixdollars,Income house rent expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_manumission_fees_const_unit,Income manumission fees expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_manumission_fees_rixdollars,Income manumission fees expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_profit_loss_const_unit,Income profit loss expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_profit_loss_rixdollars,Income profit loss expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_other_const_unit,Income other expressed in post-1744 guilders,post-1744 guilders,character
+data/fund_series_real_v3.csv,income_other_rixdollars,Income other expressed in rixdollars,rixdollars,character
+data/fund_series_real_v3.csv,relief_spending_const_unit,Relief spending expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,relief_spending_rixdollars,Relief spending expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,church_spending_const_unit,Church spending expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,church_spending_rixdollars,Church spending expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_opening_checked_const_unit,Capital opening checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_opening_checked_rixdollars,Capital opening checked expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_closing_checked_const_unit,Capital closing checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_checked_rixdollars,Capital closing checked expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,income_profit_loss_checked_const_unit,Income profit loss checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,income_profit_loss_checked_rixdollars,Income profit loss checked expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,private_debtor_loans_opening_const_unit,Private debtor loans opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,private_debtor_loans_opening_rixdollars,Private debtor loans opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_bearing_loans_opening_const_unit,Interest bearing loans opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_bearing_loans_opening_rixdollars,Interest bearing loans opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_bearing_private_loans_opening_const_unit,Interest bearing private loans opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_bearing_private_loans_opening_rixdollars,Interest bearing private loans opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_free_country_deaconries_const_unit,Interest free country deaconries expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_free_country_deaconries_rixdollars,Interest free country deaconries expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_free_church_const_unit,Interest free church expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_free_church_rixdollars,Interest free church expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_free_other_institutions_const_unit,Interest free other institutions expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_free_other_institutions_rixdollars,Interest free other institutions expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,private_no_interest_posted_const_unit,Private no interest posted expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,private_no_interest_posted_rixdollars,Private no interest posted expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,cash_opening_const_unit,Cash opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,cash_opening_rixdollars,Cash opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,houses_opening_const_unit,Houses opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,houses_opening_rixdollars,Houses opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,ornaments_other_opening_const_unit,Ornaments other opening expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,ornaments_other_opening_rixdollars,Ornaments other opening expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,library_offsets_const_unit,Library offsets expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,library_offsets_rixdollars,Library offsets expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_bearing_assets_const_unit,Interest bearing assets expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_bearing_assets_rixdollars,Interest bearing assets expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,yield_interest_capital_const_unit,Yield interest capital expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,yield_interest_bearing_loans_const_unit,Yield interest bearing loans expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_nominal_const_unit,Capital nominal expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_nominal_rixdollars,Capital nominal expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_real_const_unit,Capital real expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_rixdollars,Capital real expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_real_t_const_unit,Capital real t expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_t_rixdollars,Capital real t expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,capital_closing_real_const_unit,Capital closing real expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_real_rixdollars,Capital closing real expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_income_real_const_unit,Interest income real expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_income_real_rixdollars,Interest income real expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,relief_spending_real_const_unit,Relief spending real expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,relief_spending_real_rixdollars,Relief spending real expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,private_loans_real_const_unit,Private loans real expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,private_loans_real_rixdollars,Private loans real expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,interest_bearing_loans_real_const_unit,Interest bearing loans real expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_bearing_loans_real_rixdollars,Interest bearing loans real expressed in rixdollars,rixdollars,double
+data/fund_series_real_v3.csv,nominal_yield_capital_const_unit,Nominal yield capital expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,nominal_yield_interest_bearing_const_unit,Nominal yield interest bearing expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_capital_const_unit,Real return capital expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_const_unit,Real return interest bearing expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_q05_const_unit,Capital real q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_q50_const_unit,Capital real q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_q95_const_unit,Capital real q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_t_q05_const_unit,Capital real t q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_t_q50_const_unit,Capital real t q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_real_t_q95_const_unit,Capital real t q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_real_q05_const_unit,Capital closing real q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_real_q50_const_unit,Capital closing real q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,capital_closing_real_q95_const_unit,Capital closing real q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_income_real_q05_const_unit,Interest income real q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_income_real_q50_const_unit,Interest income real q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,interest_income_real_q95_const_unit,Interest income real q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,relief_spending_real_q05_const_unit,Relief spending real q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,relief_spending_real_q50_const_unit,Relief spending real q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,relief_spending_real_q95_const_unit,Relief spending real q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_capital_q05_const_unit,Real return capital q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_capital_q50_const_unit,Real return capital q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_capital_q95_const_unit,Real return capital q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_q05_const_unit,Real return interest bearing q05 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_q50_const_unit,Real return interest bearing q50 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_q95_const_unit,Real return interest bearing q95 expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_series_real_v3.csv,volume,volume,,character
+data/fund_series_real_v3.csv,capital_opening,capital opening,,double
+data/fund_series_real_v3.csv,capital_closing,capital closing,,double
+data/fund_series_real_v3.csv,capital_closing_candidate,capital closing candidate,,double
+data/fund_series_real_v3.csv,capital_control,capital control,,double
+data/fund_series_real_v3.csv,capital_stated_debit_total,capital stated debit total,,double
+data/fund_series_real_v3.csv,cash,cash,,double
+data/fund_series_real_v3.csv,houses,houses,,double
+data/fund_series_real_v3.csv,ornaments,ornaments,,double
+data/fund_series_real_v3.csv,other_nonloan_assets,other nonloan assets,,double
+data/fund_series_real_v3.csv,nonloan_assets,nonloan assets,,double
+data/fund_series_real_v3.csv,pooled_doubtful_debts,pooled doubtful debts,,character
+data/fund_series_real_v3.csv,loan_book_debtor_sum,loan book debtor sum,,double
+data/fund_series_real_v3.csv,known_debtor_subtotal,known debtor subtotal,,double
+data/fund_series_real_v3.csv,loan_book_noninstitutional_sum,loan book noninstitutional sum,,double
+data/fund_series_real_v3.csv,loan_book_institutional_sum,loan book institutional sum,,double
+data/fund_series_real_v3.csv,missing_debtor_closings,missing debtor closings,,double
+data/fund_series_real_v3.csv,loan_book_capital_residual,loan book capital residual,,double
+data/fund_series_real_v3.csv,loan_book_difference,loan book difference,,double
+data/fund_series_real_v3.csv,debtor_accounts,debtor accounts,,double
+data/fund_series_real_v3.csv,institutional_debtor_accounts,institutional debtor accounts,,double
+data/fund_series_real_v3.csv,quality,quality,,character
+data/fund_series_real_v3.csv,income_alms,income alms,,double
+data/fund_series_real_v3.csv,income_interest,income interest,,double
+data/fund_series_real_v3.csv,income_graves,income graves,,double
+data/fund_series_real_v3.csv,income_poor_boxes,income poor boxes,,double
+data/fund_series_real_v3.csv,income_legacies,income legacies,,double
+data/fund_series_real_v3.csv,income_seat_rent,income seat rent,,double
+data/fund_series_real_v3.csv,income_fines,income fines,,double
+data/fund_series_real_v3.csv,income_house_rent,income house rent,,double
+data/fund_series_real_v3.csv,income_manumission_fees,income manumission fees,,double
+data/fund_series_real_v3.csv,income_profit_loss,income profit loss,,double
+data/fund_series_real_v3.csv,income_other,income other,,character
+data/fund_series_real_v3.csv,relief_spending,relief spending,,double
+data/fund_series_real_v3.csv,church_spending,church spending,,double
+data/fund_series_real_v3.csv,capital_opening_checked,capital opening checked,,double
+data/fund_series_real_v3.csv,capital_closing_checked,capital closing checked,,double
+data/fund_series_real_v3.csv,income_profit_loss_checked,income profit loss checked,,double
+data/fund_series_real_v3.csv,income_other_transcribed,income other transcribed,,double
+data/fund_series_real_v3.csv,unit_regime,unit regime,,character
+data/fund_series_real_v3.csv,constant_unit_factor,constant unit factor,,double
+data/fund_series_real_v3.csv,primary_monetary_columns,primary monetary columns,,character
+data/fund_series_real_v3.csv,private_debtor_loans_opening,private debtor loans opening,,double
+data/fund_series_real_v3.csv,interest_bearing_loans_opening,interest bearing loans opening,,double
+data/fund_series_real_v3.csv,interest_bearing_private_loans_opening,interest bearing private loans opening,,double
+data/fund_series_real_v3.csv,interest_free_country_deaconries,interest free country deaconries,,double
+data/fund_series_real_v3.csv,interest_free_church,interest free church,,double
+data/fund_series_real_v3.csv,interest_free_other_institutions,interest free other institutions,,double
+data/fund_series_real_v3.csv,private_no_interest_posted,private no interest posted,,double
+data/fund_series_real_v3.csv,cash_opening,cash opening,,double
+data/fund_series_real_v3.csv,houses_opening,houses opening,,double
+data/fund_series_real_v3.csv,ornaments_other_opening,ornaments other opening,,double
+data/fund_series_real_v3.csv,library_offsets,library offsets,,double
+data/fund_series_real_v3.csv,debtor_openings_missing,debtor openings missing,,double
+data/fund_series_real_v3.csv,debtor_openings_known,debtor openings known,,double
+data/fund_series_real_v3.csv,debtor_interest_paid_known,debtor interest paid known,,double
+data/fund_series_real_v3.csv,arrears_cumulative_known,arrears cumulative known,,double
+data/fund_series_real_v3.csv,arrears_stock_known,arrears stock known,,double
+data/fund_series_real_v3.csv,yield_interest_capital,yield interest capital,,double
+data/fund_series_real_v3.csv,yield_interest_bearing_loans,yield interest bearing loans,,double
+data/fund_series_real_v3.csv,interest_bearing_assets,interest bearing assets,,double
+data/fund_series_real_v3.csv,capital_nominal,capital nominal,,double
+data/fund_series_real_v3.csv,capital_real,capital real,,double
+data/fund_series_real_v3.csv,capital_real_t,capital real t,,double
+data/fund_series_real_v3.csv,capital_closing_real,capital closing real,,double
+data/fund_series_real_v3.csv,nominal_yield_capital,nominal yield capital,,double
+data/fund_series_real_v3.csv,nominal_yield_interest_bearing,nominal yield interest bearing,,double
+data/fund_series_real_v3.csv,real_return_capital,real return capital,,double
+data/fund_series_real_v3.csv,real_return_interest_bearing,real return interest bearing,,double
+data/fund_series_real_v3.csv,interest_income_real,interest income real,,double
+data/fund_series_real_v3.csv,relief_spending_real,relief spending real,,double
+data/fund_series_real_v3.csv,private_loans_real,private loans real,,double
+data/fund_series_real_v3.csv,interest_bearing_loans_real,interest bearing loans real,,double
+data/fund_series_real_v3.csv,opening_deflator_timing,opening deflator timing,,character
+data/fund_series_real_v3.csv,closing_deflator_timing,closing deflator timing,,character
+data/fund_series_real_v3.csv,capital_real_q05,capital real q05,,double
+data/fund_series_real_v3.csv,capital_real_q50,capital real q50,,double
+data/fund_series_real_v3.csv,capital_real_q95,capital real q95,,double
+data/fund_series_real_v3.csv,capital_real_t_q05,capital real t q05,,double
+data/fund_series_real_v3.csv,capital_real_t_q50,capital real t q50,,double
+data/fund_series_real_v3.csv,capital_real_t_q95,capital real t q95,,double
+data/fund_series_real_v3.csv,capital_closing_real_q05,capital closing real q05,,double
+data/fund_series_real_v3.csv,capital_closing_real_q50,capital closing real q50,,double
+data/fund_series_real_v3.csv,capital_closing_real_q95,capital closing real q95,,double
+data/fund_series_real_v3.csv,interest_income_real_q05,interest income real q05,,double
+data/fund_series_real_v3.csv,interest_income_real_q50,interest income real q50,,double
+data/fund_series_real_v3.csv,interest_income_real_q95,interest income real q95,,double
+data/fund_series_real_v3.csv,relief_spending_real_q05,relief spending real q05,,double
+data/fund_series_real_v3.csv,relief_spending_real_q50,relief spending real q50,,double
+data/fund_series_real_v3.csv,relief_spending_real_q95,relief spending real q95,,double
+data/fund_series_real_v3.csv,real_return_capital_q05,real return capital q05,,double
+data/fund_series_real_v3.csv,real_return_capital_q50,real return capital q50,,double
+data/fund_series_real_v3.csv,real_return_capital_q95,real return capital q95,,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_q05,real return interest bearing q05,,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_q50,real return interest bearing q50,,double
+data/fund_series_real_v3.csv,real_return_interest_bearing_q95,real return interest bearing q95,,double
+data/fund_series_real_v3.csv,capital_wheat_equivalent,capital wheat equivalent,,double
+data/fund_shortfall_trace25_hand_reading_v3.csv,verifier_class,verifier class,,character
+data/fund_shortfall_trace25_hand_reading_v3.csv,spells,spells,,double
+data/fund_shortfall_trace25_hand_reading_v3.csv,shortfall_rd,Shortfall expressed in rixdollars,rixdollars,double
+data/fund_shortfall_trace25_hand_reading_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/fund_shortfall_trace25_hand_reading_v3.csv,basis,basis,,character
+data/fund_writeoffs_v3.csv,year,Calendar year of the observation,,double
+data/fund_writeoffs_v3.csv,account_id,Identifier of the annual ledger account,,character
+data/fund_writeoffs_v3.csv,raw_name,raw name,,character
+data/fund_writeoffs_v3.csv,amount_const_unit,Amount expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoffs_v3.csv,amount_rixdollars,Amount expressed in rixdollars,rixdollars,double
+data/fund_writeoffs_v3.csv,amount_checked_const_unit,Amount checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoffs_v3.csv,amount_checked_rixdollars,Amount checked expressed in rixdollars,rixdollars,double
+data/fund_writeoffs_v3.csv,doubtful_net_exposure_const_unit,Doubtful net exposure expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoffs_v3.csv,doubtful_net_exposure_rixdollars,Doubtful net exposure expressed in rixdollars,rixdollars,double
+data/fund_writeoffs_v3.csv,recovered_checked_const_unit,Recovered checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoffs_v3.csv,recovered_checked_rixdollars,Recovered checked expressed in rixdollars,rixdollars,double
+data/fund_writeoffs_v3.csv,net_loss_checked_const_unit,Net loss checked expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoffs_v3.csv,net_loss_checked_rixdollars,Net loss checked expressed in rixdollars,rixdollars,double
+data/fund_writeoffs_v3.csv,i,i,,double
+data/fund_writeoffs_v3.csv,source_row_id,source row id,,character
+data/fund_writeoffs_v3.csv,row_index,row index,,double
+data/fund_writeoffs_v3.csv,side,side,,character
+data/fund_writeoffs_v3.csv,date_raw,date raw,,character
+data/fund_writeoffs_v3.csv,folio_raw,folio raw,,double
+data/fund_writeoffs_v3.csv,amount_raw,amount raw,,character
+data/fund_writeoffs_v3.csv,amount,amount,,double
+data/fund_writeoffs_v3.csv,category,category,,character
+data/fund_writeoffs_v3.csv,account_type,account type,,character
+data/fund_writeoffs_v3.csv,standard_account_name,standard account name,,character
+data/fund_writeoffs_v3.csv,loss_type,loss type,,character
+data/fund_writeoffs_v3.csv,amount_checked,amount checked,,double
+data/fund_writeoffs_v3.csv,count_in_loss_total,"Include posting in booked loss calculation, including signed recoveries",,logical
+data/fund_writeoffs_v3.csv,account,account,,character
+data/fund_writeoffs_v3.csv,doubtful_net_exposure,doubtful net exposure,,double
+data/fund_writeoffs_v3.csv,unit_regime,unit regime,,character
+data/fund_writeoffs_v3.csv,constant_unit_factor,constant unit factor,,double
+data/fund_writeoffs_v3.csv,primary_monetary_columns,primary monetary columns,,character
+data/fund_writeoffs_v3.csv,recovery_year,recovery year,,double
+data/fund_writeoffs_v3.csv,recovered_checked,recovered checked,,double
+data/fund_writeoffs_v3.csv,net_loss_checked,net loss checked,,double
+data/fund_writeoffs_v3.csv,printed_quote,Short extract printed in Table A3,,character
+data/fund_writeoffs_v3.csv,loss_debtor,Debtor used to count distinct positive write-offs,,character
+data/ledger_1770_openings_v3.csv,year,Calendar year of the observation,,double
+data/ledger_1770_openings_v3.csv,account_id,Identifier of the annual ledger account,,character
+data/ledger_1770_openings_v3.csv,raw_debtor_name,raw debtor name,,character
+data/ledger_1770_openings_v3.csv,opening_principal_checked_const_unit,Opening principal checked expressed in post-1744 guilders,post-1744 guilders,double
+data/ledger_1770_openings_v3.csv,opening_principal_checked_rixdollars,Opening principal checked expressed in rixdollars,rixdollars,double
+data/ledger_1770_openings_v3.csv,opening_balance_checked_const_unit,Opening balance checked expressed in post-1744 guilders,post-1744 guilders,double
+data/ledger_1770_openings_v3.csv,opening_balance_checked_rixdollars,Opening balance checked expressed in rixdollars,rixdollars,double
+data/ledger_1770_openings_v3.csv,source_row_id,source row id,,character
+data/ledger_1770_openings_v3.csv,folio,folio,,double
+data/ledger_1770_openings_v3.csv,principal_raw,principal raw,,character
+data/ledger_1770_openings_v3.csv,opening_balance_raw,opening balance raw,,character
+data/ledger_1770_openings_v3.csv,opening_principal_checked,opening principal checked,,double
+data/ledger_1770_openings_v3.csv,opening_balance_checked,opening balance checked,,double
+data/ledger_1770_openings_v3.csv,observation_date,observation date,,character
+data/ledger_1770_openings_v3.csv,closing_balance_checked,closing balance checked,,character
+data/ledger_1770_openings_v3.csv,coverage,coverage,,character
+data/ledger_1770_openings_v3.csv,unit_regime,unit regime,,character
+data/ledger_1770_openings_v3.csv,constant_unit_factor,constant unit factor,,double
+data/ledger_1770_openings_v3.csv,primary_monetary_columns,primary monetary columns,,character
+data/ledger_round4_47_relink_recheck_v3.csv,original_spell_id,original spell id,,character
+data/ledger_round4_47_relink_recheck_v3.csv,status,status,,character
+data/ledger_round4_trace25_recheck_v3.csv,original_spell_id,original spell id,,character
+data/ledger_round4_trace25_recheck_v3.csv,name,name,,character
+data/ledger_round4_trace25_recheck_v3.csv,verifier_class,verifier class,,character
+data/ledger_round4_trace25_recheck_v3.csv,original_shortfall_rd,Original shortfall expressed in rixdollars,rixdollars,double
+data/ledger_round4_trace25_recheck_v3.csv,current_spells,current spells,,character
+data/ledger_round4_trace25_recheck_v3.csv,current_charge_rd,Current charge expressed in rixdollars,rixdollars,double
+data/ledger_round4_trace25_recheck_v3.csv,current_cash_interest_lower_rd,Current cash interest lower expressed in rixdollars,rixdollars,double
+data/ledger_round4_trace25_recheck_v3.csv,current_cash_interest_upper_rd,Current cash interest upper expressed in rixdollars,rixdollars,double
+data/ledger_round4_trace25_recheck_v3.csv,evidence_status,evidence status,,character
+data/linkage_scope_comparison_v3.csv,linkage_status,linkage status,,character
+data/linkage_scope_comparison_v3.csv,stratum,stratum,,character
+data/linkage_scope_comparison_v3.csv,entries,entries,,double
+data/linkage_scope_comparison_v3.csv,amount_q25,amount q25,,double
+data/linkage_scope_comparison_v3.csv,amount_median,amount median,,double
+data/linkage_scope_comparison_v3.csv,amount_q75,amount q75,,double
+data/linkage_scope_comparison_v3.csv,share_takeover,share takeover,,double
+data/linkage_scope_comparison_v3.csv,share_probate,share probate,,double
+data/linkage_scope_comparison_v3.csv,share_women,share women,,double
+data/linkage_scope_comparison_v3.csv,share_women_explicit,share women explicit,,double
+data/linkage_scope_comparison_v3.csv,gender_ambiguous_n,gender ambiguous n,,double
+data/linkage_scope_comparison_v3.csv,share_repeat_entries,share repeat entries,,double
+data/linkage_scope_comparison_v3.csv,row_type,row type,,character
+data/linkage_scope_comparison_v3.csv,dimension,dimension,,character
+data/linkage_scope_comparison_v3.csv,amount_unit,amount unit,,character
+data/linkage_scope_comparison_v3.csv,raw_loan_row_id,raw loan row id,,character
+data/linkage_scope_comparison_v3.csv,borrower_name_constructed,borrower name constructed,,character
+data/linkage_scope_comparison_v3.csv,loan_year,loan year,,double
+data/linkage_scope_comparison_v3.csv,source_field,source field,,character
+data/linkage_scope_comparison_v3.csv,source_id,source id,,character
+data/linkage_scope_comparison_v3.csv,evidence_status,evidence status,,character
+data/linkage_scope_comparison_v3.csv,evidence_category,evidence category,,character
+data/linkage_scope_comparison_v3.csv,loan_event_id,loan event id,,character
+data/linkage_scope_comparison_v3.csv,loan_amount_numeric,loan amount numeric,,double
+data/linkage_scope_comparison_v3.csv,loan_amount_rd,Loan amount expressed in rixdollars,rixdollars,double
+data/linkage_scope_comparison_v3.csv,loan_unit_divisor,loan unit divisor,,double
+data/linkage_scope_comparison_v3.csv,loan_size_period,loan size period,,character
+data/linkage_scope_comparison_v3.csv,takeover,takeover,,logical
+data/linkage_scope_comparison_v3.csv,probate,probate,,logical
+data/linkage_scope_comparison_v3.csv,woman_coded,woman coded,,logical
+data/linkage_scope_comparison_v3.csv,woman_explicit,woman explicit,,logical
+data/linkage_scope_comparison_v3.csv,gender_ambiguous,gender ambiguous,,logical
+data/linkage_scope_comparison_v3.csv,mixed_joint,mixed joint,,logical
+data/linkage_scope_comparison_v3.csv,repeat_entries,repeat entries,,double
+data/linkage_scope_comparison_v3.csv,first_names_raw,first names raw,,character
+data/linkage_scope_comparison_v3.csv,husband_name_raw,husband name raw,,character
+data/loans_real_by_period_v3.csv,decade,decade,,double
+data/loans_real_by_period_v3.csv,unit_regime,unit regime,,character
+data/loans_real_by_period_v3.csv,n,n,,double
+data/loans_real_by_period_v3.csv,amounts_known,amounts known,,double
+data/loans_real_by_period_v3.csv,amount_nominal_const_unit_mean,amount nominal const unit mean,,double
+data/loans_real_by_period_v3.csv,amount_nominal_const_unit_median,amount nominal const unit median,,double
+data/loans_real_by_period_v3.csv,amount_rixdollars_mean,amount rixdollars mean,,double
+data/loans_real_by_period_v3.csv,amount_rixdollars_median,amount rixdollars median,,double
+data/loans_real_by_period_v3.csv,amount_real_rixdollars_mean,amount real rixdollars mean,,double
+data/loans_real_by_period_v3.csv,amount_real_rixdollars_median,amount real rixdollars median,,double
+data/loans_real_by_period_v3.csv,amount_nominal_mean,amount nominal mean,,double
+data/loans_real_by_period_v3.csv,amount_nominal_median,amount nominal median,,double
+data/loans_real_by_period_v3.csv,amount_real_mean,amount real mean,,double
+data/loans_real_by_period_v3.csv,amount_real_median,amount real median,,double
+data/loans_real_by_period_v3.csv,period_type,period type,,character
+data/loans_real_by_period_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/loans_real_v3.csv,year,Calendar year of the observation,,double
+data/loans_real_v3.csv,amount_rixdollars,Amount expressed in rixdollars,rixdollars,double
+data/loans_real_v3.csv,amount_real_rixdollars,Amount real expressed in rixdollars,rixdollars,double
+data/loans_real_v3.csv,amount_nominal_const_unit,Amount nominal expressed in post-1744 guilders,post-1744 guilders,double
+data/loans_real_v3.csv,amount_nominal_rixdollars,Amount nominal expressed in rixdollars,rixdollars,double
+data/loans_real_v3.csv,amount_real_const_unit,Amount real expressed in post-1744 guilders,post-1744 guilders,double
+data/loans_real_v3.csv,FRIST NAMES,FRIST NAMES,,character
+data/loans_real_v3.csv,SURNAME (PATRONYM),SURNAME (PATRONYM),,character
+data/loans_real_v3.csv,HUSBAND'S NAME,HUSBAND'S NAME,,character
+data/loans_real_v3.csv,YEAR,YEAR,,character
+data/loans_real_v3.csv,AMOUNT (f),AMOUNT (f),,character
+data/loans_real_v3.csv,register_entry_id,Identifier of the original register entry,,double
+data/loans_real_v3.csv,year_uncertain,year uncertain,,logical
+data/loans_real_v3.csv,amount_nominal,amount nominal,,double
+data/loans_real_v3.csv,amount_real,amount real,,double
+data/loans_real_v3.csv,unit_regime,unit regime,,character
+data/loans_real_v3.csv,constant_unit_factor,constant unit factor,,double
+data/loans_real_v3.csv,primary_monetary_columns,primary monetary columns,,character
+data/loans_real_v3.csv,wheat_equivalent,wheat equivalent,,double
+data/probate_claims_v3.csv.gz,document_id,document id,,character
+data/probate_claims_v3.csv.gz,anchor,anchor,,character
+data/probate_claims_v3.csv.gz,source,source,,character
+data/probate_claims_v3.csv.gz,archive_ref_raw,archive ref raw,,character
+data/probate_claims_v3.csv.gz,year,Calendar year of the observation,,double
+data/probate_claims_v3.csv.gz,decade,decade,,character
+data/probate_claims_v3.csv.gz,regime,regime,,character
+data/probate_claims_v3.csv.gz,group,group,,character
+data/probate_claims_v3.csv.gz,creditor_class,creditor class,,character
+data/probate_claims_v3.csv.gz,source_line_ids,source line ids,,character
+data/probate_claims_v3.csv.gz,amount_rd,Amount expressed in rixdollars,rixdollars,double
+data/probate_claims_v3.csv.gz,instrument,instrument,,character
+data/probate_claims_v3.csv.gz,security_wording,Indicator that the claim names security,,logical
+data/probate_claims_v3.csv.gz,surety_wording,Indicator that the claim names a surety,,logical
+data/probate_claims_v3.csv.gz,interest_owing,interest owing,,logical
+data/probate_claims_v3.csv.gz,interest_verifier_pattern,interest verifier pattern,,logical
+data/probate_claims_v3.csv.gz,bondlike,bondlike,,logical
+data/probate_claims_v3.csv.gz,block,block,,character
+data/probate_ledger_coverage_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/probate_ledger_coverage_v3.csv,accounts,accounts,,double
+data/probate_ledger_coverage_v3.csv,matched_inventories,matched inventories,,double
+data/probate_ledger_coverage_v3.csv,percent_matched,percent matched,,double
+data/probate_ledger_inventory_matches_v3.csv,account,account,,character
+data/probate_ledger_inventory_matches_v3.csv,first,first,,double
+data/probate_ledger_inventory_matches_v3.csv,last,last,,double
+data/probate_ledger_inventory_matches_v3.csv,document_id,document id,,character
+data/probate_ledger_inventory_matches_v3.csv,archive_ref_raw,archive ref raw,,character
+data/probate_ledger_inventory_matches_v3.csv,year,Calendar year of the observation,,double
+data/probate_ledger_inventory_matches_v3.csv,name_raw,name raw,,character
+data/probate_liability_coverage_v3.csv,decade,decade,,character
+data/probate_liability_coverage_v3.csv,inventories,inventories,,double
+data/probate_liability_coverage_v3.csv,with_liabilities_section,with liabilities section,,double
+data/probate_register_links_v3.csv,register_row,register row,,double
+data/probate_register_links_v3.csv,first_names,first names,,character
+data/probate_register_links_v3.csv,surname,surname,,character
+data/probate_register_links_v3.csv,husband,husband,,character
+data/probate_register_links_v3.csv,loan_year_raw,loan year raw,,double
+data/probate_register_links_v3.csv,register_amount_raw,register amount raw,,double
+data/probate_register_links_v3.csv,borrower_name,borrower name,,character
+data/probate_register_links_v3.csv,loan_year,loan year,,double
+data/probate_register_links_v3.csv,register_amount_guilders,register amount guilders,,double
+data/probate_register_links_v3.csv,register_unit_divisor,register unit divisor,,double
+data/probate_register_links_v3.csv,register_amount_rd,Register amount expressed in rixdollars,rixdollars,double
+data/probate_register_links_v3.csv,document_id,document id,,character
+data/probate_register_links_v3.csv,link_status,link status,,character
+data/probate_register_links_v3.csv,confidence,confidence,,character
+data/probate_register_links_v3.csv,borrower_alias,borrower alias,,character
+data/probate_register_links_v3.csv,name_key,name key,,character
+data/probate_register_links_v3.csv,person_name,person name,,character
+data/probate_register_links_v3.csv,name_role,name role,,character
+data/probate_register_links_v3.csv,event_id,event id,,character
+data/probate_register_links_v3.csv,archive_ref_raw,archive ref raw,,character
+data/probate_register_links_v3.csv,archive_key,archive key,,character
+data/probate_register_links_v3.csv,year,Calendar year of the observation,,double
+data/probate_register_links_v3.csv,year_basis,year basis,,character
+data/probate_register_links_v3.csv,source,source,,character
+data/probate_register_links_v3.csv,inventory_place,inventory place,,character
+data/probate_register_links_v3.csv,document_type,document type,,character
+data/probate_register_links_v3.csv,trigger,trigger,,character
+data/probate_register_links_v3.csv,has_liabilities_section,has liabilities section,,logical
+data/probate_register_links_v3.csv,component_conflict,component conflict,,logical
+data/probate_register_links_v3.csv,amount_owed_all_deaconries_rd,Amount owed all deaconries expressed in rixdollars,rixdollars,double
+data/probate_register_links_v3.csv,amount_still_owed_cape_town_rd,Amount still owed cape town expressed in rixdollars,rixdollars,double
+data/probate_register_links_v3.csv,deaconry_classes,deaconry classes,,character
+data/probate_register_links_v3.csv,debt_line_ids,debt line ids,,character
+data/probate_register_links_v3.csv,years_loan_to_inventory,years loan to inventory,,double
+data/probate_register_links_v3.csv,inventory_recovered,inventory recovered,,logical
+data/probate_register_links_v3.csv,any_deaconry_debt,any deaconry debt,,logical
+data/probate_register_links_v3.csv,cape_town_debt,cape town debt,,logical
+data/probate_register_links_v3.csv,balance_matches_specific_loan,balance matches specific loan,,logical
+data/probate_register_links_v3.csv,hand_validated_by_this_analysis,hand validated by this analysis,,logical
+data/probate_register_links_v3.csv,principal_rd,Principal expressed in rixdollars,rixdollars,double
+data/probate_register_links_v3.csv,principal_line_ids,principal line ids,,character
+data/probate_register_links_v3.csv,register_principal_rd,Register principal expressed in rixdollars,rixdollars,double
+data/probate_register_links_v3.csv,identity,identity,,character
+data/probate_register_links_v3.csv,principal_comparison,principal comparison,,character
+data/probate_register_links_v3.csv,shared_debt_assignment,shared debt assignment,,logical
+data/recipient_farm_profile_v3.csv,group,group,,character
+data/recipient_farm_profile_v3.csv,regime,regime,,character
+data/recipient_farm_profile_v3.csv,household_years,household years,,double
+data/recipient_farm_profile_v3.csv,households,households,,double
+data/recipient_farm_profile_v3.csv,observed,observed,,double
+data/recipient_farm_profile_v3.csv,holders,holders,,double
+data/recipient_farm_profile_v3.csv,share_holders,share holders,,double
+data/recipient_farm_profile_v3.csv,median_among_holders,median among holders,,double
+data/recipient_farm_profile_v3.csv,row_type,row type,,character
+data/recipient_farm_profile_v3.csv,variable,variable,,character
+data/recipient_farm_profile_v3.csv,unit,unit,,character
+data/recipient_farm_profile_v3.csv,farm_type,farm type,,character
+data/recipient_farm_profile_v3.csv,share_all,share all,,double
+data/recipient_farm_profile_v3.csv,classified_n,classified n,,double
+data/recipient_farm_profile_v3.csv,share_classified,share classified,,double
+data/register_entry_classification_v3.csv,year,Calendar year of the observation,,double
+data/register_entry_classification_v3.csv,raw_name,raw name,,character
+data/register_entry_classification_v3.csv,amount_rixdollars,Amount expressed in rixdollars,rixdollars,double
+data/register_entry_classification_v3.csv,amount_const_unit,Amount expressed in post-1744 guilders,post-1744 guilders,double
+data/register_entry_classification_v3.csv,raw_loan_row_id,raw loan row id,,character
+data/register_entry_classification_v3.csv,register_row,register row,,double
+data/register_entry_classification_v3.csv,first_names,first names,,character
+data/register_entry_classification_v3.csv,surname,surname,,character
+data/register_entry_classification_v3.csv,year_raw,year raw,,character
+data/register_entry_classification_v3.csv,amount_raw,amount raw,,character
+data/register_entry_classification_v3.csv,matched_spell_id,Ledger spell assigned to this register entry,,character
+data/register_entry_classification_v3.csv,matched_account_id,matched account id,,character
+data/register_entry_classification_v3.csv,classification,Register entry category assigned by the ledger/register linkage,,character
+data/register_entry_classification_v3.csv,candidate_account_ids,candidate account ids,,character
+data/register_entry_classification_v3.csv,classification_legacy,classification legacy,,character
+data/register_entry_classification_v3.csv,register_amount_checked,register amount checked,,double
+data/timing_rule_attrition_v3.csv,analysis_household_id,Household identifier in the linked census analysis,,character
+data/timing_rule_attrition_v3.csv,first_loan_year,first loan year,,double
+data/timing_rule_attrition_v3.csv,loan_names,loan names,,character
+data/timing_rule_attrition_v3.csv,n_census,n census,,double
+data/timing_rule_attrition_v3.csv,n_safe_segments,n safe segments,,double
+data/timing_rule_attrition_v3.csv,census_before,census before,,double
+data/timing_rule_attrition_v3.csv,census_after,census after,,double
+data/timing_rule_attrition_v3.csv,census_before_6,census before 6,,double
+data/timing_rule_attrition_v3.csv,census_after_6,census after 6,,double
+data/timing_rule_attrition_v3.csv,in_58,in 58,,logical
+data/timing_rule_attrition_v3.csv,in_55,Included in the 55-household before-and-after sample,,logical
+data/timing_rule_attrition_v3.csv,entry_in_census_gap,entry in census gap,,logical
+data/timing_rule_attrition_v3.csv,simple_before_after,simple before after,,logical
+data/timing_rule_attrition_v3.csv,reason,reason,,character
+data/timing_rule_attrition_v3.csv,register_entry_year,register entry year,,double
+data/timing_rule_attrition_v3.csv,first_entry_amount,first entry amount,,double
+data/timing_rule_attrition_v3.csv,first_entry_takeover,first entry takeover,,logical
+data/timing_rule_attrition_v3.csv,first_entry_count,first entry count,,double
+data/timing_rule_attrition_v3.csv,nearest_census_year,nearest census year,,double
+data/timing_rule_attrition_v3.csv,nearest_distance,nearest distance,,double
+data/timing_rule_attrition_v3.csv,nearest_tax_unit_id,nearest tax unit id,,character
+data/timing_rule_attrition_v3.csv,wealth_percentile_same_year,wealth percentile same year,,double
+data/timing_rule_attrition_v3.csv,basket_wealth,basket wealth,,double
+data/timing_rule_attrition_v3.csv,grain_output_total_volume__quality_screened_zero,grain output total volume  quality screened zero,,double
+data/timing_rule_attrition_v3.csv,grain_seed_total_volume__quality_screened_zero,grain seed total volume  quality screened zero,,double
+data/timing_rule_attrition_v3.csv,wine_volume_leggers,wine volume leggers,,double
+data/timing_rule_attrition_v3.csv,cattle_total_harmonized__quality_screened_zero,cattle total harmonized  quality screened zero,,double
+data/timing_rule_attrition_v3.csv,horses_total_harmonized__quality_screened_zero,horses total harmonized  quality screened zero,,double
+data/timing_rule_attrition_v3.csv,sheep_total,sheep total,,double
+data/timing_rule_attrition_v3.csv,vines_total,vines total,,double
+data/timing_rule_attrition_v3.csv,enslaved_people_total_harmonized__quality_screened_zero,enslaved people total harmonized  quality screened zero,,double
+data/timing_rule_attrition_v3.csv,settler_household_members_form_specific__quality_screened_zero,settler household members form specific  quality screened zero,,double
+data/timing_rule_attrition_v3.csv,row_type,row type,,character
+data/timing_rule_attrition_v3.csv,households,households,,double
+data/timing_rule_attrition_v3.csv,included,included,,logical
+data/timing_rule_attrition_v3.csv,observed,observed,,double
+data/timing_rule_attrition_v3.csv,mean,mean,,double
+data/timing_rule_attrition_v3.csv,q25,25th percentile,,double
+data/timing_rule_attrition_v3.csv,median,median,,double
+data/timing_rule_attrition_v3.csv,q75,75th percentile,,double
+data/timing_rule_attrition_v3.csv,stage,stage,,character
+data/timing_rule_attrition_v3.csv,variable,variable,,character
+data/traced_household_candidates_v3.csv,analysis_household_id,Household identifier in the linked census analysis,,character
+data/traced_household_candidates_v3.csv,loan_names,loan names,,character
+data/traced_household_candidates_v3.csv,first_loan_year,first loan year,,double
+data/traced_household_candidates_v3.csv,in_55,Included in the 55-household before-and-after sample,,logical
+data/traced_household_candidates_v3.csv,census_before,census before,,double
+data/traced_household_candidates_v3.csv,census_after,census after,,double
+data/traced_household_candidates_v3.csv,has_register,has register,,logical
+data/traced_household_candidates_v3.csv,has_identified_ledger_account,has identified ledger account,,logical
+data/traced_household_candidates_v3.csv,has_before,has before,,logical
+data/traced_household_candidates_v3.csv,has_after,has after,,logical
+data/traced_household_candidates_v3.csv,has_probate,has probate,,logical
+data/traced_household_candidates_v3.csv,source_score,source score,,double
+data/traced_household_candidates_v3.csv,ledger_rows,ledger rows,,double
+data/traced_household_candidates_v3.csv,candidate_rank,candidate rank,,double
+data/traced_household_candidates_v3.csv,row_type,row type,,character
+data/traced_household_candidates_v3.csv,year,Calendar year of the observation,,double
+data/traced_household_candidates_v3.csv,source_id,source id,,character
+data/traced_household_candidates_v3.csv,borrower_name,borrower name,,character
+data/traced_household_candidates_v3.csv,amount_raw,amount raw,,character
+data/traced_household_candidates_v3.csv,amount_numeric,amount numeric,,double
+data/traced_household_candidates_v3.csv,amount_unit,amount unit,,character
+data/traced_household_candidates_v3.csv,document_year,document year,,double
+data/traced_household_candidates_v3.csv,candidate_score,candidate score,,double
+data/traced_household_candidates_v3.csv,candidate_search_rank,candidate search rank,,double
+data/traced_household_candidates_v3.csv,sheet_name,sheet name,,double
+data/traced_household_candidates_v3.csv,panel_id_safe_seed,panel id safe seed,,character
+data/traced_household_candidates_v3.csv,household_id,household id,,character
+data/traced_household_candidates_v3.csv,spouse_raw,spouse raw,,character
+data/traced_household_candidates_v3.csv,basket_wealth,basket wealth,,double
+data/traced_household_candidates_v3.csv,grain_output_total_volume__quality_screened_zero,grain output total volume  quality screened zero,,double
+data/traced_household_candidates_v3.csv,grain_seed_total_volume__quality_screened_zero,grain seed total volume  quality screened zero,,double
+data/traced_household_candidates_v3.csv,wine_volume_leggers,wine volume leggers,,double
+data/traced_household_candidates_v3.csv,cattle_total_harmonized__quality_screened_zero,cattle total harmonized  quality screened zero,,double
+data/traced_household_candidates_v3.csv,horses_total_harmonized__quality_screened_zero,horses total harmonized  quality screened zero,,double
+data/traced_household_candidates_v3.csv,sheep_total,sheep total,,double
+data/traced_household_candidates_v3.csv,vines_total,vines total,,double
+data/traced_household_candidates_v3.csv,enslaved_people_total_harmonized__quality_screened_zero,enslaved people total harmonized  quality screened zero,,double
+data/traced_household_candidates_v3.csv,settler_household_members_form_specific__quality_screened_zero,settler household members form specific  quality screened zero,,double
+data/traced_household_candidates_v3.csv,register_row,register row,,double
+data/traced_household_candidates_v3.csv,linkage_status,linkage status,,character
+data/traced_household_candidates_v3.csv,census_years,census years,,character
+data/traced_household_candidates_v3.csv,ledger_account_years,ledger account years,,character
+data/traced_household_candidates_v3.csv,ledger_source_ids,ledger source ids,,character
+data/traced_household_candidates_v3.csv,risk_set_ids,risk set ids,,character
+data/traced_household_candidates_v3.csv,in_58,in 58,,logical
+replication/results/verification/farm_profile_year_adjusted.csv,var,var,,character
+replication/results/verification/farm_profile_year_adjusted.csv,recip_raw,recip raw,,double
+replication/results/verification/farm_profile_year_adjusted.csv,never_raw,never raw,,double
+replication/results/verification/farm_profile_year_adjusted.csv,never_reweighted_to_recipient_years,never reweighted to recipient years,,double
+replication/results/verification/farm_profile_year_adjusted.csv,recip_same_years,recip same years,,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,linkage_status,linkage status,,character
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,n,n,,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,median_guilders,median guilders,,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,median_rd,Median expressed in rixdollars,rixdollars,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,q25_rd,Q25 expressed in rixdollars,rixdollars,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,q75_rd,Q75 expressed in rixdollars,rixdollars,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,women,women,,double
+replication/results/verification/round2_probate/r2p_linkage_loan_size_rd.csv,period,Reporting interval assigned by the producing analysis,,character
+replication/results/verification/round3/r3_arrears_by_decade.csv,decade,decade,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,years,years,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,panel_assessable,panel assessable,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,panel_unpaid,panel unpaid,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,r3_assessable_missed,r3 assessable missed,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,r3_missed,r3 missed,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,r3_assessable_short,r3 assessable short,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,r3_short,r3 short,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,panel_share_unpaid,panel share unpaid,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,r3_share_missed_entirely,r3 share missed entirely,,double
+replication/results/verification/round3/r3_arrears_by_decade.csv,r3_share_paid_less_than_one_year,r3 share paid less than one year,,double
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,period,Reporting interval assigned by the producing analysis,,character
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,measure,measure,,character
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,share,Proportion of the indicated group or denominator,,double
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,lo95,Lower 95% interval endpoint,,double
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,hi95,Upper 95% interval endpoint,,double
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,account_years,account years,,double
+replication/results/verification/round3/r3_arrears_by_period_ci.csv,spells,spells,,double
+replication/results/verification/round3/r3_arrears_long_runs.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,start_year,start year,,double
+replication/results/verification/round3/r3_arrears_long_runs.csv,end_year,end year,,double
+replication/results/verification/round3/r3_arrears_long_runs.csv,run_length,Consecutive missed years in this observed arrears run,,double
+replication/results/verification/round3/r3_arrears_long_runs.csv,name,name,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,spell_years,spell years,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,immediate_outcome,immediate outcome,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,next_year,next year,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,final_spell_exit,final spell exit,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,writeoff_in_spell_after_run_start,writeoff in spell after run start,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,interest_charge_constant_during_run,interest charge constant during run,,character
+replication/results/verification/round3/r3_arrears_long_runs.csv,charge_during_run,charge during run,,character
+replication/results/verification/round3/r3_arrears_runs_corrected.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/verification/round3/r3_arrears_runs_corrected.csv,start_year,start year,,double
+replication/results/verification/round3/r3_arrears_runs_corrected.csv,end_year,end year,,double
+replication/results/verification/round3/r3_arrears_runs_corrected.csv,run_length,Consecutive missed years in this observed arrears run,,double
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,variant,variant,,character
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,period,Reporting interval assigned by the producing analysis,,character
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,quantity,quantity,,character
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,median,median,,double
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,lo95,Lower 95% interval endpoint,,double
+replication/results/verification/round3/r3_exit_distribution_reweighted.csv,hi95,Upper 95% interval endpoint,,double
+replication/results/verification/round3/r3_km_input_relinked.csv,rl_id,rl id,,character
+replication/results/verification/round3/r3_km_input_relinked.csv,first_year,first year,,double
+replication/results/verification/round3/r3_km_input_relinked.csv,last_year,last year,,double
+replication/results/verification/round3/r3_km_input_relinked.csv,n,n,,double
+replication/results/verification/round3/r3_km_input_relinked.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+replication/results/verification/round3/r3_km_input_relinked.csv,origin_known,origin known,,character
+replication/results/verification/round3/r3_km_input_relinked.csv,origin_codex,origin codex,,character
+replication/results/verification/round3/r3_km_input_relinked.csv,start,start,,double
+replication/results/verification/round3/r3_km_input_relinked.csv,exit_mode,exit mode,,character
+replication/results/verification/round3/r3_km_input_relinked.csv,event,event,,character
+replication/results/verification/round3/r3_km_results.csv,variant,variant,,character
+replication/results/verification/round3/r3_km_results.csv,group,group,,character
+replication/results/verification/round3/r3_km_results.csv,n,n,,double
+replication/results/verification/round3/r3_km_results.csv,events,events,,double
+replication/results/verification/round3/r3_km_results.csv,q25,25th percentile,,double
+replication/results/verification/round3/r3_km_results.csv,median,median,,double
+replication/results/verification/round3/r3_km_results.csv,med_lo,med lo,,double
+replication/results/verification/round3/r3_km_results.csv,med_hi,med hi,,double
+replication/results/verification/round3/r3_km_results.csv,q75,75th percentile,,double
+replication/results/verification/round3/r3_km_results.csv,over10,over10,,double
+replication/results/verification/round3/r3_km_results.csv,over10_lo,over10 lo,,double
+replication/results/verification/round3/r3_km_results.csv,over10_hi,over10 hi,,double
+replication/results/verification/round3/r3_km_results.csv,over20,over20,,double
+replication/results/verification/round3/r3_km_results.csv,over20_lo,over20 lo,,double
+replication/results/verification/round3/r3_km_results.csv,over20_hi,over20 hi,,double
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,series,series,,character
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,estates,estates,,double
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,median,median,,double
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,q25,25th percentile,,double
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,q75,75th percentile,,double
+replication/results/verification/round3_probate/r3p_arrears_durations.csv,max,max,,double
+replication/results/verification/round3_probate/r3p_deaconry_estates_by_congregation.csv,congregation,congregation,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_by_congregation.csv,estates,estates,,double
+replication/results/verification/round3_probate/r3p_deaconry_estates_by_congregation.csv,last_year,last year,,double
+replication/results/verification/round3_probate/r3p_deaconry_estates_by_congregation.csv,amount_rd,Amount expressed in rixdollars,rixdollars,double
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,document_id,document id,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,archive_ref_raw,archive ref raw,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,year,Calendar year of the observation,,double
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,source,source,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,creditor_class,creditor class,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,amount_rd,Amount expressed in rixdollars,rixdollars,double
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,status,status,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,found_by,Verification classification that identified the estate,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,decade,decade,,character
+replication/results/verification/round3_probate/r3p_deaconry_estates_final.csv,congregation,congregation,,character
+replication/results/confirmed_estate_counts.csv,period,Reporting interval assigned by the producing analysis,,character
+replication/results/confirmed_estate_counts.csv,estates,estates,,double
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,period,Reporting interval assigned by the producing analysis,,character
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,denominator,denominator,,double
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,creditor,creditor,,character
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,owing,owing,,double
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,share,Proportion of the indicated group or denominator,,double
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,lo,lo,,double
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,hi,hi,,double
+replication/results/verification/round3_probate/r3p_incidence_by_decade_period.csv,version,version,,character
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,group,group,,character
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,block,block,,character
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,sub,sub,,character
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,claims,claims,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,schepenkennis,schepenkennis,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,kustingbrief,kustingbrief,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,obligatie,obligatie,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,weesmeesterkennis,weesmeesterkennis,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,note,note,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,none,none,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,security,security,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,surety,surety,,double
+replication/results/verification/round3_probate/r3p_instruments_by_class_block.csv,sk_share,sk share,,double
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,set,set,,character
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,claims,claims,,double
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,any_interest,any interest,,double
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,interest_owing,interest owing,,double
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,share_owing,share owing,,double
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,lo,lo,,double
+replication/results/verification/round3_probate/r3p_interest_owing_by_class.csv,hi,hi,,double
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,regime,regime,,character
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,group,group,,character
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,min,min,,double
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,max,max,,double
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,codex_min,codex min,,double
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,codex_max,codex max,,double
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,codex_inputs_all_switch_min,codex inputs all switch min,,double
+replication/results/verification/round3_probate/r3p_share_ranges_final.csv,codex_inputs_all_switch_max,codex inputs all switch max,,double
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,mode,mode,,character
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,n,n,,double
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,with_A,with A,,double
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,mean_accrued_years,mean accrued years,,double
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,median_accrued_years,median accrued years,,double
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,share_overdue_gt1yr,share overdue gt1yr,,double
+replication/results/verification/round4_collection/accrued_before_exit_by_mode.csv,mean_overdue_years,mean overdue years,,double
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,first,first,,double
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,exit_mode,exit mode,,character
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,years,years,,double
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,irr,irr,,double
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+replication/results/verification/round4_collection/irr_bound_all_cash_origin_spells.csv,qualified_codex,qualified codex,,character
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,year,Calendar year of the observation,,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,raw_debtor_name,raw debtor name,,character
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,first_year,first year,,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,Pref,Pref,,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,transferred_out_rixdollars,Transferred out expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,arrears_passed,arrears passed,,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,arrears_years,arrears years,,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,cash_prev5,cash prev5,,double
+replication/results/verification/round4_collection/takeover_arrears_passed.csv,charge_prev5,charge prev5,,double
+replication/results/verification/round4_collection/trace25_classified.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/verification/round4_collection/trace25_classified.csv,name,name,,character
+replication/results/verification/round4_collection/trace25_classified.csv,first,first,,double
+replication/results/verification/round4_collection/trace25_classified.csv,last,last,,double
+replication/results/verification/round4_collection/trace25_classified.csv,years,years,,double
+replication/results/verification/round4_collection/trace25_classified.csv,entry_mode,entry mode,,character
+replication/results/verification/round4_collection/trace25_classified.csv,exit_mode,exit mode,,character
+replication/results/verification/round4_collection/trace25_classified.csv,identified_shortfall_rd,"Interest charges less interest positively identified as paid, in rixdollars",rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,lifetime_charge_rd,Lifetime charge expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,unidentified_year_cash_rd,Unidentified year cash expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,unidentified_year_charge_rd,Unidentified year charge expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,max_accrued_rd,Max accrued expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,last_known_accrued_rd,Last known accrued expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,final_closing_rd,Final closing expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,transfer_out_rd,Transfer out expressed in rixdollars,rixdollars,double
+replication/results/verification/round4_collection/trace25_classified.csv,class,class,,character
+replication/results/verification/round4_collection/trace25_classified.csv,note,note,,character
+replication/results/verification/yield_decomposition.csv,year,Calendar year of the observation,,double
+replication/results/verification/yield_decomposition.csv,capital_opening,capital opening,,double
+replication/results/verification/yield_decomposition.csv,interest_transfer,interest transfer,,double
+replication/results/verification/yield_decomposition.csv,yield_pct,yield pct,,double
+replication/results/verification/yield_decomposition.csv,gap_vs_6pct,gap vs 6pct,,double
+replication/results/verification/yield_decomposition.csv,T1_nonloan_assets,T1 nonloan assets,,double
+replication/results/verification/yield_decomposition.csv,T2_interest_free_loans,T2 interest free loans,,double
+replication/results/verification/yield_decomposition.csv,T3_accrued_interest_in_balances,T3 accrued interest in balances,,double
+replication/results/verification/yield_decomposition.csv,T4_part_year_accounts,T4 part year accounts,,double
+replication/results/verification/yield_decomposition.csv,T5_new_loans_no_opening,T5 new loans no opening,,double
+replication/results/verification/yield_decomposition.csv,T6_unreconciled_capital_residual,T6 unreconciled capital residual,,double
+replication/results/verification/yield_decomposition.csv,T7_panel_vs_fund_interest,T7 panel vs fund interest,,double
+replication/results/verification/yield_decomposition.csv,check_sum,check sum,,double
+replication/results/verification/yield_decomposition.csv,nonloan_balance,nonloan balance,,double
+replication/results/verification/yield_decomposition.csv,interest_free_balance,interest free balance,,double
+replication/results/verification/yield_decomposition.csv,accrued_in_balances,accrued in balances,,double
+replication/results/verification/yield_decomposition.csv,yield_on_interest_bearing_principal_pct,yield on interest bearing principal pct,,double
+replication/results/inputs_report_values.csv,key,key,,character
+replication/results/inputs_report_values.csv,value,value,,double
+replication/results/inputs_report_values.csv,unit,unit,,character
+replication/results/inputs_report_values.csv,source_file,source file,,character
+replication/results/inputs_report_values.csv,source_location,source location,,character
+replication/results/inputs_report_values.csv,note,note,,character
+replication/results/figure1_series.csv,year,Calendar year of the observation,,double
+replication/results/figure1_series.csv,cap_rd,Nominal opening capital on 1 January,rixdollars,double
+replication/results/figure1_series.csv,real_rd,"Opening capital in 1770s rixdollars, deflated at the preceding year’s index",rixdollars,double
+replication/results/figure1_series.csv,q05,5th percentile,,double
+replication/results/figure1_series.csv,q95,95th percentile,,double
+replication/results/figure1_series.csv,relief_rd,Nominal annual relief spending in rixdollars,rixdollars,double
+replication/results/figure1_series.csv,relief_real,Annual relief spending in 1770s rixdollars,,double
+replication/results/figure1_series.csv,r05,5th percentile of deflated relief across joint price draws,,double
+replication/results/figure1_series.csv,r95,95th percentile of deflated relief across joint price draws,,double
+replication/results/figure2_lines.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/figure2_lines.csv,debt_chain_id,Identifier linking spells across accepted transfers,,character
+replication/results/figure2_lines.csv,raw_names,Names on accounts assigned to this spell,,character
+replication/results/figure2_lines.csv,first_year,first year,,double
+replication/results/figure2_lines.csv,last_year,last year,,double
+replication/results/figure2_lines.csv,entry_mode,entry mode,,character
+replication/results/figure2_lines.csv,start_unknown,Indicator that the origin of the observed debt is unknown,,logical
+replication/results/figure2_lines.csv,exit_mode,exit mode,,character
+replication/results/figure2_lines.csv,exit6,exit6,,character
+replication/results/figure2_lines.csv,crosses_missing_ledger_gap,crosses missing ledger gap,,logical
+replication/results/figure2_lines.csv,rowA,rowA,,double
+replication/results/figure2_lines.csv,rowB,rowB,,double
+replication/results/figure2_lines.csv,rowC,rowC,,double
+replication/results/figure2_marks.csv,spell_id,Identifier of a continuous debtor spell,,character
+replication/results/figure2_marks.csv,year,Calendar year of the observation,,double
+replication/results/figure2_marks.csv,raw_debtor_name,raw debtor name,,character
+replication/results/figure2_marks.csv,account_id,Identifier of the annual ledger account,,character
+replication/results/figure2_marks.csv,charge,charge,,double
+replication/results/figure2_marks.csv,receipts,receipts,,double
+replication/results/figure2_marks.csv,rowA,rowA,,double
+replication/results/figure2_marks.csv,rowB,rowB,,double
+replication/results/figure2_marks.csv,rowC,rowC,,double
+data/loans_real_v3.csv,volume_reference_present,Whether the original register row gives a volume reference,,logical
+data/fund_arrears_episode_summary_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_arrears_episode_summary_v3.csv,outcome,outcome,,character
+data/fund_arrears_episode_summary_v3.csv,episodes,episodes,,double
+data/fund_arrears_episode_summary_v3.csv,observed_returns_to_current,observed returns to current,,double
+data/fund_arrears_episode_summary_v3.csv,total_years_to_current,total years to current,,double
+data/fund_arrears_episode_summary_v3.csv,median_time_to_current,median time to current,,double
+data/fund_arrears_episode_summary_v3.csv,period_episodes,period episodes,,double
+data/fund_arrears_episode_summary_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/fund_at_risk_by_decade_v3.csv,decade,decade,,double
+data/fund_at_risk_by_decade_v3.csv,years,years,,double
+data/fund_at_risk_by_decade_v3.csv,book_rd,Book expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_decade_v3.csv,assessed_book_rd,Assessed book expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_decade_v3.csv,one_year_rd,One year expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_decade_v3.csv,two_year_rd,Two year expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_decade_v3.csv,three_plus_rd,Three plus expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_decade_v3.csv,missing_closings,missing closings,,double
+data/fund_at_risk_by_decade_v3.csv,coverage,coverage,,double
+data/fund_at_risk_by_decade_v3.csv,one_year_share,one year share,,double
+data/fund_at_risk_by_decade_v3.csv,two_year_share,two year share,,double
+data/fund_at_risk_by_decade_v3.csv,three_plus_share,three plus share,,double
+data/fund_at_risk_by_year_v3.csv,year,Calendar year of the observation,,double
+data/fund_at_risk_by_year_v3.csv,decade,decade,,double
+data/fund_at_risk_by_year_v3.csv,book_rd,Book expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_year_v3.csv,missing_closings,missing closings,,double
+data/fund_at_risk_by_year_v3.csv,assessed_book_rd,Assessed book expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_year_v3.csv,one_year_rd,One year expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_year_v3.csv,two_year_rd,Two year expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_year_v3.csv,three_plus_rd,Three plus expressed in rixdollars,rixdollars,double
+data/fund_at_risk_by_year_v3.csv,coverage,coverage,,double
+data/fund_at_risk_by_year_v3.csv,one_year_share,one year share,,double
+data/fund_at_risk_by_year_v3.csv,two_year_share,two year share,,double
+data/fund_at_risk_by_year_v3.csv,three_plus_share,three plus share,,double
+data/fund_collection_year_audit_v3.csv.gz,account_id,account id,,character
+data/fund_collection_year_audit_v3.csv.gz,spell_id,spell id,,character
+data/fund_collection_year_audit_v3.csv.gz,debt_chain_id,debt chain id,,character
+data/fund_collection_year_audit_v3.csv.gz,year,Calendar year of the observation,,double
+data/fund_collection_year_audit_v3.csv.gz,raw_debtor_name,raw debtor name,,character
+data/fund_collection_year_audit_v3.csv.gz,charge,charge,,double
+data/fund_collection_year_audit_v3.csv.gz,cash,cash,,double
+data/fund_collection_year_audit_v3.csv.gz,identified,identified,,logical
+data/fund_collection_year_audit_v3.csv.gz,interest,interest,,double
+data/fund_collection_year_audit_v3.csv.gz,interest_reconstructed,interest reconstructed,,double
+data/fund_collection_year_audit_v3.csv.gz,interest_cash_lower,interest cash lower,,double
+data/fund_collection_year_audit_v3.csv.gz,interest_cash_upper,interest cash upper,,double
+data/fund_collection_year_audit_v3.csv.gz,P,Principal component of the account balance,,double
+data/fund_collection_year_audit_v3.csv.gz,A,Accrued interest stock on the account (see historical construction),,double
+data/fund_collection_year_audit_v3.csv.gz,overdue,overdue,,double
+data/fund_collection_year_audit_v3.csv.gz,Popen,Popen,,double
+data/fund_collection_year_audit_v3.csv.gz,Pclose,Pclose,,double
+data/fund_initial_shortfall_outcomes_v3.csv,scenario,scenario,,character
+data/fund_initial_shortfall_outcomes_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_initial_shortfall_outcomes_v3.csv,mechanism,mechanism,,character
+data/fund_initial_shortfall_outcomes_v3.csv,interest_rd,Interest expressed in rixdollars,rixdollars,double
+data/fund_initial_shortfall_outcomes_v3.csv,total_initial_shortfall_rd,Total initial shortfall expressed in rixdollars,rixdollars,double
+data/fund_initial_shortfall_outcomes_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/fund_interest_lifetime_attribution_by_period_v3.csv,scenario,scenario,,character
+data/fund_interest_lifetime_attribution_by_period_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_interest_lifetime_attribution_by_period_v3.csv,outcome,outcome,,character
+data/fund_interest_lifetime_attribution_by_period_v3.csv,interest_rd,Interest expressed in rixdollars,rixdollars,double
+data/fund_interest_lifetime_attribution_by_period_v3.csv,total_attributed_charge_rd,Total attributed charge expressed in rixdollars,rixdollars,double
+data/fund_interest_lifetime_attribution_by_period_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/fund_interest_lifetime_attribution_v3.csv.gz,origin_account,origin account,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,origin_spell,origin spell,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,origin_year,origin year,,double
+data/fund_interest_lifetime_attribution_v3.csv.gz,amount_rd,Amount expressed in rixdollars,rixdollars,double
+data/fund_interest_lifetime_attribution_v3.csv.gz,outcome,outcome,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,receiving_spell,receiving spell,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,year,Calendar year of the observation,,double
+data/fund_interest_lifetime_attribution_v3.csv.gz,scenario,scenario,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,origin_identity_segment,origin identity segment,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,receiving_identity_segment,receiving identity segment,,character
+data/fund_interest_lifetime_attribution_v3.csv.gz,payer_identity_unresolved,payer identity unresolved,,logical
+data/fund_interest_lifetime_distribution_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_interest_lifetime_distribution_v3.csv,interest_bin,interest bin,,character
+data/fund_interest_lifetime_distribution_v3.csv,spells,spells,,double
+data/fund_interest_lifetime_distribution_v3.csv,all_spells,all spells,,double
+data/fund_interest_lifetime_distribution_v3.csv,eligible_spells,eligible spells,,double
+data/fund_interest_lifetime_distribution_v3.csv,share_all,share all,,double
+data/fund_interest_lifetime_distribution_v3.csv,share_identified,share identified,,double
+data/fund_lifetime_by_entry_period_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_lifetime_by_entry_period_v3.csv,spells,spells,,double
+data/fund_lifetime_by_entry_period_v3.csv,charges_rd,Charges expressed in rixdollars,rixdollars,double
+data/fund_lifetime_by_entry_period_v3.csv,cash_interest_lower_rd,Cash interest lower expressed in rixdollars,rixdollars,double
+data/fund_lifetime_by_entry_period_v3.csv,cash_interest_upper_rd,Cash interest upper expressed in rixdollars,rixdollars,double
+data/fund_lifetime_by_entry_period_v3.csv,exact_spells,exact spells,,double
+data/fund_lifetime_by_entry_period_v3.csv,unknown_inherited_spells,unknown inherited spells,,double
+data/fund_lifetime_by_entry_period_v3.csv,gap_spells,gap spells,,double
+data/fund_lifetime_cash_trace_bounds_v3.csv,scenario,scenario,,character
+data/fund_lifetime_cash_trace_bounds_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_lifetime_cash_trace_bounds_v3.csv,charge_rd,Charge expressed in rixdollars,rixdollars,double
+data/fund_lifetime_cash_trace_bounds_v3.csv,cash_collected_rd,Cash collected expressed in rixdollars,rixdollars,double
+data/fund_lifetime_cash_trace_bounds_v3.csv,observed_cash_attribution_share,observed cash attribution share,,double
+data/fund_lifetime_cash_trace_bounds_v3.csv,unresolved_or_still_claimed_rd,Unresolved or still claimed expressed in rixdollars,rixdollars,double
+data/fund_lifetime_cash_trace_bounds_v3.csv,possible_eventual_share_excluding_allocated_claim_writeoffs,possible eventual share excluding allocated claim writeoffs,,double
+data/fund_lifetime_cash_trace_bounds_v3.csv,qualification,qualification,,character
+data/fund_lifetime_chain_outcomes_v3.csv,origin_id,origin id,,character
+data/fund_lifetime_chain_outcomes_v3.csv,scenario,scenario,,character
+data/fund_lifetime_chain_outcomes_v3.csv,outcome,outcome,,character
+data/fund_lifetime_chain_outcomes_v3.csv,interest_rd,Interest expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,spell_id,spell id,,character
+data/fund_lifetime_spells_v3.csv,first_year,first year,,double
+data/fund_lifetime_spells_v3.csv,last_year,last year,,double
+data/fund_lifetime_spells_v3.csv,entry_period,Reporting period containing the start of the spell or chain,,character
+data/fund_lifetime_spells_v3.csv,spells,spells,,double
+data/fund_lifetime_spells_v3.csv,charge_observed_rd,Charge observed expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,charge_missing_years,charge missing years,,double
+data/fund_lifetime_spells_v3.csv,calendar_gaps,calendar gaps,,double
+data/fund_lifetime_spells_v3.csv,cash_interest_lower_rd,Cash interest lower expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,cash_interest_upper_rd,Cash interest upper expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,initial_inherited_interest_rd,Initial inherited interest expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,collected_own_charge_lower_rd,Collected own charge lower expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,collected_own_charge_upper_rd,Collected own charge upper expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,closing_claim_rd,Closing claim expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,closing_accrued_estimate_rd,Closing accrued estimate expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,transfer_claim_out_rd,Transfer claim out expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,booked_claim_loss_rd,Booked claim loss expressed in rixdollars,rixdollars,double
+data/fund_lifetime_spells_v3.csv,exact_cash_identity,exact cash identity,,logical
+data/fund_lifetime_spells_v3.csv,unresolved_allocations,unresolved allocations,,double
+data/fund_lifetime_spells_v3.csv,exit_modes,exit modes,,character
+data/fund_lifetime_spells_v3.csv,qualification,qualification,,character
+data/fund_lifetime_spell_outcomes_v3.csv,origin_id,origin id,,character
+data/fund_lifetime_spell_outcomes_v3.csv,scenario,scenario,,character
+data/fund_lifetime_spell_outcomes_v3.csv,outcome,outcome,,character
+data/fund_lifetime_spell_outcomes_v3.csv,interest_rd,Interest expressed in rixdollars,rixdollars,double
+data/fund_shortfall_all_accounts_decomposition_v3.csv,scenario,scenario,,character
+data/fund_shortfall_all_accounts_decomposition_v3.csv,mechanism,mechanism,,character
+data/fund_shortfall_all_accounts_decomposition_v3.csv,accounts,accounts,,double
+data/fund_shortfall_all_accounts_decomposition_v3.csv,shortfall_rd,Shortfall expressed in rixdollars,rixdollars,double
+data/fund_shortfall_all_accounts_decomposition_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/fund_shortfall_all_accounts_decomposition_v3.csv,scope,scope,,character
+data/fund_shortfall_trace25_decomposition_v3.csv,scenario,scenario,,character
+data/fund_shortfall_trace25_decomposition_v3.csv,mechanism,mechanism,,character
+data/fund_shortfall_trace25_decomposition_v3.csv,accounts,accounts,,double
+data/fund_shortfall_trace25_decomposition_v3.csv,shortfall_rd,Shortfall expressed in rixdollars,rixdollars,double
+data/fund_shortfall_trace25_decomposition_v3.csv,share,Proportion of the indicated group or denominator,,double
+data/fund_shortfall_trace25_decomposition_v3.csv,scope,scope,,character
+data/fund_shortfall_trace25_lots_v3.csv,origin_account,origin account,,character
+data/fund_shortfall_trace25_lots_v3.csv,origin_spell,origin spell,,character
+data/fund_shortfall_trace25_lots_v3.csv,origin_year,origin year,,double
+data/fund_shortfall_trace25_lots_v3.csv,amount_rd,Amount expressed in rixdollars,rixdollars,double
+data/fund_shortfall_trace25_lots_v3.csv,outcome,outcome,,character
+data/fund_shortfall_trace25_lots_v3.csv,receiving_spell,receiving spell,,character
+data/fund_shortfall_trace25_lots_v3.csv,year,Calendar year of the observation,,double
+data/fund_shortfall_trace25_lots_v3.csv,scenario,scenario,,character
+data/fund_shortfall_trace25_lots_v3.csv,origin_identity_segment,origin identity segment,,character
+data/fund_shortfall_trace25_lots_v3.csv,receiving_identity_segment,receiving identity segment,,character
+data/fund_shortfall_trace25_lots_v3.csv,payer_identity_unresolved,payer identity unresolved,,logical
+data/fund_shortfall_trace25_lots_v3.csv,mechanism,mechanism,,character
+data/fund_turnover_by_decade_v3.csv,decade,decade,,double
+data/fund_turnover_by_decade_v3.csv,observed_years,observed years,,double
+data/fund_turnover_by_decade_v3.csv,debtors,debtors,,double
+data/fund_turnover_by_decade_v3.csv,book_rd,Book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_decade_v3.csv,missing_closings,missing closings,,double
+data/fund_turnover_by_decade_v3.csv,new_advance_accounts,new advance accounts,,double
+data/fund_turnover_by_decade_v3.csv,new_entries,new entries,,double
+data/fund_turnover_by_decade_v3.csv,takeover_entries,takeover entries,,double
+data/fund_turnover_by_decade_v3.csv,exits,exits,,double
+data/fund_turnover_by_decade_v3.csv,new_advance_rd,New advance expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_decade_v3.csv,takeover_in_rd,Takeover in expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_decade_v3.csv,takeover_missing_value,takeover missing value,,double
+data/fund_turnover_by_decade_v3.csv,exit_opening_book_rd,Exit opening book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_decade_v3.csv,exit_missing_openings,exit missing openings,,double
+data/fund_turnover_by_decade_v3.csv,tenure10_book_rd,Tenure10 book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_decade_v3.csv,tenure20_book_rd,Tenure20 book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_decade_v3.csv,new_entry_share,new entry share,,double
+data/fund_turnover_by_decade_v3.csv,takeover_entry_share,takeover entry share,,double
+data/fund_turnover_by_decade_v3.csv,exit_share,exit share,,double
+data/fund_turnover_by_decade_v3.csv,new_value_share,new value share,,double
+data/fund_turnover_by_decade_v3.csv,takeover_value_share,takeover value share,,double
+data/fund_turnover_by_decade_v3.csv,exit_value_share,exit value share,,double
+data/fund_turnover_by_decade_v3.csv,tenure10_share,tenure10 share,,double
+data/fund_turnover_by_decade_v3.csv,tenure20_share,tenure20 share,,double
+data/fund_turnover_by_year_v3.csv,year,Calendar year of the observation,,double
+data/fund_turnover_by_year_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_turnover_by_year_v3.csv,decade,decade,,double
+data/fund_turnover_by_year_v3.csv,debtors,debtors,,double
+data/fund_turnover_by_year_v3.csv,book_rd,Book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_year_v3.csv,missing_closings,missing closings,,double
+data/fund_turnover_by_year_v3.csv,new_advance_accounts,new advance accounts,,double
+data/fund_turnover_by_year_v3.csv,new_entries,new entries,,double
+data/fund_turnover_by_year_v3.csv,takeover_entries,takeover entries,,double
+data/fund_turnover_by_year_v3.csv,exits,exits,,double
+data/fund_turnover_by_year_v3.csv,new_advance_rd,New advance expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_year_v3.csv,takeover_in_rd,Takeover in expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_year_v3.csv,takeover_missing_value,takeover missing value,,double
+data/fund_turnover_by_year_v3.csv,exit_opening_book_rd,Exit opening book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_year_v3.csv,exit_missing_openings,exit missing openings,,double
+data/fund_turnover_by_year_v3.csv,tenure10_book_rd,Tenure10 book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_year_v3.csv,tenure20_book_rd,Tenure20 book expressed in rixdollars,rixdollars,double
+data/fund_turnover_by_year_v3.csv,new_entry_share,new entry share,,double
+data/fund_turnover_by_year_v3.csv,takeover_entry_share,takeover entry share,,double
+data/fund_turnover_by_year_v3.csv,exit_share,exit share,,double
+data/fund_turnover_by_year_v3.csv,new_value_share,new value share,,double
+data/fund_turnover_by_year_v3.csv,takeover_value_share,takeover value share,,double
+data/fund_turnover_by_year_v3.csv,exit_value_share,exit value share,,double
+data/fund_turnover_by_year_v3.csv,tenure10_share,tenure10 share,,double
+data/fund_turnover_by_year_v3.csv,tenure20_share,tenure20 share,,double
+data/fund_writeoff_reconciliation_v3.csv,booked_positive_writeoffs_const_unit,Booked positive writeoffs expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoff_reconciliation_v3.csv,previously_signed_recoveries_const_unit,Previously signed recoveries expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoff_reconciliation_v3.csv,separately_recorded_recoveries_const_unit,Separately recorded recoveries expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoff_reconciliation_v3.csv,net_loss_const_unit,Net loss expressed in post-1744 guilders,post-1744 guilders,double
+data/fund_writeoff_reconciliation_v3.csv,booked_positive_writeoffs_rixdollars,Booked positive writeoffs expressed in rixdollars,rixdollars,double
+data/fund_writeoff_reconciliation_v3.csv,previously_signed_recoveries_rixdollars,Previously signed recoveries expressed in rixdollars,rixdollars,double
+data/fund_writeoff_reconciliation_v3.csv,separately_recorded_recoveries_rixdollars,Separately recorded recoveries expressed in rixdollars,rixdollars,double
+data/fund_writeoff_reconciliation_v3.csv,net_loss_rixdollars,Net loss expressed in rixdollars,rixdollars,double
+data/fund_suspected_losses_v3.csv.gz,year,Calendar year of the observation,,double
+data/fund_suspected_losses_v3.csv.gz,account_id,account id,,character
+data/fund_suspected_losses_v3.csv.gz,spell_id,spell id,,character
+data/fund_suspected_losses_v3.csv.gz,debt_chain_id,debt chain id,,character
+data/fund_suspected_losses_v3.csv.gz,raw_debtor_name,raw debtor name,,character
+data/fund_suspected_losses_v3.csv.gz,opening_balance_checked_rixdollars,Opening balance checked expressed in rixdollars,rixdollars,double
+data/fund_suspected_losses_v3.csv.gz,closing_balance_checked_rixdollars,Closing balance checked expressed in rixdollars,rixdollars,double
+data/fund_suspected_losses_v3.csv.gz,exit_mode,exit mode,,character
+data/fund_suspected_losses_v3.csv.gz,poverty,poverty,,logical
+data/fund_suspected_losses_v3.csv.gz,accrued_estimate,accrued estimate,,double
+data/fund_suspected_losses_v3.csv.gz,overdue_years,overdue years,,double
+data/fund_suspected_losses_v3.csv.gz,bound_A,Inclusion under loss-bound scenario A,,logical
+data/fund_suspected_losses_v3.csv.gz,bound_B,Inclusion under loss-bound scenario B,,logical
+data/fund_suspected_losses_v3.csv.gz,possible_later_balance,possible later balance,,logical
+data/fund_suspected_losses_v3.csv.gz,recognised_later_loss,recognised later loss,,logical
+data/fund_gap_charge_imputation_v3.csv,year,Calendar year of the observation,,double
+data/fund_gap_charge_imputation_v3.csv,charge,charge,,double
+data/fund_gap_charge_imputation_v3.csv,charge_imputed,charge imputed,,double
+data/fund_gap_charge_imputation_v3.csv,missing_ledger,missing ledger,,logical
+data/fund_gap_charge_imputation_v3.csv,period,Reporting interval assigned by the producing analysis,,character
+data/fund_interest_successor_edges_v3.csv,from,from,,character
+data/fund_interest_successor_edges_v3.csv,to,to,,character
+data/fund_interest_successor_edges_v3.csv,claim_rd,Claim expressed in rixdollars,rixdollars,double
+data/fund_interest_successor_edges_v3.csv,edge_type,edge type,,character
+data/fund_posting_interest_allocations_v3.csv.gz,account_id,account id,,character
+data/fund_posting_interest_allocations_v3.csv.gz,year,Calendar year of the observation,,double
+data/fund_posting_interest_allocations_v3.csv.gz,raw_debtor_name,raw debtor name,,character
+data/fund_posting_interest_allocations_v3.csv.gz,source_row_id,source row id,,character
+data/fund_posting_interest_allocations_v3.csv.gz,side,side,,character
+data/fund_posting_interest_allocations_v3.csv.gz,amount_raw,amount raw,,character
+data/fund_posting_interest_allocations_v3.csv.gz,cash_rd,Identified cash receipts in rixdollars,rixdollars,double
+data/fund_posting_interest_allocations_v3.csv.gz,interest_literal_rd,Interest literal expressed in rixdollars,rixdollars,double
+data/fund_posting_interest_allocations_v3.csv.gz,principal_literal_rd,Principal literal expressed in rixdollars,rixdollars,double
+data/fund_posting_interest_allocations_v3.csv.gz,annual_literal_accepted,annual literal accepted,,logical
+data/fund_annual_identified_cash_charge_ratios_v3.csv,group_type,group type,,character
+data/fund_annual_identified_cash_charge_ratios_v3.csv,group,group,,character
+data/fund_annual_identified_cash_charge_ratios_v3.csv,debtor_years,debtor years,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,identified_years,identified years,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,year_coverage,year coverage,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,charge_known_years,charge known years,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,all_known_charge_rd,All known charge expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,interest_received_rd,Interest received expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,interest_charged_rd,Interest charged expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,annual_cash_charge_ratio,annual cash charge ratio,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,charge_coverage,charge coverage,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,lower_receipts_rd,Lower receipts expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,upper_receipts_rd,Upper receipts expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,upper_known_cash_receipts_rd,Upper known cash receipts expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,known_cash_years,known cash years,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,known_cash_year_coverage,known cash year coverage,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,unidentified_cash_rd,Unidentified cash expressed in rixdollars,rixdollars,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,unknown_cash_years,unknown cash years,,double
+data/fund_annual_identified_cash_charge_ratios_v3.csv,measure,measure,,character

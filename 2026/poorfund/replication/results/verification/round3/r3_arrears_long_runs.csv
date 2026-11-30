@@ -1,0 +1,45 @@
+spell_id,start_year,end_year,run_length,name,spell_years,immediate_outcome,next_year,final_spell_exit,writeoff_in_spell_after_run_start,interest_charge_constant_during_run,charge_during_run
+spell_kas_doc_0055:1:153,1745,1753,9,Dirk Cornelisz: Uijs,1731-1759,lump catch-up payment next year,"1754: receipts 777.6, charge 86.4",censored (gap),False,True,86.4
+spell_kas_doc_0049:1:341,1720,1725,6,Steven ter Blanche,1720-1725,still open when ledger gap begins,,censored (gap),False,True,24.0
+spell_kas_doc_0056:1:319,1742,1746,5,Jan Hendrik Tewis,1732-1758,lump catch-up payment next year,"1747: receipts 192.0, charge 96.0",written off,True,False,96.0;120.0
+spell_kas_doc_0056:1:319,1751,1755,5,Jan Hendrik Tewis,1732-1758,resumed paying (one year or less) next year,"1756: receipts 96.0, charge 96.0",written off,True,True,96.0
+spell_kas_doc_0054:1:302,1731,1734,4,Jacobus Coetse,1725-1745,lump catch-up payment next year,"1735: receipts 252.0, charge 36.0","taken over by widow, heirs or estate",False,True,36.0
+spell_kas_doc_0055:1:320,1734,1737,4,Anna van Nek [Ek],1731-1748,lump catch-up payment next year,"1738: receipts 288.0, charge 72.0",repaid in full,False,True,72.0
+spell_kas_doc_0055:1:153,1736,1739,4,Dirk Cornelisz: Uijs,1731-1759,lump catch-up payment next year,"1740: receipts 540.0, charge 108.0",censored (gap),False,True,108.0
+spell_kas_doc_0058:1:344,1737,1740,4,Jan Jacobsz,1734-1741,transferred in the next year,"1741: receipts 0.0, charge 0.0",taken over by another debtor,False,True,60.0
+spell_kas_doc_0063:1:370,1740,1743,4,Ignatius Marrais,1739-1743,spell ends at run end: unknown,,unknown,False,True,30.0
+spell_kas_doc_0063:1:373,1747,1750,4,Charl Marrais de jonge,1739-1755,lump catch-up payment next year,"1751: receipts 144.0, charge 28.8",unknown,False,True,28.8
+spell_kas_doc_0072:1:346,1749,1752,4,Carel Christoph Rijkvoet,1748-1759,transferred in the next year,"1753: receipts 1731.2, charge 261.05",censored (gap),False,True,144.0
+spell_kas_doc_0076:1:127,1753,1756,4,Anna Leroux wed:e Hendrik Thomasz:,1752-1763,lump catch-up payment next year,"1757: receipts 29.4, charge 7.2",unknown,False,True,7.2
+spell_kas_doc_0063:1:321,1754,1757,4,Theunis van Aart,1739-1759,transferred in the next year,"1758: receipts 0.0, charge 104.7",censored (gap),False,True,96.0
+spell_kas_doc_0099:1:187,1816,1819,4,Johannes Joachim Theron,1786-1824,lump catch-up payment next year,"1820: receipts 161.2, charge 40.3",repaid in full,False,False,40.0;40.05
+spell_kas_doc_0047:1:313,1719,1721,3,Hendrik Scheffer,1718-1725,lump catch-up payment next year,"1722: receipts 108.0, charge 36.0",censored (gap),False,True,36.0
+spell_kas_doc_0055:1:153,1731,1733,3,Dirk Cornelisz: Uijs,1731-1759,lump catch-up payment next year,"1734: receipts 832.5, charge 108.0",censored (gap),False,True,108.0
+spell_kas_doc_0055:1:273,1731,1733,3,Steven ter Blanche,1731-1734,lump catch-up payment next year,"1734: receipts 580.0, charge 14.1",repaid in full,False,True,24.0
+spell_kas_doc_0057:1:329,1733,1735,3,Michiel Bok,1733-1738,lump catch-up payment next year,"1736: receipts 2400.0, charge 90.0",repaid in full,False,False,54.0;144.0
+spell_kas_doc_0050:1:338,1735,1737,3,Boij Boijsz:,1721-1744,lump catch-up payment next year,"1738: receipts 135.0, charge 54.0",repaid in full,False,True,54.0
+spell_kas_doc_0055:1:293,1735,1737,3,Jan Heijns,1731-1744,lump catch-up payment next year,"1738: receipts 652.3, charge 360.0",unknown,False,True,360.0
+spell_kas_doc_0055:1:252,1736,1738,3,Jacob de Vries,1731-1740,lump catch-up payment next year,"1739: receipts 1200.0, charge 300.0",taken over by another debtor,False,True,300.0
+spell_kas_doc_0057:1:333,1736,1738,3,Geertruij Pretorius wed:w Jan Cloeten,1733-1742,resumed paying (one year or less) next year,"1739: receipts 150.0, charge 240.0",written off,True,True,240.0
+spell_kas_doc_0060:1:354,1737,1739,3,Jan Christiaan Lamprecht,1736-1740,transferred in the next year,"1740: receipts 250.0, charge 0.0",taken over by another debtor,False,True,60.0
+spell_kas_doc_0056:1:326,1739,1741,3,Jan Nieuwhuijsen,1732-1745,lump catch-up payment next year,"1742: receipts 360.0, charge 180.0",written off,True,True,180.0
+spell_kas_doc_0056:1:343,1739,1741,3,Jan Leroux de jonge,1732-1746,lump catch-up payment next year,"1742: receipts 600.0, charge 150.0",repaid in full,False,True,150.0
+spell_kas_doc_0055:1:153,1741,1743,3,Dirk Cornelisz: Uijs,1731-1759,lump catch-up payment next year,"1744: receipts 432.0, charge 86.4",censored (gap),False,True,108.0
+spell_kas_doc_0063:1:373,1743,1745,3,Charl Marrais de jonge,1739-1755,lump catch-up payment next year,"1746: receipts 115.2, charge 28.8",unknown,False,False,28.8;36.0
+spell_kas_doc_0066:1:409,1743,1745,3,Pieter Kris,1742-1750,resumed paying (one year or less) next year,"1746: receipts 58.8, charge 96.0",unknown,False,False,96.0;120.0
+spell_kas_doc_0053:1:314,1746,1748,3,Jan Nortje,1724-1750,resumed paying (one year or less) next year,"1749: receipts 57.6, charge 57.6",repaid in full,False,True,57.6
+spell_kas_doc_0066:1:416,1747,1749,3,Nicolaas van Blerck,1742-1759,resumed paying (one year or less) next year,"1750: receipts 48.0, charge 48.0",censored (gap),False,True,48.0
+spell_kas_doc_0071:1:350,1748,1750,3,Carel Titus Just,1747-1755,resumed paying (one year or less) next year,"1751: receipts 232.8, charge 201.6","taken over by widow, heirs or estate",False,False,193.95;201.6
+spell_kas_doc_0073:1:125,1749,1751,3,Anna Leroux weed:e Hendrik Thomasz:,1749-1751,spell ends at run end: unknown,,unknown,False,False,14.0;14.4
+spell_kas_doc_0071:1:337,1751,1753,3,Isaacq Sultania,1747-1767,lump catch-up payment next year,"1754: receipts 192.0, charge 96.0",censored (gap),False,True,96.0
+spell_kas_doc_0075:1:173,1752,1754,3,dʼ wed:e Barend Smit,1751-1755,lump catch-up payment next year,"1755: receipts 4840.0, charge 120.0",repaid in full,False,True,240.0
+spell_kas_doc_0055:1:153,1755,1757,3,Dirk Cornelisz: Uijs,1731-1759,lump catch-up payment next year,"1758: receipts 1562.4, charge 36.0",censored (gap),False,True,86.4
+spell_kas_doc_0080:1:379,1757,1759,3,Johannis Coetse Dirk zoon,1756-1759,still open when ledger gap begins,,censored (gap),False,True,48.0
+spell_kas_doc_0100:1:223,1792,1794,3,Daniël de Waal,1787-1811,lump catch-up payment next year,"1795: receipts 1632.0, charge 816.0",taken over by another debtor,False,True,816.0
+spell_kas_doc_0105:1:151,1793,1795,3,Johannes Jacobus Graaf,1792-1799,lump catch-up payment next year,"1796: receipts 3567.8, charge 0.0",unknown,False,True,288.0
+spell_kas_doc_0100:1:223,1799,1801,3,Daniël de Waal,1787-1811,resumed paying (one year or less) next year,"1802: receipts 816.0, charge 1152.0",taken over by another debtor,False,False,1026.0;1152.0
+spell_kas_doc_0103:1:317,1800,1802,3,Daniël Petrus Haupt,1790-1817,lump catch-up payment next year,"1803: receipts 5616.0, charge 1119.1",taken over by another debtor,False,True,1008.0
+spell_kas_doc_0110:1:322,1800,1802,3,Hendrik Tobias Moller,1797-1804,lump catch-up payment next year,"1803: receipts 2304.0, charge 576.0",taken over by another debtor,False,False,570.0;576.0
+spell_kas_doc_0119:1:302,1808,1810,3,Carel David Wentzel sen:r,1806-1811,lump catch-up payment next year,"1811: receipts 136.7, charge 0.0",repaid in full,False,True,6.0
+spell_kas_doc_0128:1:322,1817,1819,3,August Christoffel Kock,1815-1821,lump catch-up payment next year,"1820: receipts 864.0, charge 288.0",taken over by another debtor,False,True,288.0
+spell_kas_doc_0135:1:393,1823,1825,3,Christeman Joel Ackerman,1822-1825,still open at end of data (1825),,censored (end of data),False,True,288.0
