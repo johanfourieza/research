@@ -1,0 +1,38 @@
+{
+  "policy_id": "business_licensing_2025",
+  "policy_summary": "The Business Licensing Bill, 2025 repeals the Businesses Act, 1991 and establishes a national framework requiring designated business undertakings to hold a business licence issued by municipal or provincial licensing authorities. It empowers the Minister to designate which undertakings require licences, grant sector exemptions, and set preferential and simplified licensing for small enterprises; it authorises designated exclusive trading areas for citizens and small enterprises; and it creates enforcement machinery through authorised officers with powers to inspect, enter premises, confiscate goods, issue compliance notices, and levy administrative penalties, backed by criminal offences. It ties non-citizen licensing to Immigration and Refugees Act status. The Bill reallocates regulatory authority across national, provincial and local spheres (coordination committees, concurrent competence), imposes compliance costs on formal and informal businesses (including street traders/hawkers), and directs administrative resources toward a national licensing database and new departmental capacity, while affecting entry, informality, and the livelihoods of small and migrant traders.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Core of the Bill is licensing design—compliance costs, rules-versus-discretion in ministerial designation/exemption, and enforcement discretion of authorised officers."
+    },
+    {
+      "subfield": "development",
+      "reason": "The Bill directly targets informality, small enterprises in former homelands and informal settlements, and state capacity to implement; brings causal evidence on how licensing affects the informal sector."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "Assigns and coordinates concurrent licensing functions across national, provincial and municipal spheres, raising unfunded-mandate and capacity-differentiation concerns despite the 'no significant fiscal implications' claim."
+    },
+    {
+      "subfield": "io",
+      "reason": "Licensing, designation of activities requiring licences, and exclusive trading areas shape entry, exit and market power; convened to assess barriers to entry and incumbent protection—likely to diverge from development/inequality on exclusive-area protections."
+    },
+    {
+      "subfield": "migration",
+      "reason": "Section 3 and 8 tie non-citizen licensing to visa/permit status and the Bill is explicitly motivated by regulating foreign-owned businesses; brings labour-market and enforcement effects of restricting migrant entrepreneurship."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "The redress principle, preferential small-business licensing, and exclusive trading areas are redistributive; brings targeting-versus-universality and incidence analysis—may diverge from io on efficiency costs of protected areas."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Warrantless confiscation, entry powers, compliance-notice and penalty regime, and internal-appeal-before-court raise enforcement incentives, property-rights and litigation concerns."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Ministerial designation/exemption discretion and officer enforcement invite regulatory capture, rent-seeking and credibility problems; convened to assess political economy of implementation."
+    }
+  ]
+}

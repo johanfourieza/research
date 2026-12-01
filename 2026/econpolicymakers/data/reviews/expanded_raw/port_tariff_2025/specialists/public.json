@@ -1,0 +1,58 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "public",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.1, p.12-14, 'Choice of regulatory methodology': the Regulator concludes 'a move to price cap regulation is not supported' and retains rate of return; also Table 1, p.14, WEGO efficiency losses growing from -4.4% (2021/22) to -15.0% (2025/26).",
+      "provision": "A regulated monopoly port landlord is allowed to recover its costs plus a fair return on its asset base, with over-recovery reclaimed in the following period, rather than being set a fixed price cap under which it keeps efficiency savings. The regulator retains this cost-recovery approach on the grounds that the entity has not responded to existing efficiency incentives.",
+      "method": "incentives",
+      "claim": "Cost-recovery (rate of return) regulation weakens the operator's incentive to control costs and can reward inflating the asset base, since allowed revenue rises with reported and invested costs rather than with efficient performance.",
+      "mechanism": "Under rate of return regulation the operator earns a return proportional to its regulatory asset base and recovers operating costs, so the marginal private benefit of reducing cost is low while the marginal benefit of enlarging the capital base is a higher allowed return. This produces the Averch-Johnson tendency to over-capitalise and 'gold-plate,' and blunts pressure to lower operating expenditure, with the burden ultimately falling on port users through higher tariffs. The document's own evidence of steadily worsening WEGO efficiency losses is consistent with an incentive structure that does not reward cost discipline.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5).",
+          "supports": "Formal demonstration that a rate-of-return-constrained firm over-invests in capital relative to the cost-minimising input mix."
+        },
+        {
+          "citation": "Joskow, P. (2014), 'Incentive Regulation in Theory and Practice' and related work; Laffont, J.-J. and Tirole, J. (1993), 'A Theory of Incentives in Procurement and Regulation', MIT Press.",
+          "supports": "Establishes that high-powered (price cap) schemes strengthen cost-reduction incentives while cost-plus schemes provide weak incentives, framing the efficiency trade-off between the two regimes."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "The document argues, and some regulatory economists agree, that in a post-state-capture environment with an entity that has shown no responsiveness to efficiency incentives, the intensive cost oversight of rate of return regulation is protective and price caps would fail. A specialist in market design might counter that the observed non-responsiveness could itself reflect the weak incentives of the current regime rather than a fixed trait, and that partial high-powered mechanisms could be phased in. The direction of net welfare effect is genuinely contested.",
+      "direction": "The provision does too little to discipline costs: it retains a low-powered incentive structure that permits cost inflation and capital padding, rather than tying allowed revenue more tightly to efficient performance benchmarks."
+    },
+    {
+      "provision_anchor": "Section 5.5.4, p.35, 'Beta': 'The lower beta continues to reduce the risk adjusted equity returns on the RAB, which incentivises increased delivery of CAPEX, which will lead to higher values of the RAB and in turn higher returns.' Asset beta fixed at 0.35.",
+      "provision": "The allowed return on the operator's equity is calculated using a fixed low risk measure, on the stated logic that a lower allowed return prompts the operator to build more capital assets, thereby enlarging the asset base on which future returns are earned.",
+      "method": "incentives",
+      "claim": "Encouraging the operator to expand its regulatory asset base as the route to higher returns rewards volume of capital spending rather than the economic value of investment to port users, and risks over-investment relative to efficient capacity needs.",
+      "mechanism": "When allowed revenue is the product of a return rate and the asset base, the operator maximises revenue by growing the base, independent of whether each project generates commensurate user benefits. Framing capital expenditure delivery itself as the objective converts an input (spending) into a target, inviting Goodhart-type distortion and allocatively inefficient investment. Public-goods reasoning requires investment to be justified by marginal social benefit to port users and the wider logistics network, not by its contribution to a larger rate base.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5).",
+          "supports": "Predicts capital over-expansion precisely when the firm's return is tied to the size of its rate base."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "The Regulator and infrastructure economists note the actual problem to date has been chronic under-spending (only 54% of applied-for CAPEX delivered, Section 5.3, p.29), so incentives to invest may currently do too little rather than too much. Under that view, tilting the scheme toward more CAPEX corrects a real capacity shortfall in a congested logistics system. The disagreement turns on whether the binding constraint is under-investment in needed capacity or misallocated investment.",
+      "direction": "The provision does too much to reward raw asset-base growth as an end in itself, and too little to condition higher allowed returns on the user-facing value and efficient sizing of the investment."
+    },
+    {
+      "provision_anchor": "Section 5.6, p.37-38, 'Taxation Expense': tax allowance set at the maximum corporate rate once incorporation is credibly expected, otherwise the equitable tax rate; note that for 2010/11-2017/18 corporate-rate allowances reduced tax allowed by over R400m per year relative to equitable rate (p.11, Figure 1).",
+      "provision": "Port users are charged a tariff component covering the operator's tax expense; when the operator is taxed within a larger group whose losses elsewhere reduce the group's actual tax, an 'equitable' lower rate is used, but when standalone taxation is expected the tariff is built on the full corporate rate.",
+      "method": "incidence",
+      "claim": "Building the tax allowance on the maximum corporate rate while the operator's actual group tax liability is lower shifts an over-collection onto port users, and the clawback only partially and belatedly corrects this incidence.",
+      "mechanism": "The tax component of required revenue is passed through to port users in tariffs. If the ex ante allowance uses the corporate rate but the entity's true attributable tax is lower because group losses offset its profits, users pay for tax that is never remitted, transferring economic surplus from cargo owners, importers and exporters to the fiscus or the group. Because the clawback operates with a lag and 'is not fully mitigated' per the document's own text, the timing and completeness of correction determine who ultimately bears the cost.",
+      "evidence": [
+        {
+          "citation": "Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, p.11 and Figure 1: equitable tax rate reduced allowed tax by over R400m per year across four years; and p.37 acknowledgement that clawback does not fully mitigate.",
+          "supports": "The document itself quantifies the magnitude of the divergence between corporate-rate and equitable-rate allowances and concedes incomplete correction."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A tax specialist would note the revised mechanism explicitly reverts to the equitable rate until incorporation is credible and applies a clawback, which substantially narrows the over-collection window, so the residual incidence concern may be small. Others would argue tariff stability has value and that using a single defensible rate reduces year-to-year volatility, which itself benefits users. The disagreement is over how much the timing lag and the credibility test genuinely limit the transfer.",
+      "direction": "The provision risks doing too much collection from users during any period where the corporate rate is applied but true group tax is lower, and relies on a lagged clawback that does too little to restore the incidence promptly."
+    }
+  ]
+}

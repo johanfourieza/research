@@ -1,0 +1,62 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "monetary",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 8(1)-(3), pages 12-13: any person controlling foreign currency or crypto in excess of the determined threshold must declare within 30 days, and 'A person referred to in subregulation (1) or (2) must sell the foreign currency or crypto assets... at the price... not less than the market value... subject to the ruling exchange rate.'",
+      "provision": "Any resident who holds, gains possession of, or becomes entitled to sell foreign currency or crypto assets above a threshold set by the finance minister must declare the holding within 30 days and may be required to sell it to the authorities or an authorised dealer in domestic currency at a price the authorities determine.",
+      "method": "strategic",
+      "claim": "A standing obligation to surrender foreign currency at a state-influenced price undermines the credibility of the exchange-rate regime and invites capital to flee in anticipation of tighter controls, worsening the very outflow pressure the measure targets.",
+      "mechanism": "Surrender requirements are a form of capital control whose announced existence signals that the authorities anticipate or fear balance-of-payments stress. Rational forward-looking agents, expecting that controls tighten precisely when the currency is weak, front-run the regime by moving assets offshore before thresholds bind, so the credible threat of surrender raises the option value of exiting early. This dynamic can convert a latent outflow risk into a self-fulfilling run, and it erodes the anchoring of expectations that a floating-rate, inflation-targeting framework relies upon.",
+      "evidence": [
+        {
+          "citation": "Rebecca M. Nelson and colleagues aside — use: Klein, Michael W. (2012), 'Capital Controls: Gates versus Walls', Brookings Papers on Economic Activity, Fall 2012.",
+          "supports": "Finds that episodic or long-standing controls ('walls') are associated with weaker outcomes than targeted temporary measures, and that anticipatory behaviour undermines effectiveness."
+        },
+        {
+          "citation": "Forbes, Kristin J. and Michael W. Klein (2015), 'Pick Your Poison: The Choices and Consequences of Policy Responses to Crises', IMF Economic Review 63(1).",
+          "supports": "Documents that capital-flow measures adopted under stress carry credibility and signalling costs and often coincide with expectations-driven reversals."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "The IMF's institutional view and economists such as Ostry and Ghosh hold that capital-flow management measures can be a legitimate part of the macroprudential toolkit, especially against surge-and-stop volatility, and that a standing legal framework is preferable to improvised crisis controls. On this view the credibility cost is offset by reduced vulnerability to sudden stops, and pre-legislation avoids the panic associated with ad hoc imposition.",
+      "direction": "The provision does too much by making surrender a permanent, discretionary standing obligation rather than a narrowly time-limited, rules-based measure triggered only under defined balance-of-payments stress."
+    },
+    {
+      "provision_anchor": "Definition of 'National Treasury' page 4 ('an officer in the National Treasury who has been authorised by the Minister of Finance'); and throughout, powers to permit, exempt, attach, forfeit and set prices vested in 'the National Treasury or an authorised person'; Regulation 2(3), 8(3), 24, 25.",
+      "provision": "Core exchange-control powers — granting permissions, setting the price at which foreign currency and gold are bought and sold, attaching and forfeiting assets — are exercised by an officer of the finance ministry authorised by the minister, or by persons the ministry appoints, rather than by the central bank.",
+      "method": "mechanism",
+      "claim": "Locating discretionary control over cross-border payments and the price of foreign exchange in the fiscal authority rather than the central bank blurs the fiscal-monetary boundary and weakens the institutional separation that supports central-bank independence.",
+      "mechanism": "External-sector controls interact directly with the exchange rate and with reserve management, which are instruments closely tied to monetary policy and price stability. When the pricing and permission powers sit with an officer answerable to the finance minister, the executive gains a channel to influence the effective exchange rate and the return on foreign assets for fiscal or political ends. This channel can subordinate external-account decisions to fiscal needs, which is the classic mechanism through which fiscal dominance erodes the credibility of an independent monetary authority.",
+      "evidence": [
+        {
+          "citation": "Sargent, Thomas J. and Neil Wallace (1981), 'Some Unpleasant Monetarist Arithmetic', Federal Reserve Bank of Minneapolis Quarterly Review.",
+          "supports": "Establishes the mechanism by which fiscal authority over instruments that affect the monetary base and external position can subordinate and undermine monetary control."
+        },
+        {
+          "citation": "Cukierman, Alex, Steven B. Webb and Bilin Neyapti (1992), 'Measuring the Independence of Central Banks and Its Effect on Policy Outcomes', World Bank Economic Review 6(3).",
+          "supports": "Links institutional independence and clear allocation of powers to lower inflation outcomes; blurred boundaries with the fiscal authority correlate with weaker performance."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists and public-finance specialists note that exchange control historically sits under the Currency and Exchanges Act with the finance minister, that day-to-day administration is delegated to the Reserve Bank in practice, and that reserve and external-account policy legitimately involves the fiscal authority given sovereign-balance-sheet implications. On this view the drafting formalises existing practice and the independence concern is overstated.",
+      "direction": "The provision does too little to insulate external-sector price-setting and permission discretion within the central bank, concentrating it instead in a ministry officer and delegates."
+    },
+    {
+      "provision_anchor": "Regulation 2(6)(b) and 3(6)(b), pages 6-7: unused foreign currency 'may be repurchased in South African Rand at the price at which it was sold... at the prevailing exchange rate... or at another price that the National Treasury or the authorised dealer may determine.'",
+      "provision": "A person who acquired foreign currency or crypto for a stated purpose and no longer needs it must offer it back to the authorities or a dealer, which may repurchase it in domestic currency at the original sale price, the prevailing market rate, or another price the authorities or dealer choose.",
+      "method": "incentives",
+      "claim": "Allowing repurchase at a discretionary rather than market-determined price introduces an implicit tax or subsidy on holding foreign currency that distorts the effective exchange rate faced by transactors and weakens the monetary-transmission signal the market rate carries.",
+      "mechanism": "When the buy-back price can diverge from the prevailing market rate at official discretion, holders face uncertain and potentially punitive terms for reversing a foreign-currency position. This raises the cost of legitimate hedging and trade financing and fragments the exchange rate into official and market prices, so the single price on which monetary transmission through the exchange-rate channel depends no longer holds. Agents respond by minimising declared holdings and shifting activity into unrecorded or parallel channels, reducing the information content of observed flows.",
+      "evidence": [
+        {
+          "citation": "Reinhart, Carmen M. and Kenneth S. Rogoff (2004), 'The Modern History of Exchange Rate Arrangements: A Reinterpretation', Quarterly Journal of Economics 119(1).",
+          "supports": "Documents how dual and multiple exchange-rate practices and parallel markets emerge under administrative pricing, distorting the effective exchange rate."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A market-microstructure or crisis-management economist might argue that discretionary buy-back pricing is a necessary backstop against manipulation during disorderly conditions, and that in normal times the 'prevailing exchange rate' default will govern, so the distortion is latent rather than active.",
+      "direction": "The provision does too much by permitting departure from the market rate at discretion, rather than binding the buy-back to the prevailing market exchange rate."
+    }
+  ]
+}

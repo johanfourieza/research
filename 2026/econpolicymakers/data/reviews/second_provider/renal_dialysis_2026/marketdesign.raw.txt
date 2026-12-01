@@ -1,0 +1,64 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "information_market_design",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 14 and 15(1)–(4), pages 10–11: where public dialysis capacity is limited, preference should be given to patients with “a better prognosis,” and a facility Assessment Committee must decide admission or prioritisation according to criteria set by the Director-General.",
+      "provision": "When a public renal dialysis facility has insufficient capacity and therefore prioritises patients, an assessment committee must prefer patients with a better prognosis under national clinical guidelines or approved protocols. The committee decides admission to chronic dialysis and transplantation programmes and must record and communicate its reasons.",
+      "method": "mechanism",
+      "claim": "The allocation mechanism does not specify how prognostic factors are weighted, how ties are resolved, or how patients and available capacity are matched across facilities.",
+      "mechanism": "Prognosis is multidimensional, and committees may possess different information or interpret the same clinical indicators differently. Without stated weights, tie-breaking rules, reassessment intervals or coordination across facilities, clinically equivalent patients can receive different priority because of local practice, referral pathways or the presentation of prognostic information. Decentralised decisions can also leave a patient excluded at one facility while suitable capacity exists elsewhere.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical economists may argue that national guidelines and protocols can contain the missing detail and that committee discretion permits relevant tacit information to be considered. A rigid scoring rule could itself invite gaming, place excessive weight on measurable prognosis and prevent legitimate individualised decisions.",
+      "direction": "The provisions provide too little ex ante specification of ranking, tie-breaking, reassessment and inter-facility matching for scarce public dialysis places."
+    },
+    {
+      "provision_anchor": "Regulation 16(1)–(3), page 12: an appeal is lodged with the institution’s CEO, who must request reasons from the Assessment Committee, “convene a meeting of the Assessment Committee to review” its decision, and decide based on that committee’s recommendations.",
+      "provision": "A patient or specified family member may appeal a dialysis-prioritisation decision to the institution’s chief executive within ten working days. The chief executive must ask the original assessment committee for reasons, reconvene that committee to review its own decision, and make an executive decision based on its recommendations.",
+      "method": "mechanism",
+      "claim": "The appeal mechanism relies on the original decision-makers to generate both the evidentiary record and the recommendation for reviewing their own allocation decision.",
+      "mechanism": "Committee members possess information unavailable to the chief executive but may also face reputational and consistency incentives to defend their initial decision. Because the reviewer receives reasons and recommendations from the same committee, errors in prognosis, inconsistent application of priorities or selective presentation of evidence may survive the appeal. The short decision period can further increase reliance on the original committee rather than support an independent reassessment.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An alternative view is that the original committee has the relevant clinical expertise and can correct mistakes more quickly than a separate appellate body. Requiring independent review could consume scarce specialist time, delay urgent decisions and produce less clinically informed outcomes.",
+      "direction": "The procedure provides too little independence and informational separation between the initial allocation decision and its review."
+    },
+    {
+      "provision_anchor": "Regulation 3(6)–(7), pages 3–4, and regulation 10(1)–(2), page 8: a facility may be licensed only if a nephrologist or group formally accepts responsibility, with a specialist physician permitted “where no nephrologist is available,” and each patient must be assigned to an eligible doctor.",
+      "provision": "A renal dialysis facility may receive a licence only if a nephrologist or group of nephrologists formally accepts responsibility for its patients, although an experienced specialist physician may substitute where no nephrologist is available. Every patient must also be assigned to an eligible nephrologist or experienced physician.",
+      "method": "mechanism",
+      "claim": "Making a scarce specialist’s agreement a prerequisite for market entry gives incumbent clinicians gatekeeping power without rules governing availability, conflicts of interest or sponsorship capacity.",
+      "mechanism": "Where nephrologists are scarce, a prospective facility cannot enter solely by satisfying observable infrastructure and quality requirements; it must also secure a specialist’s private agreement. A nephrologist affiliated with an incumbent facility may refuse, delay or price that agreement in ways that restrict competing capacity, while well-connected applicants can enter more readily than otherwise comparable applicants. The physician fallback reduces this risk, but the absence of a defined test for when no nephrologist is available leaves the exception strategically contestable.",
+      "evidence": [
+        {
+          "citation": "Morris M. Kleiner, 2000, “Occupational Licensing,” Journal of Economic Perspectives 14(4): 189–202.",
+          "supports": "The article reviews how entry restrictions controlled through professional credentials can improve quality assurance but can also restrict supply and generate rents for incumbent professionals."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists may regard named specialist responsibility as an essential response to severe information asymmetry because patients and licensing officials cannot readily assess clinical quality. The requirement may improve monitoring, accountability and emergency decision-making enough to outweigh entry effects, particularly if specialists may supervise multiple facilities.",
+      "direction": "The provisions confer too much undefined entry-control power on individual specialists and provide too little guidance on conflicts, supervisory capacity and the availability test for using a substitute physician."
+    },
+    {
+      "provision_anchor": "Regulation 17(1)–(3), page 12, and regulation 18(1)–(2), page 13: facilities must record patient numbers, refusals and reasons, transplantation, morbidity and mortality, and must submit “requisite patient data and a complete questionnaire” annually, on another departmental timetable, or whenever treatment changes.",
+      "provision": "Dialysis facilities must maintain patient-level records and information on admissions, refusals and their reasons, transplantation, morbidity and mortality. They must also submit identifiable patient data and a departmental questionnaire annually, whenever treatment changes, or within another timeframe determined by the national health authority.",
+      "method": "identification",
+      "claim": "The reporting mandate leaves data definitions, risk adjustment, validation and analytical use unspecified, so the collected information may not support reliable comparisons of access or performance.",
+      "mechanism": "Facilities hold better information than regulators about how refusals, complications and treatment changes are classified. If common definitions and verification procedures are absent, providers can report clinically similar events differently, and reporting burdens can vary when the dataset or timetable changes administratively. Unadjusted mortality or morbidity measures can also reward patient selection or conservative coding rather than better care, while collecting identifiable records alone does not create a credible signal for patients or an effective allocation feedback mechanism.",
+      "evidence": [
+        {
+          "citation": "Gwyn Bevan and Christopher Hood, 2006, “What’s Measured Is What Matters: Targets and Gaming in the English Public Health Care System,” Public Administration 84(3): 517–538.",
+          "supports": "The study explains how incompletely specified and weakly verified health-system performance measures can induce gaming and distort measured performance."
+        },
+        {
+          "citation": "David Dranove, Daniel Kessler, Mark McClellan and Mark Satterthwaite, 2003, “Is More Information Better? The Effects of ‘Report Cards’ on Health Care Providers,” Journal of Political Economy 111(3): 555–588.",
+          "supports": "The study shows that healthcare performance information can change provider selection and matching behaviour, illustrating why risk adjustment and attention to strategic responses are important."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A competing view is that regulations should establish the reporting authority while leaving datasets and validation methods to technical instruments that can evolve without regulatory amendment. Centralised identifiable data may also be a necessary first step toward linkage, risk adjustment and oversight even if publication and feedback rules are developed later.",
+      "direction": "The provisions leave too much discretion over reporting content and timing while specifying too little standardisation, validation, risk adjustment and feedback into allocation or quality monitoring."
+    }
+  ]
+}

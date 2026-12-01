@@ -1,0 +1,62 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 23(1)-(4) (pp. 23-24): National Treasury or an authorised person may exempt 'all persons or a specified class of persons,' grant permission to 'a particular person,' subject to 'those conditions that the National Treasury or the authorised person may determine,' and 'with retrospective effect.'",
+      "provision": "Officials may exempt individuals or classes of persons from the currency and capital rules, grant transaction-specific permissions to named parties on conditions of their choosing, and backdate those permissions. There are no published criteria governing who qualifies or on what terms.",
+      "method": "incentives",
+      "claim": "Wide, criteria-free discretionary exemption and permission power creates strong incentives for firms to invest in lobbying and cultivating officials rather than in productive compliance, and invites regulatory capture by the largest and best-connected applicants.",
+      "mechanism": "When access to cross-border transactions depends on case-by-case official permission with no published decision rule, the permission itself becomes a scarce, valuable asset whose allocation is opaque. Rational firms will divert resources toward influencing the discretionary authority (rent-seeking) because the expected return to lobbying exceeds the return to arm's-length compliance. Concentrated, repeat-player applicants (large banks, large exporters) have lower per-transaction lobbying costs than diffuse small applicants, so the discretion systematically favours incumbents and entrenches their position.",
+      "evidence": [
+        {
+          "citation": "Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291-303.",
+          "supports": "Establishes that quantitative restrictions administered by licence/permission generate rent-seeking that dissipates real resources, directly analogous to discretionary exchange-control permissions."
+        },
+        {
+          "citation": "Stigler, G. J. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Shows that regulatory discretion tends to be captured by concentrated, organised interests that benefit from the regime, supporting the incumbent-favouring prediction."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A macro-financial economist would argue that exchange-control regimes require case-by-case discretion precisely because capital flight is context-dependent and rigid rules are easily arbitraged; discretion is a feature, not a bug. The public-choice response is not that discretion should be zero but that unstructured, unpublished discretion maximises capture risk, and that published criteria and reason-giving would preserve flexibility while reducing rent-seeking.",
+      "direction": "The provision does too little to constrain discretion: it grants broad exemption and permission powers without published eligibility criteria, decision standards, or a requirement to give reasons, leaving the scope of official latitude effectively unbounded."
+    },
+    {
+      "provision_anchor": "Definitions, Regulation 1(1) (pp. 4, 14): 'National Treasury' means 'an officer in the National Treasury who has been authorised by the Minister,' and 'authorised person' means any person authorised in writing 'either individually or as a member of a class' to exercise the powers. Regulation 28(1) permits the Minister to delegate 'any power or function' to 'any person.'",
+      "provision": "The powers to permit, exempt, attach property, block accounts, and forfeit assets may be exercised by individual officers or by any person the Minister designates in writing, and may be delegated onward to any person. The rules do not specify the seniority, qualifications, independence, or accountability structure of these designated persons.",
+      "method": "mechanism",
+      "claim": "Diffusing extensive coercive and discretionary powers across an open-ended set of individually named 'authorised persons' with no specified accountability architecture weakens the credibility and monitorability of the regime and multiplies points at which capture or inconsistent application can occur.",
+      "mechanism": "A regime's resistance to capture depends on how concentrated and observable the exercise of discretion is; a single accountable decision-maker is easier to monitor than many dispersed, individually designated officers applying the same open-ended powers. When forfeiture, attachment, and permission authority can be conferred on 'any person' as 'a member of a class,' the principal (the public) faces a severe monitoring problem and each agent faces low probability of detection for favouritism or error. This lowers the cost of capture at the margin and undermines the commitment value of any assurance that the powers will be applied consistently.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.",
+          "supports": "Formalises how dispersed agency and weak monitoring raise the scope for collusion and capture between regulators and regulated parties."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law and operational specialists would note that delegation to line officers is standard and necessary for a functioning regulator, and that the Promotion of Administrative Justice Act supplies external accountability through judicial review. The public-choice concern is that ex post judicial review is a costly and rare check that does not discipline the high-volume, low-visibility permission decisions where capture actually operates.",
+      "direction": "The provision does too little to structure accountability: it defines the power-holders expansively and permits open-ended onward delegation without specifying seniority, decision records, or internal review, spreading discretion more widely than monitoring capacity can cover."
+    },
+    {
+      "provision_anchor": "Regulation 30 'Administrative relief' (pp. 31-35), esp. 30(7): on regularisation the Treasury 'shall not... pursue any criminal prosecution' but 'may' impose a levy or penalty 'as determined by National Treasury,' and 30(14): penalty 'not exceeding the market value' of the property.",
+      "provision": "A person who has broken the currency and capital rules may apply to disclose the breach and, if accepted, avoid criminal prosecution in exchange for a discretionary levy or penalty set by officials up to the value of the assets involved. Eligibility and the penalty amount are determined case by case.",
+      "method": "strategic",
+      "claim": "A standing, discretionary amnesty-and-settlement mechanism creates a time-inconsistency problem that weakens deterrence: rational actors anticipate they can breach the rules and later buy their way out, and the discretionary penalty invites negotiated leniency for well-resourced applicants.",
+      "mechanism": "If enforcement authorities are expected to offer settlement rather than prosecution ex post, the ex ante expected cost of violation falls below the stated penalty, so more violation occurs than the nominal sanctions imply — the classic commitment problem in enforcement. Because the levy is discretionary and negotiated, applicants with legal and financial capacity can bargain the effective penalty down, producing distributionally regressive leniency and further eroding the credibility of the threat to prosecute. A rules-based, pre-announced penalty schedule would preserve deterrence better than open-ended official discretion to settle.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. E., & Prescott, E. C. (1977). Rules Rather than Discretion: The Inconsistency of Optimal Plans. Journal of Political Economy, 85(3), 473-491.",
+          "supports": "Foundational treatment of time inconsistency: discretionary ex post leniency undermines the credibility of ex ante commitments, applicable to enforcement threats."
+        },
+        {
+          "citation": "Becker, G. S. (1968). Crime and Punishment: An Economic Approach. Journal of Political Economy, 76(2), 169-217.",
+          "supports": "Shows deterrence depends on expected sanction (probability times penalty); a routine settlement route lowers the effective expected penalty."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A tax-administration or revenue economist would argue that voluntary-disclosure and settlement regimes raise net compliance revenue and repatriation more cheaply than prosecution, and that some ex post flexibility is efficient given scarce enforcement resources. The public-choice counter is that repeated, expected amnesties are self-defeating for deterrence and that the value here lies in whether the relief is one-off and rule-bound versus standing and discretionary; as drafted it is the latter.",
+      "direction": "The provision does too much discretionary leniency and too little pre-commitment: by letting officials choose whether to prosecute and how large a penalty to set, it converts a deterrent regime into a negotiable one and lowers the expected cost of non-compliance."
+    }
+  ]
+}

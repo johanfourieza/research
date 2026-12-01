@@ -1,0 +1,38 @@
+{
+  "policy_id": "capital_flow_2026",
+  "policy_summary": "The Draft Capital Flow Management Regulations, 2026 replace South Africa's 1961 exchange-control regime with a modernised framework under the Currency and Exchanges Act, 1933. They restrict cross-border movement of foreign currency, gold, securities, and (newly) crypto assets, requiring transactions above ministerially-set thresholds to run through authorised dealers or authorised crypto asset service providers licensed by National Treasury. The rules impose declaration duties, repatriation obligations on export proceeds, controls on non-resident securities and capital issuance (including municipal offshore borrowing), search-and-seizure powers for enforcement officers at borders, controlled accounts, and broad attachment/forfeiture/recovery powers subject to administrative-justice review. They also create an administrative-relief (voluntary disclosure) mechanism with levies, and an administrative-sanction regime for intermediaries. The policy reallocates the discretionary gatekeeping power over cross-border capital to Treasury/SARB, channels forfeited assets to the National Revenue Fund, and shifts compliance costs onto firms, intermediaries, and households while extending the entire apparatus to digital assets.",
+  "panel": [
+    {
+      "subfield": "openmacro",
+      "reason": "Core subject is capital-flow management; this specialist assesses whether controls curb volatility and sudden stops or instead deter durable inflows and misprice risk."
+    },
+    {
+      "subfield": "finance",
+      "reason": "Regulations reshape intermediation through authorised dealers/CASPs, affecting credit allocation, systemic risk, and the plumbing of securities and forex markets."
+    },
+    {
+      "subfield": "monetary",
+      "reason": "Convened to weigh central-bank credibility, currency-regime consistency, and monetary transmission effects; likely to diverge from openmacro on the value of discretionary controls versus rules-based credibility."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "The framework is built on broad discretionary permissions, exemptions, and licensing; brings compliance-cost, rules-versus-discretion, and regulatory-capture analysis."
+    },
+    {
+      "subfield": "digital",
+      "reason": "Crypto assets are folded into currency-control machinery, including seizure of keys and cross-border digital transfers; brings network-economics and enforceability analysis distinctive to distributed-ledger assets."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Extensive attachment, forfeiture, search-and-seizure, and recovery powers create enforcement and property-rights incentives; assesses litigation, deterrence, and liability-rule design under PAJA review."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Wide ministerial and 'authorised person' discretion over thresholds, exemptions and forfeiture raises capture, commitment and credibility questions; likely to diverge from regulation on whether discretion is a feature or a hazard."
+    },
+    {
+      "subfield": "trade",
+      "reason": "Export-proceeds repatriation, port-of-destination limits, and payment-currency prescriptions bear directly on trade flows, value chains, and diversion incentives."
+    }
+  ]
+}

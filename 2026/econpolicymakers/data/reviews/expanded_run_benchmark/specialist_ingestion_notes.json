@@ -1,0 +1,50 @@
+[
+  {
+    "custom_id": "spec--procurement_2026--procurement",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "procurement_2026",
+    "returned_subfield": "procurement_contracts",
+    "recovered_flags": 6
+  },
+  {
+    "custom_id": "spec--procurement_2026--marketdesign",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "procurement_2026",
+    "returned_subfield": "Information economics and market design",
+    "recovered_flags": 6
+  },
+  {
+    "custom_id": "spec--procurement_2026--polecon",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "procurement_2026",
+    "returned_subfield": "publicchoice",
+    "recovered_flags": 6
+  },
+  {
+    "custom_id": "spec--procurement_2026--micro",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "procurement_2026",
+    "returned_subfield": "pricetheory",
+    "recovered_flags": 5
+  },
+  {
+    "custom_id": "spec--procurement_2026--crime",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "procurement_2026",
+    "returned_subfield": "crime_enforcement",
+    "recovered_flags": 5
+  },
+  {
+    "custom_id": "spec--procurement_2026--io",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "procurement_2026",
+    "returned_subfield": "industrial_organization",
+    "recovered_flags": 5
+  }
+]

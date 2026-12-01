@@ -1,0 +1,55 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "fiscalfed",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 6(1), p.6: 'All renal dialysis facilities must be subjected to inspection by OHSC on a regular basis to a minimum of once every four years and or additional inspections on an ad hoc basis...'; combined with Regulation 3(1)-(2), p.3 assigning licensing and registration to Provincial Departments of Health.",
+      "provision": "A national regulator must inspect every dialysis facility at least once every four years, plus additional ad hoc inspections triggered by complaints or surveillance, while provincial health departments must process licence applications, renewals, appeals, and revocations for all public and private dialysis facilities. Neither the national inspection function nor the expanded provincial licensing function is accompanied by a dedicated funding allocation.",
+      "method": "fiscal",
+      "claim": "The regulations impose new recurrent inspection and licensing administrative duties on national and provincial bodies without an identified funding source, creating an unfunded mandate that competes with clinical budgets.",
+      "mechanism": "In a system where provinces receive revenue largely through equitable-share and conditional-grant transfers set independently of new regulatory duties, assigning licensing, appeal adjudication, and inspection functions without matching transfers forces the cost onto pre-existing provincial health envelopes. Because these envelopes are also the source of dialysis service delivery, the administrative burden is financed by displacing clinical spending rather than by new money. The result is either under-enforcement of the new standards or reduced treatment capacity, the classic distortion produced when a function is assigned to a sphere without a corresponding fiscal instrument.",
+      "evidence": [
+        {
+          "citation": "South African Financial and Fiscal Commission, annual Submissions on the Division of Revenue (e.g. 2019/20 and subsequent), which repeatedly document unfunded and underfunded mandates imposed on provinces through national regulation.",
+          "supports": "Establishes that nationally imposed provincial duties routinely arrive without matching transfer adjustments, producing displacement of frontline spending."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist focused on regulatory quality might argue the marginal administrative cost of a once-in-four-year inspection is small relative to the health gains from enforced dialysis water and infection standards, so the mandate is trivially funded from existing overheads. A health economist might add that improved standards reduce downstream complication costs, partially self-financing the mandate over time.",
+      "direction": "The regulations do too little to specify the funding mechanism and transfer adjustment required to discharge the newly assigned inspection and licensing functions."
+    },
+    {
+      "provision_anchor": "Regulation 4(10), p.5: 'The application must be accompanied by a fee determined by the Provincial Department's office responsible for licensing of facilities.'; Regulation 5(2), p.6: renewal 'fee as determined by the Provincial Department's office responsible for licensing of private facilities.'",
+      "provision": "Each provincial health department sets its own licensing and renewal fees for dialysis facilities, with no national ceiling, floor, or harmonisation formula specified. The application and renewal fee amounts are left entirely to each province's discretion.",
+      "method": "strategic",
+      "claim": "Allowing each province to set fees independently invites fee divergence and regulatory arbitrage that distorts where private dialysis capacity locates, unrelated to underlying clinical need.",
+      "mechanism": "When a licensing charge is a decentralised policy variable with no coordinating band, provinces face incentives to compete on fees or to raise them for revenue, and multi-facility operators face incentives to concentrate registration in low-fee jurisdictions. Because a separate licence is required per premises under Regulation 3(3), the fee structure becomes a location tax that can pull capacity away from higher-fee provinces even where patient need is greater there. This is a standard tax-competition and fiscal-externality dynamic across subnational units.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A fiscal-decentralisation economist in the Oates tradition would defend local fee-setting as efficient, since provinces can tailor charges to local administrative cost and willingness to pay, and licensing fees are typically too small a share of facility operating cost to drive location decisions dominated by patient catchment and staffing. Under that view the concern is negligible.",
+      "direction": "The provisions do too little to constrain interprovincial fee dispersion, leaving a coordination gap where a national band or cost-recovery formula would ordinarily sit."
+    },
+    {
+      "provision_anchor": "Regulation 10, p.8-9: mandatory staff complement including a nephrologist (10(1)), nephrology nurse specialist in charge (10(3)), a 1:5 nephrology-nurse-to-patient ratio for haemodialysis (10(4)), and at least one clinical technologist per facility (10(5)); Regulation 12(1), p.9: access to a vascular surgeon.",
+      "provision": "Every dialysis facility, including those in state health establishments, must employ or secure a specified complement of scarce specialists, including a nephrologist or credentialed specialist physician, a nephrology nurse specialist in charge, nephrology nurses at a one-to-five ratio for haemodialysis, a clinical technologist, and access to a vascular surgeon.",
+      "method": "opportunity",
+      "claim": "Mandating a fixed complement of scarce specialists per facility raises the binding constraint of the national specialist pool rather than money, and reallocating those specialists to meet the mandate carries a high opportunity cost in foregone care elsewhere.",
+      "mechanism": "Where the true scarce input is trained nephrology personnel rather than budget, a per-facility staffing floor does not create new specialists; it redistributes a fixed stock. Public facilities, funded from provincial envelopes and unable to match private remuneration, are the marginal losers in this reallocation, so the mandate risks closing or downgrading state facilities that cannot meet the ratio. The foregone alternative use of each scarce nephrologist and clinical technologist is the relevant cost, and a rigid ratio ignores it.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A health economist would argue that minimum staffing ratios are justified because dialysis quality and patient mortality are sensitive to supervision intensity, so the safety benefit outweighs the allocative cost, and that the shortage should be addressed by training pipelines rather than by relaxing standards. A labour economist might add that a credible ratio requirement raises the return to specialising in nephrology and expands supply over time.",
+      "direction": "The provision does too much in fixing a uniform per-facility specialist floor without a transitional or waiver mechanism calibrated to the constrained national supply of nephrology personnel, concentrating the burden on under-resourced public facilities."
+    },
+    {
+      "provision_anchor": "Regulation 3(2), p.3: state health establishments must register (not licence) dialysis facilities; Regulation 14, p.10-11 and Regulation 15, p.11: prioritisation and Assessment Committees required only in public facilities where capacity 'is limited'; Regulation 5(2), p.6 references fees for 'private facilities'.",
+      "provision": "Public dialysis facilities need only register rather than obtain a licence, and formal rationing committees are required only in the public sector where capacity is limited, while private facilities face full licensing and fees. Rationing procedures are therefore imposed asymmetrically on the state sector.",
+      "method": "incidence",
+      "claim": "Placing the formal rationing and prioritisation machinery only on public facilities entrenches the existing two-tier distribution of dialysis access rather than addressing it, so the burden of scarcity falls on public-sector patients.",
+      "mechanism": "The regulations codify rationing committees and 'better prognosis' triage exclusively where capacity is constrained, which in practice is the public sector serving lower-income patients. Private facilities, serving insured patients, face licensing but no capacity-rationing obligation. This differential assignment institutionalises that the distributional incidence of dialysis scarcity is borne by uninsured public patients, with no cross-sphere transfer or purchasing mechanism to equalise access.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A health economist would counter that explicit, committee-based prognosis triage is more equitable and transparent than the implicit rationing that already occurs in capacity-constrained public facilities, so codifying it improves fairness rather than worsening incidence. Others would note the asymmetry simply reflects that private facilities ration by price and thus need no committee.",
+      "direction": "The regulations do too little to link public rationing to any cross-sphere or public-private purchasing arrangement, so scarcity remains concentrated on public-sector patients without a mechanism to shift capacity toward them."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED TO PROVIDE ENERGY MANAGEMENT PLAN AND ENERGY DATA', page 36: 'All legal entities that consume energy are required to develop an Energy Management Plan' and 'All legal entities that are requested by the Department ... to provide data'.",
+      "provision": "Every legal entity that consumes energy must develop an Energy Management Plan, and any legal entity requested by the department must submit energy data, while a separate schedule limits mandatory reporting to facilities in listed heavy-industry sub-sectors that exceed a size threshold. The universal-obligation language and the threshold-limited schedule point in different directions on who is actually covered.",
+      "method": "mechanism",
+      "claim": "The obligation defines its target population inconsistently, spanning both 'all legal entities that consume energy' and a threshold-limited list of heavy-industry facilities, which undermines the targeting on which any low-capacity administrative system depends.",
+      "mechanism": "A data-collection mandate can only be administered if the set of obligated entities is precisely bounded; when the same instrument simultaneously claims universal coverage and threshold-limited coverage, firms cannot self-identify their status and the administering agency cannot construct a compliance register. In a setting of constrained state capacity this ambiguity produces either over-inclusion, which floods the collector with responses it cannot process, or under-inclusion, which leaves the target frame incomplete. Poor targeting in the design stage tends to be inherited by every downstream use of the data.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory-design specialist might argue that the operative threshold in the underlying Regulations governs and the universal language is merely aspirational framing, so the ambiguity is immaterial in practice. The competing view holds that courts and firms read plain regulatory text, and that unbounded 'all legal entities' language creates genuine legal exposure and administrative uncertainty regardless of drafting intent.",
+      "direction": "Does too much on the stated scope of who is obligated (universal 'all legal entities' language) relative to what a threshold-based, capacity-constrained collection system can actually enumerate and process."
+    },
+    {
+      "provision_anchor": "Annexure B, 'DEADLINE SUBMISSION DATE' and 'DATA SUBMISSION MECHANISM', pages 36 and 37: submission 'within 90 days of the coming into operation of these Regulations' via the portal 'which will come live when the regulations come into effect'.",
+      "provision": "Obligated entities must submit data within 90 days of the regulations coming into operation, using a specified web portal that is stated to go live only when the regulations come into effect. Compliance is therefore made conditional on a single government-operated electronic channel that does not yet exist at the moment the clock starts.",
+      "method": "mechanism",
+      "claim": "Tying a hard 90-day compliance deadline to a portal that becomes operational only on commencement creates a binding implementation dependency that can render timely compliance impossible if state delivery of the portal lags.",
+      "mechanism": "When a legal duty to act by a fixed date depends entirely on a state-provided system, any failure or delay in that system converts a compliance requirement into an unachievable one, and the risk of that failure is borne by the regulated party rather than the state. In environments where public digital infrastructure delivery is uncertain, single-channel mandates concentrate implementation risk and generate widespread technical non-compliance that is unrelated to firms' willingness to comply. The absence of an alternative submission route removes any margin for state capacity shortfalls.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An implementation optimist might note that commencement can be timed to follow portal readiness, so the sequencing risk is administrative and easily managed by the department. The competing view is that in low-capacity settings the gap between promulgation and functioning digital systems is routinely large, and a design that assumes simultaneous readiness embeds fragility rather than removing it.",
+      "direction": "Does too little to provide fallback submission mechanisms or a deadline that starts only upon verified portal availability, leaving the compliance burden exposed to state delivery failure."
+    },
+    {
+      "provision_anchor": "Annexure C, 'REPORTING ON HOUSEHOLD APPLIANCE CONSUMPTION DATA', page 68, INTRODUCTION: the objective is 'to reduce the energy consumption of household appliances ... The project's measure of success will thus be determined by the total amount of energy savings derived from the number of appliances in the market that comply with the set MEPS.'",
+      "provision": "The stated success measure for the appliance component is the total energy savings arising from appliances in the market that comply with minimum energy performance standards. Success is thus to be assessed by attributing observed energy savings to the standards-and-labelling programme.",
+      "method": "identification",
+      "claim": "Attributing market-wide energy savings to the standards-and-labelling programme without a counterfactual conflates the programme's effect with secular trends in appliance efficiency and prices, producing a success metric that cannot credibly identify the causal impact.",
+      "mechanism": "Appliance efficiency improves over time for reasons independent of any single jurisdiction's policy, including global manufacturing trends and import composition, so total observed savings overstate the marginal contribution of the domestic programme. A defensible impact estimate requires a comparison to what savings would have occurred absent the standards, which the design does not provide for. Without a credible counterfactual the reported savings will be biased upward and cannot support claims about the intervention's effectiveness.",
+      "evidence": [
+        {
+          "citation": "Allcott, H. and Greenstone, M. (2012), 'Is There an Energy Efficiency Gap?', Journal of Economic Perspectives 26(1): 3-28.",
+          "supports": "Documents that estimated energy savings from efficiency interventions are frequently confounded and that credible causal identification, rather than engineering or market-total accounting, is required to establish real savings."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An energy-policy analyst might argue that engineering-based savings accounting is standard international practice for standards-and-labelling programmes and adequate for administrative monitoring. The competing view from causal-inference practice is that administrative accounting of compliant-appliance savings systematically omits the counterfactual and therefore cannot distinguish programme effects from background trends.",
+      "direction": "Does too little to build in a counterfactual or evaluation design, so the success metric overstates causal impact by attributing all savings from compliant appliances to the programme."
+    },
+    {
+      "provision_anchor": "Annexure C questionnaire tables, pages 70-73: required fields include 'MSRP — Manufacturer Suggested Retail Price' and 'Annual Sales — Units introduced into SA market' for each appliance model, submitted by manufacturers and importers.",
+      "provision": "Appliance manufacturers and importers must report, model by model, their annual sales volumes introduced into the market and each model's suggested retail price. These commercially sensitive figures are submitted through a single government portal.",
+      "method": "incentives",
+      "claim": "Mandatory disclosure of model-level sales volumes and suggested retail prices creates an incentive for firms to misreport or strategically report, and raises the risk of competitively sensitive information being inferred, distorting the very data the collection seeks.",
+      "mechanism": "When firms must hand a regulator granular sales and price data, and perceive any risk of disclosure or of the data feeding regulatory action against them, they face incentives to underreport volumes, round prices, or shade responses toward less exposing values. Because compliance quality is unverifiable at the individual-response level in a low-capacity system, strategic reporting propagates into the aggregate statistics. The result is measurement error that is correlated with firms' competitive positions rather than random.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A statistical-agency specialist might argue that legal confidentiality protections and penalties for false returns discipline reporting, so measured error is small. The competing view is that in settings where enforcement and data-protection capacity are weak, the perceived risk of disclosure dominates and strategic misreporting is a rational firm response regardless of nominal penalties.",
+      "direction": "Does too much in demanding commercially sensitive price and volume data without a corresponding confidentiality and verification mechanism, inducing strategic misreporting rather than accurate returns."
+    }
+  ]
+}

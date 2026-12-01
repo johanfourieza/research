@@ -1,0 +1,48 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "finance",
+  "flags": [
+    {
+      "provision_anchor": "Clause 5, amending section 6(1) of Act 19 of 1998, page 15-16: deletion of '[except where the unlawful occupier is a mortgagor and the land in question is sold in a sale of execution pursuant to a mortgage]'.",
+      "provision": "The prior statutory carve-out that treated a defaulting mortgage borrower whose property is sold at a sale in execution differently from other unlawful occupiers is removed, so that a former owner-borrower who remains on the property after a foreclosure sale is subject to the same just-and-equitable eviction process, alternative-accommodation considerations and delays as any other unlawful occupier.",
+      "method": "incentives",
+      "claim": "Removing the sale-in-execution carve-out lengthens and makes more uncertain the recovery of collateral after mortgage default, which raises expected loss-given-default and feeds back into mortgage pricing and credit rationing.",
+      "mechanism": "The value of residential property as loan collateral depends on the speed and certainty with which a lender can take vacant possession after default; when a foreclosed borrower can invoke the same protracted just-and-equitable eviction and alternative-accommodation process as an ordinary occupier, the time-to-possession and legal cost of realising the security both increase. Lenders internalise this higher and more variable loss-given-default by raising mortgage rates, tightening loan-to-value ratios, or declining to lend against lower-value properties where recovery costs are proportionally larger. The effect concentrates on marginal and lower-income borrowers, precisely the group whose access to housing finance the broader policy aims to support.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., McLiesh, C., & Shleifer, A. (2007), 'Private credit in 129 countries', Journal of Financial Economics 84(2), 299-329.",
+          "supports": "Cross-country evidence that stronger creditor rights and more effective collateral enforcement are associated with deeper private credit markets."
+        },
+        {
+          "citation": "Vig, V. (2013), 'Access to Collateral and Corporate Debt Structure: Evidence from a Natural Experiment', Journal of Finance 68(3), 881-928.",
+          "supports": "Shows that legal changes weakening secured creditors' ability to seize and liquidate collateral reduce secured borrowing and shift financing behaviour, demonstrating the causal collateral-enforcement channel."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A housing-rights or welfare economist would argue that the carve-out's removal corrects an arbitrary distinction and that the constitutional prohibition on arbitrary eviction already governs foreclosed borrowers, so the marginal effect on lender recovery is small relative to the human-dignity gains. Some banking economists would add that South African lenders already price meaningful eviction delay, so the incremental effect on mortgage spreads may be modest rather than large.",
+      "direction": "The provision does too little to preserve the certainty and speed of collateral recovery for mortgage lenders, shifting the balance toward occupier protection at the cost of the enforceability of the security interest that underpins mortgage credit supply."
+    },
+    {
+      "provision_anchor": "Clause 3(g), amending section 4(10)(c), page 13: 'the order for eviction may not be executed unless the compensation has been paid or guaranteed to the satisfaction of the court.'",
+      "provision": "Where a court's eviction order includes an order that the landowner compensate occupiers for improvements, structures, materials or standing crops, the eviction cannot be carried out until that compensation has actually been paid or a guarantee acceptable to the court has been posted.",
+      "method": "incentives",
+      "claim": "Conditioning execution of an eviction on prior payment or a court-approved guarantee of compensation converts a contingent, unquantified liability into a cash-and-collateral precondition for recovering property, increasing the effective cost and uncertainty of holding land or buildings as an asset.",
+      "mechanism": "A landowner or financier cannot regain possession without first funding a compensation amount whose size is set at the court's discretion and is not knowable at the time credit is extended or the property is acquired. This creates an unhedgeable contingent liability that ranks ahead of possession, which raises the risk premium attached to lending against, or investing in, property exposed to occupation, and can make otherwise viable developments and secured loans uneconomic. The requirement to post a guarantee also imposes an immediate liquidity demand at the moment the owner is least able to generate cash flow from the encumbered asset.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A property or law-and-economics scholar could argue this simply codifies existing unjust-enrichment and improvement-lien principles and prevents landowners from expropriating occupier investment, so it corrects a market failure rather than creating a new liability. A development economist might note that clear compensation rules can improve occupiers' incentives to invest in and maintain structures, raising aggregate housing quality.",
+      "direction": "The provision does too much to elevate an unquantified, judicially-determined compensation claim into a senior liquidity precondition, and too little to bound or make predictable the resulting contingent liability that lenders and owners must price."
+    },
+    {
+      "provision_anchor": "Clause 2, amending section 3(1)(b) and 3(1A), pages 8-9: prohibition on inciting, arranging, organising or permitting occupation, with 'membership fees of a scheme of unlawful occupiers, legal costs, administration costs, services, services connection fees' subject to forfeiture; proviso preserving money 'collected solely for the purposes of defraying legal costs associated with the opposition of proceedings for eviction.'",
+      "provision": "It becomes an offence to organise or facilitate occupation of land without the owner's consent even where no fee is charged, and money or assets connected with such schemes, including membership fees, administration and service-connection charges, are subject to forfeiture, except funds collected solely to defray the legal costs of opposing an eviction.",
+      "method": "mechanism",
+      "claim": "Making pooled contributions and scheme assets forfeitable, with only a narrow legal-costs exemption, discourages the formation of the collective financial arrangements through which informal communities pool resources for services and infrastructure, pushing such flows outside any traceable channel.",
+      "mechanism": "Informal settlements often rely on collective payment mechanisms, community associations collecting membership dues, service-connection contributions and administration fees, to fund shared infrastructure. Treating these pooled funds and any assets acquired with them as forfeitable proceeds of an offence removes the incentive to hold or record such money in identifiable accounts, driving it toward untraceable cash and undermining the financial intermediation that would otherwise let these communities accumulate and allocate capital. The narrowness of the legal-costs carve-out means that legitimate collective saving for services is not protected, so the design captures more than the exploitative 'building hijacking' conduct it targets.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A crime-and-corruption or public-finance economist would argue the provision is correctly aimed at extractive rent-collection by occupation syndicates and that the forfeiture regime is a standard proceeds-of-crime tool, so the disruption to genuine community finance is an acceptable and probably small side effect. Others would contend that formal municipal service provision, not informal pooling, is the appropriate channel and that protecting informal collections entrenches parallel systems.",
+      "direction": "The provision does too much by sweeping legitimate pooled community finance into a forfeiture regime and too little to distinguish exploitative rent extraction from cooperative resource pooling, with the effect of driving informal-settlement financial flows out of traceable form."
+    }
+  ]
+}

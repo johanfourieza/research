@@ -1,0 +1,70 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "energy",
+  "flags": [
+    {
+      "provision_anchor": "Section 5(c), Table 2, p.20: \"South Africa's annual GHG emissions will be in a range from 350-420 Mt CO2 eq in 2030 ... 320-380 Mt CO2 eq in 2035\"; p.21: \"The extent to which South Africa can achieve these mitigation targets, and particularly the lower range, relates to support that developed countries continue to provide and mobilise\".",
+      "provision": "The economy-wide emissions target for 2035 is set as a range of 320 to 380 million tonnes of carbon dioxide equivalent, with the lower, more stringent end explicitly conditioned on continued international climate finance from developed countries. Achievement of the deeper cut is thus made contingent on external funding rather than on domestic measures alone.",
+      "method": "strategic",
+      "claim": "Tying the more ambitious end of the emissions range to uncertain external finance creates a target whose realised stringency depends on a counterparty's discretionary transfers, weakening the signal that guides domestic investment in generation and grid capacity.",
+      "mechanism": "When a decarbonisation target is conditional on finance that the government does not control, investors and system planners cannot infer a firm trajectory for coal retirement, renewable build-out or transmission expansion, so capital commitments are deferred until the conditionality resolves. The wide 60 Mt range at 2035 compounds this: a band this broad spans materially different power-sector configurations, and the marginal abatement cost and required grid investment differ sharply across the range. The result is under-provision of the long-lead-time transmission and firming capacity that any point in the range requires, because planners hedge against the least demanding outcome.",
+      "evidence": [
+        {
+          "citation": "Meckling, J. and Nahm, J. (2018), 'The power of process: State capacity and climate policy', Governance 31(4).",
+          "supports": "Shows that credible, stable policy trajectories rather than conditional or contested targets are what mobilise durable private investment in low-carbon infrastructure."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance or development economist would counter that conditionality is a rational bargaining device for a capital-constrained developing country, correctly shifting incremental abatement cost onto parties with greater historical responsibility, and that committing unconditionally to the lower range would waste fiscal space. The disagreement is about whether the investment-signal loss outweighs the bargaining gain.",
+      "direction": "Does too little to provide a firm, unconditional domestic trajectory; the range is too wide and its lower bound too contingent to anchor grid and generation investment."
+    },
+    {
+      "provision_anchor": "Section 5(c), p.21: \"The IRP 2025 indicates that a total of 36 GW of new renewable energy capacity will be installed by 2035\"; Section 3(e), p.18: seeking support for \"the upgrading of energy transmission infrastructure to withstand increasing heat, winds and storms\".",
+      "provision": "The mitigation pathway relies on installing 36 gigawatts of new renewable energy capacity by 2035, while transmission network upgrading is listed among items for which international adaptation support is being sought rather than as a funded, sequenced precondition.",
+      "method": "mechanism",
+      "claim": "A large renewable build target with no committed, front-loaded transmission expansion risks stranded generation capacity and curtailment because grid connection is the binding physical constraint, not generation capital.",
+      "mechanism": "Renewable capacity located in high-resource zones cannot deliver energy unless transmission corridors are built to those zones ahead of, or alongside, generation. If grid investment is treated as a separate, support-contingent line item while generation targets are fixed, the sequencing mismatch produces connection queues, curtailment and negative or zero effective returns on committed generation assets. This is a market-design and implementation failure: the policy fixes the output (36 GW) without securing the complementary network input on the same timeline and funding basis, so the announced target may not be physically deliverable.",
+      "evidence": [
+        {
+          "citation": "Council for Scientific and Industrial Research (CSIR), South Africa, annual 'Statistics of utility-scale power generation' and grid-capacity reports (Wright, J. and Calitz, J., ongoing series).",
+          "supports": "Documents that available grid connection capacity in the strongest South African renewable resource provinces has become the binding constraint on new renewable procurement rounds."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist optimistic about distributed generation and independent transmission projects would argue that behind-the-meter solar, storage and private wheeling can absorb capacity without waiting for the national grid, reducing the severity of the transmission bottleneck. The competing view is that the constraint is being relaxed by market liberalisation faster than the concern implies.",
+      "direction": "Does too little to bind transmission expansion to the same timeline and funding certainty as the generation target, leaving the grid constraint unaddressed relative to the generation ambition."
+    },
+    {
+      "provision_anchor": "Section 5(d), p.21-22: \"we considered socio-economic implications, and how they can increase employment, reduce poverty, keep energy prices affordable\"; Section 2(b), p.9: \"The 2019 Carbon Tax Act ... is entering a second phase with an increased tax rate.\"",
+      "provision": "The transition is to be conducted while keeping energy prices affordable and the carbon tax enters a second phase at an increased rate, with no stated mechanism reconciling rising carbon costs and the cost of new capacity against the affordability commitment for households and firms.",
+      "method": "incidence",
+      "claim": "Simultaneously raising the carbon tax rate, funding a capital-intensive generation and grid build, and promising affordable energy is internally tensioned, and the incidence of any residual cost is likely to fall regressively on low-income and energy-intensive users.",
+      "mechanism": "Carbon taxation, transition capital recovery and network expansion all place upward pressure on the delivered price of electricity; declaring affordability a goal does not by itself neutralise that pressure. Absent an explicit funded rebate or lifeline-tariff mechanism, the cost is recovered through tariffs, and because electricity is a larger budget share for poor households, the incidence is regressive. Energy-intensive trade-exposed sectors face the same pressure on competitiveness, so the affordability commitment and the pricing instruments are in unresolved tension.",
+      "evidence": [
+        {
+          "citation": "Sterner, T. (ed.) (2011), 'Fuel Taxes and the Poor: The Distributional Effects of Gasoline Taxation and Their Implications for Climate Policy', RFF Press / Routledge.",
+          "supports": "Assembles cross-country evidence that the distributional incidence of energy and carbon pricing varies but frequently burdens lower-income households absent compensating transfers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An environmental economist would argue the carbon tax's incidence depends entirely on revenue recycling, and that South Africa's tax includes extensive allowances and a low effective rate, so near-term regressive impact is small; a public finance economist might add that targeted transfers can fully offset incidence. The disagreement is over whether the policy's silence on recycling is a genuine gap or a matter left to fiscal instruments outside this document.",
+      "direction": "Does too little to specify how the affordability commitment is reconciled with the rising carbon tax and transition capital costs, leaving the distributional incidence undetermined."
+    },
+    {
+      "provision_anchor": "Section 3(b), p.9-10: risk 1, \"Risks of water and energy insecurity due to drought-induced shortage of water supply and hydropower\"; risk 4, infrastructure including \"energy generation and distribution infrastructure\"; Section 3(e), p.18, transmission hardening among support-contingent needs.",
+      "provision": "Energy security is identified as at risk from drought and extreme weather affecting generation and distribution, and the hardening of energy transmission infrastructure against heat, wind and storms is listed among adaptation needs for which international support is sought.",
+      "method": "opportunity",
+      "claim": "Treating supply-security-critical grid hardening as a support-contingent adaptation item, rather than a prioritised domestic capital allocation, risks under-investment in resilience whose opportunity cost is unserved energy during extreme events.",
+      "mechanism": "Transmission and distribution resilience against increasing climate extremes is a supply-security asset whose value is the avoided cost of load-shedding and cascading outages during floods, heatwaves and storms. Classifying it as an item awaiting international finance defers the investment relative to its economic return, because the expected cost of unserved energy is high and rising with climate intensification. The allocative concern is that scarce planning attention and capital may flow to new generation targets while the resilience of the network that carries all generation remains contingent and unfunded.",
+      "evidence": [
+        {
+          "citation": "World Bank (2019), 'Lifelines: The Resilient Infrastructure Opportunity' (Hallegatte, S., Rentschler, J., Rozenberg, J.).",
+          "supports": "Estimates high benefit-cost ratios for infrastructure resilience investment in developing countries, with power and transport network hardening among the highest-return categories given avoided outage costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An economist emphasising fiscal constraint would argue that a capital-scarce state is correct to seek concessional external finance for resilience rather than crowd out other domestic priorities, and that labelling the need as support-contingent is a financing strategy, not a deprioritisation. The disagreement turns on whether external finance will arrive on a timeline compatible with the rising risk.",
+      "direction": "Does too little to prioritise and domestically fund grid resilience commensurate with its supply-security value, leaving it dependent on uncertain external support."
+    }
+  ]
+}

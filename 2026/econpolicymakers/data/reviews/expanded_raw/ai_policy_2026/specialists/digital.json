@@ -1,0 +1,70 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "digital",
+  "flags": [
+    {
+      "provision_anchor": "Section 9.2.2.1 Policy Interventions, p.51-52: \"Non-private/non-regulated data must be treated as a public good to drive equitable development... Local personal data provides market intelligence and many other advantages – thus it must be treated as a public good. Compensate the public institutions appropriately for their contributions...\"",
+      "provision": "Non-private and non-regulated data is to be treated as a public good made openly available to developers, while public institutions that contribute to data ecosystems are to be compensated for their contributions to support innovations.",
+      "method": "incentives",
+      "claim": "Declaring data a public good while simultaneously promising to compensate contributing public institutions creates an internally inconsistent pricing signal that will either underfund data curation or foreclose the openness it seeks.",
+      "mechanism": "Data is non-rival but excludable, so its value depends on curation, labelling and maintenance, which are costly ongoing activities rather than one-time acts. If access is priced at zero (public good) the marginal incentive to invest in dataset quality collapses, yet if public institutions are compensated per contribution the data ceases to be freely accessible and access rents re-emerge. Without a defined mechanism specifying who pays, at what price, and how quality is maintained, the two commitments cannot both hold, and the likely equilibrium is a stock of poorly maintained datasets that neither startups nor incumbents can rely on.",
+      "evidence": [
+        {
+          "citation": "Jones, C. I. & Tonetti, C. (2020). Nonrivalry and the Economics of Data. American Economic Review, 110(9), 2819-2858.",
+          "supports": "Formalises data as a nonrival input and shows that the welfare-optimal allocation of data-sharing rights depends critically on who holds and prices the data, and that mispriced data access distorts investment in data creation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Open-data advocates and some development economists would argue that the innovation and diffusion gains from freely available public datasets exceed the curation-incentive losses, especially where the state is the natural data holder and can fund curation from general revenue. A competing view is that the provision's ambiguity is a feature that permits case-by-case pricing rather than a defect.",
+      "direction": "The provision does too little to specify the market design: it asserts an access norm and a compensation norm without a mechanism reconciling them, leaving both curation incentives and access terms undefined."
+    },
+    {
+      "provision_anchor": "Section 4.7 Regulatory Configuration, p.26-28; Section 9.4.1.1, p.61: establishes AI Regulatory Authority, AI Ethics Board, National AI Commission, National AI Regulatory Forum coordinating ICASA, Information Regulator, Competition Commission, SARB, FSCA, plus algorithmic audits and certifications for high-risk systems.",
+      "provision": "Firms deploying higher-risk AI systems must obtain certifications, undergo algorithmic audits, and comply with oversight from multiple new bodies and a cross-regulator forum, in addition to existing sectoral and data-protection regulators.",
+      "method": "strategic",
+      "claim": "Layered compliance and certification obligations administered by several overlapping bodies raise fixed regulatory costs that fall disproportionately on entrants and small firms, reinforcing the incumbency advantages that network effects already confer in digital markets.",
+      "mechanism": "Digital platform markets tend toward concentration because network effects and data-feedback loops advantage the largest incumbents. Fixed compliance costs (audits, certifications, multi-regulator engagement) are borne regardless of firm size, so they act as a regressive per-unit tax that a large platform amortises across a huge user base but a startup cannot. This can entrench the very dominant firms the Competition Commission coordination is meant to discipline, and large global platforms may absorb the cost while local entrants exit, worsening market structure.",
+      "evidence": [
+        {
+          "citation": "Crémer, J., de Montjoye, Y.-A. & Schweitzer, H. (2019). Competition Policy for the Digital Era. Report for the European Commission.",
+          "supports": "Documents how network effects, data access and switching costs entrench digital incumbents and how regulatory design can either mitigate or aggravate concentration."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory economists focused on consumer protection would argue that high-risk AI harms justify fixed compliance costs and that light-touch alternatives underprotect the public; they would also note the policy's regulatory sandboxes are designed precisely to lower entrant costs. The disagreement turns on whether sandbox carve-outs are sufficient to offset the fixed-cost burden.",
+      "direction": "The provision may do too much institution-building relative to the size of the domestic AI sector, creating fixed compliance costs and inter-agency overlap that bear more heavily on entrants than on established global platforms."
+    },
+    {
+      "provision_anchor": "Section 9.3.2.1, p.56-57: \"Facilitate cross-border data transfers... implementing the National Policy on Data and Cloud to ensure data security and sovereignty\"; Section 9.1.2.1, p.45-46: \"invest in local infrastructure and related data sovereignty measures\"; \"reduce the country's current hardware dependence on the US and China.\"",
+      "provision": "Cross-border data flows in sectors such as financial services, e-commerce, logistics and healthcare are to be governed by data-sovereignty measures and localisation-oriented rules, including investment in domestic infrastructure to reduce reliance on foreign cloud and hardware providers.",
+      "method": "opportunity",
+      "claim": "Data-localisation and sovereignty requirements raise the cost of compute and cloud services for domestic firms that would otherwise access cheaper, larger-scale foreign infrastructure, imposing an efficiency cost that is largest for the small firms the policy elsewhere seeks to help.",
+      "mechanism": "Cloud and AI compute exhibit strong economies of scale, so global hyperscalers can supply compute far below the cost of a subscale domestic data centre. Requiring local storage or processing forces firms onto higher-cost domestic infrastructure, raising input prices for exactly the AI training and inference workloads the policy wants to expand. The opportunity cost is the foregone output and innovation from cheaper foreign compute, and this cost is regressive because large firms can build in-house capacity while startups cannot.",
+      "evidence": [
+        {
+          "citation": "Bauer, M., Lee-Makiyama, H., van der Marel, E. & Verschelde, B. (2014). The Costs of Data Localisation. ECIPE Occasional Paper No. 3/2014.",
+          "supports": "Estimates negative GDP and investment effects of data-localisation requirements across several economies, driven by higher IT and cloud costs for domestic firms."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with national security, resilience and rent capture would argue that sovereignty over sensitive data and reduced geopolitical hardware dependence carry option value and bargaining benefits that offset the static efficiency loss. The direction of the net effect depends on how binding the localisation is and whether it applies to non-sensitive as well as sensitive data.",
+      "direction": "The provision risks doing too much localisation relative to the compute-cost penalty it imposes, particularly if sovereignty measures extend beyond genuinely sensitive personal data to routine commercial data."
+    },
+    {
+      "provision_anchor": "Section 9.5.2, p.68-69: \"Apply the provisions of the European Union's Digital Services Act which puts the onus on platform distributors to conduct risk assessments... report on their related performance for an independent audit\"; \"multinationals (who are often not subject to local taxation) would be subject to specific rules.\"",
+      "provision": "Platform operators, including foreign multinationals, would be required to conduct risk assessments, develop mitigations, and submit to independent audits modelled on obligations imposed on very large online platforms in other jurisdictions.",
+      "method": "strategic",
+      "claim": "Importing platform-regulation obligations designed for jurisdictions with very large user bases may be unenforceable against cross-border platforms serving South Africa, producing rules that bind only domestically established firms and disadvantage them relative to unregulated offshore competitors.",
+      "mechanism": "Cross-border digital services can serve local users without a local establishment, so enforcement depends on jurisdictional reach, market size as leverage, and international cooperation. A regulatory obligation that a large foreign platform can ignore because the local market is small relative to its global footprint becomes a binding constraint only on firms with local assets. This asymmetry inverts the intended incidence: locally regulated firms bear compliance costs while offshore platforms free-ride, distorting competition and potentially reducing local platform investment.",
+      "evidence": [
+        {
+          "citation": "Crémer, J., de Montjoye, Y.-A. & Schweitzer, H. (2019). Competition Policy for the Digital Era. Report for the European Commission.",
+          "supports": "Analyses the difficulty of applying platform obligations to firms whose value derives from cross-border network effects, and the enforcement leverage that market size confers on regulators."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Specialists in international regulatory coordination would argue that alignment with EU-style frameworks improves interoperability and collective bargaining power, and that enforcement can be achieved through market-access conditions rather than local establishment. The concern is weaker if South Africa acts within a coordinated African or AfCFTA bloc that raises aggregate leverage.",
+      "direction": "The provision may do too little to secure enforceability against offshore platforms, so it risks binding chiefly the locally established firms it does not intend to burden."
+    }
+  ]
+}

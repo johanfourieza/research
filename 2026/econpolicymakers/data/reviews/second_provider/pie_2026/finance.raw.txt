@@ -1,0 +1,64 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "financial_economics_banking",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3(b), proposed section 4(2A), page 11; and clause 4(c), proposed section 5(2A), page 15: the relevant provincial human settlements department, municipality, and \"any other organ of state having an interest in the proceedings, must join or be joined as a party\" in ordinary and urgent eviction proceedings.",
+      "provision": "In every ordinary or urgent eviction proceeding, the relevant provincial human settlements department and municipality, together with any other organ of state having an interest, must join or be joined as parties rather than merely receiving notice.",
+      "method": "strategic",
+      "claim": "Universal mandatory joinder may lengthen and make more variable the recovery of occupied property, causing lenders to raise spreads, reduce loan-to-value ratios, or ration credit in property segments exposed to unlawful occupation.",
+      "mechanism": "Adding public bodies as parties creates additional pleadings, scheduling dependencies and opportunities for procedural disputes even when no relief is sought from a particular body. Longer and less predictable possession timelines increase a lender's expected loss given default because interest, security, maintenance and legal costs accumulate while collateral cannot readily be sold with vacant possession. Risk-sensitive lenders can respond by tightening terms for affected locations and property types, potentially concentrating the credit effect in inner-city and lower-value markets.",
+      "evidence": [
+        {
+          "citation": "Jappelli, Tullio, Marco Pagano and Magda Bianco, 2005, \"Courts and Banks: Effects of Judicial Enforcement on Credit Markets,\" Journal of Money, Credit and Banking 37(2): 223–244.",
+          "supports": "Evidence across Italian judicial districts links slower and less effective judicial enforcement to reduced credit availability and greater credit rationing."
+        },
+        {
+          "citation": "Djankov, Simeon, Oliver Hart, Caralee McLiesh and Andrei Shleifer, 2008, \"Debt Enforcement around the World,\" Journal of Political Economy 116(6): 1105–1149.",
+          "supports": "Cross-country evidence documents substantial variation in enforcement duration, cost and recovery and connects efficient enforcement institutions to the functioning of debt markets."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Housing and public-law economists may argue that mandatory joinder resolves coordination failures by placing bodies capable of providing accommodation before the court at the outset. If joinder prevents defective orders, repeated hearings or later enforcement disputes, the requirement could shorten total case duration despite increasing the number of parties initially.",
+      "direction": "The provisions require too much party participation by making joinder universal rather than limiting it to public bodies from which material relief is sought or whose participation is necessary to decide the case."
+    },
+    {
+      "provision_anchor": "Clause 3(g), proposed section 4(10)(a)-(c), pages 12-13, especially section 4(10)(c): an eviction order that includes compensation \"may not be executed unless the compensation has been paid or guaranteed to the satisfaction of the court.\" Clause 5(c), proposed section 6(7), page 16, applies section 4(10) to evictions instituted by organs of state.",
+      "provision": "A court granting an eviction may award compensation for improvements, structures, materials or crops, and the eviction cannot be executed until the compensation has been paid or guaranteed to the court's satisfaction.",
+      "method": "incentives",
+      "claim": "Making compensation an absolute precondition for execution, without statutory valuation, priority or timing rules, can give disputed improvement claims de facto priority over possession and increase the loss and recovery-time uncertainty attached to property collateral.",
+      "mechanism": "A compensation claim can prevent the owner or a foreclosing creditor that has acquired the property from obtaining vacant possession until an amount is paid or a satisfactory guarantee is arranged. Uncertainty about valuation, entitlement and guarantee requirements increases expected enforcement costs and can also give an occupier bargaining leverage unrelated to the final value of the claim. Lenders can capitalize these expected costs into higher spreads, lower collateral values or reduced lending against properties with elevated occupation risk.",
+      "evidence": [
+        {
+          "citation": "Visaria, Sujata, 2009, \"Legal Reform and Loan Repayment: The Microeconomic Impact of Debt Recovery Tribunals in India,\" American Economic Journal: Applied Economics 1(3): 59–81.",
+          "supports": "The study uses the staggered introduction of specialized debt-recovery tribunals to show that stronger and faster recovery materially improved loan repayment, supporting the connection between enforcement frictions and credit outcomes."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Property and distributional economists may argue that execution should be conditional on compensation to prevent an owner or creditor from obtaining valuable improvements without payment. Judicial consideration of consent, usefulness, hardship and the conduct of the parties may screen weak claims, while guarantees can permit execution without awaiting final cash settlement.",
+      "direction": "The provision gives compensation claims too much execution-blocking force while specifying too little about valuation dates, claim priority, guarantee standards and the time allowed to resolve or secure payment."
+    },
+    {
+      "provision_anchor": "Clause 1(a), proposed definition of \"alternative accommodation,\" page 7; and clause 3(h), proposed section 4(13), pages 13-14: a court may condition eviction on a joined municipality, organ of state or \"another landowner\" making accommodation or land available and may stipulate the period of temporary provision.",
+      "provision": "After considering whether relocation land or accommodation can reasonably be made available, a court may condition an eviction on a joined municipality, organ of state or other landowner providing it; temporary accommodation must meet specified standards and may be required for a court-stipulated period.",
+      "method": "fiscal",
+      "claim": "The absence of clear allocation, funding and duration limits creates an insufficiently bounded contingent liability for municipalities and potentially for private landowners whose property supports borrowing.",
+      "mechanism": "The cost materializes case by case and depends on judicial findings about reasonableness, standards, location and duration, making expenditure difficult to forecast or budget. If accommodation obligations are unfunded, municipalities may defer infrastructure expenditure, accumulate payment arrears or increase borrowing, while private landowners may face an unpriced encumbrance that reduces collateral value. Because the provision does not state how a third-party landowner is selected or compensated, lenders cannot readily estimate the probability or size of that exposure.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Housing economists may contend that conditioning eviction on accommodation internalizes homelessness, public-health and social-disruption costs that would otherwise fall on municipalities and communities later. The court's reasonableness inquiry, consideration of available resources and power to specify a temporary period may also constrain the liability in practice.",
+      "direction": "The provisions leave too much unpriced judicial discretion over who must supply accommodation and too little definition of funding responsibility, compensation for third-party landowners, maximum duration and aggregate fiscal exposure."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed sections 3(1)(a) and 3(1A), page 9: prohibited consideration expressly includes membership fees, administration costs, services, service-connection fees, payments for socio-economic infrastructure and assets acquired with such money; only money collected solely to oppose eviction proceedings is expressly excluded as legal costs.",
+      "provision": "A person may not receive or solicit money or other consideration for arranging, organising or permitting occupation without the land controller's consent, and covered consideration expressly includes service charges, connection fees, administration costs and payments for socio-economic infrastructure.",
+      "method": "mechanism",
+      "claim": "Expressly treating service and infrastructure payments as prohibited consideration without an economic-substance test may suppress legitimate collective provision, drive payments underground and make exploitative occupation businesses harder to trace.",
+      "mechanism": "In an unlawfully occupied building or settlement, the same payment can finance water, sanitation, security or electricity while also functioning as a condition of access, so its legal classification may be uncertain. If transparent collection creates criminal and forfeiture exposure, residents and intermediaries have incentives to substitute anonymous cash payments, disguised charges or vertically integrated informal supply. Reduced payment traceability impedes financial investigation, while under-provision of basic services can increase fire, health and physical-damage risks borne by occupants, owners, municipalities and secured creditors.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that broad coverage is necessary because occupation syndicates can relabel rent or access charges as utility, membership or administration fees. Exempting apparently beneficial services could therefore create an easily exploited avoidance channel and weaken deterrence.",
+      "direction": "The provision captures too broad a range of service-related consideration while supplying too little guidance for distinguishing genuine cost recovery from disguised payment for arranging or permitting unlawful occupation."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 3(6) and 10(1)-(2), pp. 3, 8: \"A facility may be licensed only if a nephrologist or group of nephrologists or where no nephrologist is available a specialist physician with experience in dialysis formally agrees to take responsibility\"; \"A nephrologist must be assigned to a renal dialysis facility.\"",
+      "provision": "A dialysis facility may be licensed only if a nephrologist, or where none is available a specialist physician with dialysis experience, formally agrees to take responsibility for its patients, and such a clinician must be assigned to the facility.",
+      "method": "incentives",
+      "claim": "Conditioning every licence on securing a scarce specialist gives incumbent nephrologists a gatekeeping position that can restrict the supply of new facilities and support supra-competitive fees for their agreement.",
+      "mechanism": "Where the input required for entry (a nephrologist's formal agreement) is in fixed short supply, the requirement converts specialists into holders of a scarce entry permit. Incumbents can decline to sign for potential competitors or extract rents for their agreement, raising fixed costs of entry and reducing the number of facilities, particularly in underserved provinces where nephrologists are concentrated in urban centres. The behavioural response is strategic withholding of the required signature, which the rule empowers but does not constrain.",
+      "evidence": [
+        {
+          "citation": "Kleiner, M. M. and Krueger, A. B. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2).",
+          "supports": "Documents that occupational licensing and gatekeeping by credentialed incumbents raises prices and restricts entry without consistently improving quality."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A health economist or patient-safety specialist would argue clinical accountability by a qualified physician is a genuine quality safeguard whose benefit exceeds the entry-restriction cost, given the mortality risk of poorly supervised dialysis. The disagreement turns on whether the specialist shortage is binding enough that the requirement functions primarily as a rationing device rather than a quality floor.",
+      "direction": "The requirement does too much by tying licence eligibility to a single scarce professional's discretionary consent, and too little by providing no mechanism to prevent that consent from being withheld or priced strategically."
+    },
+    {
+      "provision_anchor": "Regulation 3(3)-(4), 4(2), 5, 8, 9, 10, pp. 3-9: separate licences per premises; full compliance with regulation 8 and 9 requirements for standalone facilities; staffing ratios; per-facility fees.",
+      "provision": "Each dialysis facility on separate premises requires its own licence and fee, must independently satisfy the full list of infrastructure, service and staffing requirements, and standalone facilities must meet all requirements applicable to medical facilities generally.",
+      "method": "opportunity",
+      "claim": "The fixed compliance burden imposed identically per premises falls disproportionately on small and rural facilities, biasing the market toward larger urban operators and reducing geographic access.",
+      "mechanism": "Compliance costs that are largely fixed per site (separate licence, full infrastructure list, minimum specialist staffing, quality-assurance programmes) do not scale down with facility size. Small satellite units serving low-volume rural populations face the same absolute burden as high-throughput urban centres, raising average cost per patient and rendering marginal sites uneconomic. The opportunity cost is foregone treatment capacity in exactly the areas where a marginal facility would most expand access.",
+      "evidence": [
+        {
+          "citation": "Crain, W. M. and Crain, N. V. (2010), 'The Impact of Regulatory Costs on Small Firms', report to the U.S. Small Business Administration Office of Advocacy.",
+          "supports": "Estimates that fixed regulatory compliance costs are substantially higher per unit of output for small establishments than for large ones."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-health specialist would counter that dialysis carries irreducible safety requirements (water quality, resuscitation capacity, isolation) below which no facility should operate regardless of size, so uniform standards are appropriate. The disagreement is whether the requirements bundle safety essentials with scalable administrative burdens that could be tiered by volume without compromising safety.",
+      "direction": "The requirements do too little to differentiate compliance burden by facility scale or setting, imposing uniform fixed costs that fall hardest on small and rural entrants."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(m) and 4(5), pp. 4-5: \"any other information the Head of Department may consider necessary\"; \"The Head of Department must grant or refuse the licence within 30 days ... must provide reasons in writing for such refusal.\"",
+      "provision": "The provincial Head of Department may require any further information deemed necessary to consider a licence application and must grant or refuse within 30 days, giving written reasons for a refusal.",
+      "method": "mechanism",
+      "claim": "Open-ended discretion over what information an applicant must supply, without published criteria for what constitutes a grantable application, creates uncertainty and scope for inconsistent or capturable decisions across provinces.",
+      "mechanism": "A rule that allows the licensing authority to demand unspecified additional information while providing no substantive published standard for approval shifts the decision from rules to discretion. Applicants cannot predict the requirements, and the authority can effectively extend the 30-day clock by issuing information requests. This raises the risk of arbitrary variation, favouritism toward connected applicants, and regulatory capture, because the boundary of a compliant application is set case by case rather than by transparent criteria.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F. and Shleifer, A. (2002), 'The Regulation of Entry', Quarterly Journal of Economics, 117(1).",
+          "supports": "Finds that discretionary and costly entry regulation is associated with corruption and larger informal sectors rather than better outcomes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An administrative-law scholar would argue that residual discretion plus a reasons requirement and an appeal to the MEC provides adequate procedural protection, and that clinical licensing genuinely requires case-specific judgment. The disagreement is whether the reasons-and-appeal safeguard substitutes adequately for ex ante published substantive criteria.",
+      "direction": "The provision grants too much unstructured discretion over applicant information and approval, and does too little to constrain it with published, verifiable approval criteria."
+    },
+    {
+      "provision_anchor": "Regulation 6(1) and 7(1), pp. 6: \"inspection by OHSC on a regular basis to a minimum of once every four years\"; \"given a period of 90 calendar days to take corrective measures.\"",
+      "provision": "Facilities are inspected by the standards authority at least once every four years, and on finding non-compliance the responsible person must be notified and given 90 days to take corrective measures before suspension or revocation.",
+      "method": "strategic",
+      "claim": "A four-year minimum inspection interval combined with a standard 90-day cure period weakens the deterrent value of monitoring and allows sustained non-compliance between inspections.",
+      "mechanism": "Deterrence depends on the probability of detection times the cost of the sanction. A maximum four-year gap between routine inspections makes detection improbable in any given period, and a guaranteed 90-day cure window for most violations lowers the expected cost of being caught. A cost-minimising operator may rationally under-invest in ongoing compliance between inspections, since violations are likely to go undetected and remediable without penalty when found.",
+      "evidence": [
+        {
+          "citation": "Becker, G. S. (1968), 'Crime and Punishment: An Economic Approach', Journal of Political Economy, 76(2).",
+          "supports": "Establishes that compliance behaviour responds to the product of detection probability and penalty severity, so low inspection frequency reduces deterrence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory-resources specialist would note that OHSC capacity is finite and that risk-based ad hoc inspections plus an Early Warning System may target the highest-risk facilities more efficiently than frequent universal inspection. The disagreement is whether complaint-triggered inspection adequately substitutes for routine monitoring frequency.",
+      "direction": "The monitoring regime does too little routine detection through its four-year floor, while the uniform cure period does too little to distinguish violations that warrant immediate rather than deferred sanction."
+    }
+  ]
+}

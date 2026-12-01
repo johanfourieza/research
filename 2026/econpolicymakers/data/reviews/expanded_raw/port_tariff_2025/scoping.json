@@ -1,0 +1,38 @@
+{
+  "policy_id": "port_tariff_2025",
+  "policy_summary": "This discussion document reviews South Africa's multi-year port tariff methodology for 2027/28–2029/30, setting the rules by which the Ports Regulator determines the revenue the National Ports Authority (a monopoly landlord, currently a Transnet division) may recover from port users. It reaffirms a rate-of-return (revenue-requirement) approach over price-cap regulation, and specifies each building block: the regulatory asset base valuation (phasing pre-1990 assets to historical cost), WACC parameters (CAPM cost of equity, beta of 0.35, gearing, cost of debt, an in-house MRP calculation), depreciation, working capital, the tax allowance (equitable versus corporate tax rate pending corporatisation), operating expenditure oversight, clawbacks, an excessive-tariff-increase smoothing credit (ETIMC), and the WEGO efficiency incentive/penalty. The methodology reallocates costs and returns between port users (importers, exporters, terminal operators) and the state-owned Authority, and is being adapted to the imminent corporatisation of the NPA and the transition to a new Transport Economic Regulator.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Core of the policy: choice of rate-of-return versus price-cap, WEGO incentive design, prudency tests, and rules-versus-discretion in tariff setting are classic regulatory-economics questions."
+    },
+    {
+      "subfield": "finance",
+      "reason": "WACC, CAPM cost of equity, beta, gearing, MRP proxy (J203-TRI), cost of debt, and credit-rating effects of corporatisation are financial-economics determinations central to the allowed return."
+    },
+    {
+      "subfield": "io",
+      "reason": "The NPA is a monopoly landlord with terminal operators seeking access; gold-plating, over-investment incentives, and the level competitive playing field for private entrants are market-structure concerns."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "State capture, misappropriation risk, regulatory capture, commitment/credibility of the incorporation timeline, and information asymmetry between regulator and a much larger corporate parent are public-choice issues; likely to diverge from regulation on how much discretion to trust."
+    },
+    {
+      "subfield": "public",
+      "reason": "The equitable-versus-corporate tax rate mechanism, cross-subsidisation provisions, and incidence of tariffs on port users versus the fiscus are tax-incidence and public-economics questions."
+    },
+    {
+      "subfield": "procurement",
+      "reason": "Systematic CAPEX underspending (only 54% achieved), CWIP treatment, incomplete contracts with Transnet for group/head-office services, and hold-up in project delivery are contract-economics and buyer-side-of-state concerns."
+    },
+    {
+      "subfield": "trade",
+      "reason": "Port tariffs directly affect the competitiveness of importers and exporters and South Africa's position in global value chains; brings a divergent user-side view on tariff levels versus the sustainability focus of finance/regulation."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Pervasive information asymmetry between the regulator and a division of a larger group, clawback and WEGO KPI mechanisms, and incentive-compatible reporting are mechanism-design and asymmetric-information problems."
+    }
+  ]
+}

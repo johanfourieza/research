@@ -1,0 +1,38 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "policy_summary": "The regulations establish the governance architecture of South Africa's National Health Insurance Fund: an ad hoc advisory panel and nomination committee to vet and shortlist Board candidates, appointment/removal/dissolution procedures for the Board, the CEO recruitment and removal process, mandatory Board committees (audit, finance, nominations, remuneration, social and ethics), conflict-of-interest and ethics codes, performance-scoring tools, and two Advisory Committees (Benefits Advisory and Health Care Benefits Pricing) that shape what services the Fund purchases and at what price. The Fund is designated the single purchaser and single payer of health care services, so these governance rules allocate control over a very large future pool of public health spending, define who selects and disciplines the people making purchasing and pricing decisions, and set the incentives, transparency, and accountability structures around that concentrated buying power.",
+  "panel": [
+    {
+      "subfield": "health",
+      "reason": "Core subject: the Fund is a monopsony single purchaser/payer whose Benefits and Pricing committees ration access and set provider incentives, moral hazard, and coverage design."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "The document is fundamentally regulatory design—rules versus discretion, compliance cost, and the structure of the vetting/appointment machinery for a new regulator-purchaser."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Heavy Ministerial and Cabinet control over appointments, dissolution, and CEO selection raises capture, credibility, and commitment concerns; convened to stress political-economy risks the governance text may understate."
+    },
+    {
+      "subfield": "procurement",
+      "reason": "As single purchaser the Fund's pricing committee and Board make buyer-side contracting decisions vulnerable to hold-up and incomplete-contract problems; brings the state-as-buyer lens."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "The nomination, shortlisting, and skill-set matching machinery is a screening/mechanism-design problem with asymmetric information about candidate fitness and probity; divergent view on whether the multi-stage vetting achieves good selection."
+    },
+    {
+      "subfield": "io",
+      "reason": "Governance of a monopsony purchaser affects market structure, entry/exit and market power in the health-provider and supplier markets; convened to surface competition effects the pricing committee could distort."
+    },
+    {
+      "subfield": "finance",
+      "reason": "Fund manages systemic financial risk and credit/solvency of a large payer; audit/finance/risk committee design and accounting-authority succession on dissolution bear on financial-stability and risk-control incentives."
+    },
+    {
+      "subfield": "public",
+      "reason": "Assesses fiscal governance, PFMA accountability, and optimal-policy trade-offs in how a large public entity's oversight structures allocate scarce public resources; may diverge from the health lens on centralisation versus efficiency."
+    }
+  ]
+}

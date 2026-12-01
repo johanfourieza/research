@@ -1,0 +1,255 @@
+{
+  "policy_id": "capital_flow_2026",
+  "policy_summary": "The Draft Capital Flow Management Regulations, 2026 replace South Africa's 1961 exchange-control regime with a modernised framework under the Currency and Exchanges Act, 1933. They restrict cross-border movement of foreign currency, gold, securities, and (newly) crypto assets, requiring transactions above ministerially-set thresholds to run through authorised dealers or authorised crypto asset service providers licensed by National Treasury. The rules impose declaration duties, repatriation obligations on export proceeds, controls on non-resident securities and capital issuance (including municipal offshore borrowing), search-and-seizure powers for enforcement officers at borders, controlled accounts, and broad attachment/forfeiture/recovery powers subject to administrative-justice review. They also create an administrative-relief (voluntary disclosure) mechanism with levies, and an administrative-sanction regime for intermediaries. The policy reallocates the discretionary gatekeeping power over cross-border capital to Treasury/SARB, channels forfeited assets to the National Revenue Fund, and shifts compliance costs onto firms, intermediaries, and households while extending the entire apparatus to digital assets.",
+  "panel": [
+    {
+      "subfield": "openmacro",
+      "reason": "Core subject is capital-flow management; this specialist assesses whether controls curb volatility and sudden stops or instead deter durable inflows and misprice risk."
+    },
+    {
+      "subfield": "finance",
+      "reason": "Regulations reshape intermediation through authorised dealers/CASPs, affecting credit allocation, systemic risk, and the plumbing of securities and forex markets."
+    },
+    {
+      "subfield": "monetary",
+      "reason": "Convened to weigh central-bank credibility, currency-regime consistency, and monetary transmission effects; likely to diverge from openmacro on the value of discretionary controls versus rules-based credibility."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "The framework is built on broad discretionary permissions, exemptions, and licensing; brings compliance-cost, rules-versus-discretion, and regulatory-capture analysis."
+    },
+    {
+      "subfield": "digital",
+      "reason": "Crypto assets are folded into currency-control machinery, including seizure of keys and cross-border digital transfers; brings network-economics and enforceability analysis distinctive to distributed-ledger assets."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Extensive attachment, forfeiture, search-and-seizure, and recovery powers create enforcement and property-rights incentives; assesses litigation, deterrence, and liability-rule design under PAJA review."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Wide ministerial and 'authorised person' discretion over thresholds, exemptions and forfeiture raises capture, commitment and credibility questions; likely to diverge from regulation on whether discretion is a feature or a hazard."
+    },
+    {
+      "subfield": "trade",
+      "reason": "Export-proceeds repatriation, port-of-destination limits, and payment-currency prescriptions bear directly on trade flows, value chains, and diversion incentives."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Regulation 24(1)(a) (pp. 24-26) and 24(1)(c); Reg. 24(1)(a)(v)-(vii); Reg. 24(3); Reg. 26(1)-(2); Reg. 27 (classing the action as reviewable administrative action).",
+      "provision": "An administrative authority may attach or freeze any money, crypto assets, bank-account balances or other property, including assets held by third parties and value into which such assets have been transformed, on reasonable suspicion of a contravention and before any judicial finding, retaining it until the end of a statutory period. The affected party's only recourse is subsequent administrative or judicial review.",
+      "subfields": [
+        "finance",
+        "lawecon",
+        "regulation"
+      ],
+      "method": "incentives",
+      "claim": "Discretionary pre-adjudication attachment and account-blocking on suspicion, reaching third-party and transformed assets, weakens the security of domestic financial claims, invites over-attachment because the enforcer bears little cost from erroneous seizure, and deters legitimate cross-border and deposit activity as well as evasion.",
+      "mechanism": "Bank intermediation and the value of holding assets within the jurisdiction rest on holders treating their claims as safe and usable. When an administrative body can freeze balances on suspicion alone with only ex-post review, and when liability-rule theory implies the enforcer faces no automatic compensation for wrongful takings while the holder bears the cost and delay of recovery, the enforcer's private cost of an erroneous freeze falls far below the social cost. This asymmetry raises the expected volume of precautionary or erroneous freezes and the risk premium on holding domestic-linked and deposit assets. Because the trigger is suspicion rather than proof and reaches transformed and third-party assets, the deterrent falls on a broad set of compliant transactions, so sophisticated holders shift balances offshore, into non-deposit instruments or harder-to-trace channels, shrinking the stable deposit base, raising banks' funding costs and reducing legitimate capital and payment activity. Ex-post review does not correct the incentive because it is slow, costly and does not restore interim use of the asset.",
+      "evidence": [
+        {
+          "citation": "Alfaro, L., Kalemli-Ozcan, S., & Volosovych, V. (2014). 'Sovereigns, Upstream Capital Flows, and Global Imbalances.' Journal of the European Economic Association.",
+          "supports": "Documents how expropriation and institutional risk shape the direction and volume of capital flows and residents' willingness to hold domestic financial claims."
+        },
+        {
+          "citation": "Calabresi, G. and Melamed, A.D. (1972), 'Property Rules, Liability Rules, and Inalienability: One View of the Cathedral', Harvard Law Review 85(6): 1089-1128.",
+          "supports": "Establishes that the choice between property-rule and liability-rule protection changes the incentives and costs borne by the taking and losing parties, the mechanism by which pre-adjudication attachment distorts enforcer incentives."
+        },
+        {
+          "citation": "Becker, G. (1968), 'Crime and Punishment: An Economic Approach', Journal of Political Economy 76(2).",
+          "supports": "Shows that broad, uncertain sanctions falling on borderline-lawful conduct produce over-deterrence and avoidance."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Financial-stability, macroeconomic and anti-money-laundering specialists argue that rapid, pre-hearing attachment is a standard and necessary tool to arrest disorderly outflows and fast-moving evasion, that ex-ante hearings would defeat the purpose, and that the Promotion of Administrative Justice Act requirement, the return obligation and judicial review adequately protect the innocent. On that view the incentive distortion and over-deterrence are secondary costs worth bearing, and the balance turns on how frequently and predictably the discretion is exercised.",
+      "direction": "The provision does too much: the breadth of pre-judicial attachment discretion, the suspicion threshold, the reach to transformed and third-party assets and the deferred restoration exceed what is needed for targeted enforcement or to preserve value pending adjudication, imposing a diffuse confidence cost and over-deterring lawful activity."
+    },
+    {
+      "provision_anchor": "Regulations 2, 3, 4, 8, 10, 12, 15, 16, 17, 23(2)-(3) and 23(6)-(7): permission may be granted 'subject to those conditions that the National Treasury or the authorised person may determine' and 'with retrospective effect', with no published criteria, timelines or presumptive-approval rules.",
+      "provision": "A wide range of ordinary cross-border and domestic transactions in foreign currency, gold, crypto assets, securities and capital may proceed only with written permission from the administering authority, granted at its discretion, subject to any conditions it chooses to attach and potentially backdated, with no published eligibility criteria, decision standards, turnaround times or presumptive approvals.",
+      "subfields": [
+        "finance",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Concentrating near-universal, open-ended discretionary gatekeeping over intermediation in a single authority raises compliance cost and legal uncertainty, creates a market-design bottleneck that invites rent-seeking and incumbency advantage, and produces inconsistent, unpredictable decision-making that distorts competition and credit allocation.",
+      "mechanism": "When the lawfulness of a transaction turns on an individualised discretionary grant with no stated criteria or statutory turnaround, regulated firms cannot price or plan transactions ex ante and must incur legal, advisory and application costs for each case, while outcomes turn on the identity of the applicant and the official. The value of holding an authorised-dealer licence and of favourable rulings rises, generating incentives to invest in influence rather than service quality and giving established dealers a durable advantage over entrants who cannot secure equivalent access. The rules-versus-discretion literature holds that discretion is valuable where states of the world are hard to specify but costly where it generates uncertainty and unequal treatment; the drafting places almost the entire regime on the discretion side. The result is a less contestable intermediation market, higher spreads on foreign exchange and cross-border services, and credit allocation shaped by administrative relationships rather than borrower quality.",
+      "evidence": [
+        {
+          "citation": "Shleifer, A., & Vishny, R. W. (1993). 'Corruption.' Quarterly Journal of Economics 108(3).",
+          "supports": "Establishes that discretionary licensing and permission regimes create rents and rent-seeking, raising the deadweight cost of the controlled activity."
+        },
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3).",
+          "supports": "Foundational treatment of the costs of discretionary policy relative to pre-committed rules, including time-inconsistency and the value of predictability to private agents."
+        },
+        {
+          "citation": "World Bank, Doing Business reports (2004-2020), regulatory-quality and predictability indicators.",
+          "supports": "Cross-country evidence that predictable, rules-based regulatory procedures are associated with lower transaction costs and higher business activity than discretionary licensing."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Open-economy macroeconomists, financial-stability and prudential specialists defend broad discretion as necessary because capital-flow management is most useful precisely during fast-moving crises that cannot be pre-specified, that gatekeeping through a limited set of accountable authorised institutions is how anti-money-laundering, know-your-customer and macroprudential objectives are enforced, and that fully contestable entry is incompatible with those objectives. The disagreement is about whether discretion is bounded by clear published rules or genuinely open-ended, and whether some predictability is a worthwhile sacrifice for macro-stability capacity.",
+      "direction": "The provision does too much of discretion and too little of rule-based constraint: it specifies almost no ex-ante criteria, presumptive approvals or decision deadlines, leaving the default legal status of a transaction indeterminate until an official acts and maximising administrative latitude over predictability."
+    },
+    {
+      "provision_anchor": "Regulation 2(3)(c) and 3(3)(c), pp. 5-7 (discretionary written prohibition of dealers from transacting with specified persons); Regulation 8(1)-(4), pp. 12-13 (declaration and mandatory surrender at determined price); Regulation 10(1)-(3), p. 14 (declared foreign assets not disposable without permission); Regulation 4(1), pp. 7-8.",
+      "provision": "Residents who hold, acquire or become entitled to foreign currency, crypto assets or foreign assets above a threshold must declare within 30 days and may be required to surrender foreign currency and crypto to the authorities or an authorised dealer in domestic currency at a price the authorities determine, declared foreign assets may not be disposed of without permission, and the authorities may by written notice prohibit dealers from transacting foreign currency or gold for any specified person, fund or foreign government.",
+      "subfields": [
+        "monetary",
+        "openmacro"
+      ],
+      "method": "strategic",
+      "claim": "A standing, discretionary obligation to surrender foreign currency and crypto at a state-influenced price, combined with permission requirements on offshore holdings and adjustable outflow prohibitions, undermines the credibility of the exchange-rate regime and creates strong incentives for capital flight and under-declaration in anticipation of and after the rule's entry into force.",
+      "mechanism": "Surrender requirements and discretionary outflow controls are capital-flow management measures whose announced existence signals that authorities anticipate balance-of-payments stress and can narrow the exit door precisely when the currency is weak. Rational forward-looking agents front-run the regime by moving or concealing assets before thresholds bind, because the expected return on holding assets within the reach of the authority falls relative to moving them beforehand, and because the option value of exiting early rises. This front-loads outflows, encourages retention of export proceeds offshore, shifts activity into channels harder to monitor including crypto rails, and can convert a latent outflow risk into a self-fulfilling run, eroding the anchoring of expectations that a floating-rate, inflation-targeting framework relies upon and shrinking the very foreign-exchange base the surrender rule seeks to mobilise.",
+      "evidence": [
+        {
+          "citation": "Klein, Michael W. (2012), 'Capital Controls: Gates versus Walls', Brookings Papers on Economic Activity, Fall 2012.",
+          "supports": "Finds that episodic or long-standing controls ('walls') are associated with weaker outcomes than targeted temporary measures, and that anticipatory behaviour undermines effectiveness."
+        },
+        {
+          "citation": "Forbes, Kristin J. and Michael W. Klein (2015), 'Pick Your Poison: The Choices and Consequences of Policy Responses to Crises', IMF Economic Review 63(1).",
+          "supports": "Documents that capital-flow measures adopted under stress carry credibility and signalling costs and often coincide with expectations-driven reversals."
+        },
+        {
+          "citation": "Forbes, Fratzscher and Straub (2015), 'Capital-flow management measures: What are they good for?', Journal of International Economics 96(S1):S76-S97.",
+          "supports": "Finds capital-flow management measures often fail to reduce vulnerabilities and can be associated with adverse market reactions, particularly when discretionary and signalling of controls."
+        },
+        {
+          "citation": "Calvo (1998), 'Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops', Journal of Applied Economics 1(1):35-54.",
+          "supports": "Establishes the sudden-stop mechanism whereby anticipated constraints on capital mobility trigger sharp, self-reinforcing reversals."
+        },
+        {
+          "citation": "Reinhart and Rogoff (2009), 'This Time Is Different: Eight Centuries of Financial Folly', Princeton University Press, chapters on exchange controls and capital flight.",
+          "supports": "Documents that surrender requirements and convertibility restrictions historically coincide with intensified capital flight and evasion rather than durable retention of foreign exchange."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "The IMF's institutional view and economists such as Ostry and Ghosh hold that capital-flow management measures, including surrender requirements, can be a legitimate part of the macroprudential toolkit against surge-and-stop volatility or to rebuild reserves when private markets have frozen, that a standing legal framework is preferable to improvised crisis controls, and that the flight response is bounded if the measure is credible and short-lived. On this view the credibility cost is offset by reduced vulnerability to sudden stops, and the magnitude of evasion depends on enforcement capacity.",
+      "direction": "The provision does too much by making surrender a permanent, discretionary standing obligation priced at an administratively determined rate rather than a narrowly time-limited, rules-based measure triggered only under defined balance-of-payments stress, strengthening the incentive to avoid the domestic system entirely."
+    },
+    {
+      "provision_anchor": "Regulation 23(1)-(4) (pp. 23-24); Definitions, Regulation 1(1) (pp. 4, 14) for 'National Treasury' and 'authorised person'; Regulation 28(1) (delegation of any power or function to any person).",
+      "provision": "Officials may exempt individuals or classes of persons from the currency and capital rules, grant transaction-specific permissions to named parties on conditions of their choosing and with retrospective effect, and the underlying powers may be exercised by individual officers or by any person the Minister designates in writing and delegated onward to any person, with no published eligibility criteria and no specified seniority, qualifications, independence or accountability structure.",
+      "subfields": [
+        "polecon"
+      ],
+      "method": "incentives",
+      "claim": "Wide, criteria-free discretionary exemption and permission powers, diffused across an open-ended set of individually designated authorised persons with no specified accountability architecture, create strong incentives for lobbying and cultivation of officials, invite regulatory capture by the largest and best-connected applicants, and multiply points at which capture or inconsistent application can occur.",
+      "mechanism": "When access to cross-border transactions depends on case-by-case official permission with no published decision rule, the permission becomes a scarce, valuable asset whose allocation is opaque, so rational firms divert resources toward influencing the authority because the expected return to lobbying exceeds the return to arm's-length compliance. Concentrated, repeat-player applicants such as large banks and exporters have lower per-transaction lobbying costs than diffuse small applicants, so the discretion systematically favours incumbents. A regime's resistance to capture depends on how concentrated and observable the exercise of discretion is; conferring forfeiture, attachment and permission authority on any person as a member of a class leaves the public facing a severe monitoring problem and each agent facing a low probability of detection for favouritism or error, lowering the marginal cost of capture and undermining any assurance of consistent application.",
+      "evidence": [
+        {
+          "citation": "Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291-303.",
+          "supports": "Establishes that quantitative restrictions administered by licence or permission generate rent-seeking that dissipates real resources, directly analogous to discretionary exchange-control permissions."
+        },
+        {
+          "citation": "Stigler, G. J. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Shows that regulatory discretion tends to be captured by concentrated, organised interests that benefit from the regime, supporting the incumbent-favouring prediction."
+        },
+        {
+          "citation": "Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.",
+          "supports": "Formalises how dispersed agency and weak monitoring raise the scope for collusion and capture between regulators and regulated parties."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Macro-financial, administrative-law and operational specialists argue that exchange-control regimes require case-by-case discretion because capital flight is context-dependent and rigid rules are easily arbitraged, that delegation to line officers is standard and necessary for a functioning regulator, and that the Promotion of Administrative Justice Act supplies external accountability through judicial review. The public-choice response is not that discretion should be zero but that unstructured, unpublished discretion maximises capture risk, and that ex-post judicial review is a costly and rare check that does not discipline the high-volume, low-visibility permission decisions where capture actually operates.",
+      "direction": "The provision does too little to constrain and structure discretion: it grants broad exemption, permission and coercive powers without published eligibility criteria, decision standards, reason-giving, or specified seniority and internal review, and permits open-ended onward delegation, spreading discretion more widely than monitoring capacity can cover."
+    },
+    {
+      "provision_anchor": "Regulation 30 'Administrative relief' (pp. 31-35), esp. 30(7) (discretionary non-prosecution and levy or penalty as determined by National Treasury), 30(9) (withdrawal within three years for non-disclosure with direct use of disclosed information in prosecution), and 30(14) (penalty not exceeding market value of the property).",
+      "provision": "A person who has broken the currency and capital rules may apply to disclose the breach and, if accepted, avoid criminal prosecution in exchange for a discretionary levy or penalty set by officials up to the value of the assets involved, but the authorities retain discretion over the penalty and may, within three years, revoke the relief for alleged non-disclosure and then use the person's own disclosed information directly in a criminal prosecution.",
+      "subfields": [
+        "lawecon",
+        "polecon"
+      ],
+      "method": "strategic",
+      "claim": "A standing, discretionary amnesty-and-settlement mechanism whose relief is revocable and whose disclosures can later be used in prosecution creates a time-inconsistency and hold-up problem that both undermines deterrence and reduces the voluntary disclosure the mechanism is designed to elicit, while inviting negotiated leniency for well-resourced applicants.",
+      "mechanism": "Voluntary-disclosure and leniency mechanisms work only if the offering party can credibly commit not to exploit the disclosure and to deliver a reduced and certain sanction; otherwise the rational offender anticipates that disclosure raises rather than lowers the expected sanction and withholds it. Because relief can be revoked for a broadly worded misrepresentation and the confession then used in court, the applicant faces a hold-up problem that raises the expected cost of coming forward, shrinking take-up and leaving assets undisclosed. At the same time, if enforcement authorities are expected to offer settlement rather than prosecution ex post, the ex-ante expected cost of violation falls below the stated penalty so more violation occurs than nominal sanctions imply, and because the levy is discretionary and negotiated, applicants with legal and financial capacity can bargain the effective penalty down, producing distributionally regressive leniency and further eroding the credibility of the threat to prosecute.",
+      "evidence": [
+        {
+          "citation": "Kaplow, L. and Shavell, S. (1994), 'Optimal Law Enforcement with Self-Reporting of Behavior', Journal of Political Economy 102(3): 583-606.",
+          "supports": "Shows that self-reporting schemes reduce enforcement costs and risk only when the reporting party receives a credibly reduced and certain sanction; discretionary revocation and reuse of the report against the reporter defeats the incentive to self-report."
+        },
+        {
+          "citation": "Kydland, F. E., & Prescott, E. C. (1977). Rules Rather than Discretion: The Inconsistency of Optimal Plans. Journal of Political Economy, 85(3), 473-491.",
+          "supports": "Foundational treatment of time inconsistency: discretionary ex-post leniency undermines the credibility of ex-ante commitments, applicable to enforcement threats."
+        },
+        {
+          "citation": "Becker, G. S. (1968). Crime and Punishment: An Economic Approach. Journal of Political Economy, 76(2), 169-217.",
+          "supports": "Shows deterrence depends on the expected sanction (probability times penalty); a routine settlement route lowers the effective expected penalty."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Enforcement, tax-administration and revenue economists argue that without a revocation power for fraudulent disclosure the amnesty becomes a laundering channel and a fully binding non-prosecution guarantee would be abused, and that voluntary-disclosure and settlement regimes raise net compliance revenue and repatriation more cheaply than prosecution given scarce enforcement resources. The competing view is that the marginal deterrence gained from revocability is smaller than the disclosure lost from reduced credibility, and that repeated, expected amnesties are self-defeating for deterrence; the balance depends on how often disclosures are in fact fraudulent and on whether the relief is one-off and rule-bound or, as drafted, standing and discretionary.",
+      "direction": "The provision does too little to guarantee the finality of relief and to pre-commit penalties, and too much discretionary leniency: revocability and reuse of disclosed information under-deliver voluntary disclosure, while discretionary non-prosecution and negotiable penalties lower the expected cost of non-compliance."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)-(2), pp. 6-7 (above-threshold crypto activity routed through authorised providers or by permission); definition of 'authorised crypto asset service provider', p. 1.",
+      "provision": "Anyone buying, selling, borrowing or lending crypto assets above a set value must transact through a state-authorised crypto asset service provider or obtain individual permission, and providers may only perform the specific actions for which they are authorised; crypto trades outside the authorised-provider channel above the threshold are prohibited.",
+      "subfields": [
+        "digital"
+      ],
+      "method": "incentives",
+      "claim": "Because crypto asset transfers can occur peer-to-peer across borders without any domestic intermediary, routing all above-threshold activity through licensed local providers creates strong incentives to migrate to non-custodial wallets, foreign exchanges and decentralised protocols that the licensing regime cannot reach.",
+      "mechanism": "Crypto assets are natively transferable on distributed ledgers between self-hosted wallets, so the binding constraint on evasion is not a domestic gatekeeper but the user's access to a foreign or decentralised venue. When a licensing wall raises the cost of the compliant channel while the technical substitute remains one click away, activity relocates to the uncontrolled substitute rather than being suppressed, and the observable domestic market shrinks even as underlying flows continue. This is the standard behavioural response where the regulated node is not a genuine chokepoint in the network.",
+      "evidence": [
+        {
+          "citation": "Auer, R. and Claessens, S. (2018), 'Regulating cryptocurrencies: assessing market reactions', BIS Quarterly Review, September 2018.",
+          "supports": "Documents that crypto asset prices and activity react to regulatory announcements primarily by shifting across jurisdictions and venues rather than disappearing, consistent with substitution toward less-regulated channels."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A monetary or open-macro economist may argue that most domestic crypto users still rely on custodial on- and off-ramps to convert to and from rand, so licensing those ramps captures the economically material flows even if peer-to-peer transfers escape. On that view the leakage is second-order and the regime remains effective at the fiat boundary.",
+      "direction": "The provision attempts to do too much by asserting control over a transferable digital asset class whose network architecture allows the controlled channel to be bypassed, likely producing under-coverage of actual flows while over-burdening compliant intermediaries."
+    },
+    {
+      "provision_anchor": "Regulation 6(2)-(4) 'Controlled accounts', pp. 11-12 (direction to pay into a controlled account constitutes valid discharge); Reg 4(1)(d),(g), pp. 7-8.",
+      "provision": "Where restrictions prevent a resident from paying a non-resident creditor, the authorities may direct that the amount be paid into a state-controlled account, and this payment legally discharges the debt to the foreign creditor even though the creditor has not received the funds.",
+      "subfields": [
+        "openmacro"
+      ],
+      "method": "strategic",
+      "claim": "Redirecting cross-border payments into controlled accounts as a valid discharge functions as a selective, partial suspension of external debt service that can impair sovereign and corporate access to international capital markets.",
+      "mechanism": "From a non-resident creditor's standpoint, funds trapped in a controlled account are economically equivalent to a payment moratorium regardless of the domestic legal discharge. Anticipation that contractual claims can be administratively intercepted raises the sovereign and corporate external borrowing spread and can trigger cross-default or rating actions. Over repeated interactions the reputational cost compounds, reducing the maturity and increasing the price of future foreign funding precisely when the balance of payments is stressed.",
+      "evidence": [
+        {
+          "citation": "Cruces and Trebesch (2013), 'Sovereign Defaults: The Price of Haircuts', American Economic Journal: Macroeconomics 5(3):85-117.",
+          "supports": "Shows that measures reducing what foreign creditors actually receive raise subsequent borrowing spreads and lengthen exclusion from capital markets, with effects scaling in the size of the effective loss."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Crisis-management economists argue that a temporary standstill mechanism can be welfare-improving by preventing disorderly runs and coordinating creditors, and that an orderly controlled-account channel is preferable to outright default. Whether the reputational cost dominates the stabilisation benefit depends on how the mechanism is used and whether it is perceived as temporary and rules-based.",
+      "direction": "The provision does too much by permitting open-ended interception with legal discharge but no defined maximum holding period, interest accrual to the creditor, or automatic release trigger, which pushes the mechanism from an orderly standstill toward an effective expropriation in creditors' expectations."
+    },
+    {
+      "provision_anchor": "Reg. 4(7)(a) (p. 9); Reg. 5(4) (p. 10); Reg. 25(1)(c) (p. 27, forfeited proceeds to the National Revenue Fund); Reg. 25(6) (p. 28, SARB enforcement costs defrayed from forfeited assets); Definitions Reg 1(1); Reg 21, 24, 30 (unified design, application, sanction, forfeiture and settlement functions).",
+      "provision": "Property seized at the border or on suspicion of a breach is forfeited by default to the state revenue fund, the enforcing bank's own investigation and custody costs may be recovered out of the forfeited assets, and that administering authority defines who may deal, grants and withdraws permissions, imposes sanctions, attaches and forfeits property, and negotiates settlements, with review available only through general court proceedings after the fact.",
+      "subfields": [
+        "lawecon",
+        "regulation"
+      ],
+      "method": "incentives",
+      "claim": "Directing forfeited assets to the revenue fund while letting the enforcer recover its costs from those same assets, and concentrating rule-making, licensing, enforcement, forfeiture and settlement in one body without separated adjudication, creates a self-financing enforcement loop and conditions for capture that bias enforcement toward maximising seizures and settlement fees rather than deterring genuine contraventions.",
+      "mechanism": "When the body that decides to seize and forfeit also benefits from the proceeds and recovers its costs from them, the marginal revenue from an additional forfeiture accrues in part to the enforcer, so enforcement effort is allocated toward high-value, easily-seized targets rather than the contraventions that do most harm, shifting the objective function from deterrence toward revenue. Combining rule-making, licensing, enforcement, forfeiture and settlement in one entity means its incentives can diverge from neutral enforcement, licensing power over dealers and crypto service providers gives incumbents incentives to invest in relationships with the regulator, and the absence of an independent tribunal means correction depends on costly, slow judicial review that most small parties will not pursue. The result is misallocated enforcement resources, a chilling effect on legitimate cross-border movement of value, and heightened capture risk.",
+      "evidence": [
+        {
+          "citation": "Makowsky, M.D., Stratmann, T. and Tabarrok, A. (2019), 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement', Journal of Legal Studies 48(1): 189-216.",
+          "supports": "Empirically links the fiscal benefit that enforcement bodies derive from fines and forfeitures to the intensity and pattern of enforcement, demonstrating that revenue-retaining enforcers alter behaviour toward collection."
+        },
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Classic account of how regulatory power over entry and licensing is captured by and used to benefit regulated incumbents and the regulator's own objectives."
+        },
+        {
+          "citation": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+          "supports": "Formal analysis of capture risk when a single agency holds discretionary and enforcement powers, and of how procedural separation mitigates it."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and financial-integrity specialists note that channelling forfeitures to the National Revenue Fund rather than to the enforcing bank's own budget partially breaks the loop since the direct beneficiary is the general fiscus, that the cost-recovery provision only defrays actual expenses, that unified administration is standard for exchange-control and sanctions regimes given speed and information advantages, and that Promotion of Administrative Justice Act review plus published forfeiture notices are adequate safeguards. Whether the residual incentive is material depends on how tightly the enforcing bank's budget is tied to the revenue it generates, which the text does not settle.",
+      "direction": "The provision does too much to align enforcement revenue with the enforcer and combines enforcement, adjudication and financial benefit from forfeiture in one body, and too little to separate the seizure and settlement decision from the financial benefit or to provide an independent, criteria-bound tribunal."
+    }
+  ],
+  "disagreements": []
+}

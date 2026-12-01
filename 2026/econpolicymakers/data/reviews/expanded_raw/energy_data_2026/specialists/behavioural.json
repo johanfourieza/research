@@ -1,0 +1,65 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "behavioural",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED TO PROVIDE ENERGY MANAGEMENT PLAN AND ENERGY DATA' (p. 36): 'All legal entities that consume energy are required to develop an Energy Management Plan' and 'All legal entities that are requested by the Department ... to provide data'. Cross-referenced to threshold: 'legal entities where a facility exceeds the above-threshold contained in the Regulations'.",
+      "provision": "Every legal entity that consumes energy must develop an energy management plan, while a separate reporting duty applies only to entities operating in listed sub-sectors whose facilities exceed a threshold set out elsewhere in the regulations. The threshold value itself is not stated in the reporting instructions given to the entity.",
+      "method": "mechanism",
+      "claim": "The scope of who must report is defined by cross-reference to a threshold not reproduced where the obligation is stated, so entities cannot readily determine whether the duty applies to them, which predictably depresses compliance among marginal and smaller filers.",
+      "mechanism": "Bounded-rational agents comply with rules they can cheaply parse; when the trigger condition requires locating a separate regulation to establish the numeric threshold, the cost of determining applicability rises and ambiguity resolves toward non-action. Facilities near the threshold face the greatest uncertainty and the weakest default nudge to file, so the responses collected will over-represent large, well-resourced firms with compliance staff and under-represent the marginal cases the dataset most needs. The design relies on entities correctly self-classifying against an off-page criterion rather than presenting the threshold at the point of decision.",
+      "evidence": [
+        {
+          "citation": "Bettinger, Long, Oreopoulos and Sanbonmatsu (2012), 'The Role of Application Assistance and Information in College Decisions: Results from the H&R Block FAFSA Experiment', Quarterly Journal of Economics 127(3).",
+          "supports": "Demonstrates that reducing the complexity and information cost of determining and completing an application sharply raises take-up, indicating that obligations requiring off-form lookups suppress participation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory-compliance specialist would argue that firms above any material threshold employ legal and environmental staff whose job is precisely to locate cross-referenced thresholds, so the friction is trivial at the relevant firm size and self-classification is standard practice in tax and environmental reporting. The disagreement turns on whether marginal-threshold entities are large enough to have such capacity.",
+      "direction": "The provision does too little to present the applicability trigger at the point of decision; the threshold should be stated where the obligation is described so entities can classify themselves without an external lookup."
+    },
+    {
+      "provision_anchor": "Annexure B, 'DEADLINE SUBMISSION DATE' (p. 36): 'submitted ... within 90 days of the coming into operation of these Regulations, whereafter ... within 60 days of the end of each financial year.' 'PERIOD COVERED BY DATA': '1st January to 31st December'. Same wording repeated for household appliances, Annexure C (p. 69).",
+      "provision": "Reporting entities must submit energy data within 60 days of the end of each financial year, while the period the data must cover is fixed as the calendar year running 1 January to 31 December. No default reconciliation is specified for entities whose financial year does not end on 31 December.",
+      "method": "incentives",
+      "claim": "Fixing the reporting window to the financial-year end while fixing the data period to the calendar year creates a mismatch for entities with non-December year-ends that raises response burden and increases the rate of misaligned or incorrect submissions.",
+      "mechanism": "Many South African firms have financial years ending on dates other than 31 December, so a filer must reconcile records kept on the financial-year basis against a calendar-year reporting requirement. When a form's stated period and the natural bookkeeping period diverge, respondents satisfice: they submit whatever period their systems produce most easily rather than the requested one, degrading comparability. Because the salient anchor for the deadline is the financial-year end but the salient anchor for the data is the calendar year, the two cues conflict and predictably produce period-labelling errors.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A statistical-agency specialist would note that calendar-year standardisation is essential for cross-firm and cross-year comparability and that any well-run reporting function can apportion consumption to a calendar year, so the standardisation benefit outweighs the reconciliation cost. The disagreement is about whether the comparability gain justifies the elevated error and burden imposed on non-December filers.",
+      "direction": "The provision does too little to align the reporting cue with the data-period cue; it imposes a calendar-year data window without providing a default rule for entities whose accounting period differs."
+    },
+    {
+      "provision_anchor": "Annexure C, 'INTRODUCTION' (p. 69) and household appliance questionnaire tables (pp. 70-73): manufacturers/importers must report 'EnergyClass — Verified energy class', 'Annual Sales — Units introduced into SA market', and 'MSRP — Manufacturer Suggested Retail Price' for each model.",
+      "provision": "Manufacturers and importers of listed household appliances must report, model by model, the verified energy class, annual sales units introduced into the market, and the manufacturer suggested retail price. This self-reported data underpins a standards-and-labelling programme intended to raise the market share of energy-efficient appliances.",
+      "method": "strategic",
+      "claim": "Requiring firms to self-report the energy class, sales volumes and price of each model they sell, in support of a programme that rewards higher efficiency ratings, creates a strategic incentive to report the classifications most favourable to the firm rather than independently measured values.",
+      "mechanism": "When a self-reported figure both determines regulatory standing and is costly for the regulator to verify, agents shade reports toward the value that improves their position; the word 'verified' in the field does not specify who verifies or against what test. Firms facing minimum energy performance standards have a direct incentive to report models as meeting or exceeding a class boundary, and to under- or over-state sales to shape the programme's apparent success metric. Because the programme's stated measure of success is the share of compliant appliances, the data generating that metric is produced by the parties the metric evaluates, which biases the measured outcome upward.",
+      "evidence": [
+        {
+          "citation": "Reiss and White (2008), 'What changes energy consumption? Prices and public pressures', RAND Journal of Economics 39(3); and the widely documented gap between rated and on-road performance in vehicle emissions and appliance labelling programmes internationally.",
+          "supports": "Documents that reported/rated performance figures used in labelling and standards regimes diverge from independently measured performance, consistent with strategic reporting when self-declared values carry regulatory weight."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A market-design specialist would argue that mandatory self-reporting is a standard first step and that verification and audit can be layered on afterward, so the reporting duty is not itself the problem. The disagreement is whether an unverified self-report field, absent a specified independent test and penalty, yields data reliable enough to drive a standards programme.",
+      "direction": "The provision does too little to insulate the reported classification and sales figures from the reporting party's own interest; it collects strategically shaded self-reports without specifying an independent verification mechanism or the consequences of misreporting."
+    },
+    {
+      "provision_anchor": "Annexure B, 'DATA SUBMISSION MECHANISM' (p. 36): 'Data should be submitted through the Energy Efficiency Monitoring System web portal at http://www.eems.gov.za/ which will come live when the regulations come into effect.' Repeated Annexure C (p. 69).",
+      "provision": "Entities must submit all required data through a single designated web portal, which is stated to become operational only when the regulations come into force. No alternative submission channel is specified.",
+      "method": "mechanism",
+      "claim": "Making a single web portal the sole submission channel, with the portal going live only at commencement, front-loads a compliance bottleneck at the start of the reporting window and offers no fallback if the portal is unavailable or unfamiliar to filers.",
+      "mechanism": "A single mandatory channel means that any friction in registration, navigation or portal availability translates directly into missed submissions rather than being routed around. Because the 90-day initial window begins at commencement and the portal is untested at that point, filers face simultaneous first-time registration under deadline pressure, a configuration that behavioural evidence associates with procrastination and last-minute congestion. With no default alternative channel, entities that encounter portal difficulties have no low-effort path to comply and will disproportionately drop out.",
+      "evidence": [
+        {
+          "citation": "Madrian and Shea (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",
+          "supports": "Establishes that participation outcomes are highly sensitive to the ease of the required action and to defaults, indicating that a single high-friction channel with no fallback depresses completion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An e-government or implementation specialist would argue that a single standardised portal is precisely what produces clean, machine-readable data and avoids the reconciliation cost of multiple channels, and that portal teething problems are transitional. The disagreement is whether the data-quality benefit of a single channel outweighs the compliance loss from having no fallback during the initial untested window.",
+      "direction": "The provision does too little to provide a fallback or phased onboarding; it channels all filers through one untested system at the moment of highest deadline pressure without an alternative submission route."
+    }
+  ]
+}

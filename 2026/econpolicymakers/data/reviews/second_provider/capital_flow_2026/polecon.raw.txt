@@ -1,0 +1,133 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "politicaleconomy",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 23(1)-(4), pages 23-24, permits the National Treasury or an authorised person to grant, condition, retrospectively date and withdraw exemptions or permissions for classes or particular persons and transactions. Regulation 28, page 30, permits delegation to \"any person\" and allows the National Treasury to withdraw or amend a delegate's decision.",
+      "provision": "The National Treasury or a delegated person may exempt particular persons, classes or transactions from the capital-flow rules, impose individually determined conditions, give permission retrospectively and withdraw exemptions. The Minister may delegate these powers to any person, while the National Treasury may subsequently amend decisions made by a delegate.",
+      "method": "strategic",
+      "claim": "Broad, revisable discretion over transaction-specific permissions creates opportunities for regulatory capture, unequal access and costly influence-seeking.",
+      "mechanism": "Where permission determines whether a valuable transaction may proceed, affected firms have incentives to invest in political access and repeated negotiation rather than productive activity. The absence of stated decision criteria or stable reliance protections permits similarly situated applicants to receive different treatment and makes favourable permissions vulnerable to later reversal. Concentrated beneficiaries are also better organised than dispersed parties bearing the resulting administrative and competitive costs.",
+      "evidence": [
+        {
+          "citation": "Jean-Jacques Laffont and Jean Tirole, 1991, \"The Politics of Government Decision-Making: A Theory of Regulatory Capture,\" Quarterly Journal of Economics 106(4).",
+          "supports": "The model explains how discretion, information asymmetry and organised interests can distort regulatory decisions in favour of regulated parties."
+        },
+        {
+          "citation": "George J. Stigler, 1971, \"The Theory of Economic Regulation,\" Bell Journal of Economics and Management Science 2(1).",
+          "supports": "The analysis establishes why concentrated groups have incentives to seek regulatory benefits whose costs are dispersed across the public."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Some economists would argue that heterogeneous and rapidly changing capital transactions cannot be governed effectively by exhaustive rules, making case-specific permissions essential. They may also view the power to amend delegated decisions as a safeguard against error, although that flexibility does not itself constrain selective treatment.",
+      "direction": "The provisions confer too much person-specific and retrospectively adjustable discretion, with too little commitment to published criteria, consistent treatment and reliance on permissions already granted."
+    },
+    {
+      "provision_anchor": "Regulation 24(1), pages 24-26, authorises attachment or account blocking on \"reasonable grounds\" of an actual or suspected contravention and in a manner deemed fit. Regulation 25(1), (3) and (4), pages 26-27, provides for administrative forfeiture subject to procedural notice; regulation 27, page 30, makes judicial review available.",
+      "provision": "The National Treasury or an authorised person may attach property or block accounts on reasonable suspicion that assets are connected to an actual or suspected contravention, including accounts held by another person. The authority may later order forfeiture after administrative-process and publication requirements, while an affected person may seek judicial review.",
+      "method": "strategic",
+      "claim": "Executive attachment and forfeiture based initially on suspicion weakens the state's commitment against selective or excessively expansive interference with property and liquidity.",
+      "mechanism": "Attachment can interrupt working capital, settlement and financing before an independent adjudication determines whether a contravention occurred. Because the same administrative system investigates, restrains and initiates forfeiture, officials possess bargaining leverage over affected parties, including third parties whose accounts contain disputed assets. Ex post judicial review limits the risk but may not reverse liquidity losses, transaction failures or the deterrent effect of anticipated intervention.",
+      "evidence": [
+        {
+          "citation": "Simon Johnson, John McMillan and Christopher Woodruff, 2002, \"Property Rights and Finance,\" American Economic Review 92(5).",
+          "supports": "Firm-level evidence from post-communist economies links weaker perceived protection of property rights to lower reinvestment, supporting the investment channel while not directly evaluating capital-control enforcement."
+        },
+        {
+          "citation": "Douglass C. North and Barry R. Weingast, 1989, \"Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England,\" Journal of Economic History 49(4).",
+          "supports": "The historical analysis shows how institutional limits on discretionary state action can make commitments over property and finance more credible."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Enforcement and financial-crime economists may argue that prior judicial proceedings would permit rapid asset dissipation, particularly for crypto assets, and that reasonable-ground, administrative-justice and judicial-review requirements provide proportionate safeguards. The economic dispute concerns whether those safeguards sufficiently constrain false positives and strategic use of interim powers.",
+      "direction": "The provisions allow too much deprivation of control before independent adjudication and provide too little protection against the economic losses caused by mistaken, overbroad or selectively applied restraints."
+    },
+    {
+      "provision_anchor": "Regulation 21(1)-(4), pages 22-23, permits financial sanctions \"in the amount\" determined by the National Treasury or an authorised person, suspension or revocation of appointment, personnel disqualification, conditional suspension of sanctions and discretionary settlement before sanctions are formally instituted.",
+      "provision": "The National Treasury or an authorised person may select the amount and combination of sanctions imposed on authorised foreign-exchange dealers and crypto-asset service providers, suspend sanctions on chosen conditions and permit settlement before formal proceedings begin. Available sanctions include financial penalties, loss of authorisation and disqualification of key personnel.",
+      "method": "incentives",
+      "claim": "Unscheduled sanction amounts and discretionary pre-proceeding settlements create bargaining rents and increase the payoff to influence, connections and inconsistent enforcement.",
+      "mechanism": "When both the expected penalty and the possibility of settlement depend on administrative discretion, regulated firms have incentives to cultivate access and negotiate classifications, amounts or conditions. The threat of losing authorisation gives the regulator substantial leverage, while the absence of specified penalty bands or publication requirements makes unequal treatment difficult for competitors and outsiders to detect. Compliance may consequently depend partly on bargaining position rather than only on the underlying conduct.",
+      "evidence": [
+        {
+          "citation": "Gary S. Becker and George J. Stigler, 1974, \"Law Enforcement, Malfeasance, and Compensation of Enforcers,\" Journal of Legal Studies 3(1).",
+          "supports": "The analysis identifies how enforcement-agent incentives and discretionary authority can produce malfeasance or distorted enforcement."
+        },
+        {
+          "citation": "Jean-Jacques Laffont and Jean Tirole, 1991, \"The Politics of Government Decision-Making: A Theory of Regulatory Capture,\" Quarterly Journal of Economics 106(4).",
+          "supports": "The regulatory-capture framework supports the concern that discretion over valuable regulatory outcomes can be influenced by organised regulated interests."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Public-enforcement economists may contend that flexible sanctions permit proportional responses to heterogeneous violations and that early settlement conserves enforcement resources. That competing view is stronger when published penalty principles, reasoned decisions and transparent settlement records discipline the exercise of discretion.",
+      "direction": "The provision gives too much discretion over sanction magnitude, suspension and settlement, and specifies too little about penalty bands, settlement eligibility, reasons and disclosure."
+    },
+    {
+      "provision_anchor": "Definitions of \"authorised dealer\" and \"authorised crypto asset service provider,\" page 1; regulations 2(1)-(4), pages 5-6, and 3(1)-(4), pages 6-7, require transactions above a determined threshold to pass through Treasury-authorised intermediaries and subject their activities to individually determined purposes and conditions.",
+      "provision": "Transactions above a ministerially determined threshold in foreign currency, gold or crypto assets generally must be conducted through intermediaries authorised by the National Treasury. Those intermediaries may perform only approved activities and must obtain information and documents from customers to enforce conditions imposed by the Treasury or an authorised person.",
+      "method": "mechanism",
+      "claim": "Exclusive reliance on Treasury-authorised intermediaries can create protected bottlenecks, strengthen incumbent influence and shift public enforcement costs onto market participants.",
+      "mechanism": "Authorisation gives approved intermediaries a scarce gateway role and allows them to affect customers' access, processing time and compliance costs. Incumbents therefore gain incentives to support restrictive entry or documentation practices that raise rivals' costs, while prospective entrants must seek approval from the authority whose enforcement functions they would share. If authorisation capacity or competition is limited, the arrangement can concentrate rents and make implementation dependent on institutions with private commercial interests.",
+      "evidence": [
+        {
+          "citation": "Simeon Djankov, Rafael La Porta, Florencio Lopez-de-Silanes and Andrei Shleifer, 2002, \"The Regulation of Entry,\" Quarterly Journal of Economics 117(1).",
+          "supports": "Cross-country evidence associates heavier official entry regulation with greater corruption and larger unofficial sectors rather than consistently better public outcomes, although the study is not specific to financial intermediaries."
+        },
+        {
+          "citation": "George J. Stigler, 1971, \"The Theory of Economic Regulation,\" Bell Journal of Economics and Management Science 2(1).",
+          "supports": "The theory explains why incumbent producers may seek entry restrictions and other regulatory protections that confer concentrated benefits."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Financial-regulation specialists may argue that accountable intermediaries reduce monitoring costs, improve traceability and are necessary for anti-money-laundering and prudential controls. The bottleneck concern would be weaker if authorisation criteria, processing deadlines, interoperability and competitive entry were predictable and effectively enforced.",
+      "direction": "The provisions rely too heavily on an exclusive authorised-intermediary channel and specify too little about entry criteria, authorisation timelines, competitive access and conflicts arising from delegated compliance functions."
+    },
+    {
+      "provision_anchor": "Regulation 30(6)-(9), pages 32-34, makes relief discretionary, permits conditions and later withdrawal for material nondisclosure, and allows disclosed information to be used in prosecution after withdrawal. Regulation 30(14)-(15), page 34, permits a levy up to the market value involved plus a further penalty of up to 20 percent when domestic funds are used.",
+      "provision": "A person may seek discretionary regularisation of a disclosed contravention, but approval may carry conditions and a levy of up to the full market value involved, with an additional penalty when payment comes from domestic funds. Approval may be withdrawn within three years for material nondisclosure or misrepresentation, after which disclosed information may be used in a prosecution.",
+      "method": "strategic",
+      "claim": "The regularisation process offers too little predictable commitment to induce disclosure by persons who possess private information about undetected contraventions.",
+      "mechanism": "A potential applicant compares the uncertain benefit of relief with the risk that disclosure produces a levy approaching the asset's full value, further conditions or later prosecution if approval is withdrawn. Broad discretion over eligibility, penalties and conditions makes the expected return to truthful self-reporting difficult to assess. Persons whose contraventions are unlikely to be detected may therefore remain silent, reducing the information and enforcement savings that a regularisation mechanism is intended to elicit.",
+      "evidence": [
+        {
+          "citation": "Louis Kaplow and Steven Shavell, 1994, \"Optimal Law Enforcement with Self-Reporting of Behavior,\" Journal of Political Economy 102(3).",
+          "supports": "The model shows that self-reporting can save enforcement resources when treatment of reporters is sufficiently predictable and incentive-compatible."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Enforcement economists may argue that strong penalties, full disclosure and a withdrawal power are required to prevent strategic partial confession and laundering of known violations. They may also expect administrative practice to produce predictable penalty conventions even when the regulations do not state them.",
+      "direction": "The provision does too little to commit credibly to a determinate safe-harbour outcome and permits too much variation in the levy, additional conditions and consequences of later disputes over disclosure."
+    },
+    {
+      "provision_anchor": "Regulation 10(1)-(4), page 14, requires \"every person in the Republic\" to declare any foreign or crypto asset within 30 days, restricts disposal without permission and presumes anyone present in the Republic since publication to be resident until that person proves otherwise. Regulations 20 and 29, pages 21-22 and 30-31, provide broad information powers and penalise noncompliance.",
+      "provision": "Every person in the Republic must declare any foreign or crypto asset within 30 days of obtaining possession, control or a disposal right, and may not dispose of a declared asset without administrative permission. Anyone present in the Republic after publication is presumed resident unless that person proves otherwise, and failures to comply are subject to information-gathering powers and criminal penalties.",
+      "method": "mechanism",
+      "claim": "A universal declaration and permission regime without an express de minimis threshold risks implementation overload and selective enforcement.",
+      "mechanism": "The rule potentially generates large numbers of low-value declarations and permission requests, consuming the same administrative capacity needed for economically significant or high-risk cases. When officials cannot process or investigate all cases, practical enforcement becomes selective, increasing the value of administrative connections and the scope for inconsistent treatment. Widespread technical noncompliance can also give enforcers discretion over which persons to investigate or prosecute.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Compliance specialists may argue that comprehensive reporting closes avoidance channels created by splitting assets or transactions and that electronic systems can process declarations at low marginal cost. They may also expect general exemptions or thresholds to be issued later, although their future availability does not resolve the implementation burden in the drafted rule.",
+      "direction": "The provision captures too many persons and low-value assets without an express risk-based threshold, while providing too little prioritisation to constrain selective implementation."
+    },
+    {
+      "provision_anchor": "Regulation 31(1), page 35, permits the Minister to determine thresholds \"from time to time\" by Gazette notice without stated criteria. Regulations 32(3) and 33, page 35, preserve existing manuals, circulars, directives and permissions subject to amendment or withdrawal, and commence the new regulations on publication.",
+      "provision": "The Minister may change transaction thresholds from time to time by Gazette notice without applying criteria stated in the regulations. Existing manuals, permissions and directives remain effective but may be changed or withdrawn, while the new regulatory framework takes effect immediately upon publication.",
+      "method": "strategic",
+      "claim": "Unconstrained threshold changes and immediate commencement reduce policy predictability and weaken credible commitment for investments and contracts exposed to future controls.",
+      "mechanism": "A threshold change can abruptly move transactions from ordinary treatment into permission, reporting or prohibition regimes, altering the value of contracts and financing arrangements after they are made. Firms anticipating such changes may shorten maturities, fragment transactions, retain costly liquidity or delay investment while seeking information about likely decisions. The absence of stated criteria or transition periods also increases the return to lobbying for favourable thresholds and early access to administrative intentions.",
+      "evidence": [
+        {
+          "citation": "Finn E. Kydland and Edward C. Prescott, 1977, \"Rules Rather than Discretion: The Inconsistency of Optimal Plans,\" Journal of Political Economy 85(3).",
+          "supports": "The analysis establishes the credibility problem created when authorities retain discretion to change policy after private actors have made commitments."
+        },
+        {
+          "citation": "Scott R. Baker, Nicholas Bloom and Steven J. Davis, 2016, \"Measuring Economic Policy Uncertainty,\" Quarterly Journal of Economics 131(4).",
+          "supports": "The study documents associations between elevated policy uncertainty and weaker investment and employment, supporting the uncertainty channel although not specifically examining capital-control thresholds."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Open-economy macroeconomists may argue that capital-flow pressures can change quickly and that preannounced formulas or long transition periods invite circumvention and reduce crisis-response capacity. The competing view places greater weight on flexibility than on the investment and influence-seeking costs of discretionary change.",
+      "direction": "The provisions allow thresholds and inherited administrative instruments to change with too little procedural commitment, while allowing too little transition time for affected parties to adjust."
+    }
+  ]
+}

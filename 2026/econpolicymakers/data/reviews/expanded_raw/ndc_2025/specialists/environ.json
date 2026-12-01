@@ -1,0 +1,58 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "environ",
+  "flags": [
+    {
+      "provision_anchor": "Section 5c, Table 2, p. 20: \"South Africa's annual GHG emissions will be in a range from 350-420 Mt CO2 eq in 2030\" and \"320-380 Mt CO2 eq in 2035\"; and Section 5c, p. 20-21: \"our mitigation targets do not take the form of PAMs, so how our mitigation targets are achieved is our prerogative to adjust\".",
+      "provision": "The national greenhouse gas emissions target is expressed only as an economy-wide quantity range for 2030 and 2035, with no specification of the policies, measures, sectoral allocation, or price path by which the reductions are to be achieved, and the government reserves discretion over the means of achievement.",
+      "method": "mechanism",
+      "claim": "An economy-wide quantity target without a defined allocation mechanism across sectors and firms leaves the marginal abatement cost unequalised, so the target range can be met at higher total abatement cost than necessary.",
+      "mechanism": "Cost-effective abatement requires that the marginal cost of reducing a tonne of emissions be equalised across all sources; this is achieved either by a uniform carbon price or by a tradable permit market that lets abatement flow to the lowest-cost sources. A headline tonnage target with unspecified means does not by itself equalise marginal abatement costs, and if the underlying instruments (the carbon tax and sectoral plans) are fragmented, exempt large shares of emissions, or price carbon differently across sectors, the same aggregate reduction is delivered at a needlessly high resource cost. The absence of a stated allocation mechanism also weakens the signal firms need to plan least-cost investment.",
+      "evidence": [
+        {
+          "citation": "Newell, Pizer and Raimi (2013), 'Carbon Markets 15 Years after Kyoto', Journal of Economic Perspectives 27(1)",
+          "supports": "Reviews how market-based instruments equalise marginal abatement cost across sources and lower the total cost of meeting a given emissions target relative to fragmented or command approaches."
+        },
+        {
+          "citation": "Goulder and Parry (2008), 'Instrument Choice in Environmental Policy', Review of Environmental Economics and Policy 2(2)",
+          "supports": "Shows that cost-effectiveness of a quantity target depends on the instrument used to implement it, and that uncoordinated or partial-coverage instruments raise abatement costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A macroeconomist or industrial-policy specialist would argue that retaining discretion over means allows the government to sequence a just transition and protect employment in coal regions, and that pre-committing to a single price instrument could be politically and socially destabilising. The counter-view from cost-of-abatement analysis is that flexibility over means is compatible with least-cost delivery only if the underlying price signal is uniform; discretion that permits sector-specific carve-outs sacrifices efficiency for distributional or political aims.",
+      "direction": "The provision does too little to specify a least-cost allocation mechanism; it fixes an aggregate quantity but leaves marginal abatement cost unequalised across sectors, risking overpayment for a given tonnage of reduction."
+    },
+    {
+      "provision_anchor": "Section 2b, p. 9: \"The 2019 Carbon Tax Act has been implemented, and is entering a second phase with an increased tax rate\"; and Section 5c, p. 20: the NGERT/NDC serves as trajectory while allowing target ranges rather than a point price.",
+      "provision": "The domestic carbon tax is entering a second phase with an increased rate, and this pricing instrument is relied upon alongside a quantity trajectory to deliver the emissions target, without the document reconciling the tax rate with the abatement cost implied by the target range.",
+      "method": "incentives",
+      "claim": "If the carbon tax rate and its extensive exemptions and free allowances are not aligned with the marginal abatement cost implied by the target range, the price signal will induce either too little or misdirected abatement relative to the stated tonnage goal.",
+      "mechanism": "A carbon tax changes behaviour only to the extent that the effective rate faced by emitters reflects the marginal damage or the marginal abatement cost needed to hit the target. South Africa's carbon tax has historically featured large basic tax-free allowances and trade-exposure allowances that sharply reduce the effective rate on major emitters, so the realised incentive to abate may fall well short of what the 350-420 Mt and 320-380 Mt ranges require. When the price signal and the quantity target are set independently, firms respond to the price they actually face, and the aggregate outcome can diverge from the target unless the tax is tightened or the shortfall is made up by more costly non-price measures.",
+      "evidence": [
+        {
+          "citation": "World Bank (annual), 'State and Trends of Carbon Pricing'",
+          "supports": "Documents that the South African carbon tax's effective rate is substantially reduced by allowances, so the nominal rate overstates the incentive to abate faced by covered emitters."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or trade economist would defend the allowances as protection against carbon leakage and loss of competitiveness for emissions-intensive trade-exposed sectors, arguing that a full-strength tax could shift production and emissions abroad without global benefit. The environmental-economics counter is that generous allowances blunt the abatement incentive and mean the target must be met by more expensive administrative measures, and that leakage concerns are better addressed by border adjustments than by weakening the domestic price.",
+      "direction": "The provision risks doing too little pricing: the effective carbon price may be set below the level needed to induce the abatement implied by the target, forcing reliance on higher-cost complementary measures."
+    },
+    {
+      "provision_anchor": "Section 5c, p. 19-20: land sector accounting excludes \"emissions arising from natural disturbances ... stemming mainly from wildfires\" which \"vary considerably and unpredictably from year to year, and this variability is likely to grow\"; Section 9, p. 38: \"more accurate land sector reporting ... will most likely lead to higher variability in GHG emissions from natural disturbances\".",
+      "provision": "In accounting emissions against the target, emissions from natural disturbances such as wildfires in the land sector are excluded from the total, and the government notes these emissions are large, volatile, and expected to grow with climate change.",
+      "method": "strategic",
+      "claim": "Excluding a large and growing category of land-sector emissions from the accounting boundary creates scope for the reported figure to meet the target while actual atmospheric emissions rise, weakening the environmental integrity of the quantity commitment.",
+      "mechanism": "The economic value of an emissions target depends on the credibility and completeness of the accounting boundary; excludable categories that are large relative to the target range and that grow over time can absorb real emissions without appearing against the commitment. Reported natural-disturbance emissions of roughly 40-52 Mt CO2-eq are material relative to a 320-420 Mt target, so decisions about what counts as an excludable natural disturbance can materially affect measured compliance. Because the exclusion is defined by the country and the underlying data are acknowledged to be uncertain and improving, there is a strategic incentive to classify emissions favourably, which erodes the price of harm the target is meant to embody.",
+      "evidence": [
+        {
+          "citation": "Grassi et al. (2018), 'Reconciling global-model estimates and country reporting of anthropogenic forest CO2 sinks', Nature Climate Change 8",
+          "supports": "Shows that land-sector accounting choices and boundary definitions create large discrepancies between reported and physically measured fluxes, undermining comparability and integrity of reported totals."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A climate scientist or statistician would defend the exclusion as methodologically standard practice under IPCC guidance, since interannual wildfire variability is not a policy-controlled anthropogenic signal and including it would add noise that obscures genuine mitigation progress. The environmental-economics concern is not with the scientific rationale but with the incentive it creates when the excludable category is large, growing, and country-defined, so that measured compliance can diverge from atmospheric reality.",
+      "direction": "The provision does too much excluding: it removes a large and expanding emissions category from the accounting boundary, allowing reported compliance to overstate actual emission reductions."
+    }
+  ]
+}

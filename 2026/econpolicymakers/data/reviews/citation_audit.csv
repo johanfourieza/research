@@ -1,0 +1,114 @@
+ref_id,bib_key,source,title,claude_initial,codex_initial,final_label,final_verdict,flags,note,audit_date
+ref_0001,williamson1985,paper_bib,The Economic Institutions of Capitalism,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0002,hjort2021,paper_bib,"How Research Affects Policy: Experimental Evidence from 2,150 Brazilian Municipalities",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0003,comin2010,paper_bib,An Exploration of Technology Diffusion,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0004,bosio2022,paper_bib,Public Procurement in Law and Practice,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0005,besley1995,paper_bib,Property Rights and Investment Incentives: Theory and Evidence from Ghana,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0006,diamond2019,paper_bib,"The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0007,djankov2008,paper_bib,Debt Enforcement around the World,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0008,chalfin2017,paper_bib,Criminal Deterrence: A Review of the Literature,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0009,acemoglu2019automation,paper_bib,Automation and New Tasks: How Technology Displaces and Reinstates Labor,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0010,baicker2007,paper_bib,"Finders Keepers: Forfeiture Laws, Policing Incentives, and Local Budgets",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0011,becker1968,paper_bib,Crime and Punishment: An Economic Approach,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0012,besley2011,paper_bib,Pillars of Prosperity: The Political Economics of Development Clusters,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0013,blume1984,paper_bib,The Taking of Land: When Should Compensation Be Paid?,CHIMERIC,CHIMERIC,AGREE_CHIMERIC,CHIMERIC,,Third author corrected from Shavell to Shapiro in references.bib on 2026-09-02.,2026-09-02
+ref_0014,brueckner2000,paper_bib,Urban Sprawl: Diagnosis and Remedies,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0015,brynjolfsson2019,paper_bib,Using Massive Online Choice Experiments to Measure Changes in Well-being,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0016,buchanan1962,paper_bib,The Calculus of Consent: Logical Foundations of Constitutional Democracy,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0017,card2018,paper_bib,What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0018,desmond2016,paper_bib,Evicted: Poverty and Profit in the American City,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0019,djankov2007,paper_bib,Private Credit in 129 Countries,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0020,duranton2004,paper_bib,Micro-foundations of Urban Agglomeration Economies,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0021,finan2017,paper_bib,The Personnel Economics of the Developing State,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0022,glaeser2018,paper_bib,The Economic Implications of Housing Supply,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0023,hayek1945,paper_bib,The Use of Knowledge in Society,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0024,kain1968,paper_bib,"Housing Segregation, Negro Employment, and Metropolitan Decentralization",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0025,laporta1998,paper_bib,Law and Finance,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0026,nagin2013,paper_bib,Deterrence in the Twenty-First Century: A Review of the Evidence,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0027,oates1972,paper_bib,Fiscal Federalism,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0028,shavell1986,paper_bib,The Judgment Proof Problem,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0029,bluemoonlight2012,paper_bib,City of Johannesburg Metropolitan Municipality v Blue Moonlight Properties 39 (Pty) Ltd 2012 (2) SA 104 (CC),UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0030,grootboom2001,paper_bib,Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC),REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0031,fourie2026dismal,paper_bib,The Dismal State of the Dismal Science in South Africa,UNCERTAIN,UNCERTAIN,AGREE_UNCERTAIN,UNCERTAIN,,Authors' own companion working paper; not yet public; disclosed in the paper.,2026-09-02
+ref_0032,dpme2015seias,paper_bib,Socio-Economic Impact Assessment System (SEIAS): Guidelines,UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0033,flagcite001,rated_flag_citation,"Andrews, M., Pritchett, L. & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0034,flagcite002,rated_flag_citation,"OECD (2021), 'OECD Regulatory Policy Outlook 2021', OECD Publishing.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0035,flagcite003,rated_flag_citation,"Rodrik, D. (2004). 'Industrial Policy for the Twenty-First Century.' Harvard Kennedy School Faculty Research Working Paper RWP04-047.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0036,flagcite004,rated_flag_citation,"Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J. (2019). 'Some Causal Effects of an Industrial Policy.' American Economic Review, 109(1), 48-85.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0037,flagcite005,rated_flag_citation,"OECD (2020), 'The Effects of R&D Tax Incentives and Their Role in the Innovation Policy Mix,' OECD Science, Technology and Industry Policy Papers No. 92.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0038,flagcite006,rated_flag_citation,"Bloom, N., Van Reenen, J., & Williams, H. (2019). 'A Toolkit of Policies to Promote Innovation.' Journal of Economic Perspectives, 33(3), 163-184.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0039,flagcite007,rated_flag_citation,"Cirera, X., & Maloney, W. F. (2017). The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up. World Bank.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0040,flagcite008,rated_flag_citation,"International Energy Agency (2024), 'Electricity 2024: Analysis and forecast to 2026', Chapter on data centres and AI electricity demand.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0041,flagcite009,rated_flag_citation,"Black, S. (1999), 'Do Better Schools Matter? Parental Valuation of Elementary Education', Quarterly Journal of Economics 114(2):577–599.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0042,flagcite010,rated_flag_citation,"Burgess, Greaves, Vignoles & Wilson (2015), 'What Parents Want: School Preferences and School Choice', The Economic Journal 125(587):1262-1289",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0043,flagcite011,rated_flag_citation,"Bayer, P., Ferreira, F., & McMillan, R. (2007), 'A Unified Framework for Measuring Preferences for Schools and Neighborhoods', Journal of Political Economy 115(4):588-638.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0044,flagcite012,rated_flag_citation,"Organisation for Economic Co-operation and Development (2013), 'The fiscal impact of immigration in OECD countries', International Migration Outlook 2013, Chapter 3.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0045,flagcite013,rated_flag_citation,Western Cape Forum for Intellectual Disability v Government of the Republic of South Africa 2011 (5) SA 87 (WCC).,REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0046,flagcite014,rated_flag_citation,"Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0047,flagcite015,rated_flag_citation,"Kleiner, M. and Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0048,flagcite016,rated_flag_citation,"Djankov, La Porta, Lopez-de-Silanes and Shleifer (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0049,flagcite017,rated_flag_citation,"Garicano, L., Lelarge, C. and Van Reenen, J. (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review 106(11).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0050,flagcite018,rated_flag_citation,"Krueger, A. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0051,flagcite019,rated_flag_citation,"Charman, A., Petersen, L. and Piper, L. (2012), 'From local survivalism to foreign entrepreneurship: the transformation of the spaza sector in Delft, Cape Town', Transformation 78.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0052,flagcite020,rated_flag_citation,"Klein, Michael W. (2012), 'Capital Controls: Gates versus Walls', Brookings Papers on Economic Activity, Fall 2012.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0053,flagcite021,rated_flag_citation,"Forbes, Kristin J. and Michael W. Klein (2015), 'Pick Your Poison: The Choices and Consequences of Policy Responses to Crises', IMF Economic Review 63(1).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0054,flagcite022,rated_flag_citation,"Forbes, Fratzscher and Straub (2015), 'Capital-flow management measures: What are they good for?', Journal of International Economics 96(S1):S76-S97.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0055,flagcite023,rated_flag_citation,"Calvo (1998), 'Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops', Journal of Applied Economics 1(1):35-54.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0056,flagcite024,rated_flag_citation,"Reinhart and Rogoff (2009), 'This Time Is Different: Eight Centuries of Financial Folly', Princeton University Press, chapters on exchange controls and capital flight.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0057,flagcite025,rated_flag_citation,"Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291-303.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0058,flagcite026,rated_flag_citation,"Stigler, G. J. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0059,flagcite027,rated_flag_citation,"Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0060,flagcite028,rated_flag_citation,"Makowsky, M.D., Stratmann, T. and Tabarrok, A. (2019), 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement', Journal of Legal Studies 48(1): 189-216.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0061,flagcite029,rated_flag_citation,"Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0062,flagcite030,rated_flag_citation,"Weitzman, M. L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0063,flagcite031,rated_flag_citation,"Krueger, A. O. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3): 291-303.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0064,flagcite032,rated_flag_citation,"Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3): 557-629.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0065,flagcite033,rated_flag_citation,"Anderson & van Wincoop (2004), 'Trade Costs', Journal of Economic Literature 42(3); and Djankov, Freund & Pham (2010), 'Trading on Time', Review of Economics and Statistics 92(1).",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0066,flagcite034,rated_flag_citation,"Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0067,flagcite035,rated_flag_citation,"Olson, M. (1965), The Logic of Collective Action, Harvard University Press.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0068,flagcite036,rated_flag_citation,"Kydland, F. E., & Prescott, E. C. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0069,flagcite037,rated_flag_citation,"Baldwin, R.E. (1969), 'The Case Against Infant-Industry Tariff Protection', Journal of Political Economy 77(3).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0070,flagcite038,rated_flag_citation,"Bettinger, Long, Oreopoulos and Sanbonmatsu (2012), 'The Role of Application Assistance and Information in College Decisions: Results from the H&R Block FAFSA Experiment', Quarterly Journal of Economi",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0071,flagcite039,rated_flag_citation,"OECD (2012), Recommendation of the Council on Regulatory Policy and Governance, OECD Publishing.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0072,flagcite040,rated_flag_citation,"Madrian and Shea (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0073,flagcite041,rated_flag_citation,"Kleven, H. J. (2016), 'Bunching', Annual Review of Economics, 8, 435–464.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0074,flagcite042,rated_flag_citation,"Naidu, Nyarko and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy 124(6).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0075,flagcite043,rated_flag_citation,"Shavell, S. (1995). 'The Appeals Process as a Means of Error Correction.' Journal of Legal Studies 24(2): 379-426.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0076,flagcite044,rated_flag_citation,"Papademetriou, D.G. and Hooper, K. (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0077,flagcite045,rated_flag_citation,"Bourreau, M., Cambini, C., & Hoernig, S. (2018). 'Cooperative investment, access, and uncertainty.' International Journal of Industrial Organization, 56, 78-106.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0078,flagcite046,rated_flag_citation,"Grzybowski, L. (2005). 'Regulation of mobile telecommunications markets in Europe: Framework and empirical evidence.' Communications & Strategies, and related work on MVNO entry effects on prices.",FAKE,CHIMERIC,FINAL_CHIMERIC_CLAUDE_CONCEDED,CHIMERIC,,"Real author and year; title and journal do not exist together. Actual paper: Grzybowski (2005), Regulation of Mobile Telephony across the European Union: An Empirical Analysis, Journal of Regulatory Economics 28(1), 47-67. Attached to flag imt_roadmap_2025:7 (survey EF36).",2026-09-02
+ref_0079,flagcite047,rated_flag_citation,"Cramton, P. (2002). 'Spectrum Auctions,' in Handbook of Telecommunications Economics, Vol. 1, eds. Cave, Majumdar and Vogelsang, Elsevier.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0080,flagcite048,rated_flag_citation,"Coase, R.H. (1959), 'The Federal Communications Commission', Journal of Law and Economics, 2, 1-40.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0081,flagcite049,rated_flag_citation,"Memorandum of Objects, clause 3(e) (p. 37): the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial impli",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0082,flagcite050,rated_flag_citation,"Shavell, S. (1987), Economic Analysis of Accident Law, Harvard University Press.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0083,flagcite051,rated_flag_citation,"Field, E. (2005), 'Property Rights and Investment in Urban Slums', Journal of the European Economic Association 3(2-3): 279-290.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0084,flagcite052,rated_flag_citation,"World Bank (annual), 'State and Trends of Carbon Pricing'",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0085,flagcite053,rated_flag_citation,"Financial and Fiscal Commission (South Africa), Submissions on the Division of Revenue (annual, e.g. 2019/20 and 2021/22), on unfunded and underfunded mandates at local government level.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0086,flagcite054,rated_flag_citation,"Oates, W.E. (1999), 'An Essay on Fiscal Federalism', Journal of Economic Literature 37(3): 1120-1149.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0087,flagcite055,rated_flag_citation,"Chalkidou, K., Glassman, A., et al. (2016), 'Priority-setting for achieving universal health coverage', Bulletin of the World Health Organization 94(6).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0088,flagcite056,rated_flag_citation,"Cullis, J.G., Jones, P.R. and Propper, C. (2000), 'Waiting Lists and Medical Treatment: Analysis and Policies', in Culyer and Newhouse (eds.), Handbook of Health Economics, Vol. 1B, Elsevier, ch. 23.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0089,flagcite057,rated_flag_citation,"Ronconi, L. (2010), 'Enforcement and Compliance with Labor Regulations in Argentina', Industrial and Labor Relations Review, 63(4).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0090,flagcite058,rated_flag_citation,"Kleven, H., & Waseem, M. (2013). 'Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan.' Quarterly Journal of Economics, 128(2).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0091,flagcite059,rated_flag_citation,"Autor, D. (2003), 'Outsourcing at Will: The Contribution of Unjust Dismissal Doctrine to the Growth of Employment Outsourcing', Journal of Labor Economics 21(1).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0092,flagcite060,rated_flag_citation,"Madrian, B., & Shea, D. (2001). 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.' Quarterly Journal of Economics, 116(4).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0093,flagcite061,rated_flag_citation,"Brueckner, J.K. and Selod, H. (2009), ""A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries,"" American Economic Journal: Economic Policy 1(1):28-51.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0094,flagcite062,rated_flag_citation,Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC),REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0095,flagcite063,rated_flag_citation,"Djankov, S., McLiesh, C., & Shleifer, A. (2007), 'Private credit in 129 countries', Journal of Financial Economics 84(2), 299-329.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0096,flagcite064,rated_flag_citation,"Vig, V. (2013), 'Access to Collateral and Corporate Debt Structure: Evidence from a Natural Experiment', Journal of Finance 68(3), 881-928.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0097,flagcite065,rated_flag_citation,World Bank Doing Business methodology on 'Getting Credit' and 'Enforcing Contracts',UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0098,flagcite066,rated_flag_citation,"Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5): 1052-1069.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0099,flagcite067,rated_flag_citation,"Joskow, P. (2014), 'Incentive Regulation in Theory and Practice', in Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press / NBER.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0100,flagcite068,rated_flag_citation,"Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0101,flagcite069,rated_flag_citation,"World Bank and IHS Markit, Container Port Performance Index (annual, 2021 onwards).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0102,flagcite070,rated_flag_citation,"Sharpe (1964), 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', Journal of Finance 19(3); Hamada (1972), 'The Effect of the Firm's Capital Structure on the Systematic R",REAL,CHIMERIC,UNRESOLVED_BOTH_REFUTE,"REAL (compound: two real works, Sharpe 1964 and Hamada 1972, cited together); human adjudication 2026-09-02",,,2026-09-02
+ref_0103,flagcite071,rated_flag_citation,"Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, Section 5.5.4, p. 35, and Section 3.1, p. 6.",UNCERTAIN,REAL,AGREE_REAL_CLAUDE_UNCERTAIN,REAL,,,2026-09-02
+ref_0104,flagcite072,rated_flag_citation,"Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press, chapters on cost allocation and regulated firms in conglomerates.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0105,flagcite073,rated_flag_citation,"Roth, A. E., Sonmez, T., and Unver, M. U. (2004), 'Kidney Exchange', Quarterly Journal of Economics 119(2):457-488.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0106,flagcite074,rated_flag_citation,"Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Handbook of Industrial Organization vol. 3, Elsevier.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0107,flagcite075,rated_flag_citation,"Kleiner, M.M., Marier, A., Park, K.W., Wing, C. (2016), 'Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service', Journal of Law and Economics 59(2).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0108,flagcite076,rated_flag_citation,"Kleiner, M. M. and Krueger, A. B. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0109,flagcite077,rated_flag_citation,"Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0110,flagcite078,rated_flag_citation,"Olson, Mancur, 1965, The Logic of Collective Action, Harvard University Press.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0111,flagcite079,rated_flag_citation,"Kaplow, L. (1992). 'Rules versus Standards: An Economic Analysis.' Duke Law Journal, 42(3), 557-629.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0112,flagcite080,rated_flag_citation,"Kydland, Finn E. and Edward C. Prescott, 1977, 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02
+ref_0113,flagcite081,rated_flag_citation,"Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",REAL,REAL,AGREE_REAL,REAL,,,2026-09-02

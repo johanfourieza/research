@@ -1,0 +1,49 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "digital",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3, paragraph 35 (pg. 14), Open Access Obligations quoting ITA Section 12.3: 'A Licensee assigned spectrum through this auction process is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons.'",
+      "provision": "Operators awarded spectrum through the auction must provide wholesale network access to mobile virtual network operators that are majority-owned by historically disadvantaged persons, and must submit business plans within three to six months to demonstrate that those virtual operators will be sustainable for three years.",
+      "method": "incentives",
+      "claim": "Mandating open access on terms designed to sustain specific downstream entrants can distort the wholesale access market by suppressing the host operator's incentive to invest in shared capacity and by inviting strategic underpricing or overpricing of access.",
+      "mechanism": "In a two-sided wholesale arrangement, the host operator internalises the effect of access terms on its own retail margin, so a mandate to guarantee downstream viability creates a margin-squeeze incentive where the host sets non-price terms (provisioning speed, quality tiers, points of interconnection) to blunt the virtual operator's competitiveness. Because the host controls the input on which the entrant depends, the ownership restriction narrows the set of counterparties and reduces the host's outside options, weakening the bargaining discipline that would otherwise produce efficient access pricing. The result can be either token compliance that yields little retail competition or subsidised entry that crowds out unsubsidised competitors.",
+      "evidence": [
+        {
+          "citation": "Bourreau, M., Cambini, C., & Hoernig, S. (2018). 'Cooperative investment, access, and uncertainty.' International Journal of Industrial Organization, 56, 78-106.",
+          "supports": "Shows that mandated access terms interact with the host's investment incentives and that access obligations can reduce the incentive to build shared infrastructure absent carefully designed pricing."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory and development economists would argue that structural access remedies are the standard tool for opening concentrated mobile markets and that without an ownership-linked mandate, incumbents would foreclose entry entirely; on that view the concern understates the pre-existing market failure. The counter-position from network economics is that the specific ownership condition and viability guarantee are poorly targeted instruments that risk substituting one distortion for another.",
+      "direction": "Does too much by prescribing both the ownership composition of eligible access seekers and a viability guarantee, rather than setting a neutral, cost-oriented access-pricing rule and letting entry be determined by demand."
+    },
+    {
+      "provision_anchor": "Section 7.2 paragraph 15 (pg. 12) and Section 7.3 paragraphs 111-114, Table 11 (pg. 35-38): spectrum demand forecast ranging '3 000MHz' to 'in excess of 14 000MHz', driven by machine-to-machine growth and busy-hour/offload assumptions.",
+      "provision": "Future spectrum requirements are estimated to fall anywhere between approximately 3,000 MHz and over 14,000 MHz over the next five to ten years, with the range driven by assumptions about the share of connections offloaded to fixed broadband and Wi-Fi and the proportion of the population active during the busy hour, and machine-to-machine connections are noted as an additional source of demand excluded from the base calculation.",
+      "method": "identification",
+      "claim": "A demand forecast whose upper and lower bounds differ by more than fourfold, resting on assumed offload and activity-factor parameters rather than observed substitution behaviour, provides weak causal grounding for decisions about how much spectrum to clear and migrate.",
+      "mechanism": "The forecast treats Wi-Fi and fixed-broadband offload as an exogenous parameter, but offload is itself an endogenous outcome of relative prices, device economics, and the availability of unlicensed spectrum, so the quantity of licensed spectrum 'needed' is jointly determined with substitution to complementary networks rather than a fixed requirement. Because the methodology anchors on a single dense locality and a fixed per-user data rate drawn from vendor and industry-body publications, it does not identify how South African users would reallocate traffic across bearers as capacity and prices change. Decisions to migrate incumbents out of bands are effectively irreversible in the medium term, so acting on the upper bound risks stranding incumbent uses on the basis of a parameter the analysis cannot pin down.",
+      "evidence": [
+        {
+          "citation": "Coleago Consulting Ltd. (2021). Estimating the mid-band spectrum needs in the 2025-2030 time frame - Global Outlook. GSMA. (cited in the policy at footnote 44)",
+          "supports": "The policy's own headline demand figures derive from this industry-body methodology, which uses assumed traffic and offload parameters rather than estimated demand elasticities, illustrating the identification gap."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Spectrum engineers and many regulatory economists hold that long-horizon spectrum planning must proceed under deep uncertainty and that erring toward identifying more bands is low-cost because identification is not assignment; on that view a wide range is honest rather than a flaw. The network-economics objection is that where identification triggers migration of incumbents (as the roadmap contemplates), the option value of leaving bands undisturbed is discarded on the strength of an unidentified offload parameter.",
+      "direction": "Does too little to model the substitution margin between licensed IMT and unlicensed Wi-Fi/fixed broadband, so it likely overstates the amount of exclusive licensed spectrum that must be cleared."
+    },
+    {
+      "provision_anchor": "Section 3.3 paragraph 34 (pg. 14), quoting ITA Section 13: 'In cases where the spectrum is not fully utilised by the licensee within five (5) years... the Authority will initiate the following process... to share unused spectrum in all areas to ECNS licensees who may... combine licensed spectrum in any innovative combinations in order to address local and rural connectivity.'",
+      "provision": "Where a spectrum licensee has not fully used its assigned spectrum within five years of licence issuance, the regulator may require that the unused spectrum be shared with other network-service licensees, including small and medium enterprises, to serve local and rural connectivity needs.",
+      "method": "strategic",
+      "claim": "A use-it-or-share-it trigger creates a strategic incentive for licensees to demonstrate nominal utilisation to avoid forced sharing, which can produce inefficient hoarding-avoidance deployment rather than genuine capacity use.",
+      "mechanism": "Because the sharing obligation is triggered by a binary 'not fully utilised' assessment, licensees have an incentive to deploy just enough visible infrastructure to clear the utilisation threshold in areas they would not otherwise serve, rather than to release spectrum that is genuinely idle. The ambiguity of 'fully utilised' gives the licensee private information about actual use and lets it game the metric, while a prospective sharing threat also depresses the licensee's willingness to acquire spectrum for future capacity, lowering auction valuations. The provision therefore alters bidding and deployment behaviour before any sharing ever occurs.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Competition and development economists would defend use-it-or-share-it as a corrective to spectrum warehousing by dominant incumbents and would note that many regulators use analogous triggers; on that view the behavioural distortion is a price worth paying to unlock rural service. The strategic-reasoning objection is that unless 'fully utilised' is defined with a verifiable, quantitative metric, the rule mainly changes reported behaviour rather than actual spectrum availability.",
+      "direction": "Does too little to specify a measurable utilisation standard, leaving the trigger open to strategic manipulation rather than actually redistributing idle spectrum."
+    }
+  ]
+}

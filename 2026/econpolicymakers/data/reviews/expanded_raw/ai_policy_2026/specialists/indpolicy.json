@@ -1,0 +1,58 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "indpolicy",
+  "flags": [
+    {
+      "provision_anchor": "Section 9.2.1, p.51 and Section 9.2.2, p.53: 'This will be supported through targeted subsidies, tax incentives, and procurement policies, ensuring that AI technologies become embedded across industries'; 'Offer tax breaks, funding mechanisms (AI Innovation Fund) and grants for AI adoption'; and Section 4.4(b), p.23: 'Create incentives such as tax breaks and subsidies for private-sector collaboration.'",
+      "provision": "Government will offer tax breaks, subsidies, grants, compute credits and an innovation fund to firms that adopt or develop AI, spanning startups, small enterprises and priority sectors such as healthcare, agriculture, finance and manufacturing. The support is intended to embed AI technologies broadly across industries.",
+      "method": "opportunity",
+      "claim": "The subsidy programme names no selection criteria, sunset conditions, or performance benchmarks, so support is likely to spread thinly across all AI activity rather than concentrating where market failures or learning spillovers are genuinely present, dissipating the fiscal outlay without generating the intended capability.",
+      "mechanism": "Industrial-policy support generates net social returns only when it targets activities with genuine externalities (learning spillovers, coordination failures) and disciplines recipients against measurable outcomes. A subsidy declared for 'AI adoption' across every sector, with no eligibility test or performance milestone, funds inframarginal adopters who would have invested anyway and cannot distinguish learning-intensive frontier work from routine off-the-shelf deployment. The opportunity cost is the alternative use of scarce fiscal resources, and untargeted breadth lowers the marginal return per rand relative to a conditioned, time-bound instrument.",
+      "evidence": [
+        {
+          "citation": "Rodrik, D. (2004). 'Industrial Policy for the Twenty-First Century.' Harvard Kennedy School Faculty Research Working Paper RWP04-047.",
+          "supports": "Argues that effective industrial policy requires embedded selection criteria, benchmarks, and built-in sunset clauses to discipline rent recipients and avoid capture; open-ended untargeted support fails these tests."
+        },
+        {
+          "citation": "Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J. (2019). 'Some Causal Effects of an Industrial Policy.' American Economic Review, 109(1), 48-85.",
+          "supports": "Finds that discretionary firm subsidies produce heterogeneous and often small effects, with impact concentrated among smaller firms and dependent on programme design; poorly targeted transfers show weak effects on productivity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and innovation economists may argue that in a thin AI ecosystem breadth is justified because early-stage diffusion itself is the market failure, and that overly narrow targeting risks government picking losers where the state lacks the information to select frontier activity. The competing view holds that broad, low-conditionality support builds the base from which winners later emerge.",
+      "direction": "Too little targeting and conditionality: the instrument does too much breadth and too little selection, offering support without benchmarks, eligibility screens, or expiry."
+    },
+    {
+      "provision_anchor": "Section 9.2.2.1, p.53: 'Create legal exemptions enabling government to procure solutions directly from social entrepreneurs, small and medium-sized enterprises, women, and youth-led startups, as well as academic, research and innovation institutions which have benefitted from government funding and establishment support.'",
+      "provision": "The state will create legal exemptions from standard competitive procurement so that it can buy AI solutions directly from designated categories of suppliers, including small enterprises, women- and youth-led startups, and publicly funded research institutions.",
+      "method": "incentives",
+      "claim": "Guaranteed preferential procurement creates a protected rent for eligible suppliers that weakens the competitive pressure driving cost reduction and quality improvement, and invites entry motivated by eligibility status rather than productive capability.",
+      "mechanism": "When a government commits to buy directly from a favoured supplier class without competitive tender, it converts the public sector into a captive market and removes the price and performance discipline that competition supplies. Firms then optimise on qualifying for the exemption rather than on delivering the best solution, and the rent can be capitalised into higher prices or lower effort. Because AI procurement involves rapidly evolving quality frontiers, insulating suppliers from competition is especially costly to the buyer.",
+      "evidence": [
+        {
+          "citation": "World Bank (various) and the general procurement-economics literature; e.g. OECD (2017), 'Public Procurement for Innovation: Good Practices and Strategies.'",
+          "supports": "Documents that non-competitive or set-aside procurement can raise prices and reduce quality when not paired with performance conditions and periodic recompetition, though targeted innovation procurement can crowd in capability if well designed."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Development economists and proponents of demand-side innovation policy argue that anchor public demand is a proven lever for infant-firm learning, and that in South Africa's transformation context the distributional benefit of directing procurement to designated groups outweighs static efficiency loss. The competing view treats guaranteed offtake as a legitimate learning subsidy rather than a pure rent.",
+      "direction": "Too little competitive discipline: the exemption creates rent capture without any recompetition, performance benchmark, or graduation requirement that would keep the rent contingent on demonstrated learning."
+    },
+    {
+      "provision_anchor": "Section 9.2.1, p.51: 'targeted subsidies, tax incentives, and procurement policies'; Section 9.1.2.1, p.47: 'provide favourable terms for locally based data centres in the national energy mix'; Section 9.3.2.1, p.57: cross-border data flow rules and 'data sovereignty in public procurement'; and Section 9.5.2.1, p.69: alignment with AfCFTA and 'Review the trade and investment cooperation frameworks.'",
+      "provision": "The policy combines domestic subsidies and preferential energy terms for local data centres with data-localisation and data-sovereignty requirements in public procurement, while simultaneously committing to align with continental free-trade arrangements and international standards.",
+      "method": "strategic",
+      "claim": "Subsidies conditioned on local presence and localisation requirements sit in tension with the policy's own free-trade and standards-alignment commitments and may expose measures to challenge or retaliation under trade-in-services and continental integration rules, constraining the durability of the support.",
+      "mechanism": "Local-content-style conditions and data-localisation requirements can operate as barriers to trade in digital services, which international and continental agreements are designed to reduce; a policy that pledges standards interoperability and cross-border data flows while also mandating local sourcing and residency generates internal inconsistency. Trading partners may treat localisation as a discriminatory measure and respond, and continental commitments constrain the space for the very domestic preferences proposed. The external constraint on subsidies is thus not merely fiscal but legal-strategic, and unacknowledged it risks measures being unwound.",
+      "evidence": [
+        {
+          "citation": "Bauer, M., Lee-Makiyama, H., van der Marel, E. & Verschelde, B. (2014). 'The Costs of Data Localisation.' ECIPE Occasional Paper 3/2014.",
+          "supports": "Estimates that data-localisation requirements impose measurable costs on GDP and investment and function as barriers to trade in services, illustrating the tension between localisation and open-trade commitments."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Economists focused on data sovereignty and digital-development argue that localisation and local-presence conditions are legitimate infant-industry and security instruments, and that continental integration frameworks explicitly preserve policy space for developing economies. The competing view holds that the tension is manageable and that strategic autonomy justifies accepting some trade friction.",
+      "direction": "Too little reconciliation: the policy asserts both localisation-conditioned support and free-trade alignment without specifying how the external constraints on subsidies and localisation are to be satisfied simultaneously."
+    }
+  ]
+}

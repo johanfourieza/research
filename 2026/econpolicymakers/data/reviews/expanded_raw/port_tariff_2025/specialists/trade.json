@@ -1,0 +1,49 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "trade",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.1, pp. 12-14, choice of rate of return over price cap regulation: 'in the current circumstances a move to price cap regulation is not supported.' Table 1 (p.14) shows WEGO efficiency losses rising from -4.4% (2021/22) to -15.0% (2025/26).",
+      "provision": "Port tariffs will continue to be set on a rate-of-return basis, under which the port landlord recovers all prudently incurred costs plus a regulated profit, rather than under a price cap that would let it retain efficiency savings. Documented efficiency losses have grown steadily over five successive years under the current efficiency-incentive add-on.",
+      "method": "incentives",
+      "claim": "Retaining cost-recovery regulation for a monopoly port landlord perpetuates weak cost-discipline incentives that raise the landing cost of traded goods, eroding the price competitiveness of South African exporters and importers who have no alternative gateway.",
+      "mechanism": "Under rate-of-return regulation the operator recovers costs plus a return, so inefficiency is passed through to tariffs rather than absorbed as lost profit; the document's own WEGO data show efficiency deteriorating year on year. Port charges are a direct wedge in the delivered price of tradables, so persistently high or rising charges act like an export tax and an import tariff combined, worsening the terms on which South African producers compete in global value chains. Because most South African trade is captive to Transnet-run ports with no competing gateway, this cost is not disciplined by competition and falls on the traded sector.",
+      "evidence": [
+        {
+          "citation": "World Bank and IHS Markit, Container Port Performance Index (annual, 2021 onwards), which ranks major South African container ports among the lowest globally on efficiency.",
+          "supports": "Independent benchmarking corroborates the persistent port inefficiency the document reports internally, indicating high real resource costs passed to traded-goods shippers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory economist would counter that in a post-state-capture environment the intensive expenditure scrutiny of rate-of-return regulation guards against misappropriation, a benefit the document stresses, and that a price cap requires a credible efficiency benchmark that does not yet exist for these ports. A public-finance specialist might add that the monopoly's investment shortfall, not its operating margin, is the binding constraint, so the methodology choice is second-order.",
+      "direction": "Does too little to constrain the pass-through of monopoly inefficiency into the traded-goods cost base; the chosen means keeps cost-plus incentives in place rather than transferring efficiency risk to the operator."
+    },
+    {
+      "provision_anchor": "Section 4.2, pp. 15-18, and Section 5.1.2(k), p. 23: inclusion of the NPA real estate business in required revenue to avoid cross-subsidisation, and inclusion of head office and consulting costs where they 'contribute to the supply of port services.'",
+      "provision": "Revenue earned by the port landlord's real estate business and certain head-office and consulting costs are folded into the pool that port tariffs must recover, on the reasoning that excluding real estate income would let port users cross-subsidise property activities. Tariffs are set to recover this consolidated cost-and-revenue base.",
+      "method": "incidence",
+      "claim": "Bundling non-cargo activities into the tariff base spreads costs across all port users regardless of trade exposure, and the incidence of any misallocation falls disproportionately on price-sensitive, thin-margin export commodities that determine marginal competitiveness in world markets.",
+      "mechanism": "Cargo dues and related charges are levied on throughput, so any cost loaded into required revenue is recovered per unit shipped irrespective of that unit's contribution to the non-cargo activity. Bulk mineral and agricultural exports, which compete at world prices with tight margins, bear the same per-tonne wedge as high-value activities, so the burden of any over-inclusion falls hardest where demand for trade is most price-elastic. This alters comparative advantage at the margin by taxing the most contestable export flows most heavily relative to their value.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory economist would defend the inclusion as the correct remedy against cross-subsidy, consistent with the directive to avoid subsidising property activities from port charges, and would note that netting real estate revenue against required revenue lowers, not raises, tariffs. The disagreement is about whether the allocation of joint costs across heterogeneous trade flows is neutral or distortionary.",
+      "direction": "Does too little to differentiate cost recovery by the trade elasticity of the cargo bearing it; consolidating activities into a single required-revenue pool spreads incidence indiscriminately across traded goods."
+    },
+    {
+      "provision_anchor": "Section 5.1, pp. 19-24, TOC/HC RAB valuation and return on the asset base; Section 5.3, p. 29: 'only 54% of CAPEX applied for has been achieved'; asset beta held at 0.35 (Section 5.5.4, p. 35) 'which incentivises increased delivery of CAPEX.'",
+      "provision": "The port landlord earns a regulated return on the value of its capital assets, and a low risk parameter is deliberately maintained to encourage capital spending, even though only about half of applied-for capital expenditure has historically been delivered. Higher asset values translate into higher allowed revenue recovered through tariffs.",
+      "method": "opportunity",
+      "claim": "Rewarding the operator via the size of its asset base while chronic under-delivery persists risks tariff increases that fund capacity which does not materialise, raising trade costs today without the offsetting future efficiency gains that would justify them.",
+      "mechanism": "A return-on-asset-base method makes allowed revenue rise with capitalised investment, and the document explicitly designs the low beta to induce more capital spending. Where delivery runs at 54% of applications, tariffs can rise ahead of usable capacity, so shippers pay for capital that has not yet reduced congestion or turnaround time. The opportunity cost is that trade continues to bear high costs from inadequate capacity while paying returns on an asset base whose expansion is not being realised, delaying the value-chain integration the investment is meant to deliver.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5).",
+          "supports": "Establishes that rate-of-return regulation creates an incentive to inflate the capital base relative to efficient input choice, the mechanism by which tariffs can rise ahead of delivered capacity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory economist would note the methodology withholds depreciation and return until commissioning and applies clawback for undelivered CAPEX, mitigating the concern, and would argue the binding problem is too little investment, so incentives to build are welcome. The trade concern is that the tariff-competitiveness cost of over-rewarding an under-delivering monopoly is borne immediately by exporters and importers.",
+      "direction": "Does too much to reward asset-base expansion as a proxy for capacity while doing too little to condition tariff recovery on delivered, throughput-relevant capacity that actually lowers trade costs."
+    }
+  ]
+}

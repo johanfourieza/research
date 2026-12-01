@@ -1,0 +1,105 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14 read with 21(2)(d) and 13(1)(c), pp. 19-20, 25: direct procurement 'to extend or renew existing contracts if changing suppliers is impractical or costly' and competitive negotiation permitted where 'it is an emergency procurement'; approval by accounting officer who must 'record the reasons'.",
+      "provision": "A public body may buy directly from a single supplier, bypassing open competition, when an emergency exists, when switching suppliers would be impractical or costly, or to renew an existing contract, with the only safeguard being that the responsible official approves and records the reasons and publishes them within seven days.",
+      "method": "strategic",
+      "claim": "Broadly worded, self-certified exceptions to competition create a low-cost channel through which incumbents and connected suppliers can capture procurement, because the decisive constraint is a reason recorded by the same official who benefits from expedience or is subject to pressure.",
+      "mechanism": "When the gate to non-competitive award is a discretionary reason recorded ex post rather than an externally verified condition, the marginal cost of steering a contract to a favoured supplier falls sharply. Interest groups and officials facing capture rationally concentrate effort on characterising procurements as emergencies or as impractical to re-tender, since the terms 'impractical', 'costly' and 'emergency' are not quantified. The result is predictable substitution away from competitive methods toward the discretionary channel wherever rents are highest.",
+      "evidence": [
+        {
+          "citation": "Bandiera, O., Prat, A., & Valletti, T. (2009), 'Active and Passive Waste in Government Spending: Evidence from a Policy Experiment', American Economic Review 99(4).",
+          "supports": "Documents that a large share of excess procurement cost arises from discretionary and non-competitive processes rather than corruption alone, showing discretion is the operative margin."
+        },
+        {
+          "citation": "Coviello, D., Guglielmo, A., & Spagnolo, G. (2018), 'The Effect of Discretion on Procurement Performance', Management Science 64(2).",
+          "supports": "Finds that expanding discretionary thresholds in Italian procurement increased awards to incumbents and connected firms without measurable quality gains."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A market-design or transaction-cost economist would argue that competitive tendering is genuinely wasteful for urgent or relationship-specific needs and that some discretion improves outcomes, so the concern overstates capture risk relative to the efficiency gains of fast, flexible procurement. The competing view holds that publication and ex post review are adequate deterrents.",
+      "direction": "The provision does too little to constrain the discretionary channel: the qualifying conditions are undefined and self-certified, leaving the scope for non-competitive award wider than the stated efficiency rationale requires."
+    },
+    {
+      "provision_anchor": "Regulation 29(4), p. 31: 'An accounting officer or accounting authority may approve a variation or amendment of the scope of a contract in excess of the thresholds in subregulation (3) if there are good grounds for doing so.'",
+      "provision": "After a contract has been awarded, the responsible official may increase its scope and value beyond the normal caps of ten to twenty percent whenever they judge there to be good grounds, subject only to publishing the amendment and reasons within seven days.",
+      "method": "strategic",
+      "claim": "An open-ended power to enlarge contracts post-award undermines the credibility of the competitive award itself, because a bidder can win at a competitive price and then extract rents through discretionary variations that were never subject to competition.",
+      "mechanism": "Competitive bidding disciplines price only over the originally specified scope; if scope can be expanded ex post at official discretion, the winning bidder's expected return is a function of anticipated variations, not the tendered price. This invites low-ball bidding to win, followed by lobbying for enlargement, and it rewards suppliers with the strongest post-award relationships rather than the most efficient. The unbounded 'good grounds' standard removes the commitment device that fixed caps are designed to provide.",
+      "evidence": [
+        {
+          "citation": "Bajari, P., Houghton, S., & Tadelis, S. (2014), 'Bidding for Incomplete Contracts: An Empirical Analysis of Adaptation Costs', American Economic Review 104(4).",
+          "supports": "Shows that adaptation and renegotiation costs in procurement contracts are large and that bidders strategically anticipate change orders when bidding."
+        },
+        {
+          "citation": "Guasch, J.L. (2004), Granting and Renegotiating Infrastructure Concessions, World Bank.",
+          "supports": "Documents high rates of post-award renegotiation in infrastructure concessions, frequently initiated to the benefit of the incumbent operator, undermining the competitive tender."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Contract theorists note that all real contracts are incomplete and that flexibility to vary scope is efficient when circumstances change, so a rigid cap could force costly re-tendering or inefficient project abandonment. The competing view is that the discretion is a necessary response to genuine uncertainty rather than a capture channel.",
+      "direction": "The provision does too little to bound post-award enlargement: the exception has no ceiling and no external approval, so the ex ante caps that provide commitment can be overridden by the same official at will."
+    },
+    {
+      "provision_anchor": "Regulation 25(3), p. 28 and Annexure 1 (pp. 87-89): a 70% minimum threshold applies to each of capability/capacity, functionality/technical, and preference; a bidder scoring below any of these thresholds 'must be disqualified'; and Reg 25(5): non-compliance with mandatory empowerment provisions requires disqualification.",
+      "provision": "Bids must score at least seventy percent separately on capability, on functionality, and on preference criteria, and any bid falling below any one of these thresholds must be disqualified regardless of its price or total score.",
+      "method": "incentives",
+      "claim": "High per-criterion pass thresholds that screen out bidders before price is considered narrow the effective field of competition and hand incumbent and well-resourced suppliers a structural advantage, raising prices and entrenching a stable supplier base.",
+      "mechanism": "Multiple conjunctive thresholds evaluated before price mean that the set of price-competitive bidders is filtered down by criteria that correlate with size, prior contracting and documentation capacity. Fewer qualifying bidders per tender reduces competitive pressure on price and creates a predictable roster of eligible firms around which coordination and rent-seeking are easier. The design thus produces the concentrated, capturable supplier base that public-choice analysis predicts will lobby to preserve the thresholds.",
+      "evidence": [
+        {
+          "citation": "Estache, A., & Iimi, A. (2011), 'The Economics of Public Infrastructure Procurement in Developing Countries', World Bank / CEPR.",
+          "supports": "Finds that the number of bidders is a strong determinant of procurement prices, so restrictive qualification that reduces bidder counts raises costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A development economist or labour economist would argue the thresholds are the operative instrument for transformation and quality assurance, and that treating them purely as competition-narrowing ignores the policy's redistributive and capability objectives, which lie outside the reviewer's remit. The competing view is that some reduction in nominal competition is an acceptable price for screening out non-performing suppliers.",
+      "direction": "The provision does too much conjunctive pre-price screening: applying three separate 70% floors before price is opened is more restrictive of the bidder pool than a single weighted-score design would be."
+    },
+    {
+      "provision_anchor": "Regulation 5(2)-(4), pp. 11-12: a prospective supplier 'must self-register on the prospective supplier database ... before it can submit a bid'; and Reg 20(2)-(3), pp. 24-25, pre-qualification 'by the procuring institution on the basis of an analysis of the supplier base'.",
+      "provision": "No firm may bid for any public contract unless it has first registered on a centrally maintained supplier database, and public bodies may restrict a tender to a shortlist of pre-qualified suppliers selected on the basis of the institution's own analysis of the supplier market.",
+      "method": "mechanism",
+      "claim": "Mandatory pre-registration plus discretionary institution-led shortlisting concentrates gatekeeping power over market entry in administrative bodies, creating a single point at which incumbents can lobby to raise entry barriers and exclude rivals.",
+      "mechanism": "When access to bidding runs through a compulsory registry and through shortlists an institution constructs itself, the control points that determine who can compete are administrative rather than market-based. Incumbents have a concentrated interest in shaping registration requirements and shortlist criteria to exclude entrants, while entrants are diffuse and poorly organised, the classic asymmetry that produces capture. The value of influencing the gatekeeper rises with the size of the contracts flowing through it.",
+      "evidence": [
+        {
+          "citation": "Stigler, G.J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes that incumbents seek to use licensing and entry controls administered by the state to restrict competitive entry to their own benefit."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A market-design economist would counter that a central registry lowers verification and transaction costs and can widen access by making supplier information transparent, and that pre-qualification is efficient for complex, high-value procurement. The competing view is that centralisation reduces rather than raises capture risk by standardising and publishing eligibility.",
+      "direction": "The provision does too little to constrain administrative gatekeeping: it grants entry-control and shortlisting authority without specifying independently reviewable, objective criteria that would limit its use as a barrier to entry."
+    },
+    {
+      "provision_anchor": "Regulation 41(2)(b), p. 42 and 44(3), p. 45: gateway review for major and high-value/high-risk projects 'may include an official representing the Public Procurement Office or relevant provincial treasury', and the review team reviews specifications, verifies committee members and conducts due diligence before award.",
+      "provision": "For large and high-risk infrastructure projects, an independent multi-disciplinary team reviews the specifications, the integrity of the bid committee and the shortlisted bidders before award, but the participation of an official from the central procurement authority in that team is optional rather than required.",
+      "method": "strategic",
+      "claim": "Making external oversight of the highest-value, highest-risk projects discretionary rather than mandatory leaves the projects with the largest rents subject to review teams that the procuring institution itself assembles, weakening the credibility of the control precisely where capture incentives are strongest.",
+      "mechanism": "The projects flagged as high-value and high-risk are those where the expected gains from capture are greatest, so they are exactly where independent scrutiny matters most. Permitting, rather than requiring, an external authority to sit on the review team allows an institution facing capture to constitute a review that is nominally independent but locally selected. The oversight mechanism is therefore weakest at the point of maximum temptation, an inversion of the intensity of monitoring that deterrence requires.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-administration or fiscal economist may argue that mandatory central participation in every large review would overload a thin central office and slow delivery, and that local multi-disciplinary review is adequate where the central body faces capacity constraints. The competing view is that scarce oversight capacity should be triaged, not universally imposed.",
+      "direction": "The provision does too little to guarantee external oversight of the riskiest projects: it makes central-authority participation optional where mandatory independent presence would better match monitoring to the value at stake."
+    },
+    {
+      "provision_anchor": "Regulation 15(1)(a)(i), p. 20 and 16(4)(a), p. 22: framework agreements and transversal term contracts permitting call-offs 'without secondary competition between suppliers' in accordance with call-off criteria stipulated in the agreement.",
+      "provision": "A public body may place repeat orders against a framework or transversal term contract without any further competition between the listed suppliers, relying solely on the call-off criteria fixed when the framework was originally established.",
+      "method": "strategic",
+      "claim": "Long-lived framework panels awarded without secondary competition convert a single upfront award into a durable stream of contracts, greatly increasing the prize from winning the framework and the incentive to invest in capturing the original selection.",
+      "mechanism": "When call-offs occur without renewed competition, the entire value of a multi-year purchasing stream is decided at the moment the panel is composed. This raises the stakes of the initial award and therefore the resources rent-seekers will devote to influencing it, while removing the ongoing price discipline that repeated competition would supply. Panels also risk ossifying the supplier base, foreclosing entrants for the duration of the framework.",
+      "evidence": [
+        {
+          "citation": "Albano, G.L., & Sparro, M. (2010), 'Flexible Strategies for Centralized Public Procurement', Review of Economics and Institutions 1(2).",
+          "supports": "Analyses framework agreement design and shows that call-off arrangements without secondary competition trade off aggregation savings against reduced ongoing price discipline and entry."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A market-design economist would emphasise that direct call-offs cut transaction costs and deliver economies of scale, and that mandatory secondary competition on every order can be wasteful for standardised, recurrent needs. The competing view is that the aggregation benefits outweigh the loss of repeated competition for routine categories.",
+      "direction": "The provision does too little to preserve ongoing competition over the life of a framework: it permits repeat awards with no secondary competition, concentrating a long revenue stream in a single capturable decision."
+    }
+  ]
+}

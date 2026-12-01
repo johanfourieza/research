@@ -1,0 +1,62 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "indpolicy",
+  "flags": [
+    {
+      "provision_anchor": "Section 2b, p.9 and Section 5d, p.23: 'the South African Renewable Energy Masterplan (SAREM) puts forward a clear plan on how to develop the renewable energy components industry by building renewable energy and storage value chains, through localisation drives on both the public and private sector markets'; 'Industrial policy will include beneficiation of critical transition minerals, ensuring national employment creation and participating in ... green global value chains.'",
+      "provision": "The government commits to developing a domestic renewable energy and storage components industry through local-content requirements applied to both public and private procurement, coupled with a policy of beneficiating critical transition minerals domestically rather than exporting them raw.",
+      "method": "opportunity",
+      "claim": "Local-content mandates and forced domestic beneficiation raise the effective cost of the renewable build-out and may slow decarbonisation while transferring rents to protected component producers, without evidence the learning effects justify the premium.",
+      "mechanism": "Local-content requirements act as an implicit tax on imported components, raising the unit cost of the 36 GW renewable capacity the plan targets and thereby raising the cost per tonne of abatement. Because the same subsidised finance and fiscal space must now cover both a decarbonisation objective and an industrial-development objective, the two goals compete for scarce resources, and the mitigation target can be delayed or made more expensive. Beneficiation mandates similarly divert minerals into domestic processing that may lack scale or comparative advantage, sacrificing export revenue unless genuine learning-by-doing lowers costs over time.",
+      "evidence": [
+        {
+          "citation": "Rodrik, D. (2004), 'Industrial Policy for the Twenty-First Century', CEPR Discussion Paper / Harvard KSG working paper.",
+          "supports": "Sets out the case that industrial policy can be justified by learning externalities but requires disciplined, contingent support with exit; absent such design, protection generates static costs without dynamic gains."
+        },
+        {
+          "citation": "Hufbauer, G.C., Schott, J.J., Cimino-Isaacs, C., Vieiro, M. and Wada, E. (2013), 'Local Content Requirements: A Global Problem', Peterson Institute for International Economics.",
+          "supports": "Documents that local-content requirements typically raise procurement costs and reduce deployment volumes, with net welfare losses in most reviewed cases."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and green-industrialisation economists would counter that first-mover learning effects, agglomeration economies and employment co-benefits in a high-unemployment economy can justify temporary protection, and that the fiscal cost buys structural transformation rather than pure deadweight loss. A climate economist might also argue the emissions objective and the jobs objective are complementary if localisation secures political durability for the transition. The disagreement turns on whether the learning externality is large and realisable within the protection window.",
+      "direction": "Does too much industrial targeting bundled into a climate instrument: it attaches localisation and beneficiation conditions to procurement without specifying performance benchmarks, sunset clauses, or cost ceilings that would discipline the rent created."
+    },
+    {
+      "provision_anchor": "Section 6, p.21 and p.23: 'access four times this amount annually by 2030 (USD 8 billion, R120 billion)'; 'For each US dollar raised in public climate finance, 3 to 10 additional US dollars are raised from private sources'; Section 5c, p.20: 'The extent to which South Africa can achieve these mitigation targets, and particularly the lower range, relates to support that developed countries continue to provide and mobilise.'",
+      "provision": "The achievement of the more stringent end of the emissions-reduction target range is made explicitly conditional on receiving roughly USD 8 billion per year of international climate finance by 2030, which the plan assumes will leverage three to ten times that amount in private co-finance.",
+      "method": "strategic",
+      "claim": "Conditioning ambition on external finance that is outside the government's control creates a soft budget constraint and a strategic incentive to underperform, while the assumed public-to-private leverage ratio is optimistic and unverified.",
+      "mechanism": "Making the binding target contingent on external subsidy transfers means the domestic policy effort required is state-contingent on a variable the government does not command, which weakens the commitment value of the target and provides a ready-made attribution for non-delivery. The stated 3-to-10x private leverage multiplier is treated as a planning parameter, but mobilisation ratios of that magnitude are rarely observed for adaptation and grant-scarce contexts, so the financing plan may be built on an overstated multiplier. If the leverage fails to materialise, the external constraint on subsidy binds and the lower target range becomes unreachable without domestic fiscal substitution that is not budgeted.",
+      "evidence": [
+        {
+          "citation": "OECD (2023), 'Climate Finance Provided and Mobilised by Developed Countries in 2013-2021', OECD Publishing.",
+          "supports": "Reports that private climate finance mobilised per unit of public finance has typically been well below the higher end of leverage claims and is especially low for adaptation, undercutting a uniform 3-10x assumption."
+        },
+        {
+          "citation": "Kornai, J., Maskin, E. and Roland, G. (2003), 'Understanding the Soft Budget Constraint', Journal of Economic Literature 41(4).",
+          "supports": "Establishes how contingent external funding and bailout expectations weaken effort incentives and commitment, the mechanism by which finance-conditional targets can dilute domestic mitigation effort."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A distributional-equity or development economist would argue the conditionality is legitimate: under common-but-differentiated-responsibilities the marginal abatement cost genuinely exceeds domestic capacity, and refusing to condition would either overstate deliverable ambition or force regressive domestic costs. A public-finance specialist might add that stating the finance gap transparently is preferable to a hidden contingent liability. The disagreement is whether conditionality reflects a real external constraint or supplies a strategic excuse.",
+      "direction": "Does too little to specify domestic fallback measures and too much to rely on an optimistic mobilisation multiplier: the ambition floor is left dependent on uncertain external rents rather than anchored in enforceable domestic instruments."
+    },
+    {
+      "provision_anchor": "Section 5, Table 2, p.18: '2026-2030 ... range from 350-420 Mt CO2 eq in 2030'; '2031-2035 ... range from 320-380 Mt CO2 eq in 2035'; p.20: 'how our mitigation targets are achieved is our prerogative to adjust, some domestic mitigation measures are elaborated in ICTU'.",
+      "provision": "The emissions targets are set as wide ranges for each five-year period, and the government retains full discretion over which specific policies and measures it will use to hit them, with those measures not themselves forming binding commitments.",
+      "method": "incentives",
+      "claim": "Wide target ranges combined with unspecified, discretionary instruments create weak and uncertain price and quantity signals to firms, blunting the investment response that industrial decarbonisation requires.",
+      "mechanism": "Firms making long-lived capital decisions in energy-intensive sectors respond to the expected stringency and credibility of the constraint, not to a headline range whose lower bound is contingent and whose instruments are left open. A 70 Mt-wide range (350-420) and undefined policies-and-measures mean the marginal firm cannot infer a reliable carbon price path or a binding quantity, so investment in abatement and in nascent green value chains is deferred until the signal sharpens. This undercuts the very localisation and beneficiation ambitions elsewhere in the plan, which depend on predictable demand for domestic green inputs.",
+      "evidence": [
+        {
+          "citation": "Weitzman, M.L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).",
+          "supports": "Formalises how the choice and precision of the control instrument determines the efficiency and clarity of the signal to firms; an imprecise range delivers neither a clear price nor a clear quantity."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A macro or political-economy economist would defend the range as appropriate hedging under the genuine geopolitical and inventory uncertainty the document itself flags, arguing that a falsely precise target would be less credible. An environmental economist might note that the accompanying Carbon Tax Act and IRP already supply the missing price signal, so the NDC range need not carry it. The disagreement is whether the surrounding instruments compensate for the range's imprecision.",
+      "direction": "Does too little to sharpen the investment signal: the range is wide and the enabling policies are explicitly non-binding, so the demand certainty needed to justify targeted green-industrial investment is left underprovided."
+    }
+  ]
+}

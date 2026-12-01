@@ -1,0 +1,275 @@
+{
+  "policy_id": "chrome_export_2025",
+  "policy_summary": "The policy places chrome ore (tariff subheading 2610.00) under export control via a mandatory export-permit system administered by the International Trade Administration Commission, invoking section 6(1)(d) of the ITA Act. Its stated aim is to revive South Africa's declining chrome value chain and promote domestic beneficiation ('value addition close to source') by restricting raw ore exports. In effect it reallocates rents from upstream chrome-ore miners/exporters (who face restricted market access and depressed domestic prices) toward downstream ferrochrome smelters (who gain cheaper feedstock), while creating a discretionary permitting bureaucracy and interacting with the electricity-cost constraint cited as a driver of the decline.",
+  "panel": [
+    {
+      "subfield": "trade",
+      "reason": "Core instrument is an export restriction; brings comparative advantage, trade diversion, retaliation, WTO/GATT Article XI consistency, and global-value-chain effects."
+    },
+    {
+      "subfield": "indpolicy",
+      "reason": "This is textbook beneficiation-driven industrial policy; assesses rent creation, learning effects, targeting, and whether forced downstream processing delivers durable competitiveness."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Quantifies the price wedge, deadweight loss, and allocative distortion of shifting a mineral rent from miners to smelters; convened to diverge from the industrial-policy case for intervention."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "A discretionary permit-issuance system raises compliance cost, rules-versus-discretion, and administrative-burden questions central to how the control actually operates."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Permit discretion and rent reallocation invite lobbying and regulatory capture; assesses interest-group dynamics, credibility, and implementation political economy."
+    },
+    {
+      "subfield": "io",
+      "reason": "Examines how the restriction reshapes market structure, entry/exit and market power along a concentrated ore-to-ferrochrome chain, including monopsony effects on domestic miners."
+    },
+    {
+      "subfield": "energy",
+      "reason": "The policy itself names rising electricity costs as a binding constraint on smelting; energy specialist judges whether the export control can succeed given grid and power-price realities."
+    },
+    {
+      "subfield": "environ",
+      "reason": "Chrome is a depletable resource being 'strategically managed'; brings resource-rent, extraction-timing, and externality reasoning that may diverge from the pure trade view on optimal export policy."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 2: 'the Commission will establish a permit processing system for chrome ore ... prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit.' Read with s6(1)(d) of Act 71 of 2002.",
+      "provision": "Anyone wishing to export raw chrome ore must first apply for and obtain a permit from a national commission, and export without such a permit is prohibited. The stated aim is to keep more ore in the country for domestic ferrochrome processing.",
+      "subfields": [
+        "energy",
+        "environ",
+        "indpolicy",
+        "io",
+        "micro",
+        "trade"
+      ],
+      "method": "incentives",
+      "claim": "Restricting raw ore export lowers the domestic ore price below the world price, transferring resource rents from upstream miners to domestic smelters, reducing extraction of marginal deposits and upstream output and employment even as it subsidises downstream processing.",
+      "mechanism": "An export permit requirement functions as a quantitative restriction that segments the domestic ore market from the world market and cuts off the outside sales option, depressing the price miners receive at home relative to the export price. Ore that would have been sold at world prices is diverted domestically, shifting the domestic supply curve outward relative to domestic demand and lowering the price paid to miners, while smelters gain a cheaper input. Some ore profitable to mine at the world price becomes unprofitable at the suppressed domestic price, reducing extraction, output and employment upstream. The net effect is a redistribution of resource rents from mining to smelting rather than an unambiguous expansion of the whole value chain, and because the transfer is a pure redistribution rather than the correction of an externality it can generate deadweight loss equal to the value of mutually beneficial export trades foregone. If mining is a larger contributor to output and foreign exchange than the smelting sector it subsidises, the aggregate value at stake could be negative.",
+      "evidence": [
+        {
+          "citation": "OECD (2016), 'The Economic Impact of Export Restrictions on Raw Materials', OECD Publishing; and Korinek, J. & Kim, J. (2010), 'Export Restrictions on Strategic Raw Materials and Their Impact on Trade', OECD Trade Policy Working Paper No. 95.",
+          "supports": "Finds that raw-material export restrictions lower domestic prices, act as an implicit subsidy to downstream processors, reduce upstream output, and produce ambiguous or negative net welfare effects across the value chain."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Industrial-policy and development economists argue that the induced input subsidy to domestic beneficiation can be justified where downstream processing generates learning externalities, agglomeration, economies of scale, employment or higher locally retained value-added, so dynamic gains can exceed the static allocative loss and the rent transfer is the intended mechanism. Resource, environmental and price-theory economists counter that such infant-industry gains are rarely realised, that the subsidy tends to be capitalised as rent by incumbent smelters rather than reinvested, and that an actual externality should be priced directly rather than by suppressing the export price.",
+      "direction": "The measure does too much to suppress the domestic ore price and the incentive to mine, relative to the uncertain gain in downstream processing it is intended to induce."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: 'Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.' No allocation rule, volume cap, pricing, or transferability specified.",
+      "provision": "A national commission issues export permits for raw chrome ore once an application is properly completed and unspecified 'other requirements' have been met, but the notice sets no quantitative cap, no permit price or fee, no processing timeframe, no transferability rule and no eligibility criteria.",
+      "subfields": [
+        "energy",
+        "environ",
+        "indpolicy",
+        "io",
+        "micro",
+        "polecon",
+        "regulation",
+        "trade"
+      ],
+      "method": "mechanism",
+      "claim": "Because the permit regime leaves criteria, quantitative limits, pricing, tradability and processing times undefined, it converts a market allocation into discretionary gatekeeping that cannot deliver cost-effective allocation, invites rent-seeking and lobbying, raises compliance uncertainty and delay costs, and can raise barriers to entry that favour incumbents over smaller producers.",
+      "mechanism": "The economic effect of a permit regime depends entirely on its design parameters: whether it is a binding quota or a monitoring formality, how quickly permits are processed, and what discretionary conditions attach. A well-designed quantity instrument allocates a scarce right by auction or tradable market so the right flows to its highest-value user and the scarcity rent is revealed or captured publicly; case-by-case administrative issuance with no cap and no price gives the regulator no mechanism to equalise the marginal value of exports across applicants. When export rights are rationed by discretion, each permit carries a scarcity rent equal to the wedge between the world and domestic price, and firms expend real resources lobbying, queuing and building relationships to capture it, up to the full value of the rent. Undefined 'other requirements' and no stated timeframe leave exporters unable to price the regulatory cost, raise the risk premium on chrome-linked investment, and impose fixed compliance and delay costs that disproportionately deter smaller exporters and new entrants and can be applied unevenly.",
+      "evidence": [
+        {
+          "citation": "Weitzman, M. L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).",
+          "supports": "Establishes the framework for choosing and designing quantity versus price instruments; a quantity instrument without a defined cap or tradability cannot deliver cost-effective allocation."
+        },
+        {
+          "citation": "Krueger, A. O. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3): 291-303.",
+          "supports": "Shows that quantitative trade licence regimes generate rents whose competitive pursuit consumes real resources and can favour those able to capture licences, adding to the static trade distortion."
+        },
+        {
+          "citation": "Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3): 557-629.",
+          "supports": "Formal treatment of how the choice between ex ante rules and ex post discretion allocates decision costs and predictability, relevant to the undefined 'other requirements'."
+        },
+        {
+          "citation": "Anderson & van Wincoop (2004), 'Trade Costs', Journal of Economic Literature 42(3); and Djankov, Freund & Pham (2010), 'Trading on Time', Review of Economics and Statistics 92(1).",
+          "supports": "Establishes that administrative delay and non-tariff procedural costs materially reduce trade flows and that time-to-export is a quantifiable trade barrier."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law, public-economics and some trade and industrial-policy economists note that a Gazette notice inviting comment is an enabling instrument, that allocation rules, caps and fees may be specified in later regulations, and that discretion allows the administrator to respond flexibly to changing beneficiation and market conditions, so judging design completeness now is premature and rigid rules could misallocate under changing conditions. The competing view holds that the absence of any allocation principle even in outline is itself a material design gap that shapes investment during the comment period, and that flexibility without published criteria is indistinguishable from unpredictability, maximising discretionary rent and rent-seeking relative to an auctioned, tradable or rule-based licence.",
+      "direction": "The measure does too little on mechanism design, establishing a rationing power without the allocation rule, pricing, transferability, criteria or processing standards needed to make the restriction cost-effective and predictable."
+    },
+    {
+      "provision_anchor": "Section 2, page 1: decline 'attributed to a combination of binding constraints, including rising electricity costs, global market pressures and the unregulated export of raw chrome ore.' Section 1: intervention 'aimed at reviving South Africa's Chrome industry'.",
+      "provision": "The measure attributes the decline of the domestic chrome value chain jointly to rising electricity costs, global market pressures and unregulated raw ore export, and selects an export control as the remedy, an instrument that acts only on the ore-export channel.",
+      "subfields": [
+        "energy",
+        "environ",
+        "indpolicy",
+        "io",
+        "micro",
+        "trade"
+      ],
+      "method": "identification",
+      "claim": "The policy asserts that raw ore export is a cause of decline without evidence isolating it from the electricity cost and global demand constraints it also names, so the export control may target a symptom rather than the binding constraint, transferring rents to smelters and imposing upstream losses while leaving the actual cost driver untouched and the downstream objective unmet.",
+      "mechanism": "Ferrochrome smelting is among the most electricity-intensive industrial processes, with power typically representing a large share of conversion cost, so a smelter's viability depends chiefly on the delivered electricity tariff relative to competitors. Efficient policy assigns at least one independent instrument per independent distortion; an export restriction acts only on the ore-availability margin and cannot lower electricity tariffs or reverse global demand conditions. If the binding constraint is the electricity price rather than ore availability, restricting ore export lowers the domestic ore price but leaves the smelters' primary cost disadvantage untouched, so cheaper captive ore substitutes for rather than resolves the productivity problem, can prolong the survival of high-cost operations, and yields little corrective benefit while imposing full distortionary cost on the upstream mining sector. Correct identification of the binding constraint is a precondition for the chosen instrument to work.",
+      "evidence": [
+        {
+          "citation": "Baker, L., Newell, P. & Phillips, J. (2014), 'The Political Economy of Energy Transitions: The Case of South Africa', New Political Economy 19(6).",
+          "supports": "Documents the electricity-intensity of South African energy-intensive minerals processing and the role of the historically low, now-rising, industrial electricity tariff in the sector's competitiveness."
+        },
+        {
+          "citation": "Tinbergen, J. (1952), 'On the Theory of Economic Policy', North-Holland.",
+          "supports": "Establishes that achieving multiple independent policy targets generally requires at least an equal number of independent instruments; a single instrument cannot correct multiple distortions."
+        },
+        {
+          "citation": "OECD (2010), 'The Economic Impact of Export Restrictions on Raw Materials', OECD Trade Policy Studies.",
+          "supports": "Finds that export restrictions intended to promote downstream industry often do not achieve competitive downstream sectors and can sustain inefficient processing capacity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Trade and industrial-policy economists argue that in a value chain with multiple simultaneous constraints, relieving any one lever shifts margins toward domestic processing, that cheaper feedstock is a genuine partial offset that is additive to energy costs and can be pursued in parallel with electricity reform, and that the export control is one of several coordinated interventions so the electricity constraint may be addressed elsewhere in the package. The competing view holds that only the export control is legally enacted here while complementary measures are unspecified, that relieving a non-binding constraint yields little output response while imposing full distortionary cost upstream, and that without identifying the operative cause the instrument is mismatched to the diagnosed problem.",
+      "direction": "The measure does too little on the dominant cost drivers it itself names (electricity cost and global demand) and concentrates the entire intervention on a single, weaker margin."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: export permit condition under section 6(1)(d) of the ITA Act; Notice title placing chrome ore of 'tariff subheading 2610.00' under export control; Section 1 references 'value addition of raw minerals close to source of mining extraction.'",
+      "provision": "The measure imposes a binding permit requirement functioning as a quantitative export restriction on raw chrome ore in a jurisdiction that is a major world supplier of the commodity and is party to multilateral trade rules that constrain export restrictions.",
+      "subfields": [
+        "energy",
+        "indpolicy",
+        "micro",
+        "trade"
+      ],
+      "method": "strategic",
+      "claim": "As a dominant supplier, a unilateral quantitative export restriction may in the short run raise the world price and improve terms of trade, but it invites buyer substitution, inventory drawdown, supply diversification, recycling and possible trade-rule challenge that erode the intended price, volume and market-power benefit over time.",
+      "mechanism": "When a dominant exporter restricts supply, the short-run domestic price fall and world price rise create incentives for foreign buyers to accelerate substitution toward alternative sources, recycled stainless steel, or accumulated stockpiles, and for the largest buyers to invest in supply diversification, permanently shrinking the addressable export market. These dynamic responses attenuate the market power the restriction is designed to exploit, and the adjustment can be faster than the time needed to rebuild domestic smelting capacity, so a static analysis assuming fixed foreign demand overstates the durable benefit. Multilateral trade rules generally prohibit quantitative export restrictions except under narrow exceptions, exposing the measure to dispute.",
+      "evidence": [
+        {
+          "citation": "Korinek, J. & Kim, J. (2010), 'Export Restrictions on Strategic Raw Materials and Their Impact on Trade', OECD Trade Policy Working Paper No. 95.",
+          "supports": "Analyses how importing countries respond to export restrictions through substitution and diversification, dampening the exporting country's ability to sustain terms-of-trade gains."
+        },
+        {
+          "citation": "WTO Panel and Appellate Body Reports, China — Measures Related to the Exportation of Various Raw Materials (DS394/DS395/DS398, 2012) and China — Rare Earths (DS431, 2014).",
+          "supports": "Established that export quotas and restrictions on raw materials by a dominant supplier were inconsistent with WTO obligations and prompted accelerated substitution and diversification by importers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some resource and strategic-trade economists hold that South Africa's share of chrome ore reserves is large and geologically concentrated enough that short-run substitution is limited, so the country can sustain a durable terms-of-trade advantage and an optimal export tax could raise national welfare, making retaliation and diversion risks overstated. The competing view emphasises demand elasticity over reserve concentration, notes that other producing regions and recycling can expand at the higher price, and expects the market-power gain to erode as buyers adjust, imposing lasting losses on a small open economy dependent on the export.",
+      "direction": "The measure does too much to disrupt a dominant export position and too little to guard against the induced foreign substitution and trade-rule exposure that can erode long-run market share."
+    },
+    {
+      "provision_anchor": "Section 2, page 1: 'Cabinet has endorsed a coordinated intervention by government and industry stakeholders'; Section 3: reference to protecting the domestic 'Chrome value chain' and ferrochrome smelters; permit issued by the International Trade Administration Commission.",
+      "provision": "The export control is introduced as a coordinated intervention between government and named industry stakeholders to protect a domestic processing value chain, with permits allocated by a commission acting under a mandate that explicitly favours domestic smelters over exporters of unprocessed ore.",
+      "subfields": [
+        "polecon",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "A permit regime co-designed with and mandated to favour the concentrated downstream industry it protects is exposed to regulatory capture, whereby criteria and volumes are set to transfer rents toward the favoured processors rather than to serve the stated industrialisation objective.",
+      "mechanism": "Domestic ferrochrome smelters are a concentrated group with a large per-firm stake in cheaper captive ore, while ore exporters and foreign buyers are more dispersed and less able to organise. When policy is co-designed with and the permitting body is mandated toward one beneficiary group, capture theory predicts the instrument will be calibrated to transfer surplus to that group, and the concentrated beneficiaries gain a durable interest in maintaining and tightening the control. The absence of published allocation rules, conflict-of-interest safeguards, appeal mechanisms and countervailing representation for parties bearing the cost amplifies this exposure and allows allocation to drift toward whoever lobbies hardest rather than toward the industrialisation objective.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+          "supports": "Argues that regulation is frequently acquired by and operated for the benefit of the concentrated industry it affects, with entry and supply controls a common captured instrument."
+        },
+        {
+          "citation": "Olson, M. (1965), The Logic of Collective Action, Harvard University Press.",
+          "supports": "Explains why concentrated producer groups organise to obtain protective regulation while dispersed parties bearing the cost do not."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Proponents of coordinated industrial policy argue that consultation with the affected industry improves information and design quality, that deliberately tilting rents toward downstream beneficiation is the legitimate policy goal, and that 'capture' merely describes intended distributional design. The competing view is procedural: absent transparent criteria and arm's-length governance, the observed alignment between instrument and incumbent interest is indistinguishable from capture, and allocation drifts toward lobbying strength rather than the stated objective.",
+      "direction": "The measure does too little to insulate the instrument from the beneficiary industry, naming industry co-design and value-chain protection but providing no arm's-length governance, conflict-of-interest safeguards, published allocation formula, appeal mechanism or countervailing representation for the parties bearing the cost."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: 'The Minister may, by notice in the Gazette, prescribe that no goods ... may be exported ... except under the authority of ... a permit'; and the absence of any sunset, quantitative target, or review provision throughout the notice.",
+      "provision": "The export restriction is imposed by ministerial gazette notice under a broad enabling power, with no stated end date, no measurable performance target for the value chain, and no scheduled review of whether the control should continue.",
+      "subfields": [
+        "indpolicy",
+        "polecon"
+      ],
+      "method": "strategic",
+      "claim": "The absence of a commitment device such as a sunset clause, performance target, or scheduled review means the control is likely to persist regardless of results, because reversing it would remove rents from an organised beneficiary group and because protection without a credible termination condition tends to become permanent.",
+      "mechanism": "Trade restrictions create a constituency of protected firms whose continued profitability depends on the restriction remaining in place, giving them a strong incentive to resist removal. When export rights are rationed administratively, the scarcity rent attaches to the permit and firms lobby to obtain and retain it rather than to improve production. Without a pre-committed sunset or objective review trigger, government retains full discretion to renew indefinitely, and the political cost of removing protection from an organised group typically exceeds the diffuse benefit of removal, producing a ratchet in which temporary interventions become durable even if the initial revival rationale is not achieved. Protection without a credible termination condition tied to performance fails to internalise learning externalities.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. E., & Prescott, E. C. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+          "supports": "Establishes that discretionary policy without commitment mechanisms produces time-inconsistent outcomes, motivating pre-committed rules such as sunset provisions."
+        },
+        {
+          "citation": "Baldwin, R.E. (1969), 'The Case Against Infant-Industry Tariff Protection', Journal of Political Economy 77(3).",
+          "supports": "Argues that protection without a credible termination condition tied to performance fails to internalise learning externalities and tends to persist."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-capacity specialists and policymakers may favour flexibility to retain or lift the control as market conditions evolve over a rigid sunset that could expire during a downturn. The competing view is that credible, time-limited protection can itself improve outcomes by forcing adjustment, so the disagreement is about whether discretion or pre-commitment better serves even the policy's own stated revival aim.",
+      "direction": "The measure does too little to bind future discretion, granting an open-ended power with no sunset, no quantitative success metric, and no review trigger, favouring indefinite continuation over disciplined reassessment."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: permit system administered so that ore is retained for domestic smelters, a small and concentrated set of downstream buyers relative to many ore and tailings suppliers.",
+      "provision": "Raw chrome ore that can no longer be freely exported is channelled toward domestic ferrochrome producers, who are few in number relative to the many dispersed ore and tailings suppliers, strengthening the bargaining position of concentrated buyers.",
+      "subfields": [
+        "io"
+      ],
+      "method": "strategic",
+      "claim": "Concentrating ore purchases among a small number of domestic smelters facing a fragmented supply base, while removing the export outside option, creates conditions conducive to coordinated buyer behaviour and monopsonistic price suppression, without any accompanying safeguard on the price paid to producers.",
+      "mechanism": "Oligopsony coordination is easier when buyers are few, repeatedly interacting, and facing suppliers with limited outside options; removing the export alternative eliminates the most important outside option for ore producers. With the world market foreclosed, smelters need not compete against export demand and can more readily sustain a suppressed purchase price, whether through explicit coordination or tacit parallel conduct. The reduction in producers' bargaining outside option is the structural change that makes such conduct sustainable.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Some economists note that South Africa retains competition-law tools that can address collusive buyer conduct directly, so the structural risk need not be addressed through trade policy, and that ordinary competition among several smelters may keep the domestic price near a competitive level even absent coordination. The countervailing concern is that removing the export outside option is itself the structural change that makes coordinated monopsony sustainable, which trade policy has created without a safeguard.",
+      "direction": "The measure does too much to remove the outside option that disciplines domestic buyer conduct, without any accompanying safeguard against coordinated monopsony in the domestic ore market."
+    },
+    {
+      "provision_anchor": "COMMENTS, page 2: 'Comments should be submitted within four (04) weeks of the date of this notice.' PURPOSE/DISCUSSION reference a prior Cabinet decision (25 June 2025) already endorsing the control.",
+      "provision": "Affected parties are given four weeks to submit written comment on the export-control measure, and the consultation follows a Cabinet decision that has already endorsed placing chrome ore under export control, so consultation occurs after the substantive decision has been taken.",
+      "subfields": [
+        "regulation"
+      ],
+      "method": "identification",
+      "claim": "A four-week comment window following an already-endorsed Cabinet decision limits the evidentiary basis for calibrating the measure, raising the risk that permit design proceeds without adequate assessment of costs, effects, and the causal premise that unregulated ore exports rather than electricity costs or global prices drove the decline.",
+      "mechanism": "Sound regulatory design depends on gathering evidence about the magnitude of compliance costs, the elasticity of downstream investment to ore availability, and the counterfactual causes of the industry's decline before parameters are fixed. A short consultation window, positioned after the decision to control is already made, constrains the collection of firm-level data and reduces the chance that the causal claim is tested against alternatives, raising the probability that permit criteria are set on weak causal identification of the underlying problem.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Administrative-process economists may argue that the enabling statute contemplates ministerial discretion and that consultation on implementation detail after an in-principle decision is standard and efficient. The competing concern is that the background diagnosis attributes decline to multiple causes without evidence apportioning among them, and a compressed window positioned after the decision is unlikely to resolve which cause the instrument actually addresses or to calibrate permit parameters before the instrument is applied.",
+      "direction": "The measure does too little evidence-gathering and diagnosis: the consultation is too short and too late in the sequence to test the causal premise or calibrate permit parameters before the instrument is applied."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: case-by-case permit issuance for goods under tariff subheading 2610.00, 'exporters will be required to apply to the Commission for an export permit' prior to each exportation.",
+      "provision": "Every consignment of chrome ore intended for export requires an individual permit application to a national commission before shipment can proceed, adding an administrative approval step to each export transaction.",
+      "subfields": [
+        "regulation"
+      ],
+      "method": "opportunity",
+      "claim": "A case-by-case export permitting requirement imposes recurring compliance and administrative costs and processing delays that reduce the realised value of chrome exports independently of any intended quantity effect.",
+      "mechanism": "Permit application, documentation, and waiting time are direct compliance costs borne by exporters and administrative costs borne by the state, and they represent resources diverted from production. Where processing is slow or timing is uncertain, exporters face inventory carrying costs, missed shipping windows, and weaker contracting terms, all of which lower the net price received for ore even for exports that are ultimately approved. These deadweight losses are separate from, and additional to, any intended reduction in export volumes.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., Freund, C., and Pham, C.S. (2010), 'Trading on Time', Review of Economics and Statistics 92(1): 166-173.",
+          "supports": "Empirically links administrative delay at borders to reduced trade volumes, quantifying the cost of time-based procedural friction on exports."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists note that if the policy intent is precisely to reduce ore exports, compliance friction that discourages exports is a feature rather than a defect. The competing view is that friction imposes deadweight loss even on transactions the policy does not intend to block, and that a general or automatic permit design, periodic registration, or automatic permits with reporting would achieve the necessary monitoring at lower cost.",
+      "direction": "The measure does too much procedural burden per transaction, imposing a per-consignment permit that is more costly than lighter-touch alternatives, given that monitoring rather than case-by-case gatekeeping may be the underlying need."
+    },
+    {
+      "provision_anchor": "Section 1, page 1: intervention 'designed to improve the long-term viability and competitiveness of the Chrome value chain'; Section 3 references the beneficiation strategy along the value chain and 'value addition of raw minerals close to source of mining extraction.'",
+      "provision": "The measure treats the chrome value chain as a single national interest to be strengthened by shifting ore from raw export toward domestic ferrochrome production, redistributing value between upstream miners and downstream smelters.",
+      "subfields": [
+        "trade"
+      ],
+      "method": "incidence",
+      "claim": "The measure shifts income from ore-mining firms and their workers toward domestic smelters, and the incidence may fall on upstream employment and mining-region output even as it supports smelting, with certain upstream losses set against contingent downstream gains.",
+      "mechanism": "An export restriction lowers the domestic ore price, reducing mining margins, output and mining employment, while subsidising smelters through cheaper input access. The net employment and income effect depends on the relative labour intensity and viability of the two segments; if smelting cannot expand competitively because of the unaddressed energy constraint, upstream contraction is not offset downstream. Distributional incidence may therefore be regressive across the value chain rather than a simple gain to the industry as a whole.",
+      "evidence": [
+        {
+          "citation": "OECD (2014), 'Export Restrictions in Raw Materials Trade: Facts, fallacies and better practices'.",
+          "supports": "Finds that export restrictions transfer rents from upstream extractors to downstream processors and that anticipated downstream gains frequently fail to materialise, with net welfare and employment losses in several documented cases."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development economists focused on job creation may weight downstream manufacturing employment more heavily and view upstream rent loss as an acceptable transfer if beneficiation succeeds, treating the redistribution as justified where the downstream segment is viable. The competing view is that the incidence is asserted rather than demonstrated, that upstream losses are certain while downstream gains are contingent, and that the value chain is being treated as an undifferentiated whole.",
+      "direction": "The measure does too little to identify who bears the cost, imposing a certain transfer away from upstream miners toward uncertain downstream gains while treating the value chain as an undifferentiated whole."
+    }
+  ],
+  "disagreements": []
+}

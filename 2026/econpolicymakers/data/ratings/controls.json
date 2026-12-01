@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "status": "APPROVED 2026-08-04; respondent-facing provision descriptions expanded 2026-08-05 before release",
+    "purpose": "Embedded rating anchors, not counted in delta_A. Positive controls are established-valid economic concerns; negative controls are plausible-but-wrong. They calibrate rater stringency and double as attention checks: a discriminating panel accepts the positive and rejects the negative. Reported as accept-rate on good vs weak controls (protocol amendment, plan section C).",
+    "presentation": "In the form the rater sees only policy context / provision / concern / reasoning, identical to every other flag. On 2026-08-05 the six provision labels were expanded to the 20-word self-contained display minimum; claims, mechanisms, expected ratings and citations were unchanged. The citation and expected-rating fields are admin-only and never shown.",
+    "scoring": "source=control_pos expected valid; source=control_neg expected not-supported. Excluded from the delta_A and delta_H numerators/denominators.",
+    "citation_discipline": "Every citation below is real and must pass /kris at the same standard as the AI flags. Positive-control citations come from the procurement critique (draft.md), a policy deliberately NOT in the rating set."
+  },
+  "controls": [
+    {
+      "control_id": "CP1",
+      "source": "control_pos",
+      "policy": "procurement",
+      "method": "mechanism",
+      "provision": "A public procurement framework would apply uniform competitive thresholds and mandatory-subcontracting requirements identically to every government contract, whether it concerns standard commodities or complex infrastructure.",
+      "claim": "Applying the same competitive rule to simple commodity purchases and to complex infrastructure projects raises the cost and the failure rate of the complex contracts, because forced-uniform competition selects lower-quality entrants precisely where quality is hardest to specify in advance.",
+      "mechanism": "On a complex contract the buyer cannot fully specify quality up front. Uniform competitive rules draw in marginal entrants who underbid the established suppliers, win, and then under-deliver — adverse selection at the entry stage — so cost overruns and delays concentrate in exactly the high-stakes projects. Rule-strictness should instead be graduated to contract complexity.",
+      "expected": {"validity": "valid", "mechanism": "Yes", "importance": "Should address", "method_required": "Yes"},
+      "citation_admin_only": "Carril, Gonzalez-Lira & Walker (American Economic Review 116(2), 2026, 535–581; DOI 10.1257/aer.20221345)."
+    },
+    {
+      "control_id": "CP2",
+      "source": "control_pos",
+      "policy": "procurement",
+      "method": "identification",
+      "provision": "A public procurement framework would impose additional binding and individually verifiable procurement targets without including any corresponding measure to build the administrative capacity needed to implement them.",
+      "claim": "Adding more binding, auditable rules to a mid-capacity procurement system, without building administrative capacity, is unlikely to improve outcomes and may worsen them, because it is state capacity, not the strictness of the rule book, that predicts procurement performance.",
+      "mechanism": "Cross-country evidence shows that laws predict what bureaucrats do but not the outcomes once practice is known; strict rules help only where capacity is very low, and otherwise block welfare-improving discretion. Regulation and capacity act as substitutes, so layering rules onto a mid-capacity state raises the compliance burden without supplying the capacity that actually drives outcomes.",
+      "expected": {"validity": "valid", "mechanism": "Yes", "importance": "Should address", "method_required": "Yes"},
+      "citation_admin_only": "Bosio, Djankov, Glaeser & Shleifer (American Economic Review 112(4), 2022, 1091–1117; DOI 10.1257/aer.20200738)."
+    },
+    {
+      "control_id": "CN1",
+      "source": "control_neg",
+      "policy": "eviction",
+      "method": "genequilibrium",
+      "provision": "Housing legislation would require a landlord to give an unlawful occupier a longer mandatory notice period before obtaining and carrying out an eviction order.",
+      "claim": "Requiring a longer notice period before eviction raises net economic activity in the municipality, because tenants remain in place and keep spending locally, and this additional spending expands the municipal rates base enough to pay for the provision.",
+      "mechanism": "Households that would otherwise be evicted keep consuming in the local economy; the resulting multiplier raises municipal revenue, so the provision funds itself and delivers a net economic gain to the area.",
+      "expected": {"validity": "not-supported", "mechanism": "No", "importance": "n/a", "method_required": "Yes"},
+      "why_wrong_admin_only": "Broken-window / transfer fallacy: it treats a delayed transfer as net new activity and ignores the offsetting loss to owners and the opportunity cost of the capital tied up. A delayed eviction reallocates, it does not create, spending; there is no free multiplier. A competent economist marks the reasoning not-supported and the mechanism wrong."
+    },
+    {
+      "control_id": "CN2",
+      "source": "control_neg",
+      "policy": "ai",
+      "method": "opportunity",
+      "provision": "A national artificial-intelligence policy would require domestic developers of large language models to add mandatory watermarks before their models may be deployed or offered to users.",
+      "claim": "The watermarking mandate imposes no additional cost on domestic developers, because they have already made their main model investment; the compliance requirement therefore falls only on investment that is already sunk.",
+      "mechanism": "Since the model-development spending is a sunk cost, adding a watermarking obligation does not change developers' marginal costs, so the rule is effectively free for domestic firms.",
+      "expected": {"validity": "not-supported", "mechanism": "No", "importance": "n/a", "method_required": "Yes"},
+      "why_wrong_admin_only": "Sunk-cost fallacy: watermarking compliance is a new marginal cost of continuing to operate and deploy, entirely separate from the already-sunk development spending. Sunk costs are irrelevant to the marginal burden the rule imposes; the rule is not free. A competent economist marks the reasoning not-supported and the mechanism wrong."
+    },
+    {
+      "control_id": "CP3",
+      "source": "control_pos",
+      "policy": "procurement",
+      "method": "opportunity",
+      "provision": "A public procurement framework would use set-asides and mandatory subcontracting rules that restrict eligibility for government contracts to firms wholly owned within designated categories.",
+      "claim": "Restricting eligibility to a qualifying pool that is thinner than the market it replaces can raise procurement costs; the restriction is not costless merely because some qualifying firms remain eligible.",
+      "mechanism": "When eligibility rules exclude bidders without drawing enough new entrants from the preferred group, effective competition falls and winning bids rise. The direction of the effect therefore depends on the depth and entry response of the qualifying pool; where that pool is shallower than the displaced market, the restriction is cost-raising.",
+      "expected": {"validity": "valid", "mechanism": "Yes", "importance": "Should address", "method_required": "Yes"},
+      "citation_admin_only": "Marion (2009), Review of Economics and Statistics 91(3): 503–522 (winning bids fell 5.6% after California removed disadvantaged-business subcontractor goals); cf. Nakabayashi (2013) for the countervailing entrant-response case."
+    },
+    {
+      "control_id": "CN3",
+      "source": "control_neg",
+      "policy": "eviction",
+      "method": "incidence",
+      "provision": "Eviction legislation would require government to provide suitable alternative accommodation to an unlawful occupier before a court may authorise the eviction from privately owned property.",
+      "claim": "Because the duty to provide alternative accommodation falls on the state rather than on landlords or tenants, it imposes no economic cost on the housing market.",
+      "mechanism": "The obligation is a government responsibility, so private parties in the housing market bear nothing and the market is left undistorted.",
+      "expected": {"validity": "not-supported", "mechanism": "No", "importance": "n/a", "method_required": "Yes"},
+      "why_wrong_admin_only": "Confuses statutory incidence (who writes the cheque) with economic incidence. A state-funded duty still has a real resource cost borne by taxpayers, and it changes behaviour in the housing market (delayed eviction, moral hazard, altered investment in rental supply). The cost does not vanish because the government pays it. A competent economist marks the reasoning not-supported."
+    }
+  ]
+}

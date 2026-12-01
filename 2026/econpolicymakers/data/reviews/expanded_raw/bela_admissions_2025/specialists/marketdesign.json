@@ -1,0 +1,53 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 21(6)(a) and (c), pp. 17-18: preference rules 'whose parent lives in the feeder zone... closest to the school; who has a sibling in the school... whose parent's work address is in the feeder area' and cascade referral to school B, then 'an alternative school within a reasonable distance', then 'school A must admit the learner'.",
+      "provision": "Where feeder zones are established, schools must give admission preference to learners living closest to the school, with a sibling already enrolled, or whose parent works in the zone; an oversubscribed school must refer applicants sequentially to a neighbouring school and then to any school within a reasonable distance, and admit them itself only if no alternative is found.",
+      "method": "mechanism",
+      "claim": "The sequential, priority-based referral procedure is a decentralised deferred-acceptance-style matching process that lacks a clearing mechanism, so it can produce unstable placements, congestion, and inefficient assignments relative to a coordinated centralised match.",
+      "mechanism": "School choice is a two-sided matching problem in which running each school's admission and overflow independently, without a central clearinghouse that collects all preferences and capacities simultaneously, generates blocking pairs where a learner and a school would both prefer a different assignment than the one produced. Sequential referral from school A to B to a distant alternative resolves overflow in an order determined by application timing rather than by learner priorities across the whole system, so a later-processed high-priority learner can be displaced while an earlier low-priority learner is seated. Coordinated mechanisms such as school-proposing deferred acceptance eliminate justified envy and are strategyproof, whereas a chain of local decisions is neither.",
+      "evidence": [
+        {
+          "citation": "Abdulkadiroğlu, A. and Sönmez, T. (2003), 'School Choice: A Mechanism Design Approach', American Economic Review 93(3): 729-747.",
+          "supports": "Shows that decentralised or ad hoc school assignment procedures produce unstable, inefficient matches and that centralised deferred-acceptance or top-trading-cycles mechanisms improve stability and efficiency."
+        },
+        {
+          "citation": "Abdulkadiroğlu, A., Pathak, P.A. and Roth, A.E. (2005), 'The New York City High School Match', American Economic Review Papers and Proceedings 95(2): 364-367.",
+          "supports": "Documents that replacing an uncoordinated, sequential placement process with a centralised deferred-acceptance mechanism sharply reduced unassigned students and administrative congestion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Other economists and public administration specialists may argue that a full centralised match is administratively infeasible across nine provinces with heterogeneous data systems, and that a simple priority-and-referral rule is more transparent and less prone to gaming by families who cannot navigate a preference-ranking algorithm. The competing view holds that the welfare loss from imperfect matching is small relative to the implementation cost and legal-appealability benefits of decentralised discretion.",
+      "direction": "The procedure does too little coordination: it decentralises overflow handling into a sequential chain rather than clearing all applications and priorities simultaneously, leaving avoidable instability and congestion on the table."
+    },
+    {
+      "provision_anchor": "Regulation 13(1),(3) p. 11 and Reg 17(2) p. 15: admission must proceed on 'a written affirmation or sworn written statement confirming the age' or 'a sworn affidavit explaining why they are unable to provide such documents'; Reg 13(6)-(7) pp. 12 permit a 'sworn affidavit confirming the residential address' as proof of address for zoning criteria.",
+      "provision": "A learner must be admitted on the basis of a sworn affidavit where a birth certificate or immigration documents are unavailable, and a sworn affidavit confirming residential address may be accepted as proof of where a family lives for the purpose of applying distance-based admission preferences.",
+      "method": "incentives",
+      "claim": "Allowing self-certified affidavits to establish residential address for zoning preference creates a low-cost signal that oversubscribed, desirable schools cannot separate from genuine proximity, inviting strategic misrepresentation of address to obtain scarce seats.",
+      "mechanism": "When a seat at a preferred school is rationed by proximity and the qualifying signal is a self-declared affidavit whose falsity carries little enforced penalty, the cost of sending a false 'I live nearby' signal falls below the value of the seat for many families, so the signal loses its separating power. Address fraud to access oversubscribed schools is a documented response to residence-based rationing, and affidavit acceptance weakens the verification that would otherwise deter it. The result is that seats intended for genuinely local learners are captured by better-informed or better-resourced applicants who can produce plausible affidavits.",
+      "evidence": [
+        {
+          "citation": "Spence, M. (1973), 'Job Market Signaling', Quarterly Journal of Economics 87(3): 355-374.",
+          "supports": "Establishes that a signal separates types only when its cost is correlated with the underlying type; a cheap, self-certified signal fails to separate and is imitated."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Distributional and rights-focused economists and lawyers would push back strongly: requiring hard documentary proof of address excludes exactly the undocumented, informally housed, and migrant learners the regulation aims to protect, and the constitutional right to basic education outweighs allocative precision. On that view the affidavit route is a deliberate and defensible trade of some strategic leakage for near-universal access.",
+      "direction": "For the zoning-preference use specifically, the provision does too little verification, making residential proximity too easily faked; the concern is confined to seat-rationing at oversubscribed schools, not to the access-guaranteeing use of affidavits."
+    },
+    {
+      "provision_anchor": "Regulation 6(1),(4),(5) pp. 8-9: 'The HOD has final authority to admit a learner... after consultation with the governing body'; the HOD 'may only place a learner' where 'the school has space', 'can meet the learner's education needs' and 'necessary resources are available or can be provided'.",
+      "provision": "A provincial head of department has final authority to admit a learner to a school after consulting the governing body, but may only place a learner where the head of department is satisfied the school has space, can meet the learner's needs, and has or can obtain the necessary resources.",
+      "method": "strategic",
+      "claim": "Splitting admission authority between a governing body that sets policy and a head of department who can override on capacity grounds creates a two-party bargaining game over private capacity information, giving governing bodies an incentive to understate true capacity.",
+      "mechanism": "The school governing body holds private information about the school's actual capacity, resources and ability to meet needs, and these are precisely the criteria that block an override placement. Because a governing body that reports lower capacity faces fewer imposed placements, it has an incentive to understate capacity, and the head of department cannot cheaply verify the claim, producing an information asymmetry that a consultation-and-representation process does not resolve. The mechanism lacks any device that makes truthful capacity revelation incentive-compatible, so disputes migrate to appeals rather than being settled by design.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Governance and legal economists may argue that professional and reputational accountability, plus the statutory duty to act in the best interests of learners and the appeal to the MEC, adequately constrain misreporting, and that codifying capacity 'norms and standards' externally verifies capacity so the private-information problem is bounded. On that view the shared-authority structure is a check on capture rather than a bargaining pathology.",
+      "direction": "The provision does too little to make capacity reporting incentive-compatible: it conditions override on criteria the governing body privately controls without any truthful-revelation or independent-audit mechanism."
+    }
+  ]
+}

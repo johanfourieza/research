@@ -1,0 +1,49 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "micro",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3, para 34 (pg. 14), quoting ITA Section 13: \"In cases where the spectrum is not fully utilised by the licensee within five (5) years of issuance of the Radio Frequency Spectrum Licences, the Authority will initiate the following process for the Licensee: to share unused spectrum in all areas to ECNS licensees...\"",
+      "provision": "A holder of a spectrum licence that has not fully used its assigned spectrum within five years of issuance must share the unused portion with other network licensees, who may combine the shared spectrum to serve local and rural connectivity needs.",
+      "method": "incentives",
+      "claim": "A use-it-or-share-it rule triggered at five years distorts the incentive to acquire and hold spectrum at its highest-value use, because a licensee facing forced sharing of underused spectrum will either hoard through nominal token deployment or bid less at auction, reducing the price signal that guides spectrum to its most valuable use.",
+      "mechanism": "Spectrum acquired at auction is valued for its option to deploy as demand and technology mature; a forced-sharing trigger caps the upside of holding spectrum idle while demand builds, which lowers the expected marginal value of the licence and therefore the willingness to pay. Faced with the trigger, a licensee's best response is either defensive minimal deployment to defeat the 'not fully utilised' test, or reduced bidding, both of which weaken the auction as a mechanism for allocating spectrum to the highest-value user. The rule substitutes an administrative utilisation test for the market test that the document itself endorses as the route to efficient use.",
+      "evidence": [
+        {
+          "citation": "Coase, R.H. (1959). 'The Federal Communications Commission.' Journal of Law and Economics, 2, 1-40.",
+          "supports": "Establishes that spectrum is allocated most efficiently through tradable property rights and price signals rather than administrative use-based tests, which is the benchmark against which a use-it-or-share-it trigger distorts holding and bidding incentives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A market-design economist would push back: absent secondary trading and given genuine hoarding to foreclose rivals, a use-or-share obligation can raise allocative efficiency by moving idle spectrum to active users, and the empirical record on hoarding is contested. The disagreement turns on whether observed non-use reflects strategic warehousing or rational staging of investment as demand and equipment ecosystems mature.",
+      "direction": "The provision does too much administrative reallocation and too little to preserve the price signal; a bright-line five-year trigger without a defined 'full utilisation' standard risks penalising efficient staged deployment and depressing auction valuations."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 35 (pg. 14), quoting ITA Section 12.3: \"A Licensee assigned spectrum through this auction process is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons... The Licensee assigned spectrum... shall be required to submit... business plans to ensure that the MVNOs are sustainable for the period of 3 years.\"",
+      "provision": "A licensee that acquires spectrum at auction must provide wholesale open access to mobile virtual network operators that are majority-owned by historically disadvantaged persons, and must submit business plans demonstrating that these operators will be commercially sustainable for three years.",
+      "method": "incidence",
+      "claim": "A mandatory open-access obligation attached as a licence condition operates as an implicit tax on the spectrum licence whose economic incidence falls partly on the mandated wholesale price and partly on the auction price bidders are willing to pay, with an uncertain distribution of the resulting surplus between the host operator, the entrant, and end users.",
+      "mechanism": "An obligation to host third parties at regulated or negotiated wholesale terms reduces the net value of the spectrum to the winning bidder, lowering the auction bid by roughly the present value of the obligation's cost; the state thereby forgoes auction revenue equal to the transferred rent. Whether the transferred rent reaches consumers as lower retail prices depends on downstream competition among the hosted entrants, and a sustainability-plan requirement inserts the regulator into the wholesale price-setting margin. The concern is that the incidence is opaque: the burden may be shifted forward to retail prices or backward to reduced fiscal receipts rather than delivering the intended distributional gain.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory or development economist would argue that where entry barriers and vertical foreclosure are severe, a mandated open-access remedy can raise consumer surplus and correct a market failure that a pure auction leaves unaddressed, so the 'implicit tax' framing understates the offsetting efficiency gain. The disagreement is about whether the host market is competitive enough for voluntary wholesale access to emerge without mandate.",
+      "direction": "The provision does too little to specify the wholesale pricing basis, leaving the incidence of the obligation indeterminate; without a defined access-pricing rule the transfer may dissipate in bargaining rather than reach end users or the fiscus."
+    },
+    {
+      "provision_anchor": "Section 10.1, para 183.2 and Section 10.2, para 185 (pg. 47), on coverage lots: \"there was a 'coverage lot', which had a lower reserve price in return for a higher network coverage requirement. However, this lot remained unsold, possibly due to overly onerous coverage requirements, or due to the lower activity points associated with this lot.\"",
+      "provision": "To extend mobile broadband into underserved rural areas, spectrum may be offered in dedicated lots that carry a reduced reserve price in exchange for elevated network coverage obligations imposed on the acquiring operator.",
+      "method": "opportunity",
+      "claim": "Bundling a below-market reserve price with heavy coverage obligations misprices the opportunity cost of the spectrum and the coverage mandate, and the previous coverage lot going unsold indicates the discount did not offset the expected loss from serving low-density areas at a loss.",
+      "mechanism": "A rational bidder compares the reserve discount against the present value of the mandated build-out in sparsely populated areas; when the discount is smaller than the negative net revenue of the obligation, the lot is worth less than its reserve and clears at zero demand. The unsold lot is direct evidence that the implicit subsidy embedded in the price discount was set below the marginal cost of the coverage obligation, so the instrument neither released spectrum nor delivered coverage. Setting the discount and the obligation as a fixed bundle rather than separating the coverage subsidy from the spectrum price prevents the market from revealing the true cost of rural service.",
+      "evidence": [
+        {
+          "citation": "Independent Communications Authority of South Africa (2025). Second Draft IMT Roadmap 2025, Government Gazette Notice 3712 of 2025, para 185, pg. 47.",
+          "supports": "Records that the 2022 coverage lot remained unsold, providing direct observation that the bundled discount-plus-obligation was priced below bidder valuations."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A universal-service or development economist would argue that coverage obligations internalise a genuine externality of connectivity and that the correct response to an unsold lot is to recalibrate the discount, not to abandon coverage mandates in favour of pure-revenue auctions that leave rural areas unserved. The disagreement is over whether the market price of rural coverage reflects its full social value.",
+      "direction": "The provision does too little to unbundle the coverage subsidy from the spectrum price; combining them in one lot obscures the marginal cost of rural coverage and, on the evidence, sets the implicit subsidy too low to clear."
+    }
+  ]
+}

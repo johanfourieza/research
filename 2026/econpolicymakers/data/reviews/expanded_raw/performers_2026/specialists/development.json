@@ -1,0 +1,56 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "GN R.7020, para 1 (Sections 20 to 25 of BCEA: leave entitlements) and para 2 (National Minimum Wage Act) and para 4 (LRA s198B(10)(a)); p.1-2. Deems 'all performers in the performance of advertising, artistic and cultural activities as employees' for these statutory obligations.",
+      "provision": "Everyone hiring performers for advertising, artistic and cultural work must treat those performers as employees who are entitled to paid leave, minimum wage, written contracts and severance, even where the work is short, project-based or a single engagement.",
+      "method": "incentives",
+      "claim": "Imposing the full fixed cost of formal employment on short, irregular creative engagements creates an incentive to reduce the number of formal engagements or push activity further into unrecorded informal arrangements, harming the workers the measure targets.",
+      "mechanism": "When the cost of hiring formally rises through mandated leave, minimum wage and severance, engagers facing thin margins and irregular project budgets respond at the margin by hiring fewer performers, substituting toward capital or amateur labour, or transacting entirely off the books. In a sector already dominated by informal, gig-based relationships, the marginal engagement is highly price-sensitive, so a reclassification that raises per-engagement cost can lower formal employment rather than convert informal work into protected work. The result may be a smaller formal segment coexisting with a larger unregulated one.",
+      "evidence": [
+        {
+          "citation": "Kugler, A. and Kugler, M. (2009), 'Labor Market Effects of Payroll Taxes in Developing Countries: Evidence from Colombia', Economic Development and Cultural Change, 57(2).",
+          "supports": "Finds that raising the non-wage cost of formal employment in a developing economy reduces formal employment and can push workers into informality."
+        },
+        {
+          "citation": "La Porta, R. and Shleifer, A. (2014), 'Informality and Development', Journal of Economic Perspectives, 28(3).",
+          "supports": "Documents that raising the regulatory cost of formal firms in developing economies is associated with persistence and expansion of informal activity rather than formalisation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "evidence_strength_note": null,
+      "disagreement": "Labour economists focused on standard-setting argue that reclassification corrects genuine misclassification of dependent workers and that the demand response is small where engagers already exercise employer-like control, so protections mostly transfer surplus rather than destroy jobs. A development economist emphasising informality margins would counter that where the outside option is unrecorded cash work, the incidence falls on quantity of formal engagements rather than on protection quality.",
+      "direction": "Does too much by applying the full standard-employment cost package uniformly to engagements that may be single-day or single-project, without a threshold or graduated regime that would limit displacement into informality."
+    },
+    {
+      "provision_anchor": "GN R.7020, para 3 (Compensation for Occupational Injuries and Diseases Act) and para 1 (Sections 31 to 35: record-keeping, payslips, deductions); p.1-2.",
+      "provision": "Anyone engaging performers in these sectors must register and comply with occupational injury compensation obligations and maintain formal payroll records, payslips and deduction accounting for each performer treated as an employee.",
+      "method": "mechanism",
+      "claim": "Enforcement depends on administrative capacity to monitor a dispersed, project-based, frequently informal workforce, and without it the obligations bind only on already-compliant formal firms while the informal majority remains untouched.",
+      "mechanism": "Extending statutory protections creates obligations only to the extent that a labour inspectorate and compensation fund can identify engagers, verify who is a deemed employee, and enforce registration. Creative-sector engagements are numerous, short and dispersed, which raises the per-case cost of detection far above that for a fixed workplace. Where inspection capacity is thin, the binding constraint is monitoring rather than the legal rule, so the rule differentially raises costs on visible formal producers while informal engagers escape, distorting competition and weakening the intended coverage.",
+      "evidence": [
+        {
+          "citation": "Ronconi, L. (2010), 'Enforcement and Compliance with Labor Regulations in Argentina', Industrial and Labor Relations Review, 63(4).",
+          "supports": "Shows that labour-standard compliance in developing economies is driven by enforcement intensity, and that weak inspection capacity leaves formal rules non-binding for much of the workforce."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "evidence_strength_note": null,
+      "disagreement": "Some argue that a clear deeming rule reduces classification disputes and thereby lowers enforcement cost per case, and that even partial enforcement raises the floor for the workers who do come into scope. The competing development view is that selective enforcement against visible firms generates allocative distortion and does little for the informal majority the measure names as vulnerable.",
+      "direction": "Does too little on the implementation and state-capacity dimension: it creates obligations without specifying the monitoring, registration or inspection mechanism needed to make coverage effective for a dispersed workforce."
+    },
+    {
+      "provision_anchor": "GN R.7020, p.2: 'This intention arises from widespread evidence and stakeholder representations indicating that performers in these sectors often operate under conditions characteristic of employment relationships...'",
+      "provision": "The justification for reclassifying all performers as employees rests on a stated finding that performers in these sectors often work under employment-like conditions such as fixed hours and supervision.",
+      "method": "identification",
+      "claim": "The blanket deeming rests on a generalised characterisation rather than on evidence identifying which engagements are genuinely employment-like, so the rule is likely to be both over- and under-inclusive relative to its stated rationale.",
+      "mechanism": "The rationale asserts that performers 'often' work under employer control, but 'often' is not a criterion that identifies the affected population; the measure then applies to 'all performers' regardless of the actual degree of control or economic dependence in a given engagement. Without a test that distinguishes dependent contractors from genuinely independent ones, the rule extends employee costs to independent operators who bear their own commercial risk while potentially still missing dependent workers outside the named sectors. The credibility of the intervention's benefit rests on evidence about the distribution of working conditions that is not presented.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "evidence_strength_note": null,
+      "disagreement": "Labour lawyers and some economists hold that bright-line deeming is deliberately preferable to case-by-case tests because it removes costly classification litigation and closes avoidance channels, accepting some over-inclusion as the price of administrability. A development economist prioritising targeting would counter that a blanket rule without a dependency criterion misallocates protection and cost relative to the stated vulnerability rationale.",
+      "direction": "Does too little on targeting: it substitutes a categorical sector label for a criterion identifying economically dependent performers, so protection and cost are not aligned with the vulnerability the measure invokes."
+    }
+  ]
+}

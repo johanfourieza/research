@@ -1,0 +1,55 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "digital",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 3(1)-(2), pp. 6-7: 'No person, other than an authorised crypto asset service provider, may buy, sell, borrow, or lend any crypto assets ... in an amount or with a value in excess of a determined threshold, to any person other than an authorised crypto asset service provider ... except with the permission of the National Treasury'; definition of 'authorised crypto asset service provider', p. 1.",
+      "provision": "Anyone buying, selling, borrowing or lending crypto assets above a set value must transact through a state-authorised crypto asset service provider or obtain individual permission, and providers may only perform the specific actions for which they are authorised. Crypto trades outside the authorised-provider channel above the threshold are prohibited.",
+      "method": "incentives",
+      "claim": "Because crypto asset transfers can occur peer-to-peer across borders without any domestic intermediary, routing all above-threshold activity through licensed local providers creates strong incentives to migrate to non-custodial wallets, foreign exchanges and decentralised protocols that the licensing regime cannot reach.",
+      "mechanism": "Crypto assets are natively transferable on distributed ledgers between self-hosted wallets, so the binding constraint on evasion is not a domestic gatekeeper but the user's access to a foreign or decentralised venue. When a licensing wall raises the cost of the compliant channel while the technical substitute remains one click away, activity relocates to the uncontrolled substitute rather than being suppressed, and the observable domestic market shrinks even as underlying flows continue. This is the standard behavioural response where the regulated node is not a genuine chokepoint in the network.",
+      "evidence": [
+        {
+          "citation": "Auer, R. and Claessens, S. (2018), 'Regulating cryptocurrencies: assessing market reactions', BIS Quarterly Review, September 2018.",
+          "supports": "Documents that crypto asset prices and activity react to regulatory announcements primarily by shifting across jurisdictions and venues rather than disappearing, consistent with substitution toward less-regulated channels."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A monetary or open-macro economist may argue that most South African crypto users still rely on custodial on- and off-ramps to convert to and from rand, so licensing those ramps captures the economically material flows even if peer-to-peer transfers escape. On that view the leakage is second-order and the regime remains effective at the fiat boundary.",
+      "direction": "The provision attempts to do too much by asserting control over a transferable digital asset class whose network architecture allows the controlled channel to be bypassed, likely producing under-coverage of actual flows while over-burdening compliant intermediaries."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)-(3), pp. 20-21: a branch or subsidiary of a foreign-controlled business 'must be treated as if the branch or subsidiary were a separate person resident in the Republic'; definition of 'affected person' (75% non-resident control test), p. 1; Regulation 4(1)(f)-(g), pp. 7-8 (financial assistance to affected persons/non-residents).",
+      "provision": "Any business in the country that is controlled from outside is treated as a separate resident person for regulatory purposes, and providing financial assistance to non-residents or to entities that are 75% or more non-resident-owned requires prior permission. These rules apply irrespective of the legal form of the entity.",
+      "method": "genequilibrium",
+      "claim": "Applying residence-based capital controls and permission requirements to the local arms of cross-border digital platforms treats intra-firm data, licensing and service flows as controllable capital movements, raising the cost of operating multi-sided platforms that depend on continuous cross-border transfers between affiliates.",
+      "mechanism": "Digital platforms operate as integrated networks in which value, code, intellectual property and intra-group service payments move continuously between affiliates across borders, and the definition of 'capital' explicitly includes intellectual property rights. When each cross-border intra-firm transfer or financial-assistance arrangement can require permission, the fixed and delay costs of maintaining a local establishment rise, which in general equilibrium shifts platform provision toward remote cross-border supply with no local entity. The second-order effect is thinner local presence, weaker network effects for domestic users and complements, and reduced local data-processing capacity.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An international-trade or tax economist may hold that treating foreign-controlled local units as separate residents is standard and necessary to prevent transfer mispricing and disguised capital flight, and that platforms will absorb the compliance cost given the size of the market. On this view the effect on platform structure is marginal relative to the integrity benefit.",
+      "direction": "The provision does too much by subjecting routine intra-firm digital-service and IP transfers to the same permission architecture as discrete capital exports, over-restricting the continuous cross-border flows that platform business models require."
+    },
+    {
+      "provision_anchor": "Regulation 20(1), p. 21: 'The National Treasury ... may order any person to furnish any information ... deemed necessary'; Regulation 8(1)-(2), pp. 12-13 (declaration of foreign currency/crypto holdings and offshore account balances); Regulation 10(1), p. 14 (declaration of foreign assets/crypto assets with acquisition, holding location and cover details).",
+      "provision": "Every person holding, controlling or becoming entitled to foreign assets or crypto assets above a set value must declare in writing how, when and where the assets were acquired and held, and authorities may order any person to furnish any information they deem necessary for enforcement. Declared assets may not then be disposed of without permission.",
+      "method": "mechanism",
+      "claim": "Building a comprehensive registry of crypto holdings and wallet-level detail creates a concentrated database whose value as an input and whose breach or leakage risk are not addressed by the collection mandate, and whose completeness depends on self-declaration of assets that are pseudonymous by design.",
+      "mechanism": "Crypto asset ownership is recorded on public ledgers under pseudonymous addresses, so linking real identities to holdings requires either self-declaration or forensic chain analysis; a declaration duty backed by penalties gathers the identity-to-address mapping into a single administrative dataset. Such a dataset is a high-value input for both legitimate enforcement and illegitimate actors, and its accumulation raises data-security and privacy costs that are external to the collecting agency's stated objective. Where the required detail (including private access credentials under Regulation 25(5)) is centralised, the mechanism concentrates a single point of failure rather than distributing risk.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-finance or crime economist would argue that comprehensive declaration is precisely the tool needed to make an otherwise pseudonymous asset class taxable and traceable, and that the data-concentration risk is a manageable administrative-security matter rather than a reason to limit collection. On that view the informational benefit dominates.",
+      "direction": "The provision does too little to internalise the data-security and privacy costs of the registry it creates, while relying on self-declaration that does too little to capture the pseudonymous holdings it targets."
+    },
+    {
+      "provision_anchor": "Definition of 'transfer', p. 5 ('regardless of the technology, process, or method used'); Regulation 4(1)(a),(c),(d), pp. 7-8 (removal, sending, or crediting of crypto assets to persons outside the Republic requires permission); Regulation 4(2)-(3), p. 8 (declaration and physical search of persons and parcels for crypto assets at departure).",
+      "provision": "Removing, sending or crediting crypto assets to any person outside the country requires prior permission, and travellers and parcels leaving the country may be searched and required to declare crypto assets in their possession or control. The definition of transfer covers any method or technology used to move control of value across a jurisdiction.",
+      "method": "mechanism",
+      "claim": "Enforcing an export-permission and border-declaration regime against crypto assets is a design mismatch because a self-hosted wallet crosses jurisdictions as a memorised or cloud-stored key rather than as a physical object detectable by a port search.",
+      "mechanism": "The value in a crypto asset is controlled by a private key that need not exist in any physical, seizable form at a border; control can be re-established from a memorised seed phrase or a remote server anywhere. A regime modelled on physical currency and gold controls, which relies on inspection of persons and parcels at departure, therefore has near-zero detection probability for the crypto flows it names. The mismatch between the enforcement mechanism and the asset's transfer technology means the rule imposes real compliance and search costs on honest travellers while doing little to constrain determined cross-border movement.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A law-enforcement economist may note that many users store keys on seizable devices and that declaration duties still support prosecution and deterrence even without reliable interdiction, so the border regime retains deterrent value. On that view detection probability understates the rule's effect through the penalty channel.",
+      "direction": "The provision does too much by extending a physical-border interdiction mechanism to an asset that does not physically cross borders, generating enforcement effort disproportionate to achievable detection."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "health",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 10(1)-(5), pages 8-9: every facility must have an assigned nephrologist or qualifying specialist physician, a nephrology nurse specialist in charge, specified nursing coverage, and at least one clinical technologist; regulation 10(4) states that the nurse-specialist-to-haemodialysis-patient ratio \"should be one for every five patients.\"",
+      "provision": "Every renal dialysis facility must operate under an assigned nephrologist or, where none is available, a specialist physician credentialed in dialysis. It must also have a nephrology nurse specialist leading nursing, specified nursing coverage, and at least one clinical technologist, while a ratio of one nephrology nurse specialist per five haemodialysis patients is stated.",
+      "method": "incentives",
+      "claim": "Facility-level staffing mandates can convert shortages of specialised personnel into fewer dialysis sites and treatment slots, particularly outside large urban labour markets.",
+      "mechanism": "Providers cannot readily substitute between qualified occupational categories, share scarce personnel across sites, or adjust staffing intensity to patient acuity if each facility is treated as requiring the full complement. The resulting fixed cost is proportionately larger for small and rural facilities, encouraging consolidation in high-volume locations and limiting marginal expansions. Ambiguity over whether the stated one-to-five ratio is advisory or enforceable adds compliance risk that may induce providers to maintain capacity below demand.",
+      "evidence": [
+        {
+          "citation": "Kleiner, Morris M. (2000), \"Occupational Licensing,\" Journal of Economic Perspectives 14(4): 189-202.",
+          "supports": "The review explains how binding occupational restrictions can raise service costs and constrain supply, although it does not estimate the effects of renal-dialysis staffing rules in South Africa."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health-services economists may argue that dialysis involves sufficiently severe safety risks and difficult-to-observe quality that minimum specialist inputs protect patients and reduce costly adverse events. They may also interpret \"available\" as allowing personnel to serve more than one facility and the one-to-five ratio as non-binding guidance, substantially reducing the predicted capacity effect.",
+      "direction": "The provisions prescribe too much facility-level input specificity without clarifying permissible staff sharing, risk-based substitutions, or the legal force of the stated staffing ratio."
+    },
+    {
+      "provision_anchor": "Regulation 14, pages 10-11: where public dialysis capacity is limited, \"preference should be given to patients with a better prognosis\" under national clinical guidelines or approved protocols. Regulation 15(4)(a), page 11, assigns admission and prioritisation decisions to an Assessment Committee using criteria set by the Director-General.",
+      "provision": "When a public facility lacks sufficient chronic-dialysis capacity, patients with a better prognosis should receive preference under national clinical guidelines or approved protocols. A multidisciplinary assessment committee must decide admission and prioritisation using criteria set by the national health administration.",
+      "method": "opportunity",
+      "claim": "A relative preference for a \"better prognosis\" is insufficiently specified to ensure that scarce dialysis capacity is allocated consistently to patients generating the greatest expected health benefit.",
+      "mechanism": "Prognosis does not by itself specify the outcome, time horizon, expected treatment gain, resource requirements, or tie-breaker that committees should use. Under a binding treatment-slot constraint, local committees may therefore apply different implicit weights to survival, transplantation prospects, adherence, comorbidity and social circumstances. Patients with comparable expected benefits can receive different decisions across facilities, while a patient with longer untreated survival could be preferred over one obtaining a larger incremental benefit from dialysis.",
+      "evidence": [
+        {
+          "citation": "Moosa, M. R., Maree, J. D., Chirehwa, M. T. and Benatar, S. R. (2016), \"Use of the 'Accountability for Reasonableness' Approach to Improve Fairness in Accessing Dialysis in a Middle-Income Country,\" PLOS ONE 11(10): e0164201.",
+          "supports": "The South African study documents dialysis selection under severe resource constraints and examines the role of explicit, reviewable decision processes; it does not causally establish the effects of the wording used in these regulations."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Clinical and behavioural economists may regard prognosis as a workable proxy for expected benefit and prefer professional discretion to a formal allocation formula that could be gamed or encode contentious valuations of age and disability. Detailed national criteria may also be unable to accommodate heterogeneous clinical cases or changing local capacity.",
+      "direction": "The provisions specify too little about the health outcome, time horizon, treatment increment, resource cost and tie-breaking rule that determine what counts as a better prognosis."
+    },
+    {
+      "provision_anchor": "Definition of \"dialysis facility,\" page 2, includes \"home-based therapies\"; regulation 2, page 3, applies the regulations to all public and private health establishments; regulations 9 and 10, pages 7-9, prescribe physical infrastructure, support systems and staffing for every dialysis facility.",
+      "provision": "A dialysis facility is defined to include services involving home-based dialysis, and every covered facility must meet extensive infrastructure, support-service and staffing requirements. The text does not distinguish which requirements apply to a patient's home, a supervising facility, or only a site where facility-based dialysis is performed.",
+      "method": "mechanism",
+      "claim": "Applying a facility-centred compliance model to home-based therapies may weaken provider and insurer incentives to use lower-infrastructure dialysis modalities.",
+      "mechanism": "If supervising providers must attach the full facility complement and physical requirements to home-dialysis programmes, each home patient becomes more costly to enrol and geographic expansion loses part of its fixed-cost advantage. Providers and funders may respond by favouring centre-based haemodialysis even where clinically suitable home treatment would use fewer facility resources. Reduced modality substitution can increase expenditure per treated patient and lower the number of patients served under a fixed public or insurance budget.",
+      "evidence": [
+        {
+          "citation": "Karopadi, V. R., Mason, G., Rettore, E. and Ronco, C. (2013), \"Cost of Peritoneal Dialysis and Haemodialysis across the World,\" Nephrology Dialysis Transplantation 28(10): 2553-2569.",
+          "supports": "The international comparison reports that peritoneal dialysis is less costly than haemodialysis in many settings, supporting the importance of preserving modality substitution, but it does not evaluate these regulations or South African compliance costs."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Patient-safety specialists may argue that home dialysis still requires a fully capable supervising facility because failures in training, water quality, infection control or emergency support can be costly and difficult for patients to assess. The definition may also be intended to regulate the supervising programme rather than to impose every physical requirement on each patient's residence.",
+      "direction": "The provisions extend too much undifferentiated facility regulation to home-based therapies and provide too little clarity about which obligations attach to the supervising site rather than the home."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)-(2), page 3: no person may establish a facility or conduct dialysis without a provincial licence, but facilities in state health establishments are exempt and need only register. Regulation 3(5), page 3, and regulation 7(2)-(3), page 6, provide for licence revocation, suspension or immediate withdrawal following non-compliance.",
+      "provision": "Private and other non-state dialysis facilities must obtain provincial licences and remain exposed to licence suspension or withdrawal, whereas facilities housed in state health establishments need only register. All facilities remain subject to inspection, but the principal market-exit sanction is attached to a licence that state facilities are not required to hold.",
+      "method": "mechanism",
+      "claim": "Asymmetric licensing can raise private supply costs while weakening an equivalent enforcement lever over public providers, despite public capacity already being acknowledged as scarce.",
+      "mechanism": "Private entrants bear application, renewal and regulatory-exit risks that state facilities do not face in the same form. This changes relative entry and expansion incentives even when underlying clinical risks are identical, potentially reducing private capacity that could absorb unmet demand or contracted public patients. If a deficient state facility cannot lose a licence, managers and provincial authorities may also face a softer consequence for persistent non-compliance than an otherwise comparable private operator.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-economics specialists may argue that state facilities are already subject to direct administrative control and cannot meaningfully be licensed by the same provincial authority that operates them. They may also contend that universal inspection and compliance certification create adequate parity even when the formal sanctions differ.",
+      "direction": "The provisions impose too much asymmetric licensing exposure on non-state providers and too little clarity about an equivalent, credible operating sanction for state facilities."
+    },
+    {
+      "provision_anchor": "Regulation 4(5), page 5, requires a decision on an initial licence within 30 days. Regulation 4(8)-(10), page 5, requires provincial approval for an expansion, limits licence validity to four years and permits a provincially determined application fee; regulation 5(1)-(2), pages 5-6, requires advance renewal and another provincially determined fee.",
+      "provision": "A dialysis facility that expands its services must file an addendum for provincial approval, while licences last no more than four years and application and renewal fees are determined provincially. A 30-day decision period applies to initial applications, but no corresponding deadline or decision criteria are stated for expansion approvals.",
+      "method": "strategic",
+      "claim": "Open-ended expansion approval and provincially determined fees expose capacity investments to regulatory delay and hold-up after providers have incurred site-specific costs.",
+      "mechanism": "Dialysis equipment, premises and specialist recruitment involve sunk or relationship-specific investments, so providers value predictable permission to add treatment stations and modalities. Without an expansion deadline or stated criteria, delay becomes an implicit cost and providers may postpone investment, maintain excess demand, or concentrate expansion in provinces perceived as more predictable. Incumbents already holding sufficient capacity may be less affected than new or rapidly growing providers, which can weaken competitive pressure and preserve local scarcity.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Regulatory and health-planning economists may argue that flexible provincial approval is necessary to coordinate infrastructure, workforce and quality oversight, and that fixed statutory deadlines could generate rushed decisions or approvals by default. General administrative-law duties and provincial fee rules may also constrain discretion outside the text reviewed here.",
+      "direction": "The provisions grant too much open-ended discretion over expansion timing and fees and specify too little about approval criteria, maximum processing periods and the treatment of delayed decisions."
+    }
+  ]
+}

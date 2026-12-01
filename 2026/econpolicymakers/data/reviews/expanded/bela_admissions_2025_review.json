@@ -1,0 +1,265 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "policy_summary": "The regulations set uniform national rules governing how learners are admitted to South African public schools, allocating administrative authority between provincial Heads of Department (HODs), school governing bodies, and principals. They direct state resources toward admissions coordination (management plans, registers, online/manual application processing), reallocate decision rights over placement and feeder-zone (catchment) design to HODs, mandate non-discriminatory and fee-independent admission, guarantee access to undocumented and non-citizen learners, impose documentation and immunisation prerequisites, and require accommodation of special-needs and out-of-age learners. In effect the policy rations scarce school capacity across a heterogeneous learner population, shifts compliance and administrative costs onto schools and parents, and defines the criteria by which access to a public good (basic education) is distributed spatially and demographically.",
+  "panel": [
+    {
+      "subfield": "education",
+      "reason": "Core subject: the rules govern access to schooling, grade placement, early/late admission, and quality-versus-access trade-offs central to human-capital formation."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Fee-independent mandatory admission, feeder-zone preference rules, and documentation requirements have strong distributional and targeting consequences for poor and marginalised learners."
+    },
+    {
+      "subfield": "urban",
+      "reason": "School zoning, feeder zones, work/residence proximity, and 'spatial transformation' are spatial-sorting and congestion problems where location choice and agglomeration tools apply; likely to diverge from marketdesign on how to allocate scarce places."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Admissions with oversubscription, sibling/proximity priorities, and referral cascades are a matching/mechanism-design problem; convened to diverge from urban on whether zoning or a matching mechanism better allocates scarce seats."
+    },
+    {
+      "subfield": "migration",
+      "reason": "Explicit admission of non-citizens, refugees, asylum seekers, and undocumented learners raises fiscal-impact, incidence, and incentive questions this subfield is built to assess."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Assesses compliance cost, HOD discretion versus rules, verification burdens (documents, immunisation, address proof), and risk of regulatory capture by governing bodies."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "Uniform national mandate imposed on provincial Departments and schools raises unfunded-mandate and function-assignment concerns across spheres of government."
+    },
+    {
+      "subfield": "health",
+      "reason": "Mandatory immunisation-as-admission-condition with exemptions involves externalities, moral hazard, and access-rationing trade-offs distinct from the other panellists."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14(6)(b) and 14(7), pp. 12–13: 'the learner will not be permitted on school premises or admitted to the school while he or she has not been immunised or exempted' and 'the principal ... must, in the best interest of other learners at the school, not admit the learner to the school' after 30 days.",
+      "provision": "A child may not be permitted on school premises and must be refused admission where the parent cannot show proof of immunisation against the specified diseases or an approved exemption within thirty days of written notice, and the child may be readmitted only once proof or an exemption is supplied. Immunisation is to be obtained free of charge through the public primary health care programme within that period.",
+      "subfields": [
+        "education",
+        "health",
+        "inequality",
+        "migration"
+      ],
+      "method": "incidence",
+      "claim": "Conditioning school access on documentary proof of immunisation excludes the children with the weakest administrative attachment to health and civil-registration systems, concentrating the exclusion burden on the poorest, most rural, migrant and displaced households whose out-of-school time carries the largest long-run welfare loss.",
+      "mechanism": "The human-capital return to early schooling is large and front-loaded, and interruptions to entry-grade enrolment produce persistent learning deficits. Immunisation coverage and possession of records are correlated with household income, distance to clinics, caregiver time, migration status and displacement, so a documentary precondition imposes a fixed compliance cost (clinic visits, transport, waiting time, documentation) that falls hardest on households least able to absorb it. A child kept off premises also loses the school as a contact point for catch-up immunisation and nutrition programmes. Unlike the birth-certificate provisions, which allow provisional admission while documents are obtained, the immunisation rule mandates non-admission after thirty days, converting a health objective into an enrolment exclusion whose incidence is concentrated on undocumented, clinic-distant, foreign-born and unaccompanied children, and links the public-health objective to the education-access margin rather than resolving it through the health system.",
+      "evidence": [
+        {
+          "citation": "Heckman, J. (2006), 'Skill Formation and the Economics of Investing in Disadvantaged Children', Science 312(5782):1900–1902.",
+          "supports": "Documents high and self-reinforcing returns to early human-capital investment and the disproportionate cost of interruptions for disadvantaged children."
+        },
+        {
+          "citation": "Bradford, W.D. and Mandich, A. (2015), 'Some state vaccination laws contribute to greater exemption rates and disease outbreaks in the United States', Health Affairs 34(8):1383-1390.",
+          "supports": "Shows that the design of school-entry vaccine mandates and exemption rules materially affects both coverage and outbreak risk, so the exclusion mechanism's health effect depends on implementation detail."
+        },
+        {
+          "citation": "Wiysonge et al. (2012), 'Individual and contextual factors associated with low childhood immunisation coverage in sub-Saharan Africa', PLoS ONE 7(5):e37905",
+          "supports": "Documents that low immunisation coverage in sub-Saharan Africa is concentrated among poorer, less educated, and rural households, indicating the exclusion burden would fall disproportionately on disadvantaged children."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-health economists emphasising externalities argue the exclusion is justified because an unvaccinated child imposes contagion risk on classmates, that herd immunity benefits the poor most because they have least access to curative care, and that the free thirty-day immunisation pathway internalises the cost at low burden; on this view the marginal exclusion is the acceptable price of coverage. The education, inequality and migration view is that the thirty-day hard cutoff, absent an outreach or provisional-admission guarantee, over-weights the deterrent and concentrates the schooling loss on the highest-risk children, and that the net effect turns on local coverage rates the regulation does not condition on.",
+      "direction": "The provision does too much rationing at the exclusion margin: it makes a documentary and compliance step a hard barrier to enrolment rather than admitting the child and pursuing immunisation in parallel as the birth-certificate provisions already do, and does too little to guarantee that excluded children are actively brought into the free primary health care programme."
+    },
+    {
+      "provision_anchor": "Regulation 21(6)(a), p. 17: preference 'to a learner whose parent lives in the feeder zone of the school, closest to the school', 'who has a sibling in the school', or 'whose parent's work address is in the feeder area'; read with Regulation 13(6)–(7), proof of residential/work address; Regulation 21(1)-(2), non-adjacent feeder zones.",
+      "provision": "Where feeder zones are set, admission preference must be given to children whose parent lives closest to the school, has a sibling already enrolled, or works within the zone, verified by residential or work-address documents; the zones need not be geographically adjacent and preference within a zone goes first to the applicant living closest.",
+      "subfields": [
+        "education",
+        "inequality",
+        "urban",
+        "regulation"
+      ],
+      "method": "incidence",
+      "claim": "Residential-proximity and sibling admission priority, verified by formal address documents, capitalises school quality into local housing and rental prices and ties access to higher-quality schools to residential sorting that already reflects income and wealth, entrenching intergenerational inequality of educational opportunity.",
+      "mechanism": "When scarce places at higher-performing schools are allocated by catchment residence, households capitalise expected school quality into local property and rental prices, and wealthier households outbid poorer ones for scarce zoned locations, so access is rationed by ability to pay for proximity rather than by learner potential. Sibling preference locks in incumbents' advantage across cohorts. Formal address proof (utility bills, registered leases, employer letters) is an artefact of formal tenure and formal employment, so the verification requirement penalises informally-housed and informally-employed households whose documentation is weakest, producing targeting errors of exclusion concentrated among the poor. This converts an education-quality gap into a spatially transmitted, inheritable advantage and weakens schooling as a channel for intergenerational mobility.",
+      "evidence": [
+        {
+          "citation": "Black, S. (1999), 'Do Better Schools Matter? Parental Valuation of Elementary Education', Quarterly Journal of Economics 114(2):577–599.",
+          "supports": "Shows that school quality is capitalised into house prices at attendance-boundary discontinuities, so catchment-based admission rations quality by ability to pay for proximity."
+        },
+        {
+          "citation": "Burgess, Greaves, Vignoles & Wilson (2015), 'What Parents Want: School Preferences and School Choice', The Economic Journal 125(587):1262-1289",
+          "supports": "Shows that proximity-based and preference-based admission systems interact with residential sorting to advantage wealthier families in accessing preferred schools."
+        },
+        {
+          "citation": "Bayer, P., Ferreira, F., & McMillan, R. (2007), 'A Unified Framework for Measuring Preferences for Schools and Neighborhoods', Journal of Political Economy 115(4):588-638.",
+          "supports": "Shows residential sorting on school quality and neighbourhood characteristics, with willingness to pay concentrated among higher-income households."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Urban, local-public-finance and education economists note that feeder zones reduce commuting costs and congestion, that the regulation permits non-adjacent zones and lists 'geographical and spatial transformation' as a zoning factor, and that the preference for the closest applicant limits the zone over which capitalisation operates; these tools can be used to break rather than reinforce residential sorting, and capitalisation may be a distributional transfer to incumbent homeowners rather than a pure efficiency loss. The competing view is that spatial-transformation considerations are only discretionary factors while proximity and incumbency preference are the mandatory default, so absent active zone design the provision tilts allocation toward already-advantaged households, and that South African spatial legacy makes any distance rule regressive regardless of design.",
+      "direction": "The provision does too much proximity- and incumbency-based rationing relative to potential-based or lottery-based allocation, and provides too little binding structure ensuring that discretionary spatial-transformation zoning and lighter address verification are actually used to widen access to high-quality schools for poorer and informally-housed households."
+    },
+    {
+      "provision_anchor": "Regulation 6(1)-(5), pp. 8-9: 'The HOD has final authority to admit a learner to a public school, after consultation with the governing body' and 'The HOD may only place a learner in a public school if— (a) the school has space ... (b) can meet the learner's education needs ... (c) the necessary resources are available or can be provided'.",
+      "provision": "A provincial head of education holds final authority to place a learner in a public school after consulting the elected governing body, but may only place a learner where the head is satisfied the school has space, can meet the learner's needs, and has or can obtain the necessary resources; the governing body must receive written notice and an opportunity to respond.",
+      "subfields": [
+        "fiscalfed",
+        "marketdesign",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "Vesting placement authority in an official who does not bear the resource consequences, while the governing body privately controls the capacity information on which the override turns, creates an incentive to understate true capacity, leaves placements without a matched funding trigger, and pushes disputes into appeal channels.",
+      "mechanism": "The decision-maker who benefits from expanded access does not internalise the marginal crowding, infrastructure and resource cost of an additional placement, while the governing body holding private information about actual capacity has an incentive to represent capacity conservatively to avoid absorbing placements, and the head cannot cheaply verify the claim. The criteria in 6(5) turn on contestable factual judgements ('space', 'resources ... can be provided'), so each side can litigate the same placement, converting an administrative allocation into a repeated bargaining and appeal game with no truthful-revelation or independent-audit device. The clause treating resource provision as something that 'can be provided' rather than budget-triggering means the marginal learner may be admitted while the marginal rand to serve that learner is not appropriated, the classic unfunded-mandate structure separating the authority to increase enrolment from the authority that funds staffing and infrastructure.",
+      "evidence": [
+        {
+          "citation": "Tiebout, C. (1956), 'A Pure Theory of Local Expenditures', Journal of Political Economy 64(5).",
+          "supports": "Establishes that when decision-makers and cost-bearers are separated across jurisdictional or institutional levels, allocative decisions diverge from local cost signals."
+        },
+        {
+          "citation": "Financial and Fiscal Commission (South Africa), Annual Submissions on the Division of Revenue (recurrent theme, e.g. 2013/14 and later), on unfunded and underfunded mandates across spheres.",
+          "supports": "Documents that provincial education functions have repeatedly carried mandates whose cost exceeds allocated transfers, producing accruals and service-delivery shortfalls."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Public-finance, equity-focused and governance economists argue that centralising final authority in an official above the school is the point, since governing bodies may use capacity claims to exclude disadvantaged learners, and that professional and reputational accountability, external capacity norms and standards, and the appeal to the MEC bound the misreporting problem; on this view the shared-authority structure is a check on local capture. Education-access economists further argue the constitutional right to basic education makes the placement obligation binding regardless of budget, so any fiscal gap should be closed by raising transfers rather than weakening the mandate, while a public-finance economist counters that the 'resources available or can be provided' condition already gives the head a fiscal off-ramp that limits the mandate's bite.",
+      "direction": "The provision does too little to align the placement decision with the party that bears the resource cost, to make capacity reporting incentive-compatible through defined and verifiable thresholds, and to link the placement power to an automatic budgetary consequence, leaving a placement obligation that can outrun the transfer that funds it."
+    },
+    {
+      "provision_anchor": "Regulation 5(1)(e) and 6(5)(a)–(c), pp. 6, 9: admission constrained by 'the school's capacity as determined in accordance with applicable capacity regulations and norms and standards' and the HOD may place a learner only if 'the school has space' and 'the necessary resources are available or can be provided'.",
+      "provision": "A school's admission decisions and the placement authority of the education head are both bounded by the school's assessed physical capacity and by the availability of resources to meet the learner's needs, without a binding commitment to expand teaching and facility inputs where demand concentrates.",
+      "subfields": [
+        "education"
+      ],
+      "method": "genequilibrium",
+      "claim": "Binding admission to fixed capacity without a resourcing rule that expands quality in high-demand schools rations by exclusion, so aggregate access gains come at the cost of average learning quality in over-subscribed schools.",
+      "mechanism": "When mandatory-admission obligations and non-discrimination rules push enrolment toward fixed-capacity high-demand schools, the equilibrium response is either overcrowding, which lowers per-learner quality through class-size and congestion effects, or diversion to lower-quality schools. The regulation asserts capacity limits and resource-availability conditions but does not tie enrolment obligations to a funded expansion of teacher and facility inputs, so the quantity margin adjusts without the quality margin. The second-order effect is that the access guarantee is honoured on paper while measured quality per learner deteriorates where demand concentrates.",
+      "evidence": [
+        {
+          "citation": "Angrist, J. and Lavy, V. (1999), 'Using Maimonides' Rule to Estimate the Effect of Class Size on Scholastic Achievement', Quarterly Journal of Economics 114(2):533–575.",
+          "supports": "Provides causal evidence that larger class sizes reduce achievement, establishing the quality cost of accommodating additional learners without matching inputs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist would note that the capacity and norms-and-standards references are precisely the instrument through which resourcing is meant to follow enrolment, so the regulation may be delegating inputs rather than being silent on them, and that some class-size research finds small effects, weakening the quality-loss claim. The force of the concern depends on whether the referenced norms and standards actually fund marginal capacity in over-subscribed schools.",
+      "direction": "The provision does too little: it imposes access obligations against fixed capacity without an accompanying binding commitment to expand quality-preserving inputs where demand exceeds supply."
+    },
+    {
+      "provision_anchor": "Regulation 21(6)(a) and (c), pp. 17-18: preference rules and cascade referral to school B, then 'an alternative school within a reasonable distance', then 'school A must admit the learner'.",
+      "provision": "When a preferred school is oversubscribed, an applicant must be referred sequentially to a neighbouring school, then to any school within a reasonable distance, and only if no place can be found must the original school admit the learner over capacity, with priority within each school set by proximity, sibling status and workplace location.",
+      "subfields": [
+        "marketdesign",
+        "urban"
+      ],
+      "method": "mechanism",
+      "claim": "The sequential, priority-based referral procedure is a decentralised matching process without a clearing mechanism, so it can produce unstable, inefficient placements, exports congestion and travel burdens onto neighbouring schools and marginal applicants, and gives the fallback school an incentive to understate capacity.",
+      "mechanism": "School choice is a two-sided matching problem in which running each school's admission and overflow independently, without a central clearinghouse that collects all preferences and capacities simultaneously, generates blocking pairs where a learner and a school would both prefer a different assignment. Sequential referral from school A to B to a distant alternative resolves overflow in an order determined by application timing rather than by learner priorities across the whole system, so a later-processed high-priority learner can be displaced while an earlier low-priority learner is seated, and demand pressure at one popular school propagates through the chain and lengthens commutes for the least-preferred applicants. Because the last-resort obligation falls back on the original school, that school faces an incentive to define its capacity conservatively. Coordinated mechanisms such as school-proposing deferred acceptance eliminate justified envy and are strategyproof, whereas a chain of local decisions is neither and includes no supply-expansion or congestion-pricing trigger.",
+      "evidence": [
+        {
+          "citation": "Abdulkadiroğlu, A. and Sönmez, T. (2003), 'School Choice: A Mechanism Design Approach', American Economic Review 93(3): 729-747.",
+          "supports": "Shows that decentralised or ad hoc school assignment procedures produce unstable, inefficient matches and that centralised deferred-acceptance or top-trading-cycles mechanisms improve stability and efficiency."
+        },
+        {
+          "citation": "Abdulkadiroğlu, A., Pathak, P.A. and Roth, A.E. (2005), 'The New York City High School Match', American Economic Review Papers and Proceedings 95(2): 364-367.",
+          "supports": "Documents that replacing an uncoordinated, sequential placement process with a centralised deferred-acceptance mechanism sharply reduced unassigned students and administrative congestion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Other economists and public-administration specialists argue that a full centralised match is administratively infeasible across nine provinces with heterogeneous data systems, that a simple priority-and-referral rule is more transparent and less prone to gaming by families who cannot navigate a preference-ranking algorithm, and that with fixed physical capacity overflow is unavoidable so the rule at least guarantees eventual placement, trading commute distance for universal access. On this view the welfare loss from imperfect matching is small relative to the implementation cost and legal-appealability benefits of decentralised discretion.",
+      "direction": "The procedure does too little coordination: it decentralises overflow handling into a sequential chain rather than clearing all applications and priorities simultaneously, and manages overflow by displacement across a network without a supply-expansion trigger or congestion mechanism, leaving avoidable instability, congestion and exported travel burdens on the table."
+    },
+    {
+      "provision_anchor": "Regulation 17(1)-(4), pp. 15-16; Regulation 13(3), p. 11: schools 'must admit the learner' who is undocumented or lacks a birth certificate where otherwise qualifying, while the HOD holds parents 'accountable for acquiring a birth certificate' and liaises with the civil-registration authority.",
+      "provision": "Public schools must admit undocumented learners and learners without birth certificates where they otherwise qualify, and the provincial education authority must, while the learner is enrolled, assist parents to obtain documentation, including liaising with the national civil-registration authority.",
+      "subfields": [
+        "fiscalfed"
+      ],
+      "method": "mechanism",
+      "claim": "The obligation to enrol and educate undocumented learners is assigned to the education sphere while the underlying documentation remedy sits in another national department, creating a coordination gap with no cost-sharing rule for the unevenly concentrated marginal cost.",
+      "mechanism": "Educating an undocumented learner draws on the same per-learner funding norms as any other learner, yet these learners are systematically concentrated in particular schools and provinces, so the cost incidence is uneven and unbudgeted at the school level. The regulation assigns the education department the ongoing service cost while the documentation remedy depends on the national civil-registration authority, over which the education head has no budgetary or command authority. Absent an intergovernmental transfer or cost-recovery mechanism, the coordinating burden and the fiscal burden fall on the sphere least able to resolve the root cause.",
+      "evidence": [
+        {
+          "citation": "Centre for Child Law v Minister of Basic Education 2020 (3) SA 141 (ECG) (the 'Phakamisa' / undocumented learners judgment), Eastern Cape High Court.",
+          "supports": "Establishes the legal obligation to admit undocumented learners and illustrates that the education sphere bears the enrolment obligation while documentation resolution lies elsewhere, evidencing the cross-sphere coordination and cost problem."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A rights-based education economist holds that the enrolment obligation must be unconditional and that any cost-sharing debate should not qualify admission, while a migration or civil-registration specialist argues the numbers are small enough that no dedicated transfer is warranted and general equitable-share formulas already absorb the cost. The fiscal-federalism concern is specifically that no mechanism allocates the concentrated marginal cost or funds the inter-departmental coordination.",
+      "direction": "The provision does too little to specify how the marginal cost of educating undocumented learners is financed and how coordination with the civil-registration authority is resourced across spheres."
+    },
+    {
+      "provision_anchor": "Regulation 17(1)-(2), pp. 15-16: 'The right to basic education extends to everyone within the boundaries of South Africa, regardless of their nationality and immigration status. Learners without valid documentation are equally entitled to admission to public schools as documented learners...'",
+      "provision": "Children present in the country must be admitted to public schools regardless of nationality or immigration status, and children without valid documentation are entitled to admission on terms identical to those for documented children provided their parents submit whatever documents are available or a sworn affidavit explaining why documents cannot be provided.",
+      "subfields": [
+        "migration"
+      ],
+      "method": "fiscal",
+      "claim": "Guaranteeing enrolment irrespective of immigration status creates a per-learner public expenditure obligation for a population whose size and inflow are determined outside the education system, generating an uncosted and demand-driven fiscal liability that falls unevenly on the provinces where migrants concentrate.",
+      "mechanism": "Basic-education provision is a largely non-excludable public service financed from general revenue; extending an enforceable admission right to all children within the borders means the fiscal cost scales with the migrant and undocumented child population rather than with any budgeted target. Because school-age migration and asylum flows respond to conditions outside the Department's control, the marginal cost per additional learner becomes a contingent liability that provincial budgets must absorb ex post, and because migrant households concentrate in specific provinces and urban districts the fiscal incidence falls unevenly on those education departments.",
+      "evidence": [
+        {
+          "citation": "Organisation for Economic Co-operation and Development (2013), 'The fiscal impact of immigration in OECD countries', International Migration Outlook 2013, Chapter 3.",
+          "supports": "Documents that the net fiscal position of migrant households depends heavily on the age structure and the cost of publicly provided services such as education, with child-heavy populations raising per-capita education expenditure."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and human-capital economists counter that educating migrant children is among the highest-return public investments available, since schooling raises future productivity, tax contribution and earnings and reduces the fiscal and social costs of an uneducated cohort, so the near-term budgetary claim is offset or dominated by the discounted lifetime fiscal contribution and framing it primarily as a liability understates the intertemporal net benefit.",
+      "direction": "The provision creates an open-ended demand-driven spending commitment while attaching no costing, budget mechanism or intergovernmental funding-flow adjustment to accommodate migrant-driven enrolment, doing too little to make the fiscal liability explicit and provinceable."
+    },
+    {
+      "provision_anchor": "Regulation 16(7), p. 16-17 and 13(8), p. 12: documents subject to 'reasonable doubt' about authenticity are referred to Home Affairs 'while the learner concerned receives education in the school'; submission of false or misleading documentation 'may result in the rejection of the admission application or the cancellation of admission'.",
+      "provision": "Where a school has reasonable doubt about the authenticity of a foreign learner's documents, it must refer them to the immigration authority for verification while the child continues to attend, and the submission of false or misleading documentation by a parent may lead to rejection or cancellation of the child's admission.",
+      "subfields": [
+        "migration"
+      ],
+      "method": "incentives",
+      "claim": "Routing school-admission documents of foreign nationals to the immigration authority and threatening cancellation for suspect documents raises the effective cost of enrolment for irregular-status families and may deter enrolment despite the formal right to attend.",
+      "mechanism": "Households weigh the benefit of schooling against the perceived risk that contact with school authorities exposes their immigration status to enforcement agencies. When admission documents are forwarded to the immigration authority and admission can be cancelled on document grounds, irregular-status or mixed-status families face an expected cost of detection that can exceed the value they place on immediate schooling, producing enrolment chilling even where the law entitles the child to attend. This behavioural response is a standard consequence of linking a universal service to an enforcement channel, and it undermines take-up of the very access the regulations grant.",
+      "evidence": [
+        {
+          "citation": "Watson, Tara (2014), 'Inside the Refrigerator: Immigration Enforcement and Chilling Effects in Medicaid Participation', American Economic Journal: Economic Policy 6(3): 313-338.",
+          "supports": "Demonstrates that linking a public service to immigration-enforcement risk reduces take-up of that service among immigrant families and their citizen children, even when eligibility is unchanged."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Institutional and rule-of-law economists argue verification is necessary to prevent document fraud and trafficking, a concern the regulations themselves invoke, and that allowing the child to remain in school during verification minimises the access cost, so some enforcement linkage is unavoidable and the chilling magnitude in this design is limited because attendance is not suspended pending the referral.",
+      "direction": "The provision does too much in creating an enforcement-referral and cancellation channel tied to enrolment for foreign nationals, which risks suppressing take-up more than a firewall between education records and immigration enforcement would."
+    },
+    {
+      "provision_anchor": "Regulation 20(2)–(3), pp. 16–17: over-age learners placed 'in a suitable lower grade' with an 'accelerated programme', and learners 16 or older who have never attended or not progressed 'must be advised to enrol at an Adult Education and Training centre'.",
+      "provision": "Over-age learners who cannot join their peer group must be placed in a lower grade with a catch-up programme, and learners aged 16 or older who have never attended school or have not progressed must be steered toward an adult-education centre rather than the mainstream school.",
+      "subfields": [
+        "education"
+      ],
+      "method": "opportunity",
+      "claim": "Diverting over-age and never-schooled adolescents into adult-education tracks, absent resourced accelerated-learning provision, risks foreclosing the mainstream skills path for a group whose measured returns to completing secondary schooling remain substantial.",
+      "mechanism": "The returns to schooling in South Africa are strongly convex, with the largest wage gains concentrated at secondary completion and matriculation, so a placement that lowers the probability of reaching those thresholds carries a high opportunity cost. An 'accelerated programme' is stated as a requirement but not funded or specified, and referral to an adult-education centre substitutes a thinner, differently-credentialed pathway. If the accelerated track is not actually resourced, the practical effect is early exit from the credential-bearing system for the learners with the most ground to make up.",
+      "evidence": [
+        {
+          "citation": "Branson, N., Leibbrandt, M., and Zuze, T. (2012), 'The demand for tertiary education in South Africa', and related SALDRU work on the convex returns to schooling in South Africa.",
+          "supports": "Documents that private returns to schooling in South Africa rise sharply at secondary completion and matric, so failure to reach those grades sacrifices most of the earnings gain."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist in the economics of grade repetition argues that placing severely over-age learners with much younger peers depresses outcomes for both and that a differentiated adult pathway is the efficient allocation given fixed classroom resources. The disagreement is empirical: whether adult-education centres in practice deliver comparable credentialed outcomes to accelerated mainstream provision for this cohort.",
+      "direction": "The provision provides too little: it mandates accelerated catch-up and adult-education referral without specifying resourcing or credential-equivalence, so it under-supplies the mechanism needed to preserve the secondary-completion return for over-age learners."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)-(5), pp. 15-16: ordinary schools admit special-needs learners 'where this is reasonably practicable'; the HOD arranges facilities 'where reasonably practicable'; otherwise the learner is referred for placement at a 'suitable' school.",
+      "provision": "An ordinary public school must admit a learner with special education needs only where reasonably practicable, and where the required facilities and support cannot be provided the provincial authority must arrange placement at a different suitable school in the province.",
+      "subfields": [
+        "fiscalfed",
+        "health"
+      ],
+      "method": "incentives",
+      "claim": "A 'reasonably practicable' standard that lets a school refer costly special-needs learners elsewhere creates a provider incentive to under-invest in on-site support and route high-cost learners out, while imposing on the province an open-ended, demand-driven contingent liability capped only by that qualifier.",
+      "mechanism": "Where a school can discharge its obligation by declaring accommodation not reasonably practicable and referring the learner, the marginal cost of building or maintaining inclusive support falls on the school while the exit option is free, producing an incentive to route rather than resource, analogous to risk selection where providers facing fixed budgets shed the highest-cost cases; support capacity then fails to develop at the ordinary-school level and high-need learners cluster in specialist settings with attendant travel and waiting costs. At the provincial level, special-needs accommodation carries high and lumpy per-learner costs, so a mandate framed as a departmental duty creates a contingent liability that materialises as applications arrive rather than as budgets are set, and the 'reasonably practicable' standard shifts the cost boundary into litigation and administrative determination rather than fixing it in the appropriation; because the duty is provincial but the equitable-share formula is set nationally, provinces with higher special-needs demand face asymmetric exposure without a compensating conditional grant.",
+      "evidence": [
+        {
+          "citation": "Western Cape Forum for Intellectual Disability v Government of the Republic of South Africa 2011 (5) SA 87 (WCC).",
+          "supports": "Demonstrates that special-education provision obligations in South Africa generate justiciable resource claims against provincial and national government, evidencing the contingent-liability character of such duties."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Education and disability-rights economists argue that the obligation is already constitutionally required, that concentration in specialist schools can be appropriate because scale economies in therapy and equipment make dispersed provision wasteful, and that 'reasonably practicable' improperly dilutes a right, so the concern should be that the provision does too little for learners rather than that it exposes the fisc. A budget economist notes that the qualifier is precisely the mechanism that caps the liability.",
+      "direction": "The provision does too little to bind schools to invest in on-site accommodation and to convert an open-ended, demand-driven service obligation into a costed, transfer-backed commitment, giving providers discretion to shed high-cost learners and leaving provinces with an unquantified contingent liability."
+    }
+  ],
+  "disagreements": []
+}

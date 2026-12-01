@@ -1,0 +1,104 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "openmacro",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 4(1)(a)–(h), pp. 7–8, read with regulation 23(1)–(4) and 23(7), pp. 23–24: a person may not transfer specified assets, make cross-border payments or undertake covered financing transactions without permission, an exemption or compliance with a determined threshold.",
+      "provision": "A person must obtain permission before transferring currency, crypto assets, gold or securities abroad, making payments to non-residents, or undertaking several forms of financing involving non-residents or foreign-controlled persons, unless an exemption applies or the transaction falls below a threshold determined by the Minister of Finance.",
+      "method": "strategic",
+      "claim": "Making a wide range of routine cross-border transactions permission-dependent may increase perceived transfer and convertibility risk, deterring durable capital inflows while inducing precautionary outflows.",
+      "mechanism": "Investors value the ability to repatriate principal, income and sale proceeds, so uncertainty about permission, timing or conditions is incorporated into required returns before funds enter the country. Residents may respond to the same uncertainty by advancing permitted transfers, retaining earnings offshore or substituting less transparent instruments. These anticipatory responses can reduce the stable funding base and intensify foreign-exchange demand when restrictions are expected to tighten.",
+      "evidence": [
+        {
+          "citation": "Forbes, Kristin J.; Fratzscher, Marcel; Kostka, Thomas; and Straub, Roland, 2015, “Capital Flow Management Measures: What Are They Good For?”, Journal of International Economics 96(S1), S76–S97.",
+          "supports": "The study finds that capital-flow measures alter international portfolio allocation and generate cross-border spillovers, while their effects vary substantially by instrument and intended outcome."
+        },
+        {
+          "citation": "International Monetary Fund, 2022, “Review of the Institutional View on the Liberalization and Management of Capital Flows,” IMF Policy Paper.",
+          "supports": "The review supports capital-flow measures in specified circumstances but emphasizes tailoring them to the identified vulnerability and integrating them with appropriate macroeconomic and financial policies."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some international-finance economists would argue that broad legal coverage is necessary to prevent circumvention and to preserve the capacity to respond rapidly to a surge or sudden stop. They would expect limited economic costs if thresholds are high and routine permissions are transparent, predictable and processed automatically.",
+      "direction": "The provisions subject too many economically distinct flows to a common permission regime and provide too little differentiation by maturity, currency denomination, leverage, transaction purpose or systemic risk."
+    },
+    {
+      "provision_anchor": "Regulation 15(1)–(3), pp. 17–19: “controlled security” includes securities owned by or involving a non-resident and securities acquired outside the Republic; regulation 15(2) prohibits acquisition, disposal, nominee activity and register transfers without permission.",
+      "provision": "Any person dealing with a security owned by, acquired from, or involving an interest of a non-resident—and any security acquired outside South Africa—must obtain permission before acquiring, disposing of, registering or performing specified nominee transactions in that security.",
+      "method": "genequilibrium",
+      "claim": "Prior approval across secondary-market securities transactions may reduce market liquidity, increase the cost of capital and make asset prices more sensitive to withdrawals by the remaining foreign investors.",
+      "mechanism": "Permission requirements increase settlement risk and reduce the speed with which investors and intermediaries can rebalance portfolios. International investors then require a discount for lower liquidity and uncertain repatriation, raising issuers’ required returns. Reduced foreign participation also narrows the buyer base, so a global risk-off shock can produce larger price and exchange-rate adjustments rather than a smoother redistribution of assets.",
+      "evidence": [
+        {
+          "citation": "Henry, Peter Blair, 2000, “Stock Market Liberalization, Economic Reform, and Emerging Market Equity Prices,” Journal of Finance 55(2), 529–564.",
+          "supports": "Equity-market liberalizations were associated with upward market revaluations consistent with a decline in the cost of equity capital."
+        },
+        {
+          "citation": "Bekaert, Geert; Harvey, Campbell R.; and Lundblad, Christian, 2005, “Does Financial Liberalization Spur Growth?”, Journal of Financial Economics 77(1), 3–55.",
+          "supports": "The cross-country evidence associates equity-market liberalization with higher subsequent economic growth, while controlling for other reforms and macroeconomic conditions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with volatile portfolio inflows may argue that screening securities transactions can discourage short-horizon flows, improve ownership information and reduce destabilizing reversals. The estimated cost would also be smaller if broad permissions cover exchange-traded transactions, custody operations and ordinary market-making.",
+      "direction": "The provision applies too much prior control to ordinary securities trading and provides too little differentiation between leveraged short-term flows and longer-term investment, custody or market-making activity."
+    },
+    {
+      "provision_anchor": "Regulation 8(1)–(4), pp. 12–13: covered foreign currency and crypto assets must be declared within 30 days; regulation 8(3) permits their purchase and states that the person “must sell,” with payment in rand at no less than specified market or fair value.",
+      "provision": "A person in South Africa who acquires or controls foreign currency, crypto assets or a right to receive them above a determined threshold must declare the asset within 30 days and, if the designated authority or intermediary elects to purchase it, must transfer it in exchange for South African rand at the prescribed market or fair value.",
+      "method": "incentives",
+      "claim": "Compulsory conversion of foreign-currency assets may weaken incentives to repatriate or transparently declare earnings and may prevent firms from maintaining economically matched foreign-currency hedges.",
+      "mechanism": "A firm with future import payments or foreign-currency debt may hold export receipts as a natural hedge, but compulsory sale converts that position into rand and leaves the firm exposed to later depreciation or the cost of repurchasing foreign exchange. Firms can respond by changing invoice timing, retaining income in offshore entities or using harder-to-observe contractual claims. Market-value compensation limits the direct wealth transfer but does not remove timing, liquidity and currency-mismatch costs.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A competing view is that surrender authority increases the supply of foreign exchange during stress, supports reserve accumulation and closes a channel for concealed capital flight. Economists holding that view would note that the required market-value compensation reduces the implicit tax relative to surrender at an overvalued official exchange rate.",
+      "direction": "The provision compels too much conversion of declared foreign-currency positions and makes too little allowance for verifiable import needs, foreign-currency liabilities and ordinary corporate hedging."
+    },
+    {
+      "provision_anchor": "Regulation 10(1)–(4), p. 14: every person in the Republic must declare foreign or crypto assets and may not dispose of declared assets without permission; any person present in the Republic since publication is deemed resident until proving otherwise.",
+      "provision": "Every person in South Africa who acquires control of a foreign asset or crypto asset must declare its acquisition, location and liability status, and may not sell, transfer or otherwise dispose of it without permission. Anyone who has been in South Africa since the rules were published is presumed resident unless that person proves otherwise.",
+      "method": "opportunity",
+      "claim": "Requiring permission to rebalance foreign assets may reduce international risk diversification and may discourage mobile people and capital from establishing a connection with South Africa.",
+      "mechanism": "Foreign assets allow households and firms to diversify domestic currency, sovereign and business-cycle risk, but a disposal constraint lowers their liquidity and insurance value. The expansive presumption of residence creates an additional option cost for visitors, returning residents and internationally mobile investors because physical presence may expose an existing global portfolio to controls. Anticipating that exposure, affected persons may restructure ownership or avoid bringing activity and assets within South African jurisdiction.",
+      "evidence": [
+        {
+          "citation": "Kose, M. Ayhan; Prasad, Eswar S.; Rogoff, Kenneth; and Wei, Shang-Jin, 2009, “Financial Globalization: A Reappraisal,” IMF Staff Papers 56(1), 8–62.",
+          "supports": "The review explains the potential consumption-smoothing, risk-sharing and indirect institutional benefits of international financial integration, while finding that realised benefits depend on domestic conditions."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Economists focused on enforcement would distinguish declaration from confiscation and argue that comprehensive reporting is needed to identify offshore evasion. They may also expect little diversification loss if residence is interpreted narrowly and permissions for legitimate portfolio rebalancing are routinely granted.",
+      "direction": "The provision places too much disposal control on the stock of foreign assets and supplies too little clarity about residence, temporary presence and permission for ordinary portfolio rebalancing."
+    },
+    {
+      "provision_anchor": "Regulation 17(1)–(3), pp. 19–20: an “issue of capital” includes domestic securities issues and specified loans; regulation 17(2) prohibits issues above a threshold and the renewal or postponement of maturing securities without exemption or permission.",
+      "provision": "A person may not issue capital in South Africa above a determined annual threshold or renew or postpone covered securities maturing for repayment in South Africa without an exemption or permission; the definition includes securities financing and certain loans.",
+      "method": "genequilibrium",
+      "claim": "Restricting domestic issuance and maturity extensions may amplify a sudden stop by obstructing the substitution of domestic funding for withdrawn external finance.",
+      "mechanism": "When foreign funding reverses, borrowers attempt to replace it with domestic securities, roll over existing obligations or extend maturities. If those adjustments require discretionary approval, otherwise solvent borrowers may instead sell assets, cut imports and investment, or demand scarce foreign exchange to meet maturing claims. Those simultaneous balance-sheet adjustments can deepen the output contraction and exchange-rate depreciation associated with a sudden stop.",
+      "evidence": [
+        {
+          "citation": "Calvo, Guillermo A., 1998, “Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops,” Journal of Applied Economics 1(1), 35–54.",
+          "supports": "The analysis shows how abrupt external-financing reversals can require sharp current-account and relative-price adjustment, with substantial real effects."
+        },
+        {
+          "citation": "Caballero, Ricardo J., and Krishnamurthy, Arvind, 2001, “International and Domestic Collateral Constraints in a Model of Emerging Market Crises,” Journal of Monetary Economics 48(3), 513–548.",
+          "supports": "The model demonstrates how binding international and domestic financing constraints interact during emerging-market crises and magnify adjustment."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Macroprudential and fiscal-risk specialists may argue that review of large issues can prevent foreign-currency mismatches, excessive refinancing risk and imprudent municipal borrowing. The amplification concern would be weaker if the threshold is high and approvals for domestic refinancing and maturity extension remain rapid during external stress.",
+      "direction": "The provision restricts too much domestic issuance and refinancing activity and includes too little state-contingent distinction between new risk creation and defensive refinancing during an external funding shock."
+    },
+    {
+      "provision_anchor": "Regulation 23(1)–(4), pp. 23–24, permits conditional exemptions and their withdrawal; regulation 31(1), p. 35, allows thresholds to be determined later by Gazette notice; regulation 33, p. 35, makes the rules effective on publication.",
+      "provision": "The authorities may set transaction thresholds by later notice, grant permissions or exemptions subject to conditions, and withdraw exemptions, while the regulatory framework takes effect on publication. The draft itself does not specify the monetary thresholds that determine which transactions are restricted.",
+      "method": "mechanism",
+      "claim": "Unspecified thresholds, revocable exemptions and immediate commencement make the effective intensity of capital controls difficult to price and create incentives to bunch, split or accelerate transactions.",
+      "mechanism": "Thresholds determine whether routine transactions are free or permission-dependent, so leaving them unspecified prevents firms and investors from estimating compliance costs and transfer risk from the operative text. Once thresholds are announced, sharp discontinuities encourage transaction splitting, relabelling and bunching around the boundary. The ability to withdraw exemptions without a stated transition period also raises the option value of completing cross-border transactions before an anticipated change.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Discretion allows thresholds and exemptions to be adjusted quickly as market conditions and avoidance techniques evolve, and carrying forward existing permissions may reduce initial disruption. A rules-based alternative could be slower to respond and might disclose boundaries that facilitate circumvention.",
+      "direction": "The framework provides too little ex ante calibration and transition certainty while granting too much discretion to change the effective coverage and conditions of cross-border transactions."
+    }
+  ]
+}

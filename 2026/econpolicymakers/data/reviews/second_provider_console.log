@@ -1,0 +1,25 @@
+24 specialist calls to run with gpt-5.6-sol (effort=high), 3 in parallel
+done capital_flow_2026/finance: exit=0 parsed flags=5 128.9s model=gpt-5.6-sol
+done capital_flow_2026/monetary: exit=0 parsed flags=5 133.8s model=gpt-5.6-sol
+done capital_flow_2026/openmacro: exit=0 parsed flags=6 142.2s model=gpt-5.6-sol
+done capital_flow_2026/regulation: exit=0 parsed flags=7 90.8s model=gpt-5.6-sol
+done capital_flow_2026/lawecon: exit=0 parsed flags=6 103.3s model=gpt-5.6-sol
+done capital_flow_2026/digital: exit=0 parsed flags=6 112.9s model=gpt-5.6-sol
+done pie_2026/housing: exit=0 parsed flags=4 111.1s model=gpt-5.6-sol
+done capital_flow_2026/polecon: exit=0 parsed flags=7 147.9s model=gpt-5.6-sol
+done capital_flow_2026/trade: exit=0 parsed flags=6 123.6s model=gpt-5.6-sol
+done pie_2026/fiscalfed: exit=0 parsed flags=4 79.1s model=gpt-5.6-sol
+done pie_2026/crime: exit=0 parsed flags=5 88.8s model=gpt-5.6-sol
+done pie_2026/lawecon: exit=0 parsed flags=5 106.4s model=gpt-5.6-sol
+done pie_2026/inequality: exit=0 parsed flags=5 94.4s model=gpt-5.6-sol
+done pie_2026/land: exit=0 parsed flags=5 107.7s model=gpt-5.6-sol
+done pie_2026/urban: exit=0 parsed flags=5 96.6s model=gpt-5.6-sol
+done pie_2026/finance: exit=0 parsed flags=4 123.9s model=gpt-5.6-sol
+done renal_dialysis_2026/regulation: exit=0 parsed flags=5 102.2s model=gpt-5.6-sol
+done renal_dialysis_2026/health: exit=0 parsed flags=5 124.1s model=gpt-5.6-sol
+done renal_dialysis_2026/inequality: exit=0 parsed flags=4 99.4s model=gpt-5.6-sol
+done renal_dialysis_2026/labour: exit=0 parsed flags=4 90.9s model=gpt-5.6-sol
+done renal_dialysis_2026/io: exit=0 parsed flags=5 115.0s model=gpt-5.6-sol
+done renal_dialysis_2026/marketdesign: exit=0 parsed flags=4 101.7s model=gpt-5.6-sol
+done renal_dialysis_2026/development: exit=0 parsed flags=6 116.5s model=gpt-5.6-sol
+done renal_dialysis_2026/fiscalfed: exit=0 parsed flags=4 111.4s model=gpt-5.6-sol

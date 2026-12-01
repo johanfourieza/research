@@ -1,0 +1,62 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 2(2), 3(2), 4(1), 10(2), 12(4), 15(2), 16(2), 17(2), and Regulation 23(2)-(3): permission may be granted 'subject to those conditions that the National Treasury or the authorised person may determine' and 'may be granted with retrospective effect'.",
+      "provision": "A wide range of ordinary cross-border transactions in foreign currency, gold, crypto assets, securities and capital may proceed only with written permission from the administering authority, granted at its discretion, subject to any conditions it chooses to attach, and potentially backdated. There are no published criteria, timelines, or presumptive-approval rules governing how permission is decided.",
+      "method": "mechanism",
+      "claim": "The near-universal reliance on open-ended discretionary permission rather than codified rules raises compliance cost and legal uncertainty for regulated parties and increases the scope for inconsistent, unpredictable decision-making.",
+      "mechanism": "When the lawfulness of a transaction turns on an individualised discretionary grant with no stated decision criteria or statutory turnaround, regulated firms cannot price or plan transactions ex ante and must incur legal, advisory and application costs for each case. Discretion without published standards also makes outcomes turn on the identity of the applicant and the official, undermining predictability that is itself an input to investment. The 'rules versus discretion' literature holds that discretion is valuable where states of the world are hard to specify in advance, but costly where it generates uncertainty and unequal treatment; the drafting here places almost the entire regime on the discretion side.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3).",
+          "supports": "Foundational treatment of the costs of discretionary policy relative to pre-committed rules, including time-inconsistency and the value of predictability to private agents."
+        },
+        {
+          "citation": "World Bank, Doing Business reports (2004-2020), regulatory-quality and predictability indicators.",
+          "supports": "Cross-country evidence that predictable, rules-based regulatory procedures are associated with lower transaction costs and higher business activity than discretionary licensing."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Open-economy macroeconomists and financial-stability specialists would defend broad discretion as necessary because capital-flow management is most useful precisely during fast-moving crises that cannot be pre-specified; a rigid rule could be gamed or could bind at the wrong moment. The competing view is that flexibility to tighten or loosen quickly is the whole point of a CFM regime, and that some predictability is a worthwhile sacrifice for macro-stability capacity.",
+      "direction": "Too much discretion and too little codification: the regime specifies almost no ex-ante criteria, presumptive approvals, or decision deadlines, leaving the default legal status of a transaction indeterminate until an official acts."
+    },
+    {
+      "provision_anchor": "Definition of 'National Treasury' and 'authorised person' (Reg 1(1)); Reg 21 (administrative sanctions), Reg 24 (attachment), Reg 25 (forfeiture), Reg 30 (administrative relief). Same body designs, applies, adjudicates, sanctions, forfeits and settles.",
+      "provision": "The same administering authority defines who may deal, grants and withdraws exemptions and permissions, imposes financial sanctions and suspensions, attaches and forfeits money and property on suspicion, and negotiates settlements and voluntary-disclosure relief, with review available only through general administrative-justice court proceedings after the fact.",
+      "method": "strategic",
+      "claim": "Concentrating rule-making, licensing, enforcement, forfeiture and settlement powers in one body without separated adjudication creates conditions for regulatory capture and for enforcement that maximises the administrator's own recoveries rather than compliance.",
+      "mechanism": "When the entity that writes conditions also polices, penalises and keeps a claim on forfeited proceeds (Reg 25(1)(c) routes net proceeds to the National Revenue Fund and Reg 25(6) lets the Reserve Bank recover its own costs from forfeited assets), its incentives can diverge from neutral enforcement toward maximising seizures and settlement fees. Licensing power over authorised dealers and crypto service providers also gives incumbents strong incentives to invest in relationships with the regulator, and gives the regulator leverage that a captured or self-interested actor could exploit. The absence of an independent tribunal between the administrator and the affected party means correction depends on costly, slow judicial review that most small parties will not pursue.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Classic account of how regulatory power over entry and licensing is captured by and used to benefit regulated incumbents and the regulator's own objectives."
+        },
+        {
+          "citation": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+          "supports": "Formal analysis of capture risk when a single agency holds discretionary and enforcement powers, and of how procedural separation mitigates it."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Financial-integrity and public-finance specialists would argue that unified administration is standard for exchange-control and sanctions regimes, that speed and information advantages justify concentration, and that PAJA review plus published forfeiture notices are adequate safeguards. They would contend that fragmenting the functions would blunt enforcement against genuine evasion.",
+      "direction": "Too little institutional separation: enforcement, adjudication, and financial benefit from forfeiture are combined in one body, and the countervailing procedural checks (independent tribunal, criteria-bound sanctions) are too thin."
+    },
+    {
+      "provision_anchor": "Reg 24(1)(a): attachment permitted where the authority 'on reasonable grounds suspects' a contravention; Reg 24(1)(a)(v)-(vii) extends to derivative and transformed assets; Reg 26(1)-(2): recovery from persons merely suspected. Return only 'not later than' the statutory period (Reg 24(3)).",
+      "provision": "Money, crypto assets and other property, including bank-account balances and assets of third parties, may be attached and blocked on the basis of reasonable suspicion of a contravention, before any finding of wrongdoing, and amounts may be recovered from persons the authority suspects benefited, with restoration deferred until the end of a statutory holding period.",
+      "method": "incentives",
+      "claim": "Allowing pre-adjudication attachment and forfeiture on suspicion, extending to transformed and third-party assets, imposes large expected costs on lawful actors and can deter legitimate cross-border activity, not only evasion.",
+      "mechanism": "Rational actors respond to the expected cost of holding or moving assets, which now includes the probability of suspicion-based attachment and prolonged blocking even when ultimately cleared. Because the trigger is suspicion rather than proof, and reaches assets into which value has been 'transformed' and assets held by others, the deterrent falls on a broad set of compliant transactions and raises the risk premium on holding domestic-linked assets. This over-deterrence reduces the volume of legitimate capital and payment activity that the regime is not intended to restrict, and encourages substitution into harder-to-trace channels.",
+      "evidence": [
+        {
+          "citation": "Becker, G. (1968), 'Crime and Punishment: An Economic Approach', Journal of Political Economy 76(2).",
+          "supports": "Framework showing that expected sanctions shape behaviour and that broad, uncertain penalties falling on borderline-lawful conduct produce over-deterrence and avoidance."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Enforcement and anti-money-laundering economists would argue that suspicion-based provisional attachment is essential because assets are mobile and evasion is fast, and that the PAJA compliance requirement (Reg 24 and 25 reference section 3 of PAJA), the return obligation, and judicial review adequately protect the innocent. They would view over-deterrence as a secondary cost worth bearing against evasion that undermines the whole regime.",
+      "direction": "Too much reach of provisional coercive power: the suspicion threshold, the extension to transformed and third-party assets, and the deferred restoration together do more asset-freezing than is needed to preserve value pending adjudication."
+    }
+  ]
+}

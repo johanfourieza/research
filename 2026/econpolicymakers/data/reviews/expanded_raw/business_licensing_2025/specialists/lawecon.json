@@ -1,0 +1,65 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Clause 21(1), p. 27: 'an authorised officer, who reasonably suspects that a business is being conducted without a business license... may, without a warrant, confiscate and remove any goods from the premises of a business'",
+      "provision": "An enforcement officer who forms a reasonable suspicion that a business is operating without a licence may seize and remove goods from the premises without a warrant. The officer must issue a receipt and store the goods securely, but no prior judicial authorisation or hearing is required before seizure.",
+      "method": "incentives",
+      "claim": "Warrantless confiscation on the basis of an officer's own suspicion weakens the security of property rights and creates enforcement incentives that invite over-seizure and rent extraction.",
+      "mechanism": "When an official can deprive a trader of inventory before any adjudication, the expected cost of holding a licence dispute shifts heavily onto the trader, who bears storage risk, spoilage and the transaction cost of recovery. Because the seizure decision rests on the officer's subjective suspicion rather than a verified fact confirmed by a neutral party, the officer faces low personal cost for erroneous or opportunistic seizure and the trader faces high cost to contest it. This asymmetry raises the risk of solicited side-payments to avoid or reverse confiscation and depresses investment in stock and premises by informal and small traders who cannot insure against arbitrary loss.",
+      "evidence": [
+        {
+          "citation": "De Soto, H. (2000). The Mystery of Capital: Why Capitalism Triumphs in the West and Fails Everywhere Else. Basic Books.",
+          "supports": "Documents how insecure and discretionary property enforcement suppresses capital formation and investment among small and informal enterprises."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Enforcement economists and public-health regulators would argue that warrantless seizure of perishable or dangerous goods is efficient where delay defeats the regulatory purpose, and that the receipt-and-storage safeguards provide adequate ex post protection. The competing view holds that requiring warrants for every seizure would raise enforcement costs enough to render the licensing regime toothless against fly-by-night operators.",
+      "direction": "The provision does too little to constrain enforcement discretion: it authorises property deprivation on a subjective suspicion standard without prior authorisation, ex ante notice, or a defined rapid return mechanism."
+    },
+    {
+      "provision_anchor": "Clause 23(2), p. 29: administrative fine 'up to R500' first failure, 'up to R5000' second, 'up to R10 000' third; Clause 22(1) and 26, pp. 28, 30-31",
+      "provision": "An enforcement officer may impose an administrative fine of up to R500 for a first non-compliance, up to R5,000 for a second, and up to R10,000 for a third, in addition to criminal offences carrying fines or imprisonment for operating without a licence or obstructing an officer.",
+      "method": "incentives",
+      "claim": "The gap between low, capped administrative penalties and the availability of criminal prosecution and warrantless confiscation gives officers wide latitude to select the sanction, creating inconsistent deterrence and scope for selective enforcement.",
+      "mechanism": "Where the same conduct can attract a nominal fine, criminal prosecution, or goods confiscation at the officer's election, the effective penalty a trader faces depends on the officer rather than the offence. Rational traders will discount the low administrative ceilings and may treat small fines as a cost of doing business, while the discretionary escalation path invites bargaining and unequal treatment across similar businesses. The result is both under-deterrence for well-capitalised violators and over-deterrence for marginal traders exposed to confiscation, undermining the uniformity the framework claims to seek.",
+      "evidence": [
+        {
+          "citation": "Becker, G. S. (1968). Crime and Punishment: An Economic Approach. Journal of Political Economy, 76(2), 169-217.",
+          "supports": "Establishes that deterrence depends on the product of penalty magnitude and probability of enforcement, and that low, fixed penalties combined with discretionary escalation produce weak and uneven deterrence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory-design economist might defend graduated administrative penalties as a proportionate, low-cost first response that reserves costly criminal process for repeat offenders, arguing that low ceilings protect small traders from ruinous fines. The disagreement is about whether the low absolute caps under-deter larger businesses or appropriately protect the small enterprises the Bill targets.",
+      "direction": "The provision does too little to structure the choice among administrative, criminal, and confiscatory sanctions, and sets administrative ceilings too low to deter better-resourced non-compliant operators."
+    },
+    {
+      "provision_anchor": "Clause 4(2), p. 12: 'The Minister may, by notice in the Gazette, designate a business undertaking as requiring a business licence if the business undertaking falls within the scope of the functional areas listed in Schedule 4'; Clause 7 and Clause 31, pp. 17, 35-36",
+      "provision": "The scope of activities that require a licence is set by ministerial notice rather than in the statute, and the substantive application requirements are to be issued later by regulation. A business must hold a licence only once its activity has been designated, and the designation list can be expanded over time.",
+      "method": "strategic",
+      "claim": "Delegating the definition of which businesses need a licence, and the requirements to obtain one, to future ministerial notice and regulation creates regulatory uncertainty that firms will treat as a standing liability risk.",
+      "mechanism": "Because the perimeter of the licensing obligation and its costs are not fixed in the primary law but can be redrawn by gazette notice, a firm cannot price the future cost or legal exposure of entering or expanding a line of business. Faced with the option value of waiting until the designation and requirements are clarified, firms rationally defer sunk investment, and incumbents may lobby to have rivals' activities designated as licence-requiring. This channel converts the licensing framework from a stable rule into a discretionary instrument whose scope firms must continuously monitor and hedge against.",
+      "evidence": [
+        {
+          "citation": "Dixit, A. K. & Pindyck, R. S. (1994). Investment Under Uncertainty. Princeton University Press.",
+          "supports": "Shows that policy uncertainty raises the option value of delaying irreversible investment, reducing and postponing capital commitment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An administrative-law and flexibility-oriented economist would argue that delegating scope to gazette designation, subject to a public-comment procedure, allows the framework to adapt to new sectors without repeated legislation and reduces the risk of an over-broad statute. The disagreement is whether procedural safeguards (the 30-90 day comment window in Clause 4(3)) adequately offset the investment-chilling effect of open-ended scope.",
+      "direction": "The provision does too much delegation and too little ex ante specification: the licensing perimeter and its requirements are left to discretionary future instruments rather than fixed, reducing the predictability firms rely on to invest."
+    },
+    {
+      "provision_anchor": "Clause 24(4), p. 30: 'No person may apply to a court for the review of a compliance notice... until that person has exhausted his or her remedies in terms of this Act'; Clause 25, p. 30",
+      "provision": "A person issued with a compliance notice may not seek judicial review until internal appeal remedies within the licensing authority have been exhausted, and each licensing authority establishes its own internal appeal body to hear such appeals.",
+      "method": "mechanism",
+      "claim": "Mandatory exhaustion of an internally administered appeal before any court access concentrates adjudication of disputes within the same authority that issued the sanction, weakening the check that independent liability review provides.",
+      "mechanism": "When the body reviewing an enforcement decision is established and staffed by the authority that made the decision, the reviewer's incentives are not independent of the enforcement outcome, and the compulsory delay before court access raises the cost and time of obtaining a neutral ruling. Traders facing suspended notices (Clause 24(2)) still bear ongoing compliance and reputational costs during a potentially slow internal process. The design therefore lowers the expected return to challenging an erroneous or opportunistic notice, blunting the corrective and deterrent function that credible external review would otherwise exert on enforcement quality.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Institutional-design economists and many administrative lawyers argue that internal exhaustion filters weak claims cheaply, reduces court congestion, and gives the agency a chance to correct itself, which is efficient where internal bodies are competent and reasonably independent. The competing view is that these efficiency gains dominate the independence concern, particularly if the internal appeal authority is genuinely separated from the enforcement function.",
+      "direction": "The provision does too little to guarantee reviewer independence and too much to delay external scrutiny: it mandates internal exhaustion without specifying structural separation of the appeal body from the issuing authority."
+    }
+  ]
+}

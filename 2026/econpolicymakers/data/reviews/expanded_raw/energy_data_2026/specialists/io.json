@@ -1,0 +1,58 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Annexure C, Questionnaire 1-363, tables a–k (pp. 47–50): each appliance manufacturer or importer must report per-model 'Annual Sales — Units introduced into SA market' and 'MSRP — Manufacturer Suggested Retail Price'.",
+      "provision": "Every manufacturer or importer of listed household appliances must report annually, model by model, the number of units it introduced into the domestic market and the manufacturer's suggested retail price for each model.",
+      "method": "strategic",
+      "claim": "Mandatory annual reporting of firm-level unit volumes and suggested retail prices at model granularity creates a government-held dataset that, if disclosed or leaked in disaggregated form, lowers the cost of tacit or explicit collusion among appliance suppliers.",
+      "mechanism": "Collusion is easier to sustain when rivals can observe each other's prices and quantities, because deviations from a coordinated price can be detected and punished quickly. A regulator that collects model-level MSRP and unit sales assembles precisely the price-and-quantity monitoring infrastructure that oligopoly theory identifies as the enabling condition for coordination. If the data are shared with an industry association, published in insufficiently aggregated form, or exchanged through the reporting portal, they can function as a facilitating device that stabilises prices above the competitive level in a concentrated market.",
+      "evidence": [
+        {
+          "citation": "Kühn, K.-U. (2001), 'Fighting collusion by regulating communication between firms', Economic Policy, 16(32), 167–204.",
+          "supports": "Analyses how the exchange of disaggregated price and quantity information between competitors facilitates collusion and why competition authorities treat such information exchanges as suspect."
+        },
+        {
+          "citation": "Stigler, G. J. (1964), 'A Theory of Oligopoly', Journal of Political Economy, 72(1), 44–61.",
+          "supports": "Establishes that the ability to detect price cuts through observed transaction data is the central determinant of whether oligopolists can sustain coordinated prices."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Statistical and energy-efficiency specialists would argue the data are collected for standards-setting, held confidentially by the state rather than circulated among firms, and never published at model level, so no facilitating device is created. The competing view is that a one-way flow of confidential data to a regulator differs fundamentally from a horizontal information exchange, and that the collusion concern arises only under a disclosure or governance failure that the regulation does not itself mandate.",
+      "direction": "The provision does too little to specify confidentiality safeguards, aggregation thresholds, and restrictions on onward sharing of firm-level price and volume data, given the competitive sensitivity of what is collected."
+    },
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED...' and 'SCHEDULE OF SECTORS' (pp. 36–37): reporting is triggered per facility 'where a facility exceeds the above-threshold contained in the Regulations', with a separate questionnaire required 'for each facility that exceeds the threshold'.",
+      "provision": "Facilities in the covered industrial sub-sectors must submit energy and output data only where the facility exceeds a size threshold, and a separate return is required for each facility above that threshold.",
+      "method": "incentives",
+      "claim": "A per-facility size threshold that determines whether reporting obligations attach creates an incentive for firms to structure operations to stay below the threshold, distorting facility scale and entry decisions relative to the efficient configuration.",
+      "mechanism": "When a compliance cost attaches discretely once a facility crosses a size threshold, firms face a marginal incentive to fragment operations across multiple sub-threshold facilities or to hold facility scale just below the cutoff. This bunching distorts the choice of plant size away from the least-cost configuration and can deter expansion of an existing site in favour of a less efficient split. The magnitude depends on the size of the compliance burden relative to the operating scale, but the notch structure itself generates the distortion regardless of the reporting purpose.",
+      "evidence": [
+        {
+          "citation": "Kleven, H. J. (2016), 'Bunching', Annual Review of Economics, 8, 435–464.",
+          "supports": "Reviews empirical evidence that discrete thresholds in regulatory and tax schedules induce firms and individuals to bunch below the cutoff, distorting the size distribution."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "The threshold's actual value is not stated in the text supplied and may be set high enough that only very large facilities are affected, in which case fragmentation is technologically infeasible and the distortion negligible. Environmental and administrative specialists would add that a de minimis threshold is standard practice to limit reporting burden on small operators, and that the efficiency loss from any bunching is small relative to the burden saved.",
+      "direction": "The provision may do too little to smooth the compliance obligation across the threshold, leaving a discrete notch rather than a graduated obligation that would avoid the incentive to fragment or cap facility scale."
+    },
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED...' (p. 36): 'All legal entities that consume energy are required to develop an Energy Management Plan' and 'All legal entities that are requested by the Department... to provide data'; Annexure C, 'WHO IS REQUIRED...' (p. 46): all entities in Industry Group 363 that manufacture or import listed appliances.",
+      "provision": "The obligation to prepare an energy management plan and to report data extends to all legal entities that consume energy or that manufacture or import the listed appliances, with reporting also triggered whenever the department requests it.",
+      "method": "incidence",
+      "claim": "A fixed per-entity compliance obligation that does not scale with firm size falls disproportionately on small firms and entrants relative to large incumbents, raising the effective cost of entry and operating at small scale.",
+      "mechanism": "Preparing an energy management plan and completing per-facility or per-model questionnaires involves largely fixed costs of measurement, data assembly and portal submission that do not fall proportionally with output. Because these costs are spread over a smaller revenue base for small firms and new entrants, they represent a larger share of turnover for them than for established large producers. Where such fixed regulatory costs are non-trivial, they raise the minimum viable scale and can deter entry in the covered manufacturing and appliance-import markets, tending to consolidate market structure over time.",
+      "evidence": [
+        {
+          "citation": "Bradford, S. (2003) and the broader regulatory-fixed-cost literature; specifically Crain, W. M. & Crain, N. V. (2010), 'The Impact of Regulatory Costs on Small Firms', report for the U.S. Small Business Administration Office of Advocacy.",
+          "supports": "Documents that per-firm regulatory compliance costs are markedly higher per unit of output for small firms than for large firms, consistent with a fixed-cost incidence that disadvantages small entrants."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "The size threshold in Annexure B may exempt most small industrial facilities, and appliance data reporting largely repackages information manufacturers already hold for their own product management, so the incremental fixed cost may be modest. Regulatory economists focused on information provision would argue that a data return is among the least distortionary instruments available and that its entry-deterring effect is minor compared with performance standards or licensing.",
+      "direction": "The provision does too little to differentiate the compliance obligation by firm size for the appliance and 'all legal entities' categories, leaving a uniform fixed burden that bears more heavily on small firms and entrants."
+    }
+  ]
+}

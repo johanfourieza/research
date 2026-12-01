@@ -1,0 +1,58 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "procurement",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 13(1)(a) and 13(1)(c), pp. 14-15: the Board must cooperate with organs of state 'related to the Fund's role as single purchaser and single payer of health care services' and provide for 'the strategic purchasing of health care services, medicines, health goods and health related products.'",
+      "provision": "A single national fund is designated as the sole purchaser and payer for health care services, medicines and related products, and its governing board is directed to conduct the strategic purchasing of those goods and services on behalf of the entire covered population.",
+      "method": "strategic",
+      "claim": "Concentrating all purchasing of health services and goods in a single monopsony buyer changes the bargaining dynamic with providers and suppliers in ways the governance rules do not address, creating both monopsony power and reciprocal hold-up exposure.",
+      "mechanism": "A single buyer removes the outside options that discipline price in competitive procurement, so contract terms become the outcome of bilateral bargaining rather than auction-like competition. Where providers must make relationship-specific investments (facilities, equipment, staffing configured for Fund contracts) and the Fund can subsequently revise tariffs, providers face hold-up and will under-invest ex ante unless the contract structure commits the buyer credibly. Conversely, essential suppliers of scarce goods can hold up a buyer that has no alternative source. The governance regulations specify board composition and ethics but are silent on the procurement mechanism, tariff-setting commitment, and contract completeness that determine whether these bargaining hazards are contained.",
+      "evidence": [
+        {
+          "citation": "Williamson, O. E. (1985), The Economic Institutions of Capitalism, Free Press.",
+          "supports": "Establishes that relationship-specific investment plus incomplete contracts generates hold-up, and that governance structures rather than prices must resolve it."
+        },
+        {
+          "citation": "Grossman, S. and Hart, O. (1986), 'The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration', Journal of Political Economy 94(4).",
+          "supports": "Formalises how the allocation of residual control rights under incomplete contracts affects investment incentives on both sides of a bilateral relationship."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists and public-finance specialists argue that monopsony purchasing is precisely the intended lever to counter provider and pharmaceutical market power, lower prices, and capture volume discounts, and that single-payer systems elsewhere achieve lower unit costs. The competing view holds that the concern is second-order relative to the allocative gains from countervailing buyer power. The procurement-economics response is that these gains depend on the design of the purchasing mechanism and contract commitment, which this governance instrument does not specify.",
+      "direction": "The regulations do too little: they establish the institutional form of a monopsony buyer without specifying the procurement mechanism, tariff-commitment device, or contract-completeness safeguards needed to manage the resulting bilateral bargaining and hold-up hazards."
+    },
+    {
+      "provision_anchor": "Regulation 25(7), p. 26: 'A decision of an Advisory Committee approved by the Minister must be incorporated into the Benefit or Pricing data bases of the Fund and will become effective on the date determined by the Fund in a directive published in terms of section 56(1) of the Act.'",
+      "provision": "Prices paid for health goods and services are set through a committee decision that, once approved by the responsible minister, is entered into a pricing database and becomes binding on a date the fund itself chooses.",
+      "method": "mechanism",
+      "claim": "Administratively set prices published unilaterally and effective on a date the buyer chooses give the buyer discretionary control over the terms of trade after providers have committed resources, which is the classic condition for buyer-side hold-up.",
+      "mechanism": "In procurement, the timing and revisability of price-setting determine whether suppliers face expropriation of quasi-rents. Here the price is set by a committee and the buyer unilaterally determines the effective date, so a provider who has already invested in capacity to serve Fund patients cannot renegotiate and cannot easily exit. Anticipating that administered tariffs can be lowered after entry, rational suppliers will either under-invest, demand a risk premium, or decline to participate, raising the Fund's effective cost or shrinking supply. The absence of a commitment mechanism, notice period, or independent adjustment rule leaves the buyer's price-setting discretion unconstrained.",
+      "evidence": [
+        {
+          "citation": "Klein, B., Crawford, R. and Alchian, A. (1978), 'Vertical Integration, Appropriable Rents, and the Competitive Contracting Process', Journal of Law and Economics 21(2).",
+          "supports": "Shows that once specific investments are sunk, the party controlling the terms can appropriate quasi-rents, and that anticipation of this distorts ex ante investment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-pricing proponents note that most national health systems set tariffs administratively rather than through auctions and that provider participation is sustained by the sheer size of the covered population, which itself is an outside-option substitute. A regulatory economist might add that predictable rule-based updating can supply the missing commitment even absent a market mechanism. The disagreement is about whether scale and reputation substitute adequately for contractual commitment.",
+      "direction": "Too little constraint on the buyer: the provision grants unilateral discretion over price effectiveness without a binding notice, adjustment, or commitment rule that would protect provider investment incentives."
+    },
+    {
+      "provision_anchor": "Regulation 5(1), pp. 7-8: the Director-General establishes a nomination committee of 'senior departmental officials from legal, finance, risk management, human resources, public entity oversight and one official representative each of National Treasury and Department of Planning, Monitoring and Evaluation'; and Regulation 8(1), p. 9: 'The Minister must submit the candidates recommended by the ad hoc advisory panel ... to Cabinet for approval.'",
+      "provision": "The body that governs the sole national purchaser of health services is appointed through a process in which departmental officials shortlist candidates and the executive approves the final board, with limited external or arm's-length representation from the provider and supplier side the board will contract with.",
+      "method": "incentives",
+      "claim": "Concentrating appointment control over the buyer's board within the executive and its officials weakens the separation between the political principal and the commercial buyer, which affects the credibility of the buyer's contractual commitments to counterparties.",
+      "mechanism": "The value of a monopsony buyer's contracts depends on whether counterparties believe the buyer will honour agreed terms rather than adjust them for political or fiscal convenience. When the board that authorises purchasing is appointed and dissolvable by the same executive that bears the fiscal pressure, the buyer's promises are less insulated and therefore less credible. Suppliers and providers price this discretion in, raising the cost of contracting or reducing participation. Governance insulation functions here as a commitment device, and its weakness is a procurement cost, not merely a governance preference.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Analyses how the relationship between political principals and procurement agents shapes commitment and the ability to sustain efficient contracts over time."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Public-administration and accountability specialists argue that executive appointment with parliamentary notification is the appropriate democratic control over a body spending public money, and that excessive insulation creates its own agency problem of an unaccountable board. The competing view treats accountability to the elected principal as the higher-order good. The procurement-economics concern is narrower: it is about the price of the commitment deficit at the contracting interface, not about who should ultimately control the entity.",
+      "direction": "Too much executive concentration in the appointment and dissolution of the buyer's board relative to the arm's-length insulation that would make the buyer's contractual commitments credible to counterparties."
+    }
+  ]
+}

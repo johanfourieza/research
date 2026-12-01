@@ -1,0 +1,58 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "fiscalfed",
+  "flags": [
+    {
+      "provision_anchor": "Section 3a, p.11: \"The Climate Change Act of 2024 that establishes a mandatory and recurring process for climate risk and vulnerability assessments, adaptation planning, and reporting for national, provincial, and municipal government spheres and identified sectors.\" Also Section 3d, p.17: \"The 2024 Climate Change Act provides a legal basis for implementation of adaptation, with responsibilities for national, provincial and focal government.\" And Section 2b, p.9: \"Implementing the adaptation provisions of our Climate Change Act will include significant support for provincial and local government in South Africa.\"",
+      "provision": "Provincial and municipal governments are required to conduct recurring climate risk and vulnerability assessments, prepare adaptation plans, and report on them, and to implement adaptation interventions across water, sanitation, health, and infrastructure functions. The document states that implementation will require significant support for provincial and local government but does not specify a dedicated, ring-fenced intergovernmental transfer to fund these obligations.",
+      "method": "fiscal",
+      "claim": "Imposing mandatory recurring assessment, planning, reporting, and implementation duties on provinces and municipalities without a specified, matched funding stream creates an unfunded mandate that will crowd out other locally funded services or be discharged only nominally.",
+      "mechanism": "When a higher sphere assigns statutory duties to lower spheres without transferring commensurate revenue, the lower sphere must either divert own-source revenue and existing conditional grants from other functions or under-comply. South African municipalities have highly unequal own-revenue bases, so the fiscal burden of climate assessment and adaptation implementation falls hardest on the rural, low-base municipalities that the document itself identifies as most climate-vulnerable. The result is either allocative distortion away from existing basic-service mandates or symbolic compliance that does not produce the intended adaptation outcomes.",
+      "evidence": [
+        {
+          "citation": "Financial and Fiscal Commission (South Africa), Submissions on the Division of Revenue (annual, e.g. 2019/20 and 2021/22), on unfunded and underfunded mandates at local government level.",
+          "supports": "Documents the recurrence of mandates assigned to municipalities without corresponding fiscal transfers and the resulting fiscal strain, especially in low-revenue municipalities."
+        },
+        {
+          "citation": "Oates, W.E. (1999), 'An Essay on Fiscal Federalism', Journal of Economic Literature 37(3): 1120-1149.",
+          "supports": "Establishes the principle that assignment of functions should be matched by adequate revenue means and that mismatches produce inefficiency and under-provision."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance economist focused on subsidiarity would argue that local implementation is efficient because municipalities hold local information on vulnerability, and that the JAR-IP and Climate Change Response Fund are intended to channel funds downward, so the mandate is not truly unfunded. The counter-view is that intent to seek finance is not the same as a secured, formula-based transfer, and that the timing gap between statutory duty and mobilised finance is where under-provision occurs.",
+      "direction": "The document does too little to specify the vertical fiscal transfer or conditional grant mechanism that would fund the recurring assessment, planning and implementation duties it places on provinces and municipalities."
+    },
+    {
+      "provision_anchor": "Section 4e, p.19: establishment of a Climate Change Response Fund (CCRF) in 2024 \"to put in place the institutional arrangements for funding of adaptation, loss & damage and mitigation\"; Section 3d, p.17: Just Adaptation and Resilience Investment Plan (JAR-IP) \"will seek international climate finance for adaptation\"; Section 6, p.21: target to \"access four times this amount annually by 2030 (USD 8 billion, R120 billion)\".",
+      "provision": "A newly established national fund is designated to finance adaptation, loss and damage, and mitigation, and its resourcing is expected to come substantially from an increase in accessed international climate finance to a stated multi-billion-dollar annual target. The domestic delivery of adaptation obligations across spheres is made conditional on mobilising this external finance.",
+      "method": "strategic",
+      "claim": "Designing the funding architecture so that delivery of subnational adaptation obligations depends on uncertain, externally mobilised finance transfers fiscal risk onto the lowest spheres and creates a contingent liability if the international finance target is not met.",
+      "mechanism": "Where the intergovernmental transfer that funds local obligations is itself contingent on donor mobilisation, the province or municipality bears the residual risk of a shortfall while still being statutorily bound to deliver. Reported international climate finance received was USD 413.85 million per year against a stated 2030 target of USD 8 billion, roughly a twentyfold gap, so the probability of shortfall is material. This structure produces a strategic incentive for national government to maintain ambitious statutory mandates while treating funding as an external variable, leaving the fiscal risk unassigned and most likely settled by emergency reallocation or non-delivery.",
+      "evidence": [
+        {
+          "citation": "Section 8c of the policy text (BTR1 figures), p.39: reported USD 827.68 million total for 2021-2022, averaging USD 413.85 million per year, against the USD 8 billion by 2030 access goal in Section 6.",
+          "supports": "Quantifies the gap between realised international climate finance and the target on which fund resourcing and downstream delivery depend."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A development-finance economist might argue that conditioning ambition on international support is appropriate under the common-but-differentiated-responsibilities principle and correctly signals need to donors, so the design is a legitimate negotiating and accounting stance rather than a fiscal defect. The competing fiscal-federalism view is that regardless of the international-equity argument, the domestic assignment of who bears the shortfall risk remains undefined, and unassigned residual risk defaults to the sphere least able to absorb it.",
+      "direction": "The design does too little to specify a domestic fallback funding pathway and risk-sharing rule for the case where the external finance target is not achieved, leaving subnational obligations exposed."
+    },
+    {
+      "provision_anchor": "Section 3d, p.17: \"The envisaged new institutional arrangements will involve local communities in collecting data, supported by local authorities working with provincial and national governments. Information will be reported and DFFE will develop a national inventory of impacts.\" Section 8b, p.39: T&E Portal \"will monitor South Africa's progress towards NDC goals, via provincial and municipal inputs.\"",
+      "provision": "Local authorities working with provincial and national governments must collect and report climate-impact data feeding a national inventory and a national tracking portal, with municipalities supplying the underlying provincial and municipal inputs. The reporting cadence includes biennial synthesis reports and continuous monitoring.",
+      "method": "mechanism",
+      "claim": "Assigning continuous data collection and monitoring-evaluation-learning reporting duties to under-capacitated municipalities without specifying capacity transfers or a data-standard mechanism risks systematic non-reporting and inconsistent inputs that undermine the national accounting the policy relies on.",
+      "mechanism": "Monitoring and reporting are costly administrative functions that require staff, systems, and technical skill that many South African municipalities lack, particularly the rural municipalities identified as most vulnerable. When the mechanism assigns the reporting duty downward but locates the benefit (national inventory, international transparency reporting) upward, the local sphere has weak incentive and insufficient means to comply, producing gaps and heterogeneity in the data. Because national progress tracking and finance-access claims depend on these inputs, the design flaw propagates into the credibility of the entire accounting and support-request architecture.",
+      "evidence": [
+        {
+          "citation": "Financial and Fiscal Commission (South Africa), Submissions on the Division of Revenue, recurring findings on municipal administrative and technical capacity constraints in low-base municipalities.",
+          "supports": "Documents persistent capacity deficits in the municipalities on which the reporting mandate depends."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A specialist in monitoring and evaluation design might argue that bottom-up community data collection improves local relevance and that phased capacity-building addresses the gap over time, so the concern overstates a transitional problem. The fiscal-federalism response is that without a specified, funded capacity-transfer and a common data standard tied to the transfer, the transitional gap becomes a persistent structural one because the incentive and resource asymmetry does not self-correct.",
+      "direction": "The design does too little to attach funded capacity transfers and enforceable data standards to the monitoring and reporting duties it assigns to the local sphere."
+    }
+  ]
+}

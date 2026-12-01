@@ -1,0 +1,81 @@
+% Figure: how we tested structured AI review (plain-language study design).
+% Numbers are macros written by 01_reviews.R and 02_validation.R.
+% Compile from this directory:  pdflatex -output-directory=../../output/figures fig_study_design.tex
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{positioning,arrows.meta,calc,backgrounds}
+\input{leapcolours}
+\input{../../output/tables/fig_counts_reviews}
+\input{../../output/tables/fig_counts_validation}
+\definecolor{leapsage}{HTML}{6B8E5E}
+\newcommand{\N}[1]{\textbf{#1}}
+\input{force169}
+\begin{document}
+\begin{tikzpicture}[x=1.12cm,y=1cm,
+  panel/.style={rounded corners=3pt},
+  head/.style={font=\bfseries\small, text=leapink, anchor=west},
+  num/.style={circle, fill=#1, text=white, font=\bfseries\small, inner sep=0pt, minimum size=0.58cm},
+  item/.style 2 args={draw=#1, fill=white, line width=0.6pt, rounded corners=2pt, align=center,
+                      font=\footnotesize, text=leapink, text width=#2, inner sep=3pt},
+  spec/.style={draw=leapplum, fill=white, line width=0.5pt, rounded corners=1.5pt, align=center,
+               font=\tiny, text=leapink, text width=1.0cm, minimum height=0.5cm, inner sep=1pt},
+  note/.style={font=\scriptsize, text=leapmute, align=center},
+  arr/.style={-{Latex[length=2.2mm,width=1.8mm]}, line width=0.9pt, draw=leapmute},
+  thin/.style={-{Latex[length=1.5mm,width=1.2mm]}, line width=0.5pt, draw=leapmute}]
+
+% ================= panel backgrounds =================
+\fill[leapbluetint, panel] (0,0) rectangle (4.6,8.2);
+\fill[leapplumtint, panel] (5.2,0) rectangle (10.8,8.2);
+\fill[leapbluetint, panel] (11.4,0) rectangle (17.0,8.2);
+
+% ================= Step 1 =================
+\node[num=leapblue] at (0.5,7.65) {1};
+\node[head] at (0.9,7.65) {Choose draft policies};
+\node[note, text width=4.1cm] at (2.3,6.95) {\N{\nPolicies} South African drafts, mostly gazetted for comment in 2025--26};
+\node[item={leapblue}{3.7cm}] at (2.3,5.55) {\N{\nDirect} directly economic\\[-1pt]{\scriptsize\color{leapmute} capital flows, port tariffs, chrome-ore exports}};
+\node[item={leapblue}{3.7cm}] at (2.3,4.0) {\N{\nSectoral} sectoral\\[-1pt]{\scriptsize\color{leapmute} renal dialysis, small vessels, the AI policy}};
+\node[item={leapblue}{3.7cm}] at (2.3,2.45) {\N{\nNotObvious} do not look economic\\[-1pt]{\scriptsize\color{leapmute} school admissions, immigration, eviction}};
+\node[note, text width=4.1cm] at (2.3,0.9) {Chosen to cover many departments and topics, not drawn at random};
+
+% ================= Step 2 =================
+\node[num=leapplum] at (5.7,7.65) {2};
+\node[head] at (6.1,7.65) {AI specialists review the draft};
+\node[item={leapplum}{4.6cm}] (draft) at (8.0,6.75) {The full draft goes to up to eight specialists from different fields of economics};
+\foreach \lab/\x/\y in {Labour/6.125/5.7, Health/7.375/5.7, Public finance/8.625/5.7, Competition/9.875/5.7,
+                        Housing/6.125/5.0, Trade/7.375/5.0, Inequality/8.625/5.0, Regulation/9.875/5.0}
+  \node[spec] at (\x,\y) {\lab};
+\draw[thin] (draft.south) -- (8.0,6.02);
+\node[note, text width=5.3cm] at (8.0,4.3) {each reads the draft alone and ties every concern to a clause, a mechanism and any evidence};
+\node[item={leapplum}{4.6cm}] (merge) at (8.0,3.05) {A final pass merges repeated concerns and keeps disagreements between fields};
+\draw[thin] (8.0,3.92) -- (merge.north);
+\node[item={leapplum}{4.6cm}, line width=1pt] (out) at (8.0,1.55) {\N{\nRetained} concerns for \N{R471} (US\$\costTotal)\\[-1pt]{\scriptsize\color{leapmute} about R29 per draft}};
+\draw[thin] (merge.south) -- (out.north);
+\node[note] at (8.0,0.45) {Illustrative fields; each draft gets its own mix};
+
+% ================= Step 3 =================
+\node[num=leapblue] at (11.9,7.65) {3};
+\node[head] at (12.3,7.65) {Economists rate a blind sample};
+\node[note, text width=5.2cm] at (14.2,6.95) {We mixed AI concerns with three kinds of benchmark and removed every clue to their origin};
+\node[item={leapplum}{2.25cm}, minimum height=1.05cm] at (12.85,5.75) {\N{\nSampledAI} AI concerns};
+\node[item={leapblue}{2.25cm}, minimum height=1.05cm] at (15.55,5.75) {\N{\nHuman} by South African economists};
+\node[item={leapsage}{2.25cm}, minimum height=1.05cm] at (12.85,4.45) {\N{\nPos} published findings\\[-1pt]{\scriptsize\color{leapsage} should pass}};
+\node[item={leapgold}{2.25cm}, minimum height=1.05cm] at (15.55,4.45) {\N{\nNeg} planted mistakes\\[-1pt]{\scriptsize\color{leapgold!80!black} should fail}};
+\node[item={leapblue}{4.9cm}, line width=1pt] (raters) at (14.2,2.65) {\N{\nRaters} South African economists ask of each item: is the economic reasoning valid?\\[-1pt]{\scriptsize\color{leapmute} \nRatings{} ratings in total}};
+\draw[thin] (14.2,3.75) -- (raters.north);
+\node[note, text width=5.0cm] at (14.2,1.2) {If raters pass the published findings and fail the planted mistakes, their verdicts on the AI concerns can be trusted};
+
+% ================= arrows between steps =================
+\draw[arr] (4.65,4.1) -- (5.15,4.1);
+\draw[arr] (10.85,4.1) -- (11.35,4.1);
+
+% ================= further checks =================
+\fill[leapgreytint, panel] (0,-2.55) rectangle (17.0,-0.45);
+\node[font=\bfseries\small, text=leapink, anchor=west] at (0.3,-0.85) {Further checks on the AI output};
+\node[item={leapgrey}{4.9cm}] at (2.95,-1.75) {Compare with itemised critiques written by an economist before the study: \textbf{what did the panel miss?}};
+\node[item={leapgrey}{4.9cm}] at (8.5,-1.75) {Run a second AI model from another provider on three drafts: \textbf{does it raise the same concerns?}};
+\node[item={leapgrey}{4.9cm}] at (14.05,-1.75) {Check cited academic papers against the originals: \textbf{do the sources say what the AI claims?}};
+\forcesixteennine
+\end{tikzpicture}
+\end{document}

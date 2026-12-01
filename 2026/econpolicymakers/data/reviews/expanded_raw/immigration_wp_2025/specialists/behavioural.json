@@ -1,0 +1,70 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "behavioural",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.4.4 and Section 1.1.1 (p.11, p.50): First Safe Country Principle requiring asylum claims to be 'made in the first safe country reached' and rejecting claims from those who 'travelled through designated safe countries with the intent of claiming asylum in South Africa only'; success 'depends on South Africa having entered bilateral agreements' and 'returns agreements with transit countries'.",
+      "provision": "People seeking asylum may be refused if they passed through another country designated as safe before arriving, and this rule's operation depends on the government first signing return agreements with those transit countries. The rejection may take effect whether or not any such agreement exists.",
+      "method": "strategic",
+      "claim": "The rule assumes asylum seekers respond to designation of a safe country by claiming there, but bounded rationality and the absence of any enforceable return destination mean the rule instead produces a pool of people who are refused in South Africa yet cannot be sent anywhere, creating undocumented residence rather than deterrence.",
+      "mechanism": "The design assumes agents perform a forward-looking calculation about where they are legally required to claim asylum, but people fleeing persecution typically move under information constraints, along established smuggling routes, and toward existing diaspora networks rather than toward the first treaty-compliant state. If claims are rejected before return agreements exist, the rejected person does not return; they remain in the country without status, which is the opposite of the intended reduction in strain. The behavioural response to a rule that penalises a movement decision already made is not redirection but concealment.",
+      "evidence": [
+        {
+          "citation": "Triandafyllidou, A., Bartolini, L., and Guidi, C.F. (2019). Exploring the links between enhancing regular pathways and discouraging irregular migration. European University Institute.",
+          "supports": "Documents that restricting regular access channels tends to shift migration into irregular and concealed forms rather than reducing it, consistent with the concealment response described."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist in law enforcement or an international-relations economist may argue that the deterrent signal itself reduces future inflows regardless of enforceability, and that the rule's value lies in enabling selective refusal rather than in physical return. The competing view is that expected deterrence operates at the margin even without perfect return infrastructure.",
+      "direction": "Does too little to secure an actual return destination before authorising refusal, so it over-produces refused-but-unremovable persons relative to the intended reduction in the caseload."
+    },
+    {
+      "provision_anchor": "Section 3.2.2 (p.24-25): 'every birth to be registered prior to a parent's departure from a health facility'; 'all births must be registered immediately at birth regardless of the status of the parents' with mandatory capture of biometrics; retains 30-day cutoff after which registration is 'late' and 'a paternity test may be required'.",
+      "provision": "All births must be registered before the parent leaves the health facility and biometric data of the child or a parent must be captured, applying to citizens and non-citizens irrespective of immigration status, with registrations after thirty days classed as late and possibly requiring a paternity test.",
+      "method": "incentives",
+      "claim": "Mandating point-of-birth registration and biometric capture for parents regardless of immigration status, while a separate agency (Home Affairs) also administers deportation, creates a salient perceived risk of exposure that will deter undocumented parents from using health facilities or registering, defeating the universal-registration objective.",
+      "mechanism": "The policy assumes a default of registration at the facility will lift coverage, but the behavioural response depends on how parents perceive the downstream use of their biometric data. Undocumented and asylum-seeking parents face a salient fear that data captured by the deportation authority will be used against them, so the rational and predictable response is avoidance of the facility or of registration, particularly for home births. The stated aim of ending the 'scandal of invisibility' can be inverted precisely for the populations most likely to be invisible, because the perceived cost of visibility is concentrated on them.",
+      "evidence": [
+        {
+          "citation": "Watson, T. (2014). Inside the Refrigerator: Immigration Enforcement and Chilling Effects in Medicaid Participation. American Economic Journal: Economic Policy, 6(3), 313-338.",
+          "supports": "Shows that when a benefit or registration channel is perceived to expose immigration status, eligible immigrant families reduce take-up sharply, demonstrating the chilling effect central to the concern."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or identity-systems specialist may argue that the explicit statutory de-linking of registration from immigration status, plus the operational convenience of facility-based default, will over time build enough trust to raise coverage, and that the chilling effect is transitional. The competing view treats the legal firewall as sufficient reassurance where this review treats perceived rather than legal risk as the binding variable.",
+      "direction": "Does too little to address the perceived-exposure cost carried by undocumented parents, so among that group it will register too few births relative to the universal target."
+    },
+    {
+      "provision_anchor": "Section 3.3.7.4 (p.41) and Table 4 (p.43): 'Re-introduction of administrative fines for overstayers' where DHA 'could impose substantial overstay fines that must be paid before re-entry is allowed' instead of declaring people undesirable, framed as generating revenue and reducing administrative burden.",
+      "provision": "A foreign national who overstays a visa would pay a fine before being permitted to re-enter, replacing the current practice of declaring overstayers undesirable and barring future travel.",
+      "method": "incentives",
+      "claim": "Converting overstay from a status penalty into a priced, payable fine reframes overstaying as a purchasable option rather than a prohibited act, which for financially able travellers weakens rather than strengthens the incentive to depart on time.",
+      "mechanism": "The provision assumes a fine deters overstaying, but pricing a previously categorical prohibition changes how agents mentally frame the choice: a bar on future entry is a non-negotiable barrier, whereas a fee is a cost to be weighed against the benefit of staying longer. For travellers to whom the fine is affordable, overstaying becomes a rationally optional purchase, and the salience of a fixed monetary price can crowd out the informal norm of compliance. The revenue objective and the compliance objective are therefore in tension, since maximal deterrence yields little revenue and steady revenue implies continued overstaying.",
+      "evidence": [
+        {
+          "citation": "Gneezy, U., and Rustichini, A. (2000). A Fine Is a Price. Journal of Legal Studies, 29(1), 1-17.",
+          "supports": "Demonstrates that introducing a monetary fine for a previously prohibited behaviour can increase that behaviour by reframing it as a priced, permissible option."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A fiscal economist may argue the fine improves on the status quo because the current undesirability regime is poorly enforced and clogs appeals, so a payable fine that at least some overstayers settle is a strict Pareto improvement on non-compliance that yields nothing. The competing view weights realised administrative relief and revenue over the marginal weakening of the deterrent frame.",
+      "direction": "Does too much monetisation of a compliance norm, and by setting a payable price risks doing too little to deter overstaying among those who can afford the fine."
+    },
+    {
+      "provision_anchor": "Section 3.3.3 and 3.3.4.2 (p.32-33, p.37): Points-Based System with the stated feature that 'the success of a points system would depend on the ability to make adjustments over time, without the need for Parliament to pass legislation for each modification'; criteria set by Minister on CAP/advisory recommendation.",
+      "provision": "Eligibility for skilled-worker visas and permanent residence is determined by a points scorecard whose criteria and thresholds the Minister may adjust administratively over time without new legislation for each change.",
+      "method": "strategic",
+      "claim": "A frequently adjustable points scorecard assumes applicants and employers can read and respond to current criteria, but bounded rationality about opaque, moving thresholds produces mis-targeted applications, gaming toward whatever is salient in the scorecard, and reduced application from genuinely qualified candidates who cannot predict the standard.",
+      "mechanism": "The design's efficiency claim rests on applicants selecting themselves accurately against the criteria, which requires the scorecard to be understood and stable enough to plan around. When thresholds move administratively and are not transparently published, applicants respond to the most salient advertised categories rather than to true national need, and long-lead decisions such as relocating or studying become unpredictable, deterring exactly the high-skilled applicants the policy seeks. Points systems tend to reward measurable proxies, so applicants optimise toward the proxy rather than the underlying quality the state wants.",
+      "evidence": [
+        {
+          "citation": "Papademetriou, D.G., and Hooper, K. (2019). Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems. Migration Policy Institute.",
+          "supports": "Documents that pure points systems can select applicants who score well on measurable attributes but fare poorly in the labour market, and that predictability and employer linkage materially affect who applies and succeeds."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A labour economist may argue that administrative flexibility is precisely the strength of the system, letting the state respond quickly to shortages, and that transparency and predictability can be preserved through published guidance even under frequent adjustment. The competing view holds that responsiveness dominates the behavioural cost of imperfect applicant foresight.",
+      "direction": "Does too little to guarantee transparency and stability of the scorecard, so it risks attracting too few genuinely qualified applicants and too many who optimise toward salient proxies."
+    }
+  ]
+}

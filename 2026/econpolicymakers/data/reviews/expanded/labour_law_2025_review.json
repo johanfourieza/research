@@ -1,0 +1,246 @@
+{
+  "policy_id": "labour_law_2025",
+  "policy_summary": "This is an omnibus amendment to South Africa's core labour statutes (BCEA, EEA, NMWA, UIA, and LRA) that reallocates resources and risk between employers, workers, unions, and dispute-resolution institutions. It raises statutory severance pay from one to two weeks per year of service, mandates minimum protections and paid sick leave for 'on-call'/zero-hours workers (firms with 10+ employees), equalises and extends parental leave (four months, divisible) with corresponding UIF parental benefits at 66% of earnings, broadens the 'employee' definition to capture dependent contractors for enforcement and collective-bargaining purposes, extends freedom of association and collective bargaining to these workers, restructures the National Minimum Wage Commission, excludes deferred payments from minimum-wage compliance calculations, increases fines for underpayment, exempts small new businesses from bargaining-council agreements for two years, caps unfair-dismissal remedies and reinstatement for high earners (above ~R1.8m), relaxes probationary dismissal procedures, and reforms CCMA/bargaining-council/Labour Court dispute processes. It directs administrative and adjudicative resources (CCMA, bargaining councils, labour inspectorate, courts) and shifts the incidence of employment costs and the boundary of the formal-employment relationship.",
+  "panel": [
+    {
+      "subfield": "labour",
+      "reason": "Core subfield: severance, parental leave, minimum wage, on-call rules, and dismissal thresholds directly change hiring, firing, wage-setting, and the elasticity of labour demand."
+    },
+    {
+      "subfield": "development",
+      "reason": "Convened to weigh informality, state enforcement capacity, and targeting of vulnerable/unprotected workers; likely to diverge from labour on whether broadened coverage protects or pushes workers further into informal work."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Assesses distributional incidence of higher severance, parental benefits, and the high-earner remedy cap versus universality; who bears the cost and who gains protection."
+    },
+    {
+      "subfield": "io",
+      "reason": "Entry/exit and firm-size effects: the 10-employee on-call exemption and two-year bargaining-council exemption for new small firms create thresholds affecting market structure and firm growth incentives."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Dispute-resolution redesign, litigation incentives, duplication-of-claims rules, CCMA fine/enforcement powers, and liability limitations are classic liability-rule and enforcement-incentive questions."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Union accompaniment of inspectors, closed-shop ballots, bargaining-council funding extensions, and NMW Commission recomposition raise interest-group, capture, and commitment concerns; likely to diverge from labour/development on union power."
+    },
+    {
+      "subfield": "public",
+      "reason": "UIF parental-benefit expansion and the fiscal/administrative burden on CCMA and the labour inspectorate raise public-finance incidence and cost-of-compliance questions."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Notice periods, default apportionment of parental leave, secret-ballot requirements, and postponement-fee deterrents turn on how agents actually respond to defaults and procedural design rather than assumed rationality."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Clause 22, UIA new sections 24-29 (pp. 25-31), esp. s24(2)(a) '17.32 weeks'; s24(2)(b) '17.32 weeks plus 10 days, shared between the two parents'; s24(3) combined-receipt cap; Clause 3 BCEA section 25 (pp. 8-9); Memorandum clause 3(e) (p. 37/39) recording that the Constitutional Court was 'uncertain as to the financial implications'; Financial Implications statement (p. 47/49) asserting no increased operating costs.",
+      "provision": "The Unemployment Insurance Fund must pay parental benefits at 66 percent of prior earnings up to a ceiling for up to 17.32 weeks, plus ten days where two parents share, and eligibility is broadened from birth mothers to fathers, second parents, adoptive parents of children up to six, and commissioning parents, subject to a thirteen-week prior-employment condition; the accompanying financial statement asserts no material cost implications and provides no actuarial costing.",
+      "subfields": [
+        "development",
+        "inequality",
+        "labour",
+        "public"
+      ],
+      "method": "fiscal",
+      "claim": "Extending the earnings-related parental benefit from birth mothers to a substantially larger pool of eligible parents and adding a shared second-parent entitlement materially increases the number and duration of benefit spells the Fund must finance, creating an unquantified contingent liability that the stated absence of financial implications contradicts.",
+      "mechanism": "Adding fathers, adoptive parents, commissioning parents and second parents as claimants, and permitting an aggregate entitlement above four months, mechanically raises the number of benefit episodes and the aggregate weeks the Fund must finance, since events that previously generated one claim can now generate two and previously excluded categories now qualify. Because benefits are paid from a contributory fund with a fixed contribution rate, an increase in aggregate outflow without a matched contribution or reserve adjustment draws down reserves and creates a solvency contingency. The Memorandum itself records that the Constitutional Court declined to read an interim UIA arrangement precisely because it was uncertain about the financial implications, signalling that the exposure is material and unmodelled. A scheme asserted to be cost-neutral without an actuarial estimate risks either Fund depletion or later benefit rationing, both of which fall on low-income contributors who rely on the Fund during income interruption.",
+      "evidence": [
+        {
+          "citation": "Memorandum of Objects, clause 3(e) (p. 37): the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial implications of such an amendment.'",
+          "supports": "The policy's own text records judicial recognition that the UIA benefit expansion has material and uncertain financial implications, which is inconsistent with a subsequent statement of no financial implications."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Public-finance economists argue the Fund has historically run surpluses large enough to absorb the expansion, so the omitted costing is a documentation gap rather than a substantive risk; some add that the total divisible leave per birth is capped and shared rather than duplicated, and that historically low take-up limits the incremental cost. Others hold that surplus adequacy is cyclical and that behavioural take-up may rise precisely because the benefit is more generous, so a permanent widening should be matched to an actuarial projection before reserves are relied upon; a constitutional-law view notes the expansion is court-mandated remediation, so fiscal silence does not reflect a discretionary scope choice.",
+      "direction": "The provision does too little to quantify, disclose and provision for a widened benefit obligation, understating a contingent liability on a fund that low-income workers depend on and asserting cost neutrality that the record contradicts."
+    },
+    {
+      "provision_anchor": "Clause 5, BCEA new section 50A(1)-(2) (pp. 13-16, 41-42); Clause 6 (s62A); LRA Bill Schedule 11 items 1-2 (pp. 82-85); s50A(2): 'an individual is an employee ... unless the employer demonstrates' absence of control, non-integration and independent client relationships.",
+      "provision": "An individual who performs work or services for another is presumed to be an employee entitled to statutory protections unless the party receiving the work proves the worker is not under its control, is not part of its organisation, and does not serve the recipient's clients on terms it sets; the burden of rebutting employee status rests on the hiring party.",
+      "subfields": [
+        "behavioural",
+        "development",
+        "labour",
+        "lawecon",
+        "public"
+      ],
+      "method": "strategic",
+      "claim": "A reverse-onus, conjunctive three-factor presumption raises the classification and litigation risk of engaging independent or platform-mediated workers, so firms are more likely to restructure arrangements to defeat the salient factors, reduce engagements, or push work into informality than to extend employee protections.",
+      "mechanism": "The presumption reallocates the burden of proof, which is decisive where facts are mixed, and requires the firm to satisfy all three conjunctive conditions or lose. A sophisticated hiring party facing a known factor test engineers its contracts and workflows to satisfy the enumerated escape conditions, since those factors are salient and manipulable, while the worker's actual dependence is unchanged; the worker does not reason strategically about classification, so the rule's real-world incidence diverges from its drafted intent. In a labour market with a large informal margin, firms respond to the higher fixed cost and legal risk by contracting fewer such workers, contracting through intermediaries, or moving activity off the books, so the net effect on documented, protected relationships depends on the elasticity of firm engagement and on an enforcement reach that is uneven and falls hardest on firms already visible to the state. The provision therefore changes the composition of engagements as much as the protection of any given worker.",
+      "evidence": [
+        {
+          "citation": "Slemrod, J. (2007), 'Cheating Ourselves: The Economics of Tax Evasion', Journal of Economic Perspectives 21(1); Kleven (2016), Annual Review of Economics.",
+          "supports": "Documents that agents restructure observable characteristics to fall on the favourable side of a legal or fiscal test rather than change underlying substance, the mechanism by which firms defeat a factor-based classification presumption."
+        },
+        {
+          "citation": "Kanbur, R. (2009), 'Conceptualising Informality: Regulation and Enforcement', Indian Journal of Labour Economics 52(1).",
+          "supports": "Provides the framework in which firms respond to a regulatory obligation by choosing among compliance, adjustment of the activity, or evasion into informality, showing that a binding rule can shift activity across the formal-informal boundary."
+        },
+        {
+          "citation": "Ulyssea, G. (2018), 'Firms, Informality, and Development: Theory and Evidence from Brazil', American Economic Review 108(8).",
+          "supports": "Demonstrates that regulatory and enforcement changes reallocate firms and workers across formal and informal margins, and that raising the cost of formal engagement induces both intensive- and extensive-margin informality."
+        },
+        {
+          "citation": "Cunningham-Parmeter (2019) and the literature following California AB5; Hall and Krueger (2018), 'An Analysis of the Labor Market for Uber's Driver-Partners', ILR Review 71(3).",
+          "supports": "Documents that reclassification of independent contractors as employees changes engagement volumes and firm cost structures, altering the quantity of flexible work offered."
+        },
+        {
+          "citation": "Garin, A., Jackson, E. & Koustas, D. (2023), 'New Gig Work or Changes in Reporting? Understanding Self-Employment Trends in Tax Data', NBER Working Paper.",
+          "supports": "Documents that classification rules and reporting incentives shift the observed boundary between employee and self-employed status rather than simply expanding protected employment."
+        },
+        {
+          "citation": "Katz, L. and Krueger, A. (2019), 'The Rise and Nature of Alternative Work Arrangements in the United States', ILR Review 72(2).",
+          "supports": "Documents the growth and heterogeneity of dependent and alternative-contract work that reclassification rules attempt to capture, and the responsiveness of contract form to regulatory boundaries."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Legal and labour economists focused on worker vulnerability argue that a reverse-onus presumption is the correct response to firm strategic behaviour because it shifts the cost of ambiguity onto the better-informed party, that courts look to substance over form to defeat sham arrangements, and that the prior default under-protected genuinely dependent workers, so any reduction in contractor use is a small price for coverage. The competing view is that substance-over-form adjudication is slow and case-by-case, so the strategic-restructuring concern persists in the interim for the least protected workers; and that where demand for flexible engagement is genuine, the binding constraint drives activity into unmonitored informality rather than into protected employment. The disagreement is empirical: whether the dominant response is reclassification into protected jobs or contraction and restructuring of engagements, and how many affected relationships are at the genuine informal margin.",
+      "direction": "The provision may do too much by extending a broad presumption through manipulable, conjunctive factors without bounding the definition or providing a size or earnings carve-out, so it may capture genuine arm's-length contracting and rely on ex-post adjudication that the least sophisticated workers are least able to trigger, risking suppression rather than formalisation of marginal work."
+    },
+    {
+      "provision_anchor": "Clause 2, BCEA new section 9B, esp. s9B(2)-(9) protections for on-call/zero-hours work and s9B(11): 'This section does not apply to employers who employ less than ten employees.' (pp. 5-7); Memorandum p. 33.",
+      "provision": "New minimum standards for on-call and variable-hours work, including specifying guaranteed and maximum hours, giving reasonable notice, paying for cancelled shifts, granting proportional sick leave and not restricting outside work absent operational reasons, apply only to employers with ten or more employees, exempting all firms below that headcount entirely.",
+      "subfields": [
+        "development",
+        "io",
+        "labour"
+      ],
+      "method": "incentives",
+      "claim": "A sharp ten-employee exemption threshold creates a notch in the labour-cost schedule that gives firms an incentive to remain just below ten employees and concentrates the least-protected on-call workers in the smallest firms, where the targeted vulnerability is most concentrated.",
+      "mechanism": "When a bundle of costly scheduling and cancellation-pay obligations attaches discretely at a headcount threshold, the marginal cost of hiring the tenth employee includes the full compliance cost of the regime for the entire workforce, producing a notch. Firms respond by capping employment below the threshold, splitting into smaller legal entities, or substituting toward informal or subcontracted labour, a well-documented response to size-contingent labour rules that distorts the firm-size distribution and can slow the growth of firms that would otherwise cross the threshold. Distributionally, the on-call workers this regime is designed to protect are disproportionately employed by small firms, so the exemption removes coverage precisely where the vulnerability is most concentrated. Separately, cancellation-pay liability raises the cost of demand-responsive scheduling and may push firms toward fewer, more predictable but less numerous shifts.",
+      "evidence": [
+        {
+          "citation": "Garicano, L., Lelarge, C. and Van Reenen, J. (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review 106(11).",
+          "supports": "Shows that size-contingent labour regulation produces bunching of firms just below the regulatory threshold and measurable distortions to the firm-size distribution and productivity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with state capacity and small-firm viability defend the exemption on the grounds that microenterprises cannot bear fixed compliance costs, that they are major employers of low-income workers, and that the affected sub-ten-employee population may be small in wage-bill terms so distortions are second-order relative to worker-protection gains. The competing view holds that the targeting loss of excluding the most vulnerable workers may outweigh the small-firm accommodation, that even modest notch effects are costly where small-firm growth is a key employment channel, and that the balance depends on the size distribution of on-call employment, which the drafting does not resolve.",
+      "direction": "The provision does too little to smooth the discontinuity and to target protection toward the most-exposed workers: a discrete cliff at ten employees over-concentrates the incentive to avoid growth at that margin and removes coverage from the small-firm segment where such work is concentrated, where a graduated, phased or activity-based obligation would avoid the notch."
+    },
+    {
+      "provision_anchor": "Clause 4(a), BCEA section 41(2) (p. 13): severance pay increased from '[one] two week's remuneration for each completed year of continuous service'; Schedule 3 item 12(2) (pp. 21-24): applies only to service commencing after commencement.",
+      "provision": "Employees dismissed for operational reasons or on the employer's insolvency are entitled to severance pay of two weeks' remuneration for each completed year of service, doubled from the previous one week, but only for years of service beginning after the law takes effect.",
+      "subfields": [
+        "inequality",
+        "labour",
+        "public"
+      ],
+      "method": "incentives",
+      "claim": "Doubling statutory severance raises the expected cost of a permanent hire and can reduce formal-sector hiring at the margin, shifting the incidence of the change partly onto wages and onto labour-market outsiders who are disproportionately poor.",
+      "mechanism": "Severance is a firing cost that firms internalise as part of the expected cost of an employment relationship. When mandated firing costs rise, forward-looking employers reduce the value of marginal hires whose future productivity is uncertain, substitute toward capital, fixed-term, casual or contractor arrangements, or lower entry wages to offset the future liability, dampening job creation and slowing job destruction so both hiring and separations fall. The protection accrues to incumbents already in stable employment, while the deterrent to hiring falls on the unemployed seeking entry, a group concentrated in the lower income distribution, so the distributional effect transfers resources toward relatively secure insiders at the potential expense of outsiders' employment prospects.",
+      "evidence": [
+        {
+          "citation": "Betcherman, G. (2015), 'Labor Market Regulations: What Do We Know about Their Impacts in Developing Countries?', World Bank Research Observer 30(1).",
+          "supports": "Reviews evidence that employment protection provisions in developing countries tend to redistribute toward incumbent workers and can dampen formal hiring, with adverse effects concentrated on labour-market entrants."
+        },
+        {
+          "citation": "Autor, Donohue and Schwab (2006), 'The Costs of Wrongful-Discharge Laws', Review of Economics and Statistics 88(2).",
+          "supports": "Finds adoption of firing-cost doctrines is associated with reduced employment, indicating dismissal costs deter hiring."
+        },
+        {
+          "citation": "Kugler and Pica (2008), 'Effects of employment protection on worker and job flows: Evidence from the 1990 Italian reform', Labour Economics 15(1).",
+          "supports": "Shows increased dismissal costs reduce both accessions and separations, with net employment effects concentrated among marginal groups."
+        },
+        {
+          "citation": "Heckman, J. and Pagés, C. (2004), 'Law and Employment: Lessons from Latin America and the Caribbean', NBER / University of Chicago Press.",
+          "supports": "Empirical finding that higher job-security and severance mandates reduce employment and shift costs, with disproportionate effects on younger and less-skilled workers."
+        },
+        {
+          "citation": "Lazear, E. (1990), 'Job Security Provisions and Employment', Quarterly Journal of Economics 105(3).",
+          "supports": "Shows mandated severance reduces employment and can be partly offset by wage adjustment, establishing the incidence mechanism."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some labour economists argue the empirical employment effect of moderate severance increases is often small and imprecisely estimated, that severance mainly reallocates flows rather than reducing the employment stock, that where firms can adjust wages freely the Lazear offset limits the employment effect, that in a high-informality economy the binding constraint is enforcement rather than the statutory level, and that severance provides valuable consumption smoothing where unemployment insurance is thin. Others emphasise that where a binding national minimum wage blocks the wage-offset channel the employment effect is larger, though the prospective-only application blunts the immediate cost shock and phases the burden in gradually.",
+      "direction": "The provision does more to raise the value transferred to retained-then-displaced insiders while doing too little to distinguish firms or workers where the deterrent to hiring is strongest and to consider the shifting of incidence onto non-employed outsiders, applying a uniform doubling."
+    },
+    {
+      "provision_anchor": "LRA Bill Clause 3, s32A(2) (pp. 52-55, 88): the Minister 'may renew a funding agreement for up to [12] 36 months' where satisfied that failure to renew 'may undermine collective bargaining at sectoral level'; Memorandum 2.3.",
+      "provision": "The Minister may extend the funding agreements that compel non-party employers and employees in a sector to finance bargaining councils from a maximum of twelve months to a maximum of thirty-six months, on application by any party to the council, where satisfied that non-renewal might weaken sectoral collective bargaining.",
+      "subfields": [
+        "io",
+        "polecon"
+      ],
+      "method": "strategic",
+      "claim": "Tripling the maximum renewal term for a compulsory sector levy reduces the frequency at which incumbent bargaining parties must justify continued funding extraction, weakening the discipline on council cost structures and entrenching a barrier to entry against outsiders bound by extension.",
+      "mechanism": "A funding agreement compels non-party firms to contribute to a bargaining council, functioning as a mandatory sector levy that raises the fixed cost of operating in the sector and is drawn from covered firms and workers including non-parties bound by extension. More frequent renewal reviews force periodic justification of the levy against the collective-bargaining rationale and give affected outsiders a recurring point of contestation. Tripling the horizon removes two of every three prior renewal-scrutiny points, entrenching the levy and its institutional cost on entrants and non-members, and the wide 'may undermine collective bargaining' test aligns ministerial discretion with the incumbents' interest in continuity, diluting the commitment device of frequent re-authorisation in favour of the parties who govern the council.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes that regulatory instruments tend to be operated for the benefit of the organised incumbents subject to them, the capture channel raised here."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Institutional and public-finance economists argue that short renewal cycles create administrative churn and funding uncertainty that undermine councils' ability to deliver dispute resolution and administration, that longer horizons protect sectoral wage-setting institutions that raise coverage and reduce inequality, and that the Minister's obligation to consider the impact on collective bargaining is an adequate safeguard, so the longer term is efficiency-enhancing. The public-choice reply is that stability for insiders is not the same as accountability to the outsiders bound by extension, and that the concern is precisely the loss of contestability points.",
+      "direction": "The provision does too little to preserve periodic contestability of a compulsory sector levy: extending the review interval to three years insulates incumbent council parties from re-authorisation more than the contestability needed to check funding-levy capture."
+    },
+    {
+      "provision_anchor": "LRA Bill Clause 42, insertion of section 209A in Act 66 of 1995 (pp. 79, 106-107); Memorandum 2.40: 'No person exercising a power or performing a function under an employment law ... is liable for any damage or loss caused by the exercise or performance of, or failure to exercise or perform, that power or function, unless such exercise or failure is unlawful, grossly negligent or in bad faith.'",
+      "provision": "Persons and entities performing statutory functions under labour legislation, including the dispute-resolution body, its commissioners, labour inspectors and sheriffs enforcing awards, are shielded from liability for loss caused by their acts or omissions unless the conduct was unlawful, grossly negligent or in bad faith.",
+      "subfields": [
+        "lawecon",
+        "polecon"
+      ],
+      "method": "incentives",
+      "claim": "Raising the liability threshold to gross negligence or bad faith removes ordinary-negligence exposure, lowering the care that enforcement officials and statutory bodies exercise and weakening the external accountability that constrains agency error and the credibility of the state's commitment to correct maladministration.",
+      "mechanism": "Liability rules operate as a price on carelessness; when the price is set only for gross negligence, the expected cost of ordinary negligent errors falls to near zero for the actor causing them, so officials internalise fewer of the losses their mistakes produce and choose a level of care below that which would minimise the sum of care costs and expected harm. The parties bearing the residual loss, such as employers whose assets are wrongly seized or workers whose claims are mishandled, cannot easily contract around a statutory immunity, so the externality is not corrected by bargaining. Because the immunity covers both action and failure to act, it also weakens the incentive to perform mandated functions promptly, shifting residual risk onto the workers and employers who rely on the body.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1987), Economic Analysis of Accident Law, Harvard University Press.",
+          "supports": "Establishes that the standard of care embedded in a liability rule determines the injurer's level of precaution, and that immunities or elevated thresholds reduce precaution below the efficient level."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and administrative-law economists argue that officials facing full negligence liability become excessively cautious, delay decisions, demand indemnities, and generate litigation that would paralyse enforcement, that limited immunity is a standard and defensible device against over-deterrence of public functions, and that the gross-negligence carve-out preserves accountability for serious failures. The competing view is that the accountability lost is precisely the marginal-care incentive for ordinary negligence, that judgement-proof or risk-averse officials might underprovide effort without immunity so the net effect is ambiguous, and that captured or self-interested decisions are hardest to prove as bad faith.",
+      "direction": "The provision does too much in shielding enforcement actors: it eliminates ordinary-negligence exposure entirely rather than calibrating the threshold to the actors most prone to over-caution."
+    },
+    {
+      "provision_anchor": "Clause 3, BCEA new section 25B(3)(a) (pp. 12, 38-39): if parents cannot agree, the mother 'must elect to take four months' parental leave, in which case the other parent is entitled to take 10 days'; UIA default in Clause 22, section 26(1)(b) (p. 27).",
+      "provision": "Where two employed parents of a newborn cannot agree on how to divide a shared block of parental leave, the default outcome allocates almost the entire period to the birth mother and only ten days to the other parent; parents may depart from this outcome only by concluding and submitting a written sharing agreement to both employers.",
+      "subfields": [
+        "behavioural"
+      ],
+      "method": "incentives",
+      "claim": "Because the no-agreement default allocates the overwhelming majority of shared leave to the mother, and defaults are sticky, the design will entrench highly unequal take-up between parents even though the stated aim is a freely divisible entitlement.",
+      "mechanism": "The stated goal is to make leave freely divisible between two employed parents, but the fallback rule is not neutral: absent an affirmative, jointly executed agreement, the split is four months versus ten days. Defaults are adhered to disproportionately because of inertia, the transaction cost of coordinating and drafting an agreement, and the social salience of the mother as primary carer. The modal observed outcome will therefore track the default rather than parents' underlying preferences, reproducing the unequal division the reform ostensibly relaxes, and the evidence on non-transferable paternity quotas shows fathers' take-up responds sharply to whether leave is individually reserved rather than transferable.",
+      "evidence": [
+        {
+          "citation": "Madrian, B. and Shea, D. (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",
+          "supports": "Demonstrates that default settings strongly determine observed choices through inertia even when opting out is costless, the mechanism by which the no-agreement default will dominate observed leave-splitting."
+        },
+        {
+          "citation": "Farre, L. and Gonzalez, L. (2019), 'Does paternity leave reduce fertility?', Journal of Public Economics 172; Ekberg, Eriksson and Friebel (2013), Journal of Public Economics.",
+          "supports": "Shows that fathers' leave take-up responds sharply to whether leave is individually reserved versus transferable, indicating that framing and default structure, not just eligibility, drive uptake."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or gender economist may argue the default is deliberately protective, guaranteeing the birth mother a floor of leave regardless of coordination failure, which has post-partum health value, and that since the statute permits equal sharing by agreement the default is a fallback rather than a mandate consistent with the required equal treatment of parent classes. The behavioural point is not that the floor is wrong but that a lopsided fallback predictably becomes the norm.",
+      "direction": "The provision does too little to make equal or father-inclusive sharing the path of least resistance; a more neutral or individually reserved default would better realise the divisibility the reform claims to create."
+    },
+    {
+      "provision_anchor": "Clause 2, BCEA new section 9B(2)-(3) (pp. 5-6): employer 'must specify' maximum hours, availability period and notice periods, which 'must be reasonable and must be determined having regard to all relevant factors'; section 9B(11) exempts employers with fewer than ten employees.",
+      "provision": "An employer that engages workers on an on-call or if-and-when basis must set out in the written employment particulars the maximum hours, the availability window and the notice periods for reporting and cancellation, and those notice periods must be 'reasonable' judged against an open-ended list of relevant factors.",
+      "subfields": [
+        "behavioural"
+      ],
+      "method": "mechanism",
+      "claim": "A 'reasonable notice' standard defined by open-ended multi-factor balancing provides no salient focal number, so employers acting under bounded rationality will default to self-serving short notice periods that are hard for workers to contest before a dispute arises.",
+      "mechanism": "Standards that require weighing an unbounded list of factors impose high cognitive and information costs on both parties and generate no clear reference point, unlike a bright-line rule such as a minimum number of hours' notice. Under bounded rationality the party drafting the contract resolves the ambiguity in its own favour, and the low-income on-call worker, least able to compute what is 'reasonable' or to litigate it, cannot readily assess whether the term complies. The protection therefore attaches only after a dispute is raised through the enforcement route, which few vulnerable workers will initiate, blunting the intended safeguard, because the drafting party's proposed term becomes the effective anchor in the absence of a numeric benchmark.",
+      "evidence": [
+        {
+          "citation": "Kahneman, D. and Tversky, A. (1979), 'Prospect Theory: An Analysis of Decision under Risk', Econometrica 47(2); Tversky and Kahneman (1974), Science 185.",
+          "supports": "Establishes that choices and assessments depend on salient reference points and anchors; the absence of a numeric anchor in a 'reasonableness' standard leaves the drafting party's proposed term as the effective anchor."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Labour lawyers and some contract theorists defend the standard as necessary flexibility given genuinely heterogeneous business circumstances, arguing a bright-line rule would be arbitrary across sectors and that tribunals develop workable norms over time. The behavioural counter is that ex-post norm development does not help a worker at the point of contracting or when deciding whether to complain.",
+      "direction": "The provision does too little to give the protected worker a salient, low-cost benchmark; it substitutes an unbounded standard where a default numeric notice floor would better constrain the informed party."
+    }
+  ],
+  "disagreements": []
+}

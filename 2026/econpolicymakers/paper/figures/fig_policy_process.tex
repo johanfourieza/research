@@ -1,0 +1,72 @@
+% Figure: South Africa's policy and legislative process, and where structured review fits.
+% Sources: The Presidency, National Policy Development Framework 2020; Process map for the
+% application of SEIAS and the legislative process (2020).
+% Compile from this directory:  pdflatex -output-directory=../../output/figures fig_policy_process.tex
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{positioning,arrows.meta,calc,backgrounds}
+\input{leapcolours}
+\definecolor{leapgoldtint}{HTML}{FAF1DF}
+\input{force169}
+\begin{document}
+\begin{tikzpicture}[x=1.15cm,y=1cm,
+  stage/.style={draw=leapplum, fill=white, line width=0.9pt, rounded corners=2pt, align=center,
+                text width=2.55cm, minimum height=1.55cm, inner sep=3pt, font=\small, text=leapink},
+  check/.style={draw=leapblue, fill=white, line width=0.6pt, rounded corners=2pt, align=center,
+                text width=2.55cm, inner sep=3pt, font=\footnotesize, text=leapink},
+  arr/.style={-{Latex[length=2mm,width=1.6mm]}, line width=0.8pt, draw=leapmute},
+  stub/.style={line width=0.6pt, draw=leapgrey, densely dotted},
+  band/.style={font=\bfseries\small, anchor=west}]
+
+% Column x positions: 1.5, 4.85, 8.2, 11.55, 14.9
+
+% ---------------- backgrounds ----------------
+\begin{scope}[on background layer]
+  \fill[leapgoldtint, rounded corners=4pt] (-0.15,-3.75) rectangle (16.55,1.75);
+  \fill[leapgreytint, rounded corners=4pt] (-0.15,-9.0) rectangle (16.55,-4.15);
+  \fill[leapgoldtint, rounded corners=4pt] (13.35,-8.9) rectangle (16.45,-4.25);
+\end{scope}
+\node[band, text=leapgold!85!black] at (0.05,1.35) {Policy stages: where we propose structured economic review, repeated after each redraft};
+\node[band, text=leapmute] at (1.95,-4.55) {Legislative stages};
+\node[font=\bfseries\footnotesize, text=leapgold!85!black, align=center] at (14.9,-4.55) {Also review before gazetting};
+
+% ---------------- row 1: policy stages ----------------
+\node[stage] (s1) at (1.5,0.2)   {\textbf{Problem diagnosis}\\ concept note or discussion document};
+\node[stage] (s2) at (4.85,0.2)  {\textbf{Green Paper}\\ draft policy, published for comment};
+\node[stage] (s3) at (8.2,0.2)   {\textbf{White Paper}\\ final policy position; no force of law};
+\node[stage] (s4) at (11.55,0.2) {\textbf{Draft Bill}\\ written by the department's legal unit};
+\node[stage] (s5) at (14.9,0.2)  {\textbf{Cabinet}\\ approves the draft Bill for public comment};
+\foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5} \draw[arr] (\a) -- (\b);
+
+\node[check] (c1) at (1.5,-1.95)   {SEIAS Initial Impact Assessment; Presidency (PRS) sign-off};
+\node[check] (c3) at (8.2,-1.95)   {SEIAS Final Impact Assessment of the draft policy};
+\node[check] (c4) at (11.55,-1.95) {State Law Adviser checks the Bill; SEIAS on the Bill; PRS sign-off};
+\node[check] (c5) at (14.9,-1.95)  {Public comments; draft SEIAS posted online};
+\foreach \i in {1,3,4,5} \draw[stub] (s\i.south) -- (c\i.north);
+\node[draw=leapplum, fill=leapplum, text=white, font=\footnotesize\bfseries, rounded corners=2pt, align=center,
+      inner sep=2.5pt, text width=2.55cm] (m) at (14.9,-3.2) {Our 16 test drafts were mostly here};
+\draw[leapplum, line width=0.7pt] (c5.south) -- (m.north);
+
+% ---------------- row 2: legislative stages ----------------
+\node[stage] (s6) at (1.5,-5.75)   {\textbf{Cabinet}\\ approves introduction to Parliament};
+\node[stage] (s7) at (4.85,-5.75)  {\textbf{Parliament}\\ National Assembly and NCOP};
+\node[stage, line width=1.3pt] (s8) at (8.2,-5.75) {\textbf{Act}\\ the President assents and signs};
+\node[stage, dashed] (s9) at (14.9,-5.75) {\textbf{Regulations}\\ made by the minister under the Act};
+\draw[arr] (s6) -- (s7); \draw[arr] (s7) -- (s8); \draw[arr] (s8) -- (s9);
+% wrap-around arrow from row 1 to row 2
+\draw[arr, rounded corners=4pt] (m.south) -- (14.9,-3.95) -| (s6.north);
+
+\node[check] (c6) at (1.5,-7.9)  {NEDLAC, for bills with socio-economic effects};
+\node[check] (c7) at (4.85,-7.9) {Committee hearings and public consultation};
+\node[check] (c9) at (14.9,-7.9) {Public comments; PRS sign-off; no Cabinet step};
+\foreach \i in {6,7,9} \draw[stub] (s\i.south) -- (c\i.north);
+
+% ---------------- cost gradient ----------------
+\shade[left color=leapplumtint, right color=leapplum] (-0.15,-9.75) rectangle (16.55,-9.4);
+\node[font=\footnotesize, text=leapink, anchor=west] at (-0.15,-10.1)
+  {The cost of changing a clause rises at each stage: drafts harden, stakeholders commit, and late changes need new consultation or an amending law};
+\forcesixteennine
+\end{tikzpicture}
+\end{document}

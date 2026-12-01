@@ -1,0 +1,38 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "policy_summary": "The regulations set uniform national rules governing how learners are admitted to South African public schools, allocating administrative authority between provincial Heads of Department (HODs), school governing bodies, and principals. They direct state resources toward admissions coordination (management plans, registers, online/manual application processing), reallocate decision rights over placement and feeder-zone (catchment) design to HODs, mandate non-discriminatory and fee-independent admission, guarantee access to undocumented and non-citizen learners, impose documentation and immunisation prerequisites, and require accommodation of special-needs and out-of-age learners. In effect the policy rations scarce school capacity across a heterogeneous learner population, shifts compliance and administrative costs onto schools and parents, and defines the criteria by which access to a public good (basic education) is distributed spatially and demographically.",
+  "panel": [
+    {
+      "subfield": "education",
+      "reason": "Core subject: the rules govern access to schooling, grade placement, early/late admission, and quality-versus-access trade-offs central to human-capital formation."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Fee-independent mandatory admission, feeder-zone preference rules, and documentation requirements have strong distributional and targeting consequences for poor and marginalised learners."
+    },
+    {
+      "subfield": "urban",
+      "reason": "School zoning, feeder zones, work/residence proximity, and 'spatial transformation' are spatial-sorting and congestion problems where location choice and agglomeration tools apply; likely to diverge from marketdesign on how to allocate scarce places."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Admissions with oversubscription, sibling/proximity priorities, and referral cascades are a matching/mechanism-design problem; convened to diverge from urban on whether zoning or a matching mechanism better allocates scarce seats."
+    },
+    {
+      "subfield": "migration",
+      "reason": "Explicit admission of non-citizens, refugees, asylum seekers, and undocumented learners raises fiscal-impact, incidence, and incentive questions this subfield is built to assess."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Assesses compliance cost, HOD discretion versus rules, verification burdens (documents, immunisation, address proof), and risk of regulatory capture by governing bodies."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "Uniform national mandate imposed on provincial Departments and schools raises unfunded-mandate and function-assignment concerns across spheres of government."
+    },
+    {
+      "subfield": "health",
+      "reason": "Mandatory immunisation-as-admission-condition with exemptions involves externalities, moral hazard, and access-rationing trade-offs distinct from the other panellists."
+    }
+  ]
+}

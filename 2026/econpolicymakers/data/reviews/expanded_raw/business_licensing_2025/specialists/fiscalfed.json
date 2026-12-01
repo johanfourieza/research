@@ -1,0 +1,58 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "fiscalfed",
+  "flags": [
+    {
+      "provision_anchor": "Clause 29(1), p. 32: 'A local authority must enact business licensing by-laws consistent with this Act...'; Clause 17(1), p. 24: 'A licensing authority must keep a database of all business licenses issued'; Clause 25(1), p. 30: 'A licensing authority must establish an internal appeal authority'; Clause 18(4), p. 24-25 (training programmes, oversight); read against Section 5 (Financial Implications), p. 55: 'There are no significant financial implications envisaged for the fiscus.'",
+      "provision": "Municipalities are compelled to enact licensing by-laws, maintain a licensing database, appoint and train enforcement officers, and establish an internal appeal authority, while the accompanying financial memorandum states that there are no significant financial implications for the fiscus and provides no dedicated transfer to fund these local functions.",
+      "method": "fiscal",
+      "claim": "The obligations imposed on municipalities to build databases, appoint and train officers, and run appeal bodies constitute a likely unfunded mandate because no matching intergovernmental transfer accompanies the newly assigned duties.",
+      "mechanism": "When a higher sphere legislates duties that a lower sphere must perform but does not attach a revenue source or conditional transfer, the cost falls on the recipient sphere's own budget, which is already constrained. Clause 9(1)(b)(v) further caps license fees at cost-recovery of administration only and forbids revenue generation, so municipalities cannot cross-subsidise the new appeal and database functions from licensing income. The predictable result is either non-implementation in low-capacity municipalities or displacement of existing local spending, which the 'no significant financial implications' assertion obscures rather than resolves.",
+      "evidence": [
+        {
+          "citation": "Financial and Fiscal Commission of South Africa, Submissions for the Division of Revenue (annual, e.g. 2011/12 and subsequent), analyses of unfunded and underfunded mandates in local government.",
+          "supports": "Documents the recurrence of unfunded and underfunded mandates in South African intergovernmental practice and the fiscal stress they place on municipalities."
+        },
+        {
+          "citation": "Republic of South Africa, Municipal Fiscal Powers and Functions Act, 2007 (Act No. 12 of 2007) and the Intergovernmental Fiscal Relations Act, 1997.",
+          "supports": "Establishes the statutory framework requiring functions assigned to municipalities to be matched with fiscal capacity, the standard against which the absent costing is measured."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance economist might argue the incremental cost is genuinely small where municipalities already administer licensing under the repealed Businesses Act, so no new transfer is warranted and existing equitable share allocations suffice. The competing view holds that marginal administrative additions to an existing function do not create a material unfunded mandate and that a ring-fenced transfer would introduce its own rigidity and administrative overhead.",
+      "direction": "The provision does too little: it assigns duties without a corresponding costing exercise or dedicated transfer mechanism, leaving the fiscal burden unassigned across spheres."
+    },
+    {
+      "provision_anchor": "Clause 4(2), p. 10: 'The Minister may, by notice in the Gazette, designate a business undertaking as requiring a business licence if the business undertaking falls within the scope of the functional areas listed in Schedule 4'; Clause 6(4), p. 13: 'A licensing authority must issue a business license...'; Clause 13, p. 21-22 (municipal differentiation).",
+      "provision": "The national Minister may unilaterally, by gazette notice, designate any additional category of business as requiring a licence, and once designated the municipal licensing authority is obliged to process and administer that licence, without any provision triggering a corresponding adjustment to the municipality's funding.",
+      "method": "strategic",
+      "claim": "A discretionary national power to expand the set of licensable activities, coupled with a mandatory municipal duty to administer each new category, creates an open-ended cost-shifting channel where the sphere that decides scope is not the sphere that bears the administrative cost.",
+      "mechanism": "The decision-maker (the national Minister) and the cost-bearer (the municipality) are separated, so the Minister internalises the political benefit of new designations while externalising the administrative and enforcement cost onto local budgets. Because there is no rule linking a designation to a fiscal compensation or a capacity assessment, the marginal cost of each new designation to the deciding sphere is near zero, inviting over-designation relative to a jointly optimal scope. The municipal differentiation clause acknowledges unequal capacity but only permits differentiated reporting, not differentiated financing, so it does not correct the incentive.",
+      "evidence": [
+        {
+          "citation": "Oates, W. E. (1972), Fiscal Federalism, Harcourt Brace Jovanovich; and Oates, W. E. (1999), 'An Essay on Fiscal Federalism', Journal of Economic Literature 37(3).",
+          "supports": "Establishes that misalignment between the sphere deciding a function's scope and the sphere financing it produces inefficient over-provision and cost-externalisation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory-coordination specialist might counter that centralising designation authority is precisely the point of the Bill, since fragmented municipal-by-municipality licensing scope undermines the 'economic unity' the Constitution's section 44(2) invokes, and that the consultative safeguards in Clause 4(3) discipline the discretion. On this view the coordination gain outweighs the cost-externalisation risk.",
+      "direction": "The provision does too much: it grants an expansive, repeatable national designation power without a fiscal or capacity check, over-empowering the sphere that does not bear the administrative cost."
+    },
+    {
+      "provision_anchor": "Clause 28(1), p. 32: 'A provincial government must enact legislation on business licensing...'; Clause 29(1), p. 32: 'A local authority must enact business licensing by-laws...'; Preamble p. 3-4 identifying 'trade' and 'trading regulations' as concurrent competence and 'street trading' as exclusive provincial competence; Clause 31 and 33 (parallel national and provincial regulation-making).",
+      "provision": "Provinces are required to enact their own licensing legislation and municipalities their own by-laws, all of which must be consistent with the national framework and with each other, while national and provincial authorities each hold parallel powers to issue regulations and directives on overlapping subject matter.",
+      "method": "mechanism",
+      "claim": "Layering mandatory national, provincial and municipal instruments over the same concurrent functional areas without a clear conflict-resolution and sequencing rule risks duplicative compliance and administrative burden that contradicts the Bill's own efficiency principle.",
+      "mechanism": "Concurrent competence over a single function requires an explicit hierarchy and coordination mechanism to avoid each sphere legislating the same ground and producing overlapping or inconsistent requirements. The Bill assigns mandatory law-making to all three spheres plus parallel ministerial and MEC regulation powers, but leaves the resolution of conflicts to a general 'must be consistent with' formula and advisory committees with no binding adjudication. The design cost falls on regulated firms, who face multiple sequential permissions, and on the lower spheres, who must reconcile instruments issued from above, undermining the stated goal in the efficiency principle of minimising administrative compliance burdens.",
+      "evidence": [
+        {
+          "citation": "OECD (various years), Regulatory Policy Outlook and Indicators of Regulatory Policy and Governance; and De Soto, H. (2000), The Mystery of Capital.",
+          "supports": "Documents that multi-layered, overlapping licensing regimes raise the fixed cost of formal business entry and increase informality, especially for small firms."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A cooperative-governance lawyer would argue that South African constitutional design deliberately requires all three spheres to legislate concurrent matters and that the intergovernmental committees in Clauses 11-12 are the constitutionally appropriate coordination mechanism, so the layering reflects a legal requirement rather than a design flaw. On this view the concern overstates duplication that would be resolved in practice through the framework's consistency requirement.",
+      "direction": "The provision does too little on conflict resolution: it mandates instruments at every sphere but under-specifies the binding mechanism to prevent duplicative or inconsistent requirements accumulating on the same activity."
+    }
+  ]
+}

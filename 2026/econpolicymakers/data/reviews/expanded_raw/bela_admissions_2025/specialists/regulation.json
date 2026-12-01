@@ -1,0 +1,70 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 6(1)-(5), pp. 6-7: \"The HOD has final authority to admit a learner to a public school, after consultation with the governing body\" and \"The HOD may only place a learner in a public school if— (a) the school has space to accommodate the learner...\"",
+      "provision": "A provincial education official holds final authority to place a learner in a public school after consulting the school's governing body, and may do so only where the official judges that the school has space, can meet the learner's needs, and has or can obtain the necessary resources. The governing body must be given a written notice of intention and an opportunity to respond before the decision is taken.",
+      "method": "strategic",
+      "claim": "Assigning final admission authority to an official who does not bear the resource consequences of the placement, while the school controls the information about capacity, creates an incentive for capacity to be strategically understated and for placement disputes to be pushed into appeal channels.",
+      "mechanism": "The official who decides admissions (the HOD) and the party that experiences the crowding, infrastructure strain and resource cost (the school and its governing body) are different actors, so the decision-maker does not internalise the marginal cost of an additional placement. The governing body, holding private information about true capacity, has an incentive to represent capacity conservatively to avoid absorbing placements, while the official has an incentive to place learners to discharge the duty to accommodate. Because the criteria in 6(5) turn on contestable factual judgements (\"space\", \"resources... can be provided\"), each side can litigate the same placement, converting an administrative allocation into a repeated bargaining and appeal game.",
+      "evidence": [
+        {
+          "citation": "Tiebout, C. (1956). A Pure Theory of Local Expenditures. Journal of Political Economy 64(5).",
+          "supports": "Establishes that when decision-makers and cost-bearers are separated across jurisdictional or institutional levels, allocative decisions diverge from local cost signals; supports the misalignment-of-incentives concern."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A public-finance or equity-focused economist would argue that centralising final authority in a public official is precisely the point: governing bodies may use capacity claims to exclude, and only a party above the school can override local exclusion. On that view the misaligned incentive is a feature that counteracts a stronger local incentive to under-admit disadvantaged learners.",
+      "direction": "The provision does too little to align the placement decision with the party that bears the resource cost, and provides no binding, verifiable definition of the capacity threshold that would constrain either side's strategic representation."
+    },
+    {
+      "provision_anchor": "Regulation 5(1), p. 6: governing body admission policy must be \"rational, fair\" and take into account seven listed factors plus \"(g) any other relevant factors\"; Regulation 6(4)(i) \"any other relevant considerations\"; Regulation 19 admission below age \"to the satisfaction of the HOD\".",
+      "provision": "A school's admission policy must be rational and fair and weigh a list of factors including community demographics, nearby capacity, infrastructure and departmental expansion plans, together with any other relevant factor. Separate decisions on early or over-age admission and on final placement rest on open-ended standards such as the official's satisfaction or any other relevant consideration.",
+      "method": "mechanism",
+      "claim": "Reliance on broad multi-factor balancing standards rather than defined rules or weights leaves the outcome largely to case-by-case discretion, which raises compliance and adjudication costs and reduces the predictability applicants can plan around.",
+      "mechanism": "A standard that instructs a decision-maker to weigh many factors, including an uncapped residual category, transfers the real allocation rule from the text to the individual decision, so identical applicants can receive different outcomes across schools and officials. This increases the cost of complying (governing bodies must document reasoning for each factor) and the cost of contesting (parents cannot predict the decision, so appeals rise). The rules-versus-discretion literature holds that discretion is preferable only where circumstances are too heterogeneous to specify in advance; where a rule is feasible, discretion imposes deadweight adjudication and uncertainty costs.",
+      "evidence": [
+        {
+          "citation": "Kaplow, L. (1992). Rules versus Standards: An Economic Analysis. Duke Law Journal 42(3).",
+          "supports": "Formalises the trade-off: standards shift the cost of determining legal content to the point of application and to individuals, raising per-case and error costs relative to rules where the situation is frequent and homogeneous."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with equity and with heterogeneous local conditions would argue that admissions genuinely vary by community and that a rigid rule (for example strict distance ranking) would produce worse allocative outcomes and entrench spatial segregation; on that view the discretion is the efficient response to heterogeneity, not a defect.",
+      "direction": "The provision does too little to constrain discretion with defined weights or tie-breakers, leaving allocation and its associated compliance and appeal costs to unstructured case-by-case judgement."
+    },
+    {
+      "provision_anchor": "Regulation 13(6)-(7), pp. 11-12: proof of address requirements; Regulation 21(6)(a), p. 17: feeder-zone preference \"(i) whose parent lives in the feeder zone... (iii) whose parent's work address is in the feeder area\".",
+      "provision": "Admission preference is given to learners whose parent's residential or work address falls within a school's feeder zone, and applicants must document that address using a utility bill, lease, employer letter, affidavit or similar. Schools may verify the documents and request more.",
+      "method": "incentives",
+      "claim": "Tying admission priority to a documented residential or work address inside a desirable school's zone creates a strong incentive to manufacture qualifying addresses, which raises verification costs and can defeat the distributional aim of zoning.",
+      "mechanism": "Where a place at a preferred school is scarce and valuable, an address-based priority rule prices that place implicitly through the cost of acquiring a qualifying address, generating gaming responses such as fraudulent leases, affidavits of convenience, and use of employer letterheads. The regulation anticipates this by permitting verification, but verification is itself costly and imperfect, so a fraction of gaming succeeds and the priority accrues partly to households best able to arrange documents rather than to the intended zone residents. This produces both an allocative distortion and an ongoing administrative compliance burden.",
+      "evidence": [
+        {
+          "citation": "Machin, S. & Sandi, M. (2020). Autonomous Schools and Strategic Pupil Exclusion. Economic Journal 130(625); and Black, S. (1999). Do Better Schools Matter? Parental Valuation of Elementary Education. Quarterly Journal of Economics 114(2).",
+          "supports": "Black documents capitalisation of school access into residential location and prices; the broader literature documents strategic behaviour by households and schools around catchment-based admission, supporting the gaming and sorting response."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A spatial or urban economist may argue that feeder zones with a work-address option and a non-adjacent-zone provision (21(2)) are designed precisely to break residential capitalisation and promote spatial transformation, so some gaming is an acceptable cost of a policy that otherwise reduces exclusion; they would dispute that the distortion dominates.",
+      "direction": "The provision does too little to blunt the incentive to fabricate qualifying addresses, relying on ex-post verification whose cost and error rate are not addressed, and it may do too much to reward households able to document a favourable address."
+    },
+    {
+      "provision_anchor": "Regulation 2(b), p. 4: \"Where a provincial directive on learner admissions is inconsistent with these Regulations, the provisions of these Regulations take precedence.\"; Regulation 2(a) \"apply uniformly to all Departments and all public schools.\"",
+      "provision": "A single national set of admission rules applies uniformly to every province and every public school and overrides any inconsistent provincial admissions directive.",
+      "method": "opportunity",
+      "claim": "Imposing a uniform national admissions rule that supersedes provincial variation forgoes the informational and matching benefits of allowing provinces to tailor rules to differing local conditions.",
+      "mechanism": "Provinces differ in enrolment pressure, urbanisation, migration and infrastructure, so the admissions rule that minimises total cost differs across them; a single overriding national rule cannot be optimal for all and imposes an opportunity cost equal to the foregone gains from local tailoring. Uniformity delivers coordination and comparability benefits, but where local conditions are heterogeneous the standardisation is efficient only if the cost of divergent rules exceeds the cost of a poorly-fitting common rule. The provision resolves that trade-off toward uniformity by fiat rather than on evidence about the size of the two costs.",
+      "evidence": [
+        {
+          "citation": "Oates, W. (1972). Fiscal Federalism. Harcourt Brace Jovanovich; the Decentralization Theorem.",
+          "supports": "States the condition under which uniform provision is inferior to differentiated local provision when preferences or conditions vary across jurisdictions, directly framing the opportunity cost of mandated uniformity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An economist emphasising equity and enforcement would argue that provincial variation has historically been a channel for uneven and exclusionary practice, and that a uniform floor prevents a race to the bottom and lowers the cost of monitoring compliance; on that view the coordination and anti-exclusion benefits outweigh the foregone tailoring.",
+      "direction": "The provision does too much standardisation by overriding provincial admissions rules wholesale, without a mechanism to preserve locally efficient variation where national uniformity is not required."
+    }
+  ]
+}

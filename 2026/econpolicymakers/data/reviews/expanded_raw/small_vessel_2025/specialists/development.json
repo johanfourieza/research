@@ -1,0 +1,58 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 2(1)(a) and (c), p.134: 'a commercial vessel, regardless of size that is used on inland waters' and 'a pleasure vessel, regardless of size that is used on inland waters'; read with Reg 4 (p.135) and Reg 36 (p.162).",
+      "provision": "Every commercial and pleasure vessel used on inland waters, regardless of size, must not be operated unless it holds a valid safety certificate or certificate of fitness issued after a survey or inspection by the maritime authority or a delegated agency. This brings small subsistence and artisanal craft on dams, lagoons and rivers into a mandatory certification regime.",
+      "method": "incidence",
+      "claim": "Extending mandatory, fee-bearing certification to all inland-water vessels regardless of size places the largest compliance burden, relative to income and asset value, on the poorest and most informal operators, who are least able to absorb fixed regulatory costs.",
+      "mechanism": "Certification, survey fees, equipment mandates and travel to inspection points are largely fixed costs that do not scale with vessel value or operator income. For a subsistence fisher or informal ferry operator on inland waters, these fixed costs represent a far higher share of income than for a commercial charter firm, so the incidence of the burden is regressive. The predictable response is either exit from the licensed sector or migration into unrecorded operation, concentrating the cost on low-income households whose livelihoods depend on small craft.",
+      "evidence": [
+        {
+          "citation": "de Soto, H. (2000). The Mystery of Capital. Basic Books.",
+          "supports": "Documents how fixed formalisation and registration costs disproportionately exclude low-income operators and push activity into informality."
+        },
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F., & Shleifer, A. (2002). 'The Regulation of Entry.' Quarterly Journal of Economics, 117(1).",
+          "supports": "Shows that higher fixed regulatory entry costs are associated with larger informal sectors rather than measurable quality gains, especially where administrative capacity is weak."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A safety economist or maritime regulator would argue that drowning and vessel-loss externalities on inland waters justify uniform minimum standards, and that a size-based exemption would leave the highest-fatality craft (overloaded small ferries) unregulated. The competing view is that the distributional cost is worth bearing because the affected population also bears the mortality risk the rule addresses.",
+      "direction": "Does too much: applies a fixed-cost certification regime uniformly to all inland vessels regardless of size or value, rather than tapering requirements to the smallest, lowest-value craft where the compliance-cost-to-income ratio is highest."
+    },
+    {
+      "provision_anchor": "Regulation 2(2)(c)-(e), p.134-135: equipment, safety management systems, manning and environmental requirements 'become effective two years after promulgation'; Annexure 2 radio table (pp.226-231) mandating fixed VHF DSC, EPIRB, AIS and associated ICASA licensing.",
+      "provision": "Within two years of the rules taking effect, covered vessels must carry prescribed safety equipment, radio installations (including fixed digital-selective-calling radios, emergency beacons and, for some, automatic identification systems), and satisfy manning and environmental requirements, with each radio operator holding a certificate issued by the communications and maritime authorities.",
+      "method": "incentives",
+      "claim": "The cumulative cost of mandated electronic equipment plus separate operator licensing, imposed on a fixed two-year timeline, creates a strong incentive for low-margin operators to avoid the licensed regime entirely rather than comply.",
+      "mechanism": "Each mandated item (radio hardware, EPIRB, AIS, batteries, servicing, and the operator certificate) carries its own purchase, maintenance and examination cost, and these stack. When the aggregate exceeds the value or annual cash flow of a small commercial craft, the rational operator response is non-compliance or informal operation rather than upgrade. Where enforcement capacity is limited, the binding constraint becomes detection probability, so the rule may raise costs for compliant formal operators while informal operators continue unaffected, worsening the competitive position of those who comply.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",
+          "supports": "Analyses how firms sort across compliance, evasion and adjustment margins depending on the cost of the mandate relative to enforcement intensity."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A maritime safety specialist would note that these equipment items are directly life-saving in distress situations and that a longer phase-in or lighter kit for the smallest craft would leave real fatality risk unaddressed. Environmental economists would separately defend the pollution-prevention requirements on externality grounds. The disagreement is about weighting mortality reduction against the informality response, not about the mechanism.",
+      "direction": "Does too much on a compressed timeline: bundles multiple electronic-equipment and licensing mandates with a uniform two-year deadline, without a graduated or means-differentiated pathway for the lowest-value commercial craft."
+    },
+    {
+      "provision_anchor": "Regulation 44(1)-(3), p.165; Regulation 45(1) p.165-166; Regulation 46 p.166-167; Regulation 51(1) p.170 ('The Authority may designate members of its staff to ensure the implementation').",
+      "provision": "The maritime authority may delegate any or all of its inspection, certification and examination powers to clubs, governing bodies, affiliated organisations, external appointed surveyors and examiners, subject to conditions it sets, and relies on designated staff and these delegated agents to implement the entire scheme nationally.",
+      "method": "mechanism",
+      "claim": "The regime's coverage of a large, geographically dispersed informal small-vessel population depends on delegated inspection capacity that the drafting neither sizes nor funds, creating a risk that certification exists on paper but is not delivered where the target population operates.",
+      "mechanism": "Universal certification of small craft on remote inland waters requires surveyors, launch-site inspection points and examiners physically present near operators; the rules delegate this to voluntary clubs and appointed agents without specifying their number, funding or geographic distribution. Where organised clubs cluster around recreational and higher-income venues, the effective supply of inspection capacity will be lowest exactly where poor subsistence operators are located. The predictable outcome is that access to lawful certification is rationed by proximity to a delegated agency, so binding requirements fall on those able to reach an agency and are unenforced elsewhere, undermining both the safety objective and equal treatment.",
+      "evidence": [
+        {
+          "citation": "Andrews, M., Pritchett, L., & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",
+          "supports": "Documents the gap between the legal design of implementation mandates and the administrative capacity to deliver them, especially for dispersed field-level functions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-administration or institutional economist might argue that delegation to existing clubs and private surveyors is precisely the pragmatic way to extend reach at low fiscal cost, and that the alternative of building a state inspectorate is slower and more expensive. The competing view holds that leveraging private capacity is a feature, not a defect, provided oversight of delegated agents is adequate.",
+      "direction": "Does too little: specifies extensive powers to delegate but not the minimum inspection-point density, funding, or geographic-coverage obligations needed for the target population of small and informal vessels to actually obtain certification."
+    }
+  ]
+}

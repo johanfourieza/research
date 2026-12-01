@@ -1,0 +1,32 @@
+{
+  "champion": "Codex",
+  "claude": {
+    "initial_flags": 2,
+    "confirmed_catches": 2,
+    "unique_catches": 0,
+    "concessions": 1,
+    "refutations_upheld": 0
+  },
+  "codex": {
+    "initial_flags": 3,
+    "confirmed_catches": 2,
+    "unique_catches": 0,
+    "concessions": 0,
+    "refutations_upheld": 1
+  },
+  "totals": {
+    "n": 113,
+    "AGREE_REAL": 93,
+    "AGREE_FAKE": 0,
+    "AGREE_CHIMERIC": 1,
+    "CONTESTED": 1,
+    "CONTESTED_DEGREE": 1,
+    "UNCERTAIN_BOTH": 1,
+    "UNCERTAIN_INHERITED": 16,
+    "UNRESOLVED": 1,
+    "FINAL_REAL": 109,
+    "FINAL_FAKE": 0,
+    "FINAL_CHIMERIC": 2,
+    "FINAL_UNCERTAIN": 1
+  }
+}

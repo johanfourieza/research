@@ -1,0 +1,38 @@
+{
+  "policy_id": "energy_data_2026",
+  "policy_summary": "The Draft Regulations mandate that all legal entities consuming energy (with facility-level thresholds) in energy-intensive sub-sectors—ferrous and non-ferrous metals, cement/lime, mining, iron & steel, pulp & paper, basic and other chemicals, aluminium—plus household-appliance manufacturers and importers, develop Energy Management Plans and submit annual facility-level data on energy consumption by carrier, physical output, activities, and (for appliances) model-level energy use, sales volumes and retail prices, via an online portal (EEMS). The regulation does not price energy or set standards directly, but it reallocates real compliance resources (measurement, reporting, IT, staff time) onto private firms and builds state informational capacity that underpins downstream instruments such as Minimum Energy Performance Standards and the Standards & Labelling project. Its economic core is therefore an information/mandatory-disclosure regime with distributional compliance-cost burdens, competitive and market-structure implications, and value as a public good for energy planning.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Central: assesses compliance-cost design, rules-versus-discretion in the threshold and 'requested' triggers, reporting burden proportionality, and risk of regulatory capture in a self-reported data regime."
+    },
+    {
+      "subfield": "energy",
+      "reason": "Core subject-matter specialist on energy-carrier accounting, TJ conversions, grid and supply-security relevance, and whether the collected data actually supports efficiency and transition policy."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Mandatory disclosure is a mechanism-design and asymmetric-information problem; evaluates self-reporting incentives, verification, and whether firms will misreport energy/output/price data absent audit design."
+    },
+    {
+      "subfield": "io",
+      "reason": "Facility-level thresholds and fixed compliance costs bear asymmetrically on small versus large firms and affect entry/exit; appliance sales and MSRP disclosure raises competitive-intelligence and collusion-facilitation concerns—likely to diverge from the regulation view that disclosure is benign."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Quantifies opportunity cost and deadweight loss of compliance burden versus the informational value produced, and the marginal reasoning behind threshold design."
+    },
+    {
+      "subfield": "development",
+      "reason": "Speaks to state capacity to run the EEMS portal and enforce, informality/non-response in mining and industrial sub-sectors, and credible-evidence standards for whether the data-collection actually yields the intended energy savings."
+    },
+    {
+      "subfield": "environ",
+      "reason": "Frames the data regime as infrastructure for pricing/abating energy-related externalities and MEPS, and weighs whether disclosure alone changes behaviour—convened to diverge from behavioural on the efficacy of information versus pricing."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Assesses whether mandatory data plus labelling (S&L/MEPS) actually shifts firm and consumer choices given salience, defaults and bounded rationality, versus the assumption that disclosure produces energy savings."
+    }
+  ]
+}

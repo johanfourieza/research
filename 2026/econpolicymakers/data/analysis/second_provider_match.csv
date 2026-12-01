@@ -1,0 +1,27 @@
+policy_id,opus_flag_index,opus_claim_short,match,gpt_flags_subfield_index,note
+capital_flow_2026,1,Pre-adjudication attachment weakens security of domestic claims,full,lawecon:1;lawecon:3;polecon:2;regulation:1,
+capital_flow_2026,2,Single-authority gatekeeping over intermediation raises cost and uncertainty,full,digital:3;polecon:4;regulation:3,
+capital_flow_2026,3,"Surrender obligation and offshore permissions undermine credibility, discourage repatriation",full,finance:5;monetary:4;openmacro:3,
+capital_flow_2026,4,Criteria-free exemption powers without accountability invite lobbying,full,polecon:1;regulation:2;lawecon:5,
+capital_flow_2026,5,Revocable amnesty with prosecutable disclosures is time-inconsistent,full,polecon:5,
+capital_flow_2026,6,Peer-to-peer crypto makes routing through licensed local providers unenforceable,partial,digital:5;polecon:6,"GPT raises implementation overload and low-value digital holdings, not the peer-to-peer evasion channel"
+capital_flow_2026,7,Redirecting cross-border payments into controlled accounts is a selective suspension of external debt service,partial,openmacro:1;lawecon:3,"GPT raises transfer and convertibility risk and creditor impairment, not the sovereign-risk channel"
+capital_flow_2026,8,Forfeiture to revenue fund with enforcer cost recovery; concentration of functions,full,monetary:5;lawecon:6,
+pie_2026,1,Eviction without accommodation obligation concentrates loss on the poorest,full,inequality:1;inequality:3;urban:1,
+pie_2026,2,Large penalty on ambiguously defined organising fails to deter and chills legitimate assistance,full,crime:1;crime:5;lawecon:3,
+pie_2026,3,Compensation precondition creates incentive to build improvements,full,crime:4;housing:3;land:3;lawecon:1;urban:3,
+pie_2026,4,Unfunded contingent accommodation liability on municipalities,full,finance:3;fiscalfed:1;inequality:2,
+pie_2026,5,Removing sale-in-execution carve-out weakens lender security,partial,finance:1,"GPT reaches the collateral-recovery mechanism through mandatory joinder, not the sale-in-execution provision"
+pie_2026,6,Forfeited proceeds to the municipality's own account create fiscal self-interest,none,,Not raised by the second model
+pie_2026,7,Forfeitable pooled contributions suppress collective self-provision,full,finance:4;housing:4;inequality:4;land:5;urban:2,
+pie_2026,8,Collapsing duration-graduated thresholds removes protection for long-settled households,full,housing:2;urban:5,
+pie_2026,9,Compulsory joinder imposes litigation cost in every matter,full,fiscalfed:2;lawecon:4;urban:4,
+renal_dialysis_2026,1,Prognosis-based rationing is regressive,full,development:1;inequality:1,
+renal_dialysis_2026,2,Rationing criteria not required to weigh cost-effectiveness or be specified,full,health:2;marketdesign:1,
+renal_dialysis_2026,3,Criteria delegated to unpublished protocol; incidence unknown,full,marketdesign:1;health:2,
+renal_dialysis_2026,4,Prognosis ranking invites strategic overstatement of prognostic information,none,,Not raised by the second model
+renal_dialysis_2026,5,Nephrologist agreement gives gatekeeping power over entry,full,io:1;marketdesign:3,
+renal_dialysis_2026,6,Fixed specialist complement binds against the national pool,full,development:2;health:1;inequality:2;labour:1;labour:3;regulation:1,
+renal_dialysis_2026,7,Per-premises fee-bearing licensing imposes fixed costs on small facilities,full,io:2;fiscalfed:4;regulation:2,
+renal_dialysis_2026,8,Uncapped provincially variable fees deter small providers,full,fiscalfed:4,
+renal_dialysis_2026,9,Exempting state facilities raises private cost asymmetrically,full,development:3;health:4;io:3;regulation:4,

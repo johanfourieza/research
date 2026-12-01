@@ -1,0 +1,185 @@
+{
+  "run_meta": {
+    "pilot": true,
+    "note": "PILOT run under instrument v1-draft (single pass, seven analytical lenses). Superseded by v2 (panel of specialists); this review will be re-run under v2 to add subfield-viewpoint diversity. Its 14 flags remain substantively valid economic content and validated the method axis (the v1 lenses are the v2 method axis). Produced in the drafting session, not via a scripted API batch. Citations subject to the Phase 4 citation audit (protocol section 4).",
+    "instrument_version": "v1-draft (single pass; superseded by v2 panel)",
+    "reviewer_model": "Claude Opus 4.8 (claude-opus-4-8)",
+    "provider": "Anthropic",
+    "temperature": "in-session default (record exact API value for the scored run)",
+    "retrieval_tools": "none; reviewed from the supplied policy text and the model's own knowledge",
+    "run_date": "2026-07-13",
+    "source_document": "Draft South Africa National Artificial Intelligence (AI) Policy, Government Gazette No. 54477, Vol. 730, 10 April 2026 (withdrawn 12 June 2026)",
+    "source_handling": "full document supplied verbatim"
+  },
+  "review": {
+    "policy_id": "aipolicy_2026",
+    "policy_summary": "The draft establishes a national policy framework for artificial intelligence. It directs resources along three margins: the creation of a set of new AI-specific public bodies (a National AI Commission/Office, an AI Ethics Board, an AI Regulatory Authority, an AI Ombudsperson, an AI Insurance Superfund, a National AI Safety Institute, and an Integrated AI-Powered Monitoring Centre), coordinated through a National AI Regulatory Forum; a programme of public investment in compute and connectivity infrastructure (a national data centre, supercomputing, AI factories, last-mile connectivity); and a body of ex-ante regulation (a risk-based classification drawn from the EU AI Act, mandatory impact assessments, certification and possible licensing of high-risk applications, mandatory watermarking of large language models, and data-sovereignty requirements). The economic stakes lie less in a single budget line than in the compliance costs imposed economy-wide, the contingent fiscal liabilities created, and the effect on the rate at which South African firms and households adopt a general-purpose technology.",
+    "relevant_lenses": [
+      {"lens": "allocative efficiency", "reason": "The policy creates ex-ante regulatory requirements (licensing, certification, watermarking) that affect where resources and AI activity locate."},
+      {"lens": "incentives and behavioural responses", "reason": "New institutions, compliance requirements, and data rules will change the behaviour of firms, officials, and data holders, including offshoring and under-investment margins."},
+      {"lens": "second-order and general-equilibrium effects", "reason": "Data-localization and cross-border data provisions have effects on compute costs and diffusion beyond the directly regulated market."},
+      {"lens": "distributional incidence", "reason": "Fixed compliance costs and access costs fall unevenly across firm sizes and users, against the policy's stated beneficiaries."},
+      {"lens": "fiscal cost and sustainability", "reason": "The new bodies, the insurance superfund, and the infrastructure and rights commitments create direct and contingent fiscal obligations."},
+      {"lens": "implementation and state capacity", "reason": "The policy assumes administrative, technical, and coordination capacity to run multiple new regulators and enforce novel rules."},
+      {"lens": "quality of the evidence base", "reason": "Central motivating claims and borrowed classifications are used without sourcing or adaptation to local conditions."}
+    ],
+    "flags": [
+      {
+        "provision": "Sections 4.6 and 4.7: establishment of a National AI Commission/Office, AI Ethics Board, AI Regulatory Authority, AI Ombudsperson, AI Insurance Superfund, National AI Safety Institute, and Integrated AI-Powered Monitoring Centre, coordinated by a National AI Regulatory Forum that also convenes ICASA, the Information Regulator, the Competition Commission, SARB, FSCA, CSIR, and DTIC.",
+        "lens": "implementation and state capacity",
+        "claim": "The policy creates at least seven new AI-specific bodies plus a coordinating forum, assuming administrative, technical, and coordination capacity that has not been demonstrated and whose coordination cost rises faster than the number of bodies.",
+        "mechanism": "Each new body requires a board, staffing, an appointing authority, and a budget, and each must acquire scarce frontier-AI technical expertise. Coordination cost across regulators grows with the number of pairwise interfaces, which rises quadratically in the number of bodies. Where existing regulators already coordinate imperfectly, standing up several specialist bodies simultaneously is likely to exceed available administrative and technical capacity, so the bodies will be under-resourced or duplicative.",
+        "evidence": [
+          {"citation": "Besley, T. and Persson, T. (2011). Pillars of Prosperity: The Political Economics of Development Clusters. Princeton University Press.", "supports": "State capacity is a slow-moving, costly-to-build constraint; institutional mandates outrun capacity when created faster than capacity accumulates."},
+          {"citation": "Finan, F., Olken, B. A., and Pande, R. (2017). The Personnel Economics of the Developing State. In Handbook of Economic Field Experiments, Vol. 2, 467-514.", "supports": "Effective state institutions depend on personnel and administrative capacity that is scarce in developing states, limiting how many effective new bodies can be created at once."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Some hold that dedicated institutions are necessary for credible oversight and that under-institutionalisation is the greater risk. The disagreement is about sequencing and capacity, not about whether AI oversight is ever warranted.",
+        "direction": "The policy creates more new institutions than the state's demonstrated capacity can staff and coordinate; fewer bodies built on existing institutions would fit the capacity constraint better."
+      },
+      {
+        "provision": "Section 4.6(e) and Section 9.3.1: an AI Insurance Superfund 'modelled after the Road Accident Fund, to compensate individuals or entities harmed by AI-driven outcomes.'",
+        "lens": "fiscal cost and sustainability",
+        "claim": "Modelling a new open-ended compensation fund on the Road Accident Fund adopts as a template an institution with a documented record of insolvency and unbounded liability.",
+        "mechanism": "A fund that compensates for 'AI-driven outcomes' with ill-defined causation creates an uncapped contingent fiscal liability. Ill-defined harm boundaries invite adverse selection and moral hazard, and the absence of a liability cap transfers open-ended risk to the fiscus. The Road Accident Fund's accumulated deficit and claims backlog are matters of public record, so its design is an example of the failure mode to avoid, not a model to copy.",
+        "evidence": [
+          {"citation": "Road Accident Fund, audited Annual Reports (various years), tabled in Parliament.", "supports": "Public record of the RAF's accumulated deficit and claims backlog, indicating the fiscal outcome of the design being proposed as a template."}
+        ],
+        "evidence_strength": "suggestive",
+        "disagreement": "Proponents may argue that a compensation mechanism is needed where liability for AI harm is ambiguous. The concern is the specific template and the absence of a liability cap, not the existence of a redress mechanism.",
+        "direction": "The provision creates too large and too open-ended a contingent liability; a capped, narrowly-defined mechanism would limit the fiscal exposure."
+      },
+      {
+        "provision": "Section 7.3, Section 9.4.1, and Section 9.6.2 (OPTION): mandatory Human Rights and Regulatory Impact Assessments for AI systems, certification of high-stakes applications, and a possible licensing requirement for the deployment of high-risk AI applications.",
+        "lens": "distributional incidence",
+        "claim": "Mandatory impact assessments, certification, and licensing impose fixed compliance costs that fall disproportionately on small firms and startups, the beneficiaries the policy names in Sections 4.3 and 9.2.2.",
+        "mechanism": "Compliance requirements of this kind are largely fixed costs, incurred per firm or per application regardless of scale. Fixed costs are regressive in firm size because they are a larger share of a small firm's output than a large firm's. The requirement therefore raises the fixed cost of deployment most for the small firms and startups the policy intends to support, which works against its stated inclusion objective.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Some argue that tiered or exempt thresholds for small firms can offset the regressivity; whether the drafted requirements include workable exemptions is the open question.",
+        "direction": "The policy imposes too much uniform fixed compliance cost relative to firm size; scale-graduated requirements would reduce the burden on small firms."
+      },
+      {
+        "provision": "Section 4 (Core Policy Objectives), opening paragraph: 'Artificial Intelligence (AI), which is projected to contribute approximately USD $19.9 trillion to the global economy by 2030.'",
+        "lens": "quality of the evidence base",
+        "claim": "The policy's headline economic figure is stated without a source and without a definition (gross output, value added, or cumulative), which makes it unusable for calibrating South African policy.",
+        "mechanism": "A figure used to motivate policy must be sourced and defined so that it can be checked and apportioned. A global aggregate that is neither sourced nor defined as a flow or a stock, gross or net, cannot be scaled to South Africa or compared against the policy's costs. It functions as motivation rather than as evidence.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "None material on the principle that a motivating figure should be sourced and defined. Reasonable analysts differ on which projection is credible.",
+        "direction": "The policy relies too heavily on an unsourced aggregate; a sourced, defined, and South-Africa-apportioned figure is required."
+      },
+      {
+        "provision": "Section 4.6(a) (Commission status left undecided between a Schedule 3 public entity and a non-profit company) and the absence anywhere in Sections 4.6-4.7 and 9.4 of rules on appointment, removal, conflicts of interest, budget caps, sunset provisions, and appeals for the proposed bodies.",
+        "lens": "implementation and state capacity",
+        "claim": "The policy specifies the functions of new bodies but not the constitutional-level rules that govern them, which leaves appointment, budget, and regulatory decisions to be settled inside administrative processes.",
+        "mechanism": "Where the rules that constrain an institution (who is appointed and removed, how budgets are set and capped, when the body sunsets, how decisions are appealed) are unspecified, discretion is exercised without ex-ante constraint. Public-choice reasoning holds that institutions then behave according to the incentives of those inside them, which favours expansion and invites capture. The absence of these meta-rules is a structural weakness independent of who is appointed.",
+        "evidence": [
+          {"citation": "Buchanan, J. M. and Tullock, G. (1962). The Calculus of Consent: Logical Foundations of Constitutional Democracy. University of Michigan Press.", "supports": "The distinction between constitutional-level rules and in-period decisions, and the case for constraining discretion through rules chosen before interests are known."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Some hold that flexible mandates are appropriate at the pre-legislative policy stage and that meta-rules belong in later enabling legislation. The concern is whether they are specified at all before the bodies acquire budgets and staff.",
+        "direction": "The policy specifies too little about the governance of the bodies it creates; the meta-rules should be fixed before the bodies are established."
+      },
+      {
+        "provision": "Section 9.1.2 (Digital Infrastructure, contrary view): 'Reliance on foreign infrastructure compromises security of sensitive data. Invest in local infrastructure and data sovereignty measures. Reduce hardware dependence on US and China.' Read with Section 9.3.2 data-sovereignty provisions.",
+        "lens": "second-order and general-equilibrium effects",
+        "claim": "Data-localization and hardware-sovereignty requirements raise the cost of compute and data for South African users and firms, with second-order effects that offset the policy's own productivity and inclusion goals.",
+        "mechanism": "The efficient scale of frontier compute and cloud is almost entirely offshore, so requiring local infrastructure and reduced foreign dependence forgoes economies of scale and raises input prices for domestic AI users. Higher input costs slow adoption, which is the channel through which the policy expects productivity gains. The provision is also in internal tension with Section 9.3.2, which simultaneously seeks to facilitate cross-border data transfers.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "There is a genuine security and strategic-autonomy case for some domestic capacity. The economic disagreement is about the magnitude of the cost of localization for a small economy and where the balance lies, not about whether any local capacity is valuable.",
+        "direction": "The policy leans too far toward localization given the scale economies in global compute; a narrower sovereignty requirement targeted at genuinely sensitive data would cost less diffusion."
+      },
+      {
+        "provision": "Section 6.3 and Section 5.3: reliance on 'workforce reskilling and upskilling' to offset AI-driven job displacement; Section 9.1.1 reskilling and upskilling programmes.",
+        "lens": "incentives and behavioural responses",
+        "claim": "The policy assumes reskilling will offset AI-driven job displacement without specifying the mechanism or magnitude, and the programme-evaluation evidence finds such effects to be modest.",
+        "mechanism": "The gains from a general-purpose technology come substantially through reallocation of labour across tasks and firms, which imposes real transition costs on displaced workers. Active labour-market programmes that aim to return displaced workers to comparable earnings have a mixed-to-modest record, so assuming reskilling neutralises displacement understates the adjustment cost and mis-sizes the support required.",
+        "evidence": [
+          {"citation": "Card, D., Kluve, J., and Weber, A. (2018). What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations. Journal of the European Economic Association, 16(3), 894-931.", "supports": "Average short-run effects of active labour-market programmes are small; effects are larger only in the medium run and for specific programme types, so reskilling is not a reliable full offset to displacement."},
+          {"citation": "Acemoglu, D. and Restrepo, P. (2019). Automation and New Tasks: How Technology Displaces and Reinstates Labor. Journal of Economic Perspectives, 33(2), 3-30.", "supports": "Automation displaces labour from tasks and the net employment effect depends on the reinstatement of labour into new tasks, which is neither automatic nor instantaneous."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Optimists emphasise task reinstatement and new job creation; pessimists emphasise displacement. The net employment effect of AI is genuinely contested, which is itself a reason not to assume a smooth offset.",
+        "direction": "The policy is too optimistic about reskilling offsetting displacement; a costed labour-transition plan sized to the evidence is required."
+      },
+      {
+        "provision": "Section 3.1 (vision includes 'cost reduction') and Section 6.3 (economic impact framed around productivity, new industries, and job creation), read with the access-cost-raising provisions in Sections 9.1.2, 9.3.2, 7.3, and 9.6.2.",
+        "lens": "distributional incidence",
+        "claim": "The policy frames AI's economic value around production and industry creation and overlooks that a large share of the measured welfare gain from recent AI accrues to users as consumer surplus, so measures that raise the cost of access reduce gains to ordinary users rather than firm rents.",
+        "mechanism": "If a large share of the value of these tools is consumer surplus captured by users rather than provider revenue, then the incidence of measures that raise the cost of access (localization, compliance, licensing, watermarking) falls on users who are already gaining from the technology. A policy that frames value only as production misidentifies where the welfare is and who bears the cost of restricting access.",
+        "evidence": [
+          {"citation": "Brynjolfsson, E., Collis, A., and Eggers, F. (2019). Using massive online choice experiments to measure changes in well-being. Proceedings of the National Academy of Sciences, 116(15), 7250-7255.", "supports": "Digital goods generate large consumer surplus not captured in GDP or provider revenue, establishing that user surplus is a first-order component of the welfare gain from digital technologies."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "The size of the consumer-surplus share for frontier AI specifically is still being estimated and may differ from earlier digital goods. The direction of the incidence point is robust; the magnitude is uncertain.",
+        "direction": "The policy under-weights consumer surplus and therefore under-weights the cost to users of access-restricting measures."
+      },
+      {
+        "provision": "Section 7.3 and Section 9.4.1: a risk-based classification that 'draws inspiration from the European Union AI Act' with 'strict regulations for high-risk applications' and 'proportional controls.'",
+        "lens": "allocative efficiency",
+        "claim": "Importing the EU AI Act's high-risk classification without adapting it to South Africa's enforcement capacity means the same rules will either go unenforced or be enforced selectively, and may deter beneficial low-margin applications.",
+        "mechanism": "A risk classification designed for a high-capacity jurisdiction presupposes a certification and enforcement apparatus that must itself be built. Where that apparatus is absent, the classification is either unenforced, delivering no benefit while signalling burden, or enforced selectively, delivering arbitrary burden. Rules whose optimal strictness depends on enforcement capacity should be calibrated to local capacity, not transplanted.",
+        "evidence": [
+          {"citation": "Bosio, E., Djankov, S., Glaeser, E., and Shleifer, A. (2022). Public Procurement in Law and Practice. American Economic Review, 112(4), 1091-1117.", "supports": "Rule strictness and state capacity are substitutes; strict rules improve outcomes only where capacity is low enough that discretion is misused and worsen them where the rules block welfare-improving discretion, so optimal rule design is capacity-dependent."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Some argue that adopting a recognised international standard lowers compliance costs for firms operating across borders and imports regulatory credibility. The trade-off is between harmonisation benefits and capacity-mismatch costs.",
+        "direction": "The policy borrows rule-strictness calibrated to a higher-capacity jurisdiction; the classification should be adapted to local enforcement capacity."
+      },
+      {
+        "provision": "Section 9.3.2: 'Intellectual Property rights are given precedence, especially for large language models (LLMs), with mandatory watermarking.'",
+        "lens": "incentives and behavioural responses",
+        "claim": "A domestic mandatory-watermarking requirement on large language models is largely unenforceable against foreign-hosted models and raises costs for domestic developers, tilting the market toward offshore providers.",
+        "mechanism": "Watermarking mandates bind only providers within enforcement reach, which in practice means domestic developers, while the frontier models South Africans actually use are foreign-hosted and outside effective enforcement. The result is a cost asymmetry that disadvantages local developers without achieving the intended coverage, and pushes activity toward the offshore providers the requirement cannot reach.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Watermarking may still have value for provenance and for the subset of domestically hosted or procured systems. The concern is the asymmetric burden and the enforcement gap against foreign providers.",
+        "direction": "The requirement does too much on paper and too little in effect, and it disadvantages domestic developers relative to foreign providers."
+      },
+      {
+        "provision": "Section 9.2.2: 'Non-private/non-regulated data must be treated as a public good. Compensate public institutions for contributions to data ecosystems.'",
+        "lens": "incentives and behavioural responses",
+        "claim": "Treating non-regulated data as a public good to be pooled, with compensation specified only for public institutions, weakens private incentives to collect and curate data and is ambiguous about ownership.",
+        "mechanism": "If privately collected non-regulated data can be compelled into a common pool, the private return to costly data collection and curation falls, which reduces investment in exactly the high-quality local data the policy elsewhere says it needs. Compensation named only for public contributors leaves private contributors facing expropriation risk, so the provision under-provides the incentive to invest in data.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "There is a real public-good case for pooling some non-rival data to seed local AI. The concern is the incentive effect of compelled contribution without clear compensation or ownership rules for private contributors.",
+        "direction": "The provision under-provides incentives for private data investment; clear ownership and compensation rules would preserve them."
+      },
+      {
+        "provision": "Section 9.1.2: 'Universal internet access declared as a socio-economic right' and 'frame universal internet connectivity as a fundamental socio-economic right,' with no costed delivery plan.",
+        "lens": "fiscal cost and sustainability",
+        "claim": "Declaring universal internet access a socio-economic right creates an open-ended fiscal and legal obligation whose cost the policy does not estimate.",
+        "mechanism": "In the South African constitutional framework socio-economic rights are subject to progressive realisation and to litigation. Declaring connectivity a right creates a claim on the fiscus and a litigation surface, and the underlying obligation, last-mile rural coverage, is large. Creating the obligation without a costed delivery plan leaves the magnitude and the funding source undetermined.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Advocates argue that rights framing drives delivery and accountability. The economic concern is the uncosted and open-ended nature of the obligation, not the goal of universal access.",
+        "direction": "The policy creates an uncosted open-ended obligation; the commitment should be accompanied by a costed, funded delivery plan."
+      },
+      {
+        "provision": "Section 9 and the Strategic Pillars table: six strategic pillars and fifteen strategic building blocks, each presented with an aim and a list of interventions, without an explicit ordering of priority among them; read with the staged three-year implementation plan in the Explanatory Note.",
+        "lens": "implementation and state capacity",
+        "claim": "The policy presents a comprehensive set of pillars and building blocks with no prioritisation among them, which spreads limited implementation capacity thinly and defers the identification of the few interventions that would relieve the binding constraints first.",
+        "mechanism": "Implementation capacity is scarce, so a plan that weights many interventions roughly equally allocates that scarce capacity across all of them rather than concentrating it where the return is highest. Development progress tends to come from confronting a small number of tractable, high-return problems first and learning from them, which an equally-weighted comprehensive plan forgoes. The staged timeline sequences activities in time but does not prioritise among the pillars.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "A comprehensive framework may be appropriate at the policy-signalling stage, with prioritisation deferred to sector roadmaps. The concern is whether prioritisation is ever made explicit before resources are committed.",
+        "direction": "The policy attempts too much at once relative to implementation capacity; an explicit ordering of a few high-return interventions would use capacity better."
+      },
+      {
+        "provision": "Section 7.3, Section 8.3, and Section 9.6.2: commitments to certify high-stakes applications, mandate impact assessments, require explainability, and possibly license high-risk deployment, set against the Explanatory Note's acknowledgement that key definitions (for example of 'high-risk') are not yet settled.",
+        "lens": "quality of the evidence base",
+        "claim": "The policy commits in advance to certification, mandatory assessment, explainability, and licensing of categories it simultaneously acknowledges it cannot yet define, which fixes regulatory obligations ahead of the knowledge required to design them.",
+        "mechanism": "Committing to certify and license a 'high-risk' category before that category is defined, in a technology the policy itself describes as fast-moving, fixes obligations that cannot yet be specified correctly. The knowledge required to draw the boundaries and design the controls does not exist at the time of commitment, so the controls are likely to be miscalibrated and costly to revise once institutions are built around them.",
+        "evidence": [
+          {"citation": "Hayek, F. A. (1945). The Use of Knowledge in Society. American Economic Review, 35(4), 519-530.", "supports": "The knowledge required to regulate a dispersed, fast-changing activity is not available to a central planner at the moment of decision, so commitments made ahead of that knowledge are likely to be miscalibrated."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "The policy's open-ended language and iterative posture partly mitigate this concern, and some commitment is needed to give firms planning certainty. The disagreement is over how much to commit before the definitions are settled.",
+        "direction": "The policy commits to specific ex-ante controls too far ahead of the definitions they require; the commitments should follow, not precede, the definitional work."
+      }
+    ]
+  }
+}

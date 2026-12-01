@@ -1,0 +1,58 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Clause 4(1)-(2), pages 10-11: 'A business must possess a business licence if it carries on a business undertaking that has been designated... The Minister may, by notice in the Gazette, designate a business undertaking as requiring a business licence.' Read with Clause 21 (confiscation) and Clause 26(1)(c) (offence to operate without licence).",
+      "provision": "A business must hold a licence to operate once its type of activity has been formally designated as requiring one, and operating without such a licence is a criminal offence that can trigger confiscation of goods. Enforcement officers may seize and remove goods from premises they suspect are trading without a licence.",
+      "method": "incidence",
+      "claim": "Licensing requirements backed by criminal penalties and goods confiscation fall disproportionately on the poorest informal traders, who have the least capacity to absorb compliance costs, so the burden of the regulation is regressive in its incidence.",
+      "mechanism": "Compliance costs of licensing (application time, documentary requirements, travel to a licensing office, fixed fees) are largely lump-sum and therefore consume a far larger share of turnover for a survivalist trader than for a formal firm. Where the marginal informal operator cannot meet town-planning or health prerequisites, the alternative is exclusion from the licensed market or exposure to confiscation, which destroys working capital held as stock. The net effect concentrates the welfare loss on households at the bottom of the income distribution who rely on informal trade as a poverty-coping activity.",
+      "evidence": [
+        {
+          "citation": "Charmes, J. (2012), 'The Informal Economy Worldwide: Trends and Characteristics', Margin: The Journal of Applied Economic Research, 6(2).",
+          "supports": "Documents that informal employment is concentrated among low-income households and that formalisation costs bear heavily on survivalist operators."
+        },
+        {
+          "citation": "Rogan, M. and Skinner, C. (2017), 'The nature of the South African informal sector as reflected in the quarterly labour-force survey, 2008-2014', REDI3x3 Working Paper.",
+          "supports": "Shows the South African informal sector is dominated by low-earning own-account traders for whom trading is a primary poverty-coping strategy."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or industrial-organisation economist could argue that licensing corrects genuine externalities (public health, safety) and that a well-designed exemption regime offsets the regressive burden. The distributional objection is strongest only if designation is broad and exemptions are hard to obtain in practice; if designation is narrow and low-risk activities are exempt, the incidence concern shrinks substantially.",
+      "direction": "Does too much: the enforcement machinery (criminal offence plus confiscation) is applied without a designation threshold that shields survivalist and subsistence-level traders, imposing a regressive burden on those least able to bear it."
+    },
+    {
+      "provision_anchor": "Clause 5(3), pages 11-13, exemption criteria including 5(3)(a) low-risk sectors, 5(3)(b) 'proven track record of compliance', 5(3)(c) 'contributes significantly to local economic development', read with 5(4) case-by-case evaluation by the licensing authority within 30 days.",
+      "provision": "A business may apply to its local licensing authority for exemption from the requirement to hold a licence by demonstrating criteria such as a proven compliance track record, positive regulatory inspection history, or a significant contribution to local economic development, with each application assessed individually by the authority.",
+      "method": "mechanism",
+      "claim": "Relief is delivered through a discretionary, application-based, case-by-case exemption rather than a categorical rule, which systematically disadvantages the poorest applicants who lack documentation and administrative capacity, undermining the targeting the exemption is meant to achieve.",
+      "mechanism": "Criteria such as a 'proven track record of compliance' and 'positive feedback from regulatory inspections' presuppose a prior formal footprint that new or informal entrants by definition do not have, so the exemption is easiest to obtain for those who least need protection. A discretionary application process introduces transaction costs and information asymmetries that fall hardest on low-literacy, low-capacity applicants, producing incomplete take-up. Means-tested or discretionary transfers of this kind characteristically suffer low uptake among the intended beneficiaries relative to categorical or automatic designs.",
+      "evidence": [
+        {
+          "citation": "Currie, J. (2006), 'The Take-Up of Social Benefits', in Auerbach, Card and Quigley (eds), Public Policy and the Income Distribution, Russell Sage Foundation.",
+          "supports": "Reviews evidence that application-based and means-tested programmes exhibit systematically incomplete take-up concentrated among the most disadvantaged eligible groups."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An implementation-focused or industrial-organisation economist might favour case-by-case evaluation precisely because it allows risk to be assessed at the level of the individual business rather than through blunt categories, better matching regulatory intensity to genuine hazard. The competing view holds that categorical exemptions over-exempt some risky operators; the strength of the take-up objection depends on whether the Minister's regulations under 5(5) convert the criteria into simple automatic categories.",
+      "direction": "Does too little: the exemption channel relies on discretionary application and prior-compliance evidence rather than automatic categorical exemption for survivalist activity, so it under-delivers relief precisely to the population it is nominally designed to protect."
+    },
+    {
+      "provision_anchor": "Clause 16(1), page 23: 'The licensing authority may... designate any specified area within its jurisdiction to be a trading area for the exclusive participation of small enterprises' and Clause 15, page 22, 'Preferential licensing for small businesses'.",
+      "provision": "A local authority may reserve defined areas for the exclusive participation of small enterprises and may grant small businesses preferential treatment such as lower or waived fees and simplified processes.",
+      "method": "incentives",
+      "claim": "Reserving areas and fee preferences by firm size creates an eligibility cliff at the size threshold that can distort incentives, encourage firms to remain small or fragment, and redistribute rents to incumbents in protected zones rather than to the poorest.",
+      "mechanism": "A discrete size-based benefit (exclusive trading rights, fee waivers) creates a notch: firms near the threshold face a strong incentive to stay below it or to split operations to retain eligibility, dampening growth of exactly the enterprises that could generate employment. Exclusive-use zoning also converts the trading right into a scarce, transferable rent that tends to be captured by better-connected incumbents rather than the marginal poor entrant, so the distributional benefit may not reach the intended bottom of the distribution.",
+      "evidence": [
+        {
+          "citation": "Garicano, L., Lelarge, C. and Van Reenen, J. (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review, 106(11).",
+          "supports": "Demonstrates that size-contingent regulatory thresholds create bunching below the threshold and measurable output and productivity losses."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A development economist focused on redress could argue that exclusive zones and fee waivers are justified targeted instruments to overcome historical exclusion (as the redress principle in Clause 9 intends), and that the rent-capture risk is second-order relative to the goal of protecting space for previously excluded traders. Whether the notch or the redress effect dominates is an empirical question that depends on how thresholds and allocation rules are set.",
+      "direction": "Does too much of one thing and too little of another: it creates a size-based benefit cliff (too much distortion at the margin) while providing no allocation mechanism to ensure exclusive-zone rents reach the poorest rather than connected incumbents (too little targeting precision)."
+    }
+  ]
+}

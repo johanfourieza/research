@@ -1,0 +1,87 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 14-16, pp. 10-12. Regulation 14 states that where public dialysis capacity is limited, preference should be given to patients with “a better prognosis”. Regulations 15-16 require an Assessment Committee and allow an appeal to the institution's chief executive officer, who must reconvene the same committee before deciding.",
+      "provision": "When a public facility cannot provide chronic dialysis to every eligible patient, it should prefer patients with a better prognosis under nationally approved criteria. An excluded patient may appeal within ten working days, after which the facility's chief executive officer obtains reasons from and reconvenes the committee that made the original decision.",
+      "method": "incidence",
+      "claim": "Prognosis-based rationing may disproportionately exclude poor and geographically disadvantaged patients whose prognosis partly reflects delayed diagnosis, disrupted care and other constraints outside their control.",
+      "mechanism": "Income, transport, employment flexibility and proximity to primary care affect how early kidney disease is detected and how consistently preparatory treatment is received. If the resulting clinical condition is treated only as prognosis, prior deprivation can lower a patient's priority even when the allocation rule is formally income-neutral. The absence of stated safeguards against socioeconomic proxies, combined with reconsideration by the original committee, may allow such disparities to persist across facilities.",
+      "evidence": [
+        {
+          "citation": "Moosa, M. R., and M. Kidd. 2006. “The Dangers of Rationing Dialysis Treatment: The Dilemma Facing a Developing Country.” Kidney International 70(6): 1107-1114.",
+          "supports": "The study documents severe dialysis scarcity and patient-selection practices in a South African public programme, providing contextual evidence that prognosis-based selection operates under binding resource constraints."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists may argue that prognosis is an appropriate scarcity criterion because it directs limited treatment toward patients expected to obtain greater survival or health gains. The competing distributional view is that unadjusted prognosis can embed cumulative disadvantages and that review by the original decision-making body provides limited protection against this channel.",
+      "direction": "The rules do too little to separate medically unavoidable differences in prognosis from prognosis differences produced by poverty, delayed access and uneven local health-system capacity."
+    },
+    {
+      "provision_anchor": "Regulation 10(1)-(7), pp. 8-9. Each facility must have an assigned nephrologist or credentialed specialist physician, a nephrology nurse specialist in charge, at least one clinical technologist, specially trained peritoneal-dialysis nurses, and specified patient-to-nurse ratios.",
+      "provision": "Every dialysis facility must assign specified specialist medical, nursing and technical personnel, including a nephrologist or credentialed specialist physician and at least one clinical technologist. The rules also prescribe or indicate staffing ratios for haemodialysis and peritoneal-dialysis patients.",
+      "method": "opportunity",
+      "claim": "Uniform specialist and facility-level staffing requirements may reduce dialysis capacity most sharply in poorer provinces and rural areas where the required occupations are scarce.",
+      "mechanism": "When a required professional is scarce, making that professional a fixed input for every facility raises the shadow cost of opening or expanding treatment sites. Urban providers may absorb the requirement through higher prices or larger patient volumes, while small or remote facilities may remain below viable scale. The opportunity cost is therefore foregone treatment capacity, with the largest access loss likely where baseline provider density and household ability to travel are lowest.",
+      "evidence": [
+        {
+          "citation": "Kleiner, Morris M., Allison Marier, Kyoung Won Park, and Coady Wing. 2016. “Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service.” Journal of Law and Economics 59(2): 261-291.",
+          "supports": "The study provides causal evidence that restrictions on which health professionals may supply a medical service can affect practitioner wages and service prices, supporting the proposed input-cost and supply mechanism."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health-services specialists may contend that these personnel are indispensable for preventing catastrophic clinical errors and that apparent excess capacity obtained with less specialised staffing would not represent equivalent care. The economic concern is narrower: a uniform facility-level rule can impose different access costs across locations, even when specialist oversight has substantial clinical value.",
+      "direction": "The rules may require too much fixed specialist input per facility and allow too little adaptation of staffing arrangements to patient risk, facility scale and local workforce scarcity."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)-(2), p. 3, and regulation 7(2)-(3), p. 6. Private facilities require provincial licences, while facilities housed in state establishments need only register; the enforcement provisions contemplate suspension or withdrawal of a licence.",
+      "provision": "A private dialysis facility may operate only with a provincial licence, whereas a dialysis facility housed in a state establishment must register but does not require that licence. Non-compliance can lead to suspension or withdrawal of a facility's licence.",
+      "method": "mechanism",
+      "claim": "Exempting state facilities from licensing creates an enforcement asymmetry that may weaken accountability for services disproportionately used by patients unable to purchase private care.",
+      "mechanism": "Licensing creates an enforceable permission to operate, while registration principally supplies information unless separate sanctions are attached to it. Because the stated suspension and withdrawal mechanisms concern licences, their application to an unlicensed state facility is unclear. If this produces weaker corrective incentives or slower enforcement in public facilities, the quality risk falls disproportionately on lower-income patients with limited ability to change providers.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-finance specialists may argue that direct governmental control, budgeting rules and facility management provide accountability mechanisms that make a second licence unnecessary. The competing implementation view is that ownership controls and an external authorisation regime are not equivalent, particularly where provincial authorities may both operate and oversee services.",
+      "direction": "The framework does too little to specify equivalent sanctions and enforcement consequences for registered state facilities that are exempt from the licensing requirement."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(k), p. 4. An application must include evidence of an arrangement with medical practitioners “practising within five kilometres” when the responsible nephrologist or specialist physician is off-site.",
+      "provision": "A facility whose responsible nephrologist or specialist physician is based off-site must arrange emergency and resuscitation cover with medical practitioners practising within five kilometres of the facility and document that arrangement in its licence application.",
+      "method": "incidence",
+      "claim": "The fixed five-kilometre emergency-cover condition may exclude otherwise feasible facilities in rural and peripheral communities, increasing geographic inequality in dialysis access.",
+      "mechanism": "A distance threshold is easiest to satisfy in dense urban medical markets and hardest where practitioners are dispersed. Facilities outside the threshold may be unable to obtain a licence even if ambulance response times, telemedicine support or a slightly more distant practitioner could provide comparable emergency readiness. Patients in those areas then bear additional travel costs, treatment disruption and income loss, burdens that are larger for poor households and informal workers.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical specialists may argue that resuscitation requires immediate physical availability and that a simple distance rule is more enforceable than a response-time standard. The competing economic concern is that kilometres are an imperfect proxy for emergency response capability and impose systematically higher entry costs in low-density markets.",
+      "direction": "The requirement relies too much on a uniform five-kilometre threshold and too little on the actual emergency-response capacity available in different geographic settings."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(m), 4(5), 4(8) and 4(10), pp. 4-5. The Head of Department may request “any other information” considered necessary, must decide within 30 days, must approve service expansions, and may charge a provincially determined application fee.",
+      "provision": "Provincial authorities may require additional unspecified information from licence applicants, determine application fees and approve any expansion of a facility's services. Although an initial licensing decision is due within 30 days, the rules do not state the consequence of a missed deadline or provide decision criteria for expansions.",
+      "method": "mechanism",
+      "claim": "Open-ended information, fee and expansion-approval powers may create province-specific uncertainty that deters entry and capacity investment, especially by smaller providers.",
+      "mechanism": "An applicant cannot accurately price or schedule investment when documentary demands, fees and expansion criteria are not bounded in advance. Larger incumbents can spread these compliance costs over more patients and are better able to absorb delay, while smaller entrants face a higher risk that sunk expenditure will not produce usable capacity. Variation in provincial administrative capacity may consequently translate into variation in dialysis supply unrelated to patient need.",
+      "evidence": [
+        {
+          "citation": "Djankov, Simeon, Rafael La Porta, Florencio Lopez-de-Silanes, and Andrei Shleifer. 2002. “The Regulation of Entry.” Quarterly Journal of Economics 117(1): 1-37.",
+          "supports": "Cross-country evidence associates more burdensome and discretionary entry regulation with larger unofficial sectors and corruption rather than consistently better public outcomes, supporting the concern about entry costs and administrative discretion."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Regulatory economists may argue that residual discretion is necessary because facility risks and local conditions cannot be exhaustively specified, while provincial fee setting reflects differing administrative costs. The competing view is that discretion without published criteria or a consequence for delay can ration entry according to administrative navigation capacity rather than service quality.",
+      "direction": "The licensing framework grants too much unspecified administrative discretion and supplies too little predictability about information demands, fees, expansion criteria and delayed decisions."
+    },
+    {
+      "provision_anchor": "Regulation 17(3), p. 12, and regulation 18(1)-(2), p. 13. Facility systems must record patient totals, refusals and reasons, transplants, mortality and morbidity; facilities must submit identifiable patient data and a questionnaire annually, after treatment changes, or within another departmental timeframe.",
+      "provision": "Dialysis facilities must record numbers of current patients, refused applicants, transplants, deaths and morbidity, and must submit identifiable patient data and a questionnaire to the national health authority. Reporting occurs annually, following treatment changes or within another timeframe set administratively.",
+      "method": "identification",
+      "claim": "The specified reporting obligations do too little to establish whether treatment access and outcomes differ by poverty, geography or informal employment, or whether the rules themselves cause those differences.",
+      "mechanism": "Facility counts omit the underlying population needing dialysis, so changes in refusals cannot distinguish unmet need from changes in disease incidence, referral or screening. The listed fields also do not require comparable measures of socioeconomic position, travel burden, waiting time or the criteria applied to individual prioritisation decisions. Without standard definitions, denominators and implementation timing, observed differences across facilities or years cannot credibly identify whether regulation, resources or patient composition produced the outcomes.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Administrators may argue that the required questionnaire can specify these variables later and that identifiable records permit linkage to other health data. The competing evidence-design view is that leaving core variables and reporting intervals unspecified risks non-comparable data, while additional reporting requirements can themselves burden facilities with limited administrative capacity.",
+      "direction": "The rules require substantial identifiable reporting but specify too little standardised information about need, socioeconomic incidence, waiting time and implementation to support credible evaluation."
+    }
+  ]
+}

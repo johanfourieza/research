@@ -1,0 +1,94 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "financial_banking",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 17(1)-(2), pages 19-20: an \"issue of capital\" includes specified borrowing and securities transactions, and a person may not issue capital or renew or postpone maturing securities above the determined threshold during a twelve-month period without an exemption or permission.",
+      "provision": "Any person seeking to issue capital above a determined threshold during a twelve-month period, or to renew or postpone securities above that threshold that are maturing for repayment in South Africa, must first obtain an exemption or permission and comply with any imposed conditions.",
+      "method": "strategic",
+      "claim": "Requiring transaction-specific approval for refinancing can turn routine maturity management into rollover risk and can allocate funding according to approval timing rather than borrower risk and expected return.",
+      "mechanism": "An issuer approaching maturity must refinance before existing creditors withdraw, so the value of permission depends critically on its timing and predictability. If approval is delayed, conditional or uncertain, creditors may decline to roll over even a solvent issuer's obligations, while issuers may respond by shortening investment horizons, holding excess liquidity or borrowing earlier than economically necessary. When many large issuers face the same threshold and approval process, correlated refinancing delays can amplify market-wide liquidity stress.",
+      "evidence": [
+        {
+          "citation": "Acharya, Viral V., Douglas Gale, and Tanju Yorulmazer, 2011, \"Rollover Risk and Market Freezes,\" Journal of Finance 66(4).",
+          "supports": "The analysis shows how reliance on refinancing and uncertainty about future funding can produce market freezes even when underlying assets retain value."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Prudential and public-finance economists may argue that prior approval allows the authorities to limit foreign-currency exposure, excessive leverage or municipal contingent liabilities before they become systemic. The concern would be smaller if renewals of existing funding were subject to published risk criteria, predictable processing periods and a continuity mechanism for time-sensitive refinancing.",
+      "direction": "The provision places too much prior administrative control over ordinary capital issuance and maturity extensions without specifying risk-based criteria or safeguards against refinancing delays."
+    },
+    {
+      "provision_anchor": "Regulation 15(1)-(3), pages 17-19: \"controlled security\" includes securities owned by, registered to, involving an interest of, or acquired from a non-resident, as well as securities acquired outside South Africa; dealings and register changes require permission, and holders must submit controlled securities to an authorised dealer within 30 days.",
+      "provision": "A person may not acquire, dispose of or perform specified registry and nominee transactions involving a security connected to a non-resident or acquired outside South Africa without permission and compliance with imposed conditions. A holder, possessor or custodian must also submit such a security and ownership information to an authorised dealer within 30 days.",
+      "method": "opportunity",
+      "claim": "A permission requirement covering a broad class of non-resident-linked securities can reduce secondary-market liquidity, collateral value and foreign risk-bearing capacity, thereby increasing issuers' cost of external finance.",
+      "mechanism": "A security is less valuable to investors and lenders when resale, transfer, custody or registration may depend on a discretionary approval. Dealers may apply larger haircuts or avoid accepting such securities as collateral because enforcement and liquidation are less predictable. Reduced participation by non-resident investors also narrows the risk-bearing base, potentially concentrating domestic credit and market risk within South African intermediaries.",
+      "evidence": [
+        {
+          "citation": "Bekaert, Geert, and Campbell R. Harvey, 2000, \"Foreign Speculators and Emerging Equity Markets,\" Journal of Finance 55(2).",
+          "supports": "The study associates greater integration of emerging equity markets with changes in financing conditions and the cost of capital."
+        },
+        {
+          "citation": "Henry, Peter Blair, 2000, \"Stock Market Liberalization, Economic Reform, and Emerging Market Equity Prices,\" Journal of Finance 55(2).",
+          "supports": "The study finds that opening equity markets to foreign investors is associated with revaluation consistent with a lower cost of equity capital."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Open-economy macroeconomists may argue that controls on non-resident securities transactions reduce volatile portfolio flows and preserve policy autonomy. The competing view is more persuasive where permissions are broad, transparent and stable; the intermediation concern is greatest if approvals are transaction-specific or if the definition captures routine custody, collateral and registry operations.",
+      "direction": "The provision regulates too broad a set of non-resident-linked securities transactions and provides too little assurance that ordinary transfers, collateral enforcement and market-making can proceed promptly."
+    },
+    {
+      "provision_anchor": "Regulation 6(3)-(7), pages 11-12: on reasonable grounds to suspect that a creditor contravened the Regulations, the National Treasury may direct \"any amount due\" or property transferable to that creditor into a controlled account; notified debtors and custodians must comply within seven days, and the assets may be dealt with only as instructed.",
+      "provision": "When the authorities reasonably suspect that a creditor has contravened the regulations, they may require persons owing money to that creditor, or holding money or property for it, to transfer those assets to a controlled account or prescribed destination within seven days. The transferred assets may then be dealt with only according to official instructions.",
+      "method": "genequilibrium",
+      "claim": "Intercepting a suspected creditor's general receivables can propagate a compliance action into liquidity distress among lenders, suppliers, employees and other counterparties that were not involved in the suspected transaction.",
+      "mechanism": "Receivables commonly finance payroll, debt service and supplier payments, so diverting them removes working liquidity even when the underlying business remains solvent. Anticipating that all amounts due could be intercepted, banks and trade creditors may shorten maturities, demand more collateral or withdraw facilities from firms perceived as exposed to capital-control investigations. Those defensive responses can spread distress through credit chains and reduce funding for firms connected to the affected creditor.",
+      "evidence": [
+        {
+          "citation": "Jacobson, Tor, and Erik von Schedvin, 2015, \"Trade Credit and the Propagation of Corporate Failure: An Empirical Analysis,\" Econometrica 83(4).",
+          "supports": "The study provides evidence that financial distress and failure propagate through interfirm credit relationships, supporting the concern that interruption of receivables can affect counterparties."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Enforcement economists may contend that comprehensive interception is necessary because limiting a directive to identified transactions would permit rapid dissipation or substitution of assets. The competing banking view is that continuity protections or an amount linked to the suspected contravention could preserve enforcement value while reducing spillovers to innocent creditors and operating counterparties.",
+      "direction": "The provision permits too much of a creditor's general cash flow and property to be immobilised on suspicion, with too little protection for essential payments and uninvolved counterparties."
+    },
+    {
+      "provision_anchor": "Regulation 4(1)(f)-(g), pages 7-8, read with the definitions of \"affected person\" on page 1 and \"financial assistance\" on pages 2-3: permission is required to provide financial assistance to a resident against security, a guarantee or an undertaking furnished by a non-resident or affected person, or to provide assistance to a non-resident or affected person in South Africa.",
+      "provision": "A lender or other financier must obtain permission before providing credit or other broadly defined financial assistance in South Africa to a non-resident or an entity substantially controlled by or benefiting non-residents. Permission is also required when a resident borrower's obligation is supported directly or indirectly by security, a guarantee or an undertaking from such a person.",
+      "method": "incidence",
+      "claim": "The restriction can create a nationality-based credit wedge by reducing the usable collateral and guarantees of foreign-controlled firms, even where those instruments lower the lender's underlying credit risk.",
+      "mechanism": "A foreign parent guarantee or offshore collateral can reduce expected loss and mitigate information problems for a domestic lender. Requiring permission adds delay and enforceability uncertainty, causing lenders to discount that support, impose higher collateral requirements or ration credit. The incidence is likely to fall most heavily on younger subsidiaries and firms without substantial unencumbered South African assets, while lending is redirected toward locally controlled borrowers rather than necessarily toward lower-risk or more productive uses.",
+      "evidence": [
+        {
+          "citation": "Haselmann, Rainer, Katharina Pistor, and Vikrant Vig, 2010, \"How Law Affects Lending,\" Review of Financial Studies 23(2).",
+          "supports": "The study shows that the legal effectiveness of collateral and creditor rights materially affects the supply and composition of bank lending."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Capital-flow and prudential specialists may argue that foreign guarantees facilitate leverage, regulatory arbitrage or rapid withdrawal of intragroup support and therefore warrant review. The competing intermediation view is that restrictions should distinguish risk-increasing structures from guarantees and collateral that demonstrably reduce loss given default; standing permissions could also substantially attenuate the concern.",
+      "direction": "The provision restricts too much risk-reducing foreign collateral and guarantee support and differentiates too little between prudent credit enhancement and structures that export capital or shift systemic risk."
+    },
+    {
+      "provision_anchor": "Regulation 8(1)-(5), pages 12-13: persons controlling foreign currency or crypto assets above the threshold must declare them; the National Treasury, an authorised dealer or an authorised crypto asset service provider may purchase them, in which case the person must sell; and an entitled recipient may not delay or stop receipt without permission.",
+      "provision": "A person in South Africa must declare foreign currency, crypto assets and specified foreign payment rights above a determined threshold. If the authorities or an authorised intermediary elect to purchase them, the holder must sell for rand at no less than market value or fair value and must take the steps necessary to transfer the asset or payment right.",
+      "method": "mechanism",
+      "claim": "Compulsory conversion of foreign-currency assets can leave firms and financial intermediaries underinsured against foreign-currency liabilities and settlement needs despite payment of a contemporaneous market price.",
+      "mechanism": "A foreign-currency asset can hedge a matching liability or provide liquidity for imports, margin calls and external debt service; its insurance value is not necessarily replaced by receiving rand at the current exchange rate. If the purchase power is exercised without recognising matched exposures, the holder must later reacquire foreign currency and bear exchange-rate, spread and availability risk. Common exposure to that rule can make demand for foreign currency more concentrated during stress, when liquidity is scarce and currency mismatches are most costly.",
+      "evidence": [
+        {
+          "citation": "Caballero, Ricardo J., and Arvind Krishnamurthy, 2003, \"Excessive Dollar Debt: Financial Development and Underinsurance,\" Journal of Finance 58(2).",
+          "supports": "The analysis explains why inadequate foreign-currency insurance and collateral can amplify external financial shocks in emerging economies."
+        },
+        {
+          "citation": "Bleakley, Hoyt, and Kevin Cowan, 2008, \"Corporate Dollar Debt and Depreciations: Much Ado About Nothing?\" Review of Financial Studies 21(2).",
+          "supports": "The study shows the importance of matching foreign-currency liabilities with foreign-currency income or assets when assessing firms' balance-sheet exposure to depreciation."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Reserve-management and open-economy economists may argue that compulsory acquisition centralises scarce foreign exchange and supports aggregate external liquidity during pressure. The competing view is that central accumulation can weaken rather than strengthen resilience if regulated institutions and operating firms lose matched hedges; exemptions for verified liabilities and settlement needs would determine the practical balance.",
+      "direction": "The provision allows too much compulsory conversion of declared foreign-currency positions and gives too little explicit protection to assets held against matched liabilities, payment obligations or liquidity requirements."
+    }
+  ]
+}

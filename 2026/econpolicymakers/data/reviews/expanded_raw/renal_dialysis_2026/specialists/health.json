@@ -1,0 +1,54 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "health",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14, p.10-11: \"Where public health establishments with renal dialysis facilities are limited and prioritisation is practised, preference should be given to patients with 'a better prognosis in accordance with national clinical guidelines...\"",
+      "provision": "Where public dialysis capacity is limited, treatment slots must be rationed by giving preference to patients judged to have a better clinical prognosis, according to national clinical guidelines.",
+      "method": "opportunity",
+      "claim": "Explicit prognosis-based rationing is an economically coherent response to a binding capacity constraint, but the provision does not require the criteria to weigh cost-effectiveness or quality-adjusted survival, so allocations may not maximise health output from fixed resources.",
+      "mechanism": "Dialysis in the public sector is a classic non-price rationed good: demand exceeds subsidised supply and access is allocated administratively rather than by willingness to pay. Prioritising 'better prognosis' improves allocative efficiency relative to first-come-first-served, but prognosis is only a partial proxy for the health return per dialysis slot; a criterion that ignored comorbidity-adjusted life-years or transplant candidacy could still leave health gains on the table. Because the guidelines themselves are set downstream by the Director-General, the regulation delegates the substance of the efficiency trade-off without specifying that expected health benefit per unit of scarce capacity is the maximand.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Documents that South African public-sector dialysis capacity is rationed and that selection criteria materially determine which patients access treatment and survive, in a resource-constrained setting."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Clinical ethicists and some health economists would argue that maximising aggregate health output is the wrong objective for a life-sustaining therapy and that equal-access or lottery mechanisms better respect fairness; they would view a mandate to weigh cost-effectiveness as doing too much. A cost-effectiveness proponent would counter that not incorporating expected benefit wastes life-years that could be delivered elsewhere.",
+      "direction": "Too little specification: the provision anchors rationing to 'prognosis' but does not require the underlying criteria to maximise health benefit per scarce dialysis slot, leaving allocative efficiency undetermined."
+    },
+    {
+      "provision_anchor": "Regulation 3(2), p.3: state facilities exempt from licensing (\"except the facilities housed in state health establishments\"); Regulation 3(6)-(7), 10(1)-(5), 12(1), p.3-9: nephrologist and specialist staffing, vascular access surgeon, and clinical-technologist requirements.",
+      "provision": "Private dialysis facilities must obtain a provincial licence and meet detailed staffing requirements including an assigned nephrologist, a nephrology nurse specialist, a clinical technologist, and access to a vascular surgeon, while facilities in state establishments are exempt from the licence and instead register.",
+      "method": "incentives",
+      "claim": "Imposing binding input requirements and a licensing regime on private providers while exempting state facilities raises the cost and reduces the entry of private supply, which in a system where public capacity is already rationed constrains total dialysis access.",
+      "mechanism": "Licensing and mandated skilled-staff ratios function as barriers to entry that raise the fixed and marginal cost of operating a dialysis facility, particularly given a scarce supply of nephrologists in South Africa. If private capacity is the safety valve that absorbs demand the rationed public system turns away, then raising private entry costs reduces total treated patients rather than merely reallocating them. The asymmetric exemption of state facilities also weakens incentives for equivalent quality investment in the public sector, where the capacity constraint that drives rationing actually binds.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Establishes that public dialysis capacity is the binding constraint and that patients excluded from public programmes face limited alternatives, so private supply availability is material to total access."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health-system regulators and quality-of-care specialists would argue that dialysis carries serious infection and safety risks and that minimum staffing and licensing prevent low-quality entry whose harms outweigh volume gains; they would view the requirements as appropriate, not excessive. An industrial-organisation economist would counter that credentialing can be captured by incumbents to restrict competition and raise prices.",
+      "direction": "Too much входного restriction on private supply combined with too little on state facilities: the licensing and staffing burden falls asymmetrically, potentially reducing total treatment capacity where it is most scarce."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)-(2), p.13: facilities must inform patients that identifiable patient data will be provided to the National Department of Health and must submit patient data and questionnaires annually; Regulation 17(3)(b), p.12: records must show number of patients refused and reasons.",
+      "provision": "All dialysis facilities must submit identifiable patient-level data and annual questionnaires to the health department, and must record and report the number of patients refused chronic dialysis and the reasons for refusal.",
+      "method": "mechanism",
+      "claim": "Mandatory reporting of refusals and outcomes creates a measurement infrastructure that could support prognosis-based rationing, but tying facility performance to recorded outcomes without risk adjustment can generate incentives to select healthier patients.",
+      "mechanism": "Publicly or administratively reported outcome and refusal data create a mechanism by which facilities are implicitly evaluated. If mortality and morbidity data (Regulation 17(3)(d)) are compared across facilities without adjustment for patient case-mix, providers gain an incentive to avoid or refuse sicker patients to protect measured performance, reinforcing the prognosis-preference selection already permitted for the public sector. This is the classic cream-skimming response to outcome-based accountability in provider markets.",
+      "evidence": [
+        {
+          "citation": "Dranove D, Kessler D, McClellan M, Satterthwaite M (2003), 'Is More Information Better? The Effects of Report Cards on Health Care Providers', Journal of Political Economy 111(3):555-588.",
+          "supports": "Finds that mandatory public reporting of provider outcomes for cardiac surgery led providers to select healthier patients, worsening outcomes for sicker patients — the cream-skimming mechanism relevant to reporting refusals and mortality without risk adjustment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health-information and transparency advocates would argue that recording refusals and outcomes is essential for accountability and for detecting unjustified exclusions, and that the transparency benefit outweighs selection risks. The competing view holds that without mandated risk adjustment the same data invite the selection behaviour the reporting was meant to surface.",
+      "direction": "Too little safeguard: the reporting mandate collects outcome and refusal data but does not require risk adjustment, so it under-specifies the mechanism needed to prevent it from inducing patient selection."
+    }
+  ]
+}

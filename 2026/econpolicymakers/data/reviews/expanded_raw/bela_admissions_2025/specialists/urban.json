@@ -1,0 +1,64 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "urban",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 21(1)-(2), p.17: 'A HOD may, after consultation with the governing bodies, determine feeder zones for public schools, in order to control the learner numbers of schools and co-ordinate parental preferences' and 'Such feeder zones need not be geographically adjacent to the school or each other.'",
+      "provision": "A provincial education official may draw catchment areas ('feeder zones') that assign priority school access to families based on where they live, and these zones do not have to be geographically continuous or adjacent to the school. Preference within a zone goes first to the applicant living closest to the school.",
+      "method": "incentives",
+      "claim": "Tying priority school access to residential address capitalises school quality into local housing and rental prices, which sorts households by ability to pay for zoned locations and can reproduce the residential segregation the zoning is intended to relax.",
+      "mechanism": "When admission priority depends on living in a defined zone near a desirable school, families bid for housing inside that zone, raising rents and prices there. Wealthier households outbid poorer ones for the scarce zoned locations, so access to the good school becomes rationed by housing cost rather than by lottery or distance alone. The non-contiguous zone design gives the official discretion that can either mitigate or intensify this sorting depending on how boundaries are drawn.",
+      "evidence": [
+        {
+          "citation": "Black, S.E. (1999). 'Do Better Schools Matter? Parental Valuation of Elementary Education.' Quarterly Journal of Economics, 114(2), 577-599.",
+          "supports": "Documents that house prices rise sharply at attendance-zone boundaries where measured school quality changes, showing capitalisation of school access into housing costs."
+        },
+        {
+          "citation": "Bayer, P., Ferreira, F., & McMillan, R. (2007). 'A Unified Framework for Measuring Preferences for Schools and Neighborhoods.' Journal of Political Economy, 115(4), 588-638.",
+          "supports": "Shows residential sorting on school quality and neighbourhood characteristics, with willingness to pay concentrated among higher-income households."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A public economist or education economist could argue that proximity-based rationing is administratively cheaper and reduces travel time and congestion relative to open enrolment, and that the preference for the closest applicant limits the zone size over which capitalisation operates. The competing view is that capitalisation is a distributional transfer to incumbent homeowners rather than a pure efficiency loss, and that South African spatial legacy makes any distance rule regressive regardless of design.",
+      "direction": "The provision does too little to insulate school access from housing-market sorting; it makes address the binding admission criterion without accompanying instruments (lotteries, transport subsidies, quotas) that would break the price-access link."
+    },
+    {
+      "provision_anchor": "Regulation 21(6)(c), p.17-18: 'a learner who lives within the feeder zone of school A must be referred to the neighbouring school B if school A is oversubscribed. If school B is oversubscribed, an alternative school within a reasonable distance must be found by the HOD... If that is not possible, school A must admit the learner.'",
+      "provision": "When a preferred nearby school has no space, an applicant is referred to a neighbouring school, then to any school within a reasonable distance, and only if no place can be found must the original school admit the learner over capacity.",
+      "method": "genequilibrium",
+      "claim": "The cascading overflow rule redistributes excess demand from oversubscribed high-demand schools onto neighbouring schools, generating congestion externalities and travel burdens whose incidence falls on marginal applicants rather than on the school that generated the demand.",
+      "mechanism": "Popular schools attract applications beyond capacity; the rule pushes the surplus onto adjacent schools rather than expanding supply or pricing access. This chains congestion across a network of schools, so a shock at one high-demand school propagates through the referral sequence and lengthens commutes for the least-preferred applicants. Because the last-resort obligation falls back on the original school, that school faces an incentive to define its capacity conservatively to avoid over-enrolment.",
+      "evidence": [
+        {
+          "citation": "Abdulkadiroğlu, A., & Sönmez, T. (2003). 'School Choice: A Mechanism Design Approach.' American Economic Review, 93(3), 729-747.",
+          "supports": "Shows that sequential and priority-based assignment rules produce inefficient placements and wasteful congestion unless the matching mechanism is carefully designed to be stable and strategy-proof."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A mechanism-design economist might argue that a well-specified deferred-acceptance system running over these same priorities would resolve the congestion cleanly, so the flaw is in the assignment procedure rather than in zoning per se. A regional economist could counter that fixed physical capacity means overflow is unavoidable and the rule at least guarantees eventual placement, trading commute distance for universal access.",
+      "direction": "The provision does too little to internalise congestion: it manages overflow by displacement across a network without a supply-expansion trigger or a congestion-pricing/quota mechanism, so demand pressure is exported to neighbours."
+    },
+    {
+      "provision_anchor": "Regulation 21(3), p.17: HOD must consider 'the need for geographical and spatial transformation'; Regulation 21(2): zones 'need not be geographically adjacent'.",
+      "provision": "An education official setting catchment areas must weigh 'the need for geographical and spatial transformation' and may draw zones that are not adjacent to the school, giving broad discretion to gerrymander boundaries to change which residential areas gain access to which schools.",
+      "method": "strategic",
+      "claim": "Broad discretionary power to draw non-contiguous zones invites strategic boundary-drawing by officials and anticipatory residential and application behaviour by households, producing instability in the location value of housing and undermining the credibility needed for the transformation objective.",
+      "mechanism": "Discretion over non-adjacent boundaries makes the mapping from address to school access malleable and revisable ('reviewed from time to time'). Households cannot form stable location decisions when the access value of a given address can be redrawn, so they may under-invest in or churn through housing near good schools, and some will attempt to game boundaries with temporary addresses. Officials facing lobbying from incumbent communities can redraw zones to protect existing sorting, blunting the stated spatial-transformation aim.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An institutional or development economist could argue that discretion is exactly what is needed to override the rigid apartheid-era spatial grid and that rules-based contiguous zoning would freeze existing segregation. The competing view holds that credible, transparent rules matter more than flexibility for achieving durable spatial change, and that discretion here trades away the commitment that would alter long-run location decisions.",
+      "direction": "The provision grants too much unstructured discretion and too little rule-based commitment, leaving the spatial-transformation objective dependent on repeated official choices that households cannot anticipate."
+    },
+    {
+      "provision_anchor": "Regulation 21(6)(a)(iii), p.17: preference to a learner 'whose parent's work address is in the feeder area'; Regulation 13(6)-(7)(d), p.10: proof of work address accepted including 'a letter from the parent's employer... if admission is based on workplace proximity'.",
+      "provision": "A family may qualify for priority admission on the basis that a parent's workplace, rather than the home, lies within a school's catchment area, evidenced by an employer letter.",
+      "method": "incentives",
+      "claim": "Allowing workplace proximity to confer admission priority reduces school-driven residential capitalisation somewhat but shifts sorting toward proximity to employment centres and creates a document-based margin that advantages formally employed parents over the informally employed.",
+      "mechanism": "By adding a workplace route to priority, the policy weakens the pure residence-price channel, since a family can gain access via a job location instead of an expensive home. However, priority now attaches to employment near desirable schools, favouring workers in central business districts and formal employers who can issue letterhead confirmation, while informally employed and unemployed parents lack this instrument. The result is a new spatial sorting on job location interacting with labour-market formality.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A labour or transport economist might view the work-address route positively because it aligns school location with commuting patterns and reduces total household travel, and might argue the informality concern is a labour-market problem, not an admissions-design flaw. The competing spatial view is that in a highly informal economy the employer-letter requirement systematically excludes a large share of parents from a valuable priority channel.",
+      "direction": "The provision does too little to make the workplace-proximity channel accessible to informally employed parents, so a mechanism intended to loosen residential sorting introduces a formality-based access gap."
+    }
+  ]
+}

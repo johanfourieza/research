@@ -1,0 +1,62 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3, paragraph 35 (pg. 14), quoting ITA Section 12.3: \"A Licensee assigned spectrum through this auction process is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons... The Licensee assigned spectrum through this auction process shall be required to submit to the Authority within a period of between 3 – 6 months the business plans to ensure that the MVNOs are sustainable for the period of 3 years.\"",
+      "provision": "A holder of spectrum acquired through auction must grant wholesale network access to mobile virtual network operators that are at least 51% owned by historically disadvantaged persons, and must submit business plans intended to ensure those virtual operators remain viable for three years.",
+      "method": "incentives",
+      "claim": "A mandatory open-access obligation whose beneficiary class is defined by ownership rather than by competitive conduct gives the host operator strong incentives to set access terms that satisfy the letter of the obligation while limiting the entrant's ability to constrain the host's retail pricing.",
+      "mechanism": "A vertically integrated spectrum holder that must host a downstream rival earns wholesale margin but loses retail margin whenever the entrant wins a customer, so it prefers wholesale access prices and technical terms close to its own retail price, compressing the entrant's margin. Because the obligation is discharged by granting access and filing a sustainability plan rather than by demonstrating that the entrant exerts competitive pressure, the host can comply formally while the mandated virtual operator remains a fringe player. The narrow ownership eligibility further shrinks the pool of potential access seekers, reducing the number of independent entrants who might otherwise discipline retail prices.",
+      "evidence": [
+        {
+          "citation": "Bourreau, M., Cambini, C., & Hoernig, S. (2018). 'Cooperative investment, access, and uncertainty.' International Journal of Industrial Organization, 56, 78-106.",
+          "supports": "Analyses how access price regulation interacts with an integrated incumbent's incentives and shows that access terms shape both entrant viability and downstream competition."
+        },
+        {
+          "citation": "Grzybowski, L. (2005). 'Regulation of mobile telecommunications markets in Europe: Framework and empirical evidence.' Communications & Strategies, and related work on MVNO entry effects on prices.",
+          "supports": "Documents that the competitive effect of virtual mobile operators on retail prices depends heavily on access conditions rather than the mere presence of an access mandate."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory economist focused on transformation objectives would argue that ownership-targeted access mandates address entry barriers faced by historically disadvantaged entrepreneurs that price-based access rules alone do not, and that some entry is preferable to none. The competing view is that competitive effects flow from the number and independence of effective wholesale seekers and from access price margins, not from the identity of the owner, so the ownership restriction may reduce the disciplining effect while the margin-squeeze risk persists.",
+      "direction": "The provision does too little on the terms that determine competitive pressure (access pricing, non-discrimination, margin-squeeze safeguards) while doing too much on eligibility restriction, narrowing the set of entrants who could constrain the host's retail prices."
+    },
+    {
+      "provision_anchor": "Section 3.3, paragraph 34 (pg. 14), quoting ITA Section 13: \"In cases where the spectrum is not fully utilised by the licensee within five (5) years of issuance of the Radio Frequency Spectrum Licences, the Authority will initiate the following process for the Licensee: to share unused spectrum in all areas to ECNS licensees...\" Also Section 6.2, Table 3 (pg. 30): existing assignments concentrated among incumbents (e.g. 794MHz assigned).",
+      "provision": "Where a spectrum licensee has not fully used its assigned frequencies within five years of issuance, the regulator will require that licensee to share the unused portion with other electronic communications network service licensees, including small enterprises seeking to serve local and rural areas.",
+      "method": "strategic",
+      "claim": "A use-it-or-share-it trigger keyed to a five-year window can be gamed by incumbents who deploy just enough to defeat the 'not fully utilised' test, and may deter rivals from bidding aggressively at auction if they anticipate acquiring capacity later through mandated sharing.",
+      "mechanism": "An incumbent facing a sharing obligation on unused spectrum has an incentive to establish nominal or low-intensity deployment that clears the utilisation threshold, foreclosing entrants from the shared-access route while retaining exclusive control. Anticipating that unused mid-band could later be obtained through sharing rather than at auction, a would-be rival may reduce its auction bid or decline to enter the auction, weakening auction revenue and price discovery. The five-year horizon also gives incumbents a strategic window in which spectrum warehousing raises rivals' costs of entry in adjacent geographic and product markets.",
+      "evidence": [
+        {
+          "citation": "Cramton, P. (2013). 'Spectrum auction design.' Review of Industrial Organization, 42(2), 161-190.",
+          "supports": "Discusses how anticipated post-auction rights and obligations affect bidding incentives and how design choices influence spectrum warehousing and efficient allocation."
+        },
+        {
+          "citation": "Cave, M., & Webb, W. (2015). Spectrum Management: Using the Airwaves for Maximum Social and Economic Benefit. Cambridge University Press.",
+          "supports": "Examines use-it-or-lose-it and sharing conditions and the incumbent incentives to satisfy utilisation thresholds nominally, and the effect of secondary-access rights on primary-market behaviour."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Spectrum-management economists supportive of dynamic sharing argue that a sharing trigger improves allocative efficiency by moving idle capacity to higher-value local uses, and that any auction-bid distortion is outweighed by reduced hoarding. The competing concern from a market-structure viewpoint is that a vaguely defined 'fully utilised' test invites strategic minimal deployment and dampens auction competition, so the net effect on entry depends entirely on how the threshold and sharing terms are specified.",
+      "direction": "The provision does too little to define and verify the utilisation threshold and to insulate primary-auction incentives, leaving a trigger that incumbents can strategically neutralise and that may soften bidding."
+    },
+    {
+      "provision_anchor": "Section 8.2, paragraphs 132-139 (pg. 38), esp. para 138: \"An option is for the Authority to disengage partially from co-ordination and interference management\" and para 139: \"the Authority would come into the picture only when licensees are not able to come to an agreement.\"",
+      "provision": "The regulator proposes to step back from actively managing interference coordination between neighbouring spectrum users, relying on licensees to resolve interference among themselves and intervening only where they cannot reach agreement.",
+      "method": "strategic",
+      "claim": "Delegating interference coordination to bilateral negotiation between licensees advantages large, established operators over smaller entrants, because bargaining outcomes over coordination depend on relative size and outside options.",
+      "mechanism": "Interference coordination is a bilateral externality problem where the settlement depends on each party's bargaining power and threat point; a large operator with many adjacent assignments and greater technical resources can extract coordination terms favourable to itself from a small entrant with weaker fallback options. When the regulator intervenes only after failure to agree, the resulting delay is more costly to the smaller party, whose services are more sensitive to interference disruption, so the credible-threat asymmetry translates into worse coordination terms for entrants. This raises entrants' effective costs and can deter entry or expansion in bands where they abut incumbents.",
+      "evidence": [
+        {
+          "citation": "Coase, R. H. (1959). 'The Federal Communications Commission.' Journal of Law and Economics, 2, 1-40.",
+          "supports": "Foundational analysis showing that where rights are well defined parties can bargain over interference, while noting that transaction costs and unequal positions affect whether efficient bargains are reached."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Many spectrum economists hold that licensees resolve most interference cooperatively and faster than a regulator can, so decentralisation lowers administrative cost and delay without systematically harming smaller players, especially where interference standards are codified. The market-structure counterview is that where negotiating power is asymmetric, decentralised coordination can entrench incumbents; the disagreement turns on whether transaction costs and power imbalances are large enough to matter in these bands.",
+      "direction": "The provision does too little to provide a backstop coordination mechanism protecting weaker parties, delegating a bilateral externality to negotiation where bargaining power is unequal."
+    }
+  ]
+}

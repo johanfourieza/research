@@ -1,0 +1,54 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Reg. 24(1)(a) (pp. 24-25): National Treasury or an authorised person 'may, in the manner that the National Treasury or the authorised person deems fit, attach any money, crypto assets, or other property... notwithstanding the person in whose possession it is' on 'reasonable grounds suspect[ion]' of contravention; read with Reg. 24(3) permitting retention until the period in s.9(2)(g) of the Act, and Reg. 27 which classes the action as reviewable administrative action.",
+      "provision": "An official may attach or freeze a person's money, crypto holdings, bank balances or other property on reasonable suspicion of a currency-control breach, before any hearing, keeping it for a statutory period, with the affected party's remedy being to launch a court review afterwards.",
+      "method": "incentives",
+      "claim": "Placing attachment before adjudication and shifting the burden of challenge onto the property holder weakens the security of property rights and invites over-attachment because the enforcing agency bears little cost from an erroneous seizure.",
+      "mechanism": "Liability-rule theory holds that when the party taking property faces no automatic compensation for wrongful takings and the holder must bear the cost and delay of litigation to recover it, the enforcer's private cost of an erroneous attachment is far below the social cost. This asymmetry raises the expected volume of precautionary or erroneous freezes, and the resulting uncertainty over whether nominally owned assets can be used lowers their value and the incentive to hold them within the jurisdiction. Ex-post judicial review does not correct the incentive because review is slow, costly and does not restore the interim use of the asset.",
+      "evidence": [
+        {
+          "citation": "Calabresi, G. and Melamed, A.D. (1972), 'Property Rules, Liability Rules, and Inalienability: One View of the Cathedral', Harvard Law Review 85(6): 1089-1128.",
+          "supports": "Establishes that the allocation of entitlements and the choice between property-rule and liability-rule protection changes the incentives and costs borne by the taking and losing parties, which is the mechanism by which pre-adjudication attachment distorts enforcer incentives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Macroeconomists and financial-stability specialists would argue that rapid, pre-hearing attachment is precisely the tool needed to prevent capital flight during a crisis, and that ex-ante hearings would defeat the purpose; from that view the incentive distortion is a deliberate and worthwhile cost. The disagreement is about whether the value of speed in stemming outflows exceeds the deadweight cost of over-attachment and reduced property security.",
+      "direction": "Does too much enforcement discretion with too little ex-ante procedural constraint or automatic compensation for wrongful attachment, tilting the error rate toward over-seizure."
+    },
+    {
+      "provision_anchor": "Reg. 4(7)(a) (p. 9): seized 'currency, crypto assets, gold or securities... shall be forfeited to the state for the benefit of the National Revenue Fund'; Reg. 5(4) (p. 10) mirror for imports; Reg. 25(1)(c) (p. 27) directs forfeited proceeds to the National Revenue Fund; Reg. 25(6) (p. 28) allows the SARB's enforcement costs to be defrayed from the forfeited assets.",
+      "provision": "Property seized at the border or on suspicion of a breach is forfeited to the state revenue fund by default, and the enforcing bank's own investigation and custody costs may be recovered out of the forfeited assets.",
+      "method": "incentives",
+      "claim": "Directing forfeited assets to the revenue fund and letting the enforcer recover its costs from those same assets creates a self-financing enforcement loop that biases enforcement toward maximising seizures rather than deterring genuine contraventions.",
+      "mechanism": "When the body that decides to seize and forfeit also benefits from the proceeds, the marginal revenue from an additional forfeiture accrues to the enforcer, so enforcement effort is allocated toward high-value, easily-seized targets rather than toward the contraventions that do most harm. This is the classic problem of self-funded enforcement identified in the litigation and public-enforcement literature, where the objective function shifts from deterrence to revenue. The result is misallocated enforcement resources and a chilling effect on legitimate cross-border movement of value by travellers and traders who fear default forfeiture.",
+      "evidence": [
+        {
+          "citation": "Makowsky, M.D., Stratmann, T. and Tabarrok, A. (2019), 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement', Journal of Legal Studies 48(1): 189-216.",
+          "supports": "Empirically links the fiscal benefit that enforcement bodies derive from fines and forfeitures to the intensity and pattern of enforcement, demonstrating that revenue-retaining enforcers alter behaviour toward collection."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist may note that channelling forfeitures to the National Revenue Fund rather than to the SARB's own budget partially breaks the loop, since the direct beneficiary is the general fiscus; and the cost-recovery provision only defrays actual expenses. Whether the residual incentive is material depends on how tightly the SARB's budget is tied to the revenue it generates, which the text does not settle.",
+      "direction": "Does too much to align enforcement revenue with the enforcer and too little to separate the seizure decision from the financial benefit of seizure."
+    },
+    {
+      "provision_anchor": "Reg. 30 (pp. 31-35) 'Administrative relief', esp. 30(9): approval may be withdrawn within three years for non-disclosure, in which event 'criminal prosecution may be initiated... and the National Treasury and the authorised person may make direct use of any information disclosed'; 30(7) confers wide discretion over levies, penalties and non-prosecution recommendations.",
+      "provision": "A person may voluntarily disclose a past currency-control breach in exchange for regularisation and non-prosecution, but the authorities retain discretion over the penalty and may, within three years, revoke the relief for alleged non-disclosure and then use the person's own disclosed information directly in a criminal prosecution.",
+      "method": "strategic",
+      "claim": "The revocability of relief combined with the use of self-disclosed information in a later prosecution undermines the credibility of the amnesty and reduces the voluntary disclosure it is designed to elicit.",
+      "mechanism": "Voluntary-disclosure and leniency mechanisms only work if the offering party can credibly commit not to exploit the disclosure; otherwise the rational offender anticipates that disclosure raises rather than lowers expected sanction and withholds it. Because relief can be revoked for a broadly worded 'misrepresentation' and the confession then weaponised in court, the applicant faces a hold-up problem that raises the expected cost of coming forward. This dynamic-consistency failure shrinks take-up, leaving assets undisclosed and the regularisation objective unmet.",
+      "evidence": [
+        {
+          "citation": "Kaplow, L. and Shavell, S. (1994), 'Optimal Law Enforcement with Self-Reporting of Behavior', Journal of Political Economy 102(3): 583-606.",
+          "supports": "Shows that self-reporting schemes reduce enforcement costs and risk only when the reporting party receives a credibly reduced and certain sanction; discretionary revocation and reuse of the report against the reporter defeats the incentive to self-report."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Enforcement authorities would argue that without a revocation power for fraudulent disclosure the amnesty becomes a laundering channel, and that a fully binding non-prosecution guarantee would be abused. The competing view is that the marginal deterrence gained from revocability is smaller than the disclosure lost from reduced credibility, but the balance depends on how often disclosures are in fact fraudulent.",
+      "direction": "Does too little to guarantee the finality of relief, so the mechanism under-delivers voluntary disclosure relative to a design with a credible commitment not to reuse disclosed information."
+    }
+  ]
+}

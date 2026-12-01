@@ -1,0 +1,88 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "land",
+  "flags": [
+    {
+      "provision_anchor": "Clause 1(h), proposed amendment to section 1, page 8; deletes the exclusion for a person \"whose informal right to land ... would be protected by\" the Interim Protection of Informal Land Rights Act, 1996. Memorandum paragraph 3.1(g), page 21, describes the amendment as \"simultaneously including persons to whom\" that Act applies.",
+      "provision": "A person occupying land without consent or another legal right is classified as an unlawful occupier, subject to exclusions for occupiers protected by the Extension of Security of Tenure Act and for labour tenants. The existing express exclusion for people whose informal land rights are protected by the Interim Protection of Informal Land Rights Act is removed.",
+      "method": "incentives",
+      "claim": "Removing the express exclusion for holders of protected informal land rights may increase tenure uncertainty and weaken incentives to make long-lived investments on informally held land.",
+      "mechanism": "Informal land rights may be socially recognised, overlapping, or poorly documented, so holders can face difficulty demonstrating consent or another legal right at the outset of eviction proceedings. A greater perceived probability of being treated as an unlawful occupier reduces the expected period over which a household or enterprise can recover investment in buildings, soil improvements, or infrastructure. It also makes the right less acceptable as collateral because a lender cannot readily verify its priority or durability.",
+      "evidence": [
+        {
+          "citation": "Cousins, Ben. 2007. \"More Than Socially Embedded: The Distinctive Character of 'Communal Tenure' Regimes in South Africa and Its Implications for Land Policy.\" Journal of Agrarian Change 7(3): 281–315.",
+          "supports": "The article explains why South African communal and informal tenure frequently consists of layered, socially administered rights that are not readily represented by conventional documentary ownership."
+        },
+        {
+          "citation": "Goldstein, Markus, and Christopher Udry. 2008. \"The Profits of Power: Land Rights and Agricultural Investment in Ghana.\" Journal of Political Economy 116(6): 981–1022.",
+          "supports": "The study finds that weaker and less secure landholding positions are associated with reduced investment where returns require continued control of land."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Some property lawyers and institutional economists may argue that the remaining phrase \"without any other right in law\" continues to exclude every valid informal-right holder, making the deleted language redundant. The memorandum's statement that such persons are being included, however, creates a competing interpretation that may itself affect perceived security before courts resolve the issue.",
+      "direction": "The amendment provides too little explicit protection against holders of legally recognised informal rights being treated as unlawful occupiers."
+    },
+    {
+      "provision_anchor": "Clause 3(h), proposed section 4(13)(a)–(b), pages 13–14; a court may condition eviction on alternative accommodation or land being made available by \"the municipality, other organ of state or another landowner\" if that party is joined. Clause 1(a), proposed definition of \"alternative accommodation,\" page 7.",
+      "provision": "After joining a municipality, another state body, or another landowner to eviction proceedings, a court may make the eviction conditional on that party providing alternative accommodation or land. If the accommodation is temporary, the court generally must specify how long it is to remain available.",
+      "method": "incidence",
+      "claim": "The power to place an accommodation condition on another landowner may create an uncertain third-party burden that is capitalised into land values, investment decisions, and collateral terms.",
+      "mechanism": "A landowner who was not responsible for the occupation may face an uncertain probability of having land or accommodation committed to an eviction remedy once joined. Expected compliance costs, loss of control, and delays in recovering usable land reduce the anticipated return from development. Lenders can respond by reducing loan-to-value ratios or requiring additional security where the extent and duration of the potential burden cannot be priced reliably.",
+      "evidence": [
+        {
+          "citation": "Besley, Timothy. 1995. \"Property Rights and Investment Incentives: Theory and Evidence from Ghana.\" Journal of Political Economy 103(5): 903–937.",
+          "supports": "The article provides theoretical and empirical evidence that the security and enforceability of land rights affect incentives to undertake land-related investment."
+        },
+        {
+          "citation": "Field, Erica. 2005. \"Property Rights and Investment in Urban Slums.\" Journal of the European Economic Association 3(2–3): 279–290.",
+          "supports": "The study reports increased residential investment following stronger formal property rights in an urban developing-country setting."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Housing and public economists may contend that joined landowners will rarely be ordered to provide accommodation and that judicial attention to reasonableness can place the burden on the least-cost provider. They may also view the condition as necessary to prevent homelessness, while section 4(14) permits eviction without state-provided accommodation in some cases.",
+      "direction": "The provision gives courts too much unspecified discretion to impose relocation costs or land-use burdens on another landowner without defined eligibility, valuation, or cost-allocation rules."
+    },
+    {
+      "provision_anchor": "Clause 3(g), proposed section 4(10)(a)–(c), pages 12–13; courts may order compensation for improvements, structures, materials, or crops, and an eviction order containing compensation \"may not be executed unless the compensation has been paid or guaranteed.\"",
+      "provision": "When ordering an eviction, a court may require compensation for improvements, structures, materials, or crops obtained by one party from the other. If compensation is ordered, eviction cannot be executed until payment has been made or guaranteed to the court's satisfaction.",
+      "method": "strategic",
+      "claim": "Allowing compensation to delay execution without a clear entitlement and valuation rule may encourage strategic improvements and create a hold-up problem for owners seeking to recover land.",
+      "mechanism": "If an occupier expects that additional structures, materials, or crops could generate compensation or postpone execution, investment made after a dispute arises can improve the occupier's bargaining position even when it has low productive value. The owner must then negotiate or litigate over valuation after development plans and finance have become time-sensitive. Judicial consideration of consent and usefulness limits this incentive, but the text does not specify how investment timing, good faith, depreciation, or the owner's net benefit determines compensation.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Law-and-economics specialists may argue that compensation prevents an owner from receiving valuable improvements without payment and can support efficient investment where occupation initially occurred in good faith. The competing concern is narrower: compensation tied to an execution stay can reward strategically timed expenditure unless courts can distinguish value-creating investment from expenditure intended to delay recovery.",
+      "direction": "The provision does too much by allowing compensation to suspend eviction while providing too little guidance on entitlement, investment timing, and valuation."
+    },
+    {
+      "provision_anchor": "Clause 3(b), proposed section 4(2A), page 11, and clause 4(c), proposed section 5(2A), page 15; relevant provincial and municipal bodies and any interested organ of state \"must join or be joined.\" Clause 6(b), proposed section 7(2), page 17; the designated provincial executive member \"must\" appoint a mediator when the municipality owns or controls the land.",
+      "provision": "Provincial and municipal human-settlements bodies, together with any other interested state body, must participate as parties in ordinary and urgent eviction proceedings. When a municipality owns or controls the affected land, a designated provincial executive member must appoint a person to attempt mediation.",
+      "method": "mechanism",
+      "claim": "Mandatory multi-agency participation and mediation without statutory deadlines may lengthen enforcement and reduce the predictability and collateral value of affected property rights.",
+      "mechanism": "Each compulsory participant adds service, scheduling, representation, and possible interlocutory disputes, while mandatory mediation introduces another process dependent on provincial administrative capacity. Longer and more variable recovery times reduce the present value of land to an owner or mortgagee and raise the expected cost of enforcing security. Credit providers can pass that cost into interest margins, lower advances, or exclusions for properties exposed to occupation risk.",
+      "evidence": [
+        {
+          "citation": "Djankov, Simeon, Oliver Hart, Caralee McLiesh, and Andrei Shleifer. 2008. \"Debt Enforcement around the World.\" Journal of Political Economy 116(6): 1105–1149.",
+          "supports": "The cross-country evidence links more effective debt-enforcement institutions with greater development of private credit markets."
+        },
+        {
+          "citation": "Ponticelli, Jacopo, and Leonardo S. Alencar. 2016. \"Court Enforcement, Bank Loans, and Firm Investment: Evidence from a Bankruptcy Reform in Brazil.\" Quarterly Journal of Economics 131(3): 1365–1413.",
+          "supports": "The study shows that differences in court enforcement materially affect access to bank finance and investment responses."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public and institutional economists may argue that early joinder and mediation reduce later appeals, produce better information about accommodation, and therefore shorten the total dispute rather than lengthen it. That result depends on agencies responding promptly and mediation resolving enough cases to offset the additional mandatory procedural stages.",
+      "direction": "The provisions require too much participation without corresponding deadlines, waiver rules, or triage mechanisms to contain enforcement delay."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed section 3(1) and (1A), page 9; prohibited consideration includes membership fees, legal and administration costs, services, service-connection fees, payments for socioeconomic infrastructure, and assets acquired with such money. Only money collected solely to oppose eviction proceedings is expressly excluded from \"legal costs.\"",
+      "provision": "A person who receives money or other consideration for arranging, organising, or permitting occupation without the landholder's consent commits an offence. Covered consideration expressly includes scheme membership fees, administration and service charges, connection fees, infrastructure payments, and related assets, subject to a limited exception for legal costs incurred solely in opposing eviction.",
+      "method": "incentives",
+      "claim": "The breadth of covered consideration may deter occupiers from pooling funds for basic services and durable improvements when organisers cannot confidently separate lawful collective provision from the prohibited occupation arrangement.",
+      "mechanism": "Informal settlements commonly lack individually financeable infrastructure, making collective fees one possible way to fund connections, sanitation, access works, or shared facilities. If collecting such fees can expose an organiser to criminal liability because the collection is factually connected to arranging occupation, risk-averse organisers and service providers may withdraw. That response can reduce investment in settlement assets even where the payments are transparent and not a price for access to the land.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Property-rights economists may respond that broad coverage is necessary because organisers can disguise payments for unlawful access as service or infrastructure charges, and deterring organised occupation strengthens owners' tenure security. The economic disagreement concerns whether enforcement can distinguish disguised access payments from bona fide cost-sharing at lower cost than a broad prohibition.",
+      "direction": "The provision sweeps too broadly across service and infrastructure payments while providing too little safe-harbour protection for transparent, bona fide collective expenditure."
+    }
+  ]
+}

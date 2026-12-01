@@ -1,0 +1,90 @@
+{
+  "_meta": {
+    "purpose": "Presentation-only normalisation for blinded rating. Raw Word returns and converted econ_N.json files remain unchanged.",
+    "rule": "Correct grammar, remove first-person and stylistic source cues, and expand provision labels using the shared PIE brief. Do not add, remove, strengthen, or weaken the economic interpretation.",
+    "date": "2026-08-04",
+    "release_amendment": "On 2026-08-05 all 16 provision descriptions were expanded to the self-contained 20-word display minimum before sampling; claims and mechanisms were unchanged."
+  },
+  "overrides": {
+    "econ1:1": {
+      "provision": "The amendment creates criminal offences for organising, permitting or profiting from unlawful occupation and makes offenders liable to fines, imprisonment and asset forfeiture.",
+      "claim": "Limited criminal-justice capacity may prevent the new offences and penalties from being enforced effectively.",
+      "mechanism": "High caseloads, missing dockets, and repeated postponements reduce the probability of successful prosecution. When detection and conviction are uncertain, the statutory sanctions have a weaker deterrent effect."
+    },
+    "econ1:2": {
+      "provision": "A court may require an owner or an organ of state to provide alternative accommodation, while the specified accommodation period applies expressly to local, provincial and national authorities.",
+      "claim": "The allocation of the accommodation obligation is unclear when a private owner is ordered to provide it but the statutory period is defined only for government authorities.",
+      "mechanism": "If private owners fall within the duty to provide accommodation but outside the rule governing its duration, their cost exposure is uncertain and the obligation may be applied inconsistently."
+    },
+    "econ1:3": {
+      "provision": "A court deciding an eviction application may order either the private property owner or an organ of state to provide temporary alternative accommodation to the occupiers.",
+      "claim": "Requiring alternative accommodation creates a contingent liability for whichever party the court orders to provide it.",
+      "mechanism": "The obligation requires expenditure whose trigger and duration are determined case by case, so the eventual cost is not fixed in advance. Uncertainty about which party will be ordered to provide accommodation also makes the liability difficult to budget for before litigation."
+    },
+    "econ1:4": {
+      "provision": "People facing eviction from unlawfully occupied property may receive temporary alternative accommodation when a court orders an owner or an organ of state to provide it.",
+      "claim": "The prospect of receiving alternative accommodation may encourage additional unlawful occupation.",
+      "mechanism": "If unlawful occupation increases the probability of receiving accommodation, it raises the expected benefit of occupying and may encourage strategic occupation intended to trigger that obligation. Prospective occupiers may therefore treat occupation as a route into publicly supported accommodation rather than only as housing of last resort."
+    },
+    "econ2:1": {
+      "provision": "A court convicting someone of organising or profiting from unlawful occupation may order the forfeiture of proceeds and assets acquired through those offences.",
+      "claim": "Cash-based and poorly documented payments may cause the proceeds and assets subject to forfeiture to be underestimated.",
+      "mechanism": "When transactions are conducted in cash without documentary proof, prosecutors may be unable to establish the full amount of illicit proceeds. Undercounting reduces the expected forfeiture and therefore its deterrent effect."
+    },
+    "econ2:2": {
+      "provision": "A court deciding an eviction application may require a private landowner to provide temporary alternative accommodation to the unlawful occupiers without providing compensation to the owner.",
+      "claim": "Requiring a landowner to provide alternative accommodation without compensation may make eviction prohibitively costly.",
+      "mechanism": "The landowner bears the accommodation cost in addition to the cost of litigation. If those combined costs are sufficiently high, the owner may be unable or unwilling to pursue an eviction order."
+    },
+    "econ2:3": {
+      "provision": "Before granting an eviction order, a court must consider the circumstances of the occupiers and property owner and determine whether eviction would be just and equitable.",
+      "claim": "If eviction is denied and further litigation is prohibitively expensive, the landowner's effective property rights may be impaired.",
+      "mechanism": "An owner who cannot regain possession without additional proceedings must bear further legal costs. When those costs make enforcement economically inaccessible, the practical ability to exercise the ownership right is weakened."
+    },
+    "econ2:4": {
+      "provision": "A person convicted of organising, permitting or profiting from unlawful occupation may receive a fine of up to R2 million in addition to imprisonment or forfeiture.",
+      "claim": "A maximum fine of R2 million may be too small to deter offences that generate larger illicit proceeds.",
+      "mechanism": "If the expected gains from unlawful occupation exceed the fine, adjusted for the probability of being convicted and paying it, the sanction will not remove the financial incentive."
+    },
+    "econ4:1": {
+      "provision": "The amendment responds to unlawful occupation by creating additional criminal offences for organisers and beneficiaries and attaching fines, imprisonment and forfeiture to those offences.",
+      "claim": "A penalty-led approach does not address the upstream conditions that generate unlawful occupation.",
+      "mechanism": "Without credible and accessible local processes for obtaining lawful, affordable occupation, new offences address the consequence rather than its source. Weak administration, principal-agent problems, and favouritism may continue to limit prevention. If lawful access remains scarce, the incentives producing unlawful occupation persist even when penalties increase."
+    },
+    "econ4:2": {
+      "provision": "A person convicted of one of the new unlawful-occupation offences may receive a monetary fine, a term of imprisonment, or both forms of punishment.",
+      "claim": "A fixed monetary fine has unequal real incidence because its burden depends on the offender's access to funds.",
+      "mechanism": "The same nominal fine imposes a larger burden on a person with few resources, while a well-funded organiser may treat it as a cost of offending. A custodial sanction does not vary with access to funds in the same way."
+    },
+    "econ4:3": {
+      "provision": "A court deciding an eviction application may require a private property owner to provide temporary alternative accommodation to the occupiers, potentially at the owner's expense.",
+      "claim": "The accommodation obligation may shift the costs of unlawful occupation onto the landowner without compensation.",
+      "mechanism": "The owner may bear both property damage and the cost of alternative accommodation despite not causing the occupation. Compensation or a subsidy would shift the public component of that cost away from the individual owner; negotiation may also allocate costs, but it introduces delay and transaction costs."
+    },
+    "econ4:4": {
+      "provision": "When deciding an eviction matter, a court may order structures on the occupied land to be demolished or retained and may determine compensation for improvements or materials.",
+      "claim": "Court-ordered demolition may impose an additional cost on the landowner unless responsibility for that cost is specified.",
+      "mechanism": "If the landowner must pay for demolition or bears the loss associated with the structures, the order adds to the cost of recovering the property. The presence or absence of compensation determines who ultimately bears that cost."
+    },
+    "econ5:1": {
+      "provision": "The amendment creates new criminal offences for inciting, organising, permitting or profiting from unlawful occupation and makes those offences subject to prosecution and punishment.",
+      "claim": "Existing prosecution constraints may make the new offences ineffective without additional enforcement resources.",
+      "mechanism": "The state already struggles to prosecute existing offences promptly because investigative and prosecutorial resources are limited. Adding offences without additional capacity may therefore produce little additional enforcement. A larger caseload may further reduce the certainty and speed of punishment for both existing and new offences."
+    },
+    "econ5:2": {
+      "provision": "An eviction order may specify the period for which a local, provincial or national authority must provide the affected occupiers with alternative accommodation or land.",
+      "claim": "Court-specified accommodation periods could materially increase the fiscal cost to government.",
+      "mechanism": "Longer accommodation periods require funding above current expenditure and turn the duration of support into a court-determined liability. Because the court rather than the budget authority determines the period, the resulting expenditure is difficult to forecast and may displace other funded services."
+    },
+    "econ5:3": {
+      "provision": "The expanded definition of a person in charge allows municipalities and other entities controlling land to initiate legal proceedings and apply for urgent interdicts against unlawful occupation.",
+      "claim": "Many municipalities may lack the capacity to use the new authority to initiate legal action effectively.",
+      "mechanism": "Resource and expertise constraints, weak administration, and corruption may prevent the additional formal mandate from translating into timely and successful legal action."
+    },
+    "econ5:4": {
+      "provision": "Parties to an unlawful-occupation dispute must attempt mediation when a municipality owns the affected land, but equivalent disputes involving private or other public owners carry no compulsory mediation requirement.",
+      "claim": "Limiting compulsory mediation to municipally owned land may leave a cost-saving process unused in otherwise similar disputes.",
+      "mechanism": "Mediation can reduce litigation costs. Making it compulsory according to land ownership rather than its expected benefit creates inconsistent treatment and may forgo comparable savings in disputes involving other owners."
+    }
+  }
+}

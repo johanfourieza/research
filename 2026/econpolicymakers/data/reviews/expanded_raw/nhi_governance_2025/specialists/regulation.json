@@ -1,0 +1,58 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 16(1)-(3), pp.16-17: Board recommends CEO for appointment; 'If the Minister does not accept a recommended candidate...'; regulation 15(1) 'make a recommendation to the Minister for Cabinet approval and appointment by the Minister'; regulation 8(1) Minister submits Board candidates to Cabinet.",
+      "provision": "The persons who purchase health care on behalf of the entire population are appointed, and can have their appointments withheld, by the executive: the governing board is chosen through a ministerial and Cabinet approval step, and the chief executive is recommended by the board but appointed only with ministerial acceptance and Cabinet approval. The executive may reject recommended candidates and require the process to restart.",
+      "method": "strategic",
+      "claim": "Concentrating appointment and rejection powers over the board and chief executive in the Minister and Cabinet exposes a single-purchaser monopsony to regulatory and political capture, weakening the board's ability to act independently against executive preferences.",
+      "mechanism": "When the body that controls a person's appointment and continuation is also an interested party in that person's decisions, the appointee's incentive is to align with the appointer rather than with the statutory mandate. Here the Fund is a single purchaser and single payer, so the returns to capturing its governance are very large, and the ministerial gatekeeping at both board and CEO stages creates a channel through which those returns can be pursued. The ad hoc panel and nomination committee are advisory only; final selection and veto rest with the executive, so the independence buffers are procedural rather than binding.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Foundational account of how concentrated control over a regulator's personnel and decisions generates capture by parties with the most at stake."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+          "supports": "Formal model showing that agency structure and appointment control shape the vulnerability of a regulator to capture by interest groups and by the political principal."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-administration and some fiscal economists would argue that democratic accountability requires an elected principal to control appointments to a body spending large public sums, and that the multi-stage nomination panel, due diligence and public interviews already provide sufficient insulation. The competing view holds that fully independent boards can become unaccountable and captured by provider interests instead, so ministerial control substitutes one capture risk for another rather than adding one.",
+      "direction": "The provision does too little to insulate appointment and removal from the executive: it lacks fixed staggered terms protected from ministerial discretion, binding limits on rejecting panel recommendations, or an independent confirming authority."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)(a) and (2), pp.18-19: Minister may dissolve the Board if 'the Minister loses confidence in the ability of the Board to perform its functions effectively and efficiently' after an inquiry, and may establish an inquiry 'on good cause shown'.",
+      "provision": "The executive may dissolve the entire governing board of the national health purchaser on the ground of loss of confidence in the board's effectiveness, subject to an inquiry that it establishes and Cabinet approval, after which the accounting authority is temporarily transferred to an official.",
+      "method": "incentives",
+      "claim": "A broadly worded discretionary power to dissolve the whole board for 'loss of confidence' undermines board independence and invites strategic use against boards that resist executive preferences.",
+      "mechanism": "The standard 'loss of confidence in the ability to perform effectively and efficiently' is open-textured and gives the executive wide discretion, and the inquiry that must precede dissolution is itself appointed and scoped by the same executive. A board that anticipates dissolution for displeasing the Minister has a weakened incentive to exercise independent oversight, particularly on contested purchasing and pricing decisions. Rules that constrain the trigger, as opposed to discretion that expands it, better preserve the credibility of independent governance.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3).",
+          "supports": "Establishes that discretionary authority over an agent undermines the credibility of the agent's independence relative to bounded rules."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Governance economists focused on accountability would contend that a dissolution power with an inquiry safeguard and Cabinet approval is a proportionate remedy for genuinely dysfunctional boards, and that removing it would leave no mechanism to correct systemic failure. The disagreement turns on whether the vagueness of the trigger, rather than the existence of a dissolution power, is the operative problem.",
+      "direction": "The provision does too little to constrain the dissolution trigger: the 'loss of confidence' ground is too broad and the inquiry too closely controlled by the initiating party, relative to a defined, objectively verifiable set of failure conditions."
+    },
+    {
+      "provision_anchor": "Regulation 21(3), pp.20-22 (Advisory Committees) and regulation 5(3)(d), pp.7-8 (Board): due diligence requiring 'background checks into a candidate's employment and professional histories, criminal records, civil cases, tax status and probity generally'; Annexures 2.1-2.3 and 4, pp.34-50: nominee questionnaires and sworn disclosure of interests; regulation 20(1), p.20: each Advisory Committee has 16-24 members.",
+      "provision": "Every nominee to the board, its committees and the advisory committees must complete extensive probity questionnaires and a sworn disclosure of financial interests, and each nominee undergoes reference verification, background checks and probity review, with the two advisory committees each requiring between sixteen and twenty-four members.",
+      "method": "opportunity",
+      "claim": "The volume and intensity of vetting and disclosure requirements imposed on a large number of positions raises the compliance cost and time cost of participating, which can shrink and skew the pool of qualified specialists willing to serve.",
+      "mechanism": "Highly qualified actuaries, health economists and clinicians typically hold financial interests in the health sector and demanding employment, so exhaustive disclosure, sworn affidavits and open-ended background checks raise the private cost of accepting an appointment. With up to forty-eight advisory committee seats plus the board and committees to fill, the aggregate screening burden competes for scarce specialist time and administrative capacity. If compliance cost deters the most qualified while retaining the less-occupied, the composition of the governing bodies shifts adversely relative to the skill sets the regulations themselves demand.",
+      "evidence": [
+        {
+          "citation": "Coates, D. (2014), 'The Effects of the Sarbanes-Oxley Act on the Cost and Time of Board Service and Director Recruitment' (survey literature on SOX compliance burden on director recruitment).",
+          "supports": "Documents that heightened governance and disclosure requirements raise the private cost of board service and can reduce the willingness of qualified individuals to serve."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Corporate-governance economists would argue that thorough vetting is precisely proportionate to the fiduciary responsibility of stewarding a large public fund, and that the deterrence of conflicted candidates is a feature rather than a cost. The competing view holds that the marginal probity gain outweighs any narrowing of the pool, especially given documented capture risk in health purchasing.",
+      "direction": "The provision may do too much screening relative to the size of the pool: the same intensive vetting is applied uniformly across dozens of advisory seats, without a tiered or proportionate standard that would lower compliance cost for lower-risk roles."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "migration",
+  "flags": [
+    {
+      "provision_anchor": "Clause 8(2), p. 13: \"a license granted to a non-citizen is only valid for the period that the non-citizen is authorised to operate a business in the Republic, as evidenced by a valid visa or permit granted in terms of the Immigration Act or the Refugee Act.\"",
+      "provision": "A business licence held by a non-citizen is valid only for as long as that person's immigration visa or permit authorises them to operate a business, so the licence lapses automatically when the underlying visa or permit expires or is not renewed.",
+      "method": "incentives",
+      "claim": "Tying licence validity strictly to visa duration shortens the effective planning horizon of migrant-owned firms and discourages the fixed, illiquid investment on which formal migrant businesses and their local employees depend.",
+      "mechanism": "Migrant entrepreneurs typically hold short-cycle and frequently renewed permits, so a licence that expires with the permit creates uncertainty over whether sunk investments in premises, inventory and equipment can be recovered. Standard investment theory predicts that a shorter and less certain time horizon lowers the expected return on irreversible capital, so firms under-invest, hold thinner inventory and hire fewer workers than an equivalent citizen-owned firm. Because migrant-owned retail and service firms in South African townships often employ South African nationals, the reduced investment and hiring incidence spills onto local labour demand.",
+      "evidence": [
+        {
+          "citation": "Gastrow, V. and Amit, R. (2013), 'Somalinomics: A case study on the economics of Somali informal trade in the Western Cape', African Centre for Migration & Society, Wits University.",
+          "supports": "Documents that migrant-owned spaza and trading businesses in South Africa operate on thin margins, rely on shared capital and local employment, and are sensitive to regulatory and tenure insecurity."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A public-finance or rule-of-law economist would argue the provision does little more than align commercial rights with lawful presence, which is standard and imposes negligible additional cost beyond what immigration law already implies. The counter-view from labour and migration economics is that the marginal deterrent effect operates through investment horizons and employment of locals, not through the legality question itself.",
+      "direction": "The provision does too much automatic linkage: it removes any licence buffer beyond permit validity, so short and administratively delayed permit renewals translate one-for-one into business and employment disruption rather than being cushioned by a fixed licence term."
+    },
+    {
+      "provision_anchor": "Clause 16(1)(a), p. 22: licensing authority may \"designate any specified area within its jurisdiction to be a trading area for the exclusive participation of small enterprises\"; heading \"Designated trading areas for citizens and small enterprises\", p. 22 (Arrangement of Sections item 16).",
+      "provision": "A municipality may pass by-laws designating specified areas as trading zones reserved for the exclusive participation of citizens and small enterprises, and may support those zones with reduced rates, grants and training.",
+      "method": "genequilibrium",
+      "claim": "Reserving trading areas for citizens excludes migrant-owned firms from prime locations and is likely to reduce aggregate trade activity and local employment rather than simply reallocating a fixed volume of business to citizens.",
+      "mechanism": "If migrant traders are relatively productive suppliers of low-cost goods, excluding them from designated areas removes competitive supply and raises prices for consumers in those areas, reducing total transactions. In general equilibrium the displaced migrant firms do not necessarily disappear; they relocate to non-designated or informal areas, so citizen entrants face the same competition elsewhere while consumers in the reserved zone lose variety and lower prices. Because migrant-owned firms employ local workers, exclusion can lower rather than raise net local employment even as it raises the citizen share of ownership.",
+      "evidence": [
+        {
+          "citation": "Charman, A., Petersen, L. and Piper, L. (2012), 'From local survivalism to foreign entrepreneurship: the transformation of the spaza sector in Delft, Cape Town', Transformation, 78.",
+          "supports": "Finds that migrant-owned spaza shops competed on price and efficiency and often outperformed local incumbents, indicating that exclusion would raise consumer prices and displace efficient supply rather than create equivalent net activity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A distributional or development economist could argue that transferring ownership to previously excluded citizens is a legitimate redress objective whose value is not captured by aggregate efficiency, and that any short-run consumer loss is offset by building local entrepreneurial capacity. The migration-economics view does not contest the redress goal; it flags that the chosen instrument sacrifices measurable consumer and employment gains that migrant supply currently generates.",
+      "direction": "The provision permits too much geographic exclusion without any efficiency or employment-impact test, so it can reduce net local trade and jobs in pursuit of ownership reallocation with no offsetting requirement to assess consumer or labour-market losses."
+    },
+    {
+      "provision_anchor": "Clause 21(1), p. 27: authorised officer \"who reasonably suspects that a business is being conducted without a business license ... may, without a warrant, confiscate and remove any goods from the premises\"; Clause 3, p. 10 (application to non-citizens conditional on visa compliance); Clause 26(1)(j), p. 33 (offence to \"operate a business without the required visa or permit\").",
+      "provision": "An authorised officer who reasonably suspects that a business is operating without a licence may confiscate and remove its goods without a warrant, and operating without the required visa or permit is a listed offence subject to fines and imprisonment.",
+      "method": "incentives",
+      "claim": "Warrantless confiscation powers combined with a visa-linked offence create strong incentives for migrant firms to remain unlicensed and informal, undermining the policy's own registration and revenue objectives.",
+      "mechanism": "When the cost of being detected without a licence is discretionary, on-the-spot confiscation of stock rather than a graduated administrative process, the expected penalty is high and uncertain, which raises the option value of staying entirely off the register. Migrant firms whose permit status may be contested face the added risk that engagement with authorities exposes them to the visa-based offence, so the rational response is to avoid the licensing system altogether. This selects the migrant business population toward informality, reducing the licence database's coverage and the fiscal base the system is meant to formalise.",
+      "evidence": [
+        {
+          "citation": "de Soto, H. (1989), 'The Other Path: The Economic Answer to Terrorism' (originally 'El Otro Sendero'), Harper & Row.",
+          "supports": "Establishes that high and uncertain enforcement and compliance costs push small and marginal firms into informality rather than into the formal registry, reducing the reach of the regulatory system."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An enforcement or crime economist would argue that credible confiscation powers are precisely what deters unlicensed trade and that weak enforcement is why prior regimes failed. The migration-economics counterpoint is that where a large share of affected firms are migrant-owned and permit status is administratively fluid, aggressive discretionary enforcement drives evasion and informality rather than compliance, defeating the formalisation aim.",
+      "direction": "The provision grants too much discretionary and pre-adjudication enforcement power relative to graduated compliance steps, pushing marginal migrant firms out of the formal registry rather than into it."
+    },
+    {
+      "provision_anchor": "Memorandum, section 5.1, p. 55: \"There are no significant financial implications envisaged for the fiscus.\"; read with Clause 8 (foreign national licensing) and Clause 17 (licensing database, statistical collection), pp. 13 and 24.",
+      "provision": "The state's assessment states that establishing the licensing framework, including the treatment of foreign-national applicants and a national licensing database, carries no significant cost to the fiscus beyond internal restructuring and a new IT system.",
+      "method": "fiscal",
+      "claim": "The no-significant-cost assessment omits the fiscal consequences of moving migrant-owned firms out of the tax and licence base if the visa-linked and enforcement provisions increase informality among a population that currently contributes trading activity and employment.",
+      "mechanism": "Migrant-owned firms that formalise contribute licence fees, VAT-registered turnover where applicable, and employment of local workers whose earnings are taxed; if the visa-linkage and confiscation provisions push these firms into informality or closure, the state forgoes that revenue and may absorb higher enforcement and adjudication costs. The financial memorandum treats only administrative set-up costs and ignores this behavioural revenue channel, so the true fiscal impact is understated. The direction of the net effect depends on whether the additional citizen-owned formalisation offsets the migrant-owned attrition.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A fiscal economist focused on direct budget lines could reasonably hold that these second-order revenue effects are diffuse, hard to quantify, and outside the conventional scope of a financial memorandum, so their omission is defensible. The migration view is that where a policy explicitly restructures the licensing of a distinct migrant firm population, the associated revenue and employment attrition is a foreseeable contingent effect that belongs in the assessment.",
+      "direction": "The fiscal assessment does too little accounting: it captures set-up costs but omits the contingent revenue and enforcement-cost effects of induced informality or exit among migrant-owned firms and their locally employed workers."
+    }
+  ]
+}

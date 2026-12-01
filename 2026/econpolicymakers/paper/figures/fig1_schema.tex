@@ -1,0 +1,92 @@
+% Figure 1. How a structured machine review enters the policy process.
+% Compile from this directory:  pdflatex -output-directory=../../output/figures fig1_schema.tex
+% (00_run.R does this.) Notation follows Section 3 of the manuscript.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{positioning,arrows.meta,calc,backgrounds}
+\input{leapcolours}
+\input{../../output/tables/fig_counts_reviews}
+\input{force169}
+\begin{document}
+\begin{tikzpicture}[x=1.07cm,y=1cm,
+  mbox/.style={draw=leapplum, line width=0.7pt, fill=white, rounded corners=2pt, align=center,
+               inner sep=4pt, text=leapink, font=\scriptsize, minimum height=1.25cm},
+  pbox/.style={draw=leapblue, line width=0.7pt, fill=white, rounded corners=2pt, align=center,
+               inner sep=4pt, text=leapink, font=\scriptsize, minimum height=1.25cm},
+  sbox/.style={draw=leapplum!75, line width=0.5pt, fill=white, rounded corners=1.5pt, align=center,
+               inner sep=2pt, text=leapink, font=\tiny, minimum height=0.42cm, text width=1.2cm},
+  arr/.style={-{Latex[length=1.7mm,width=1.4mm]}, line width=0.6pt, draw=leapmute},
+  garr/.style={-{Latex[length=1.8mm,width=1.5mm]}, line width=0.8pt, draw=leapgold},
+  margin/.style={font=\scriptsize\bfseries, text=leapgold, align=center},
+  note/.style={font=\tiny, text=leapmute, align=left},
+  lanetitle/.style={rotate=90, align=center, font=\small\bfseries}]
+
+% ---- lane backgrounds ----------------------------------------------------------
+\begin{scope}[on background layer]
+  \fill[leapplumtint] (0.9,4.38) rectangle (16.4,7.85);
+  \fill[leapbluetint] (0.9,0.85) rectangle (16.4,3.95);
+\end{scope}
+
+% ---- top band: the stage of the policy, t --------------------------------------
+\node[lanetitle, text=leapmute] at (0.4,9.15) {Policy\\stage $t$};
+\draw[arr, draw=leapink] (1.3,9.45) -- (16.4,9.45);
+\foreach \x/\l in {2.6/Internal draft, 6.5/Published for comment, 10.6/Adopted, 14.7/Implemented} {
+  \draw[leapink, line width=0.6pt] (\x,9.33) -- (\x,9.57);
+  \node[font=\scriptsize, text=leapink, anchor=south] at (\x,9.62) {\l};
+}
+\shade[left color=leapplum, right color=leapplum!8] (1.3,8.5) rectangle (16.4,8.85);
+\node[note, anchor=west] at (1.3,8.22)
+  {$\gamma_{ij}(t)$: probability that a detected issue is still corrected; weakly decreasing in $t$ (Assumption~1)};
+\draw[garr] (6.5,9.12) -- (2.75,9.12);
+\node[margin, anchor=west] at (6.65,9.12) {Speed: review at an earlier stage};
+
+% ---- machine lane -----------------------------------------------------------------
+\node[lanetitle, text=leapplum] at (0.4,6.15)
+  {Machine\\[-1pt]{\tiny\mdseries $C_A$: R29.42 (US\$\costPerPolicy) per instrument}};
+\foreach \d in {0.3,0.15,0} {
+  \draw[leapplum, line width=0.5pt, fill=white] (1.45+\d,5.6+\d) rectangle (2.45+\d,6.9+\d);
+}
+\node[font=\scriptsize, text=leapink, align=center] at (2.1,5.2) {Policies $i=1,\dots,N$};
+\node[margin] at (2.1,4.72) {Scale: extend $R$};
+\node[mbox, text width=2.1cm] (scope) at (4.6,6.15)
+  {\textbf{\small Scoping pass}\\ reads the full draft and chooses the fields $S_i$};
+\draw[arr] (2.85,6.15) -- (scope.west);
+\foreach \i/\x/\y/\l in {1/7.5/7.2/Labour, 2/9.0/7.2/Public economics, 3/7.5/6.55/Health,
+                         4/9.0/6.55/Market design, 5/7.5/5.9/Inequality, 6/9.0/5.9/Law and economics,
+                         7/7.5/5.25/Political economy, 8/9.0/5.25/Regulation} {
+  \node[sbox] (s\i) at (\x,\y) {\l};
+}
+\foreach \i in {1,3,5,7} { \draw[arr] (scope.east) -- (s\i.west); }
+\node[font=\scriptsize\bfseries, text=leapink] at (8.25,7.63) {Independent reviews: eight fields in this study};
+\node[margin] at (8.25,4.7)
+  {Scope: add fields to $S_i$;\; $q_{ij}(S_i)=1-\prod_{d\in S_i}(1-\delta_{ijd})$};
+\node[mbox, text width=2.2cm] (agg) at (11.4,6.15)
+  {\textbf{\small Aggregation}\\ merges concerns about the same provision; keeps the fields and any disagreement};
+\foreach \i in {2,4,6,8} { \draw[arr] (s\i.east) -- (agg.west); }
+\node[mbox, text width=2.35cm] (out) at (14.6,6.15)
+  {\textbf{\small Issue map and full record}\\ every concern: provision, claim, mechanism, evidence, fields};
+\draw[arr] (agg) -- (out);
+
+% ---- people lane ------------------------------------------------------------------
+\node[lanetitle, text=leapblue] at (0.4,2.4) {People\\[-1pt]{\tiny\mdseries $C_H$: scarce}};
+\node[pbox, text width=2.5cm] (ver) at (7.0,2.4)
+  {\textbf{\small Verify}\\ sources exist; a named specialist checks each technical claim};
+\node[pbox, text width=2.6cm] (dec) at (10.9,2.4)
+  {\textbf{\small Decide}\\ the official records the assessment, policy decision and reasons for each material concern};
+\node[pbox, text width=2.1cm] (rev) at (14.6,2.4)
+  {\textbf{\small Revised draft}\\ the record shows which concerns were resolved};
+\draw[arr] (ver) -- (dec);
+\draw[arr] (dec) -- (rev);
+
+% ---- escalation from the record to verification; re-review after revision ---------
+\draw[arr] (out.south) -- ++(0,-1.3) -| (ver.north);
+\node[note, anchor=west] at (7.15,3.55)
+  {material concerns are assigned for checking;\\ the full record is kept};
+\draw[garr] (rev.south) -- ++(0,-1.05) -| (scope.south);
+\node[margin, anchor=north] at (9.6,0.62) {Speed: a substantive revision triggers a new review};
+\forcesixteennine
+\end{tikzpicture}
+\end{document}

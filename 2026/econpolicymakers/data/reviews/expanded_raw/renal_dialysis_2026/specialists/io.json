@@ -1,0 +1,65 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 3(6), p.3: 'A facility may be licensed only if a nephrologist or group of nephrologists or where no nephrologist is available a specialist physician with experience in dialysis formally agrees to take responsibility for the care of the patients serviced by the facility.' Combined with Regulation 10(1)-(5), p.8-9 (staff complement requirements).",
+      "provision": "A dialysis facility may only be licensed if a nephrologist, or a specialist physician with dialysis experience where no nephrologist is available, formally agrees to take responsibility for the facility's patients, and each facility must have an assigned nephrologist, a nephrology nurse specialist in charge of nursing, and at least one clinical technologist in nephrology.",
+      "method": "strategic",
+      "claim": "Tying every licence to the formal agreement of a scarce specialist gives the small pool of nephrologists a strategic gatekeeping position over facility entry, enabling them to extract rents or foreclose entrants.",
+      "mechanism": "South Africa has very few registered nephrologists relative to its dialysis population, so making their signed agreement a precondition for a licence converts a scarce input into a veto over market entry. Incumbent facilities and the specialists already attached to them can decline to sponsor competing entrants, or demand supra-competitive compensation for their sponsorship, because an entrant cannot open without securing such an agreement. This is a classic input-foreclosure and essential-facility dynamic that raises rivals' costs and softens competition in local dialysis markets.",
+      "evidence": [
+        {
+          "citation": "Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Handbook of Industrial Organization vol. 3, Elsevier.",
+          "supports": "Formalises how control of an essential input by parties with a stake in the downstream market can be used to foreclose or disadvantage entrants and raise rivals' costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists and clinical safety specialists would argue that nephrologist oversight is a genuine quality-of-care necessity for a high-risk therapy, so the requirement reflects an unavoidable clinical input rather than an artificial entry barrier, and that the 'where no nephrologist is available, a specialist physician' fallback already relaxes the constraint. The competing view is that any rent extraction is second-order relative to the mortality risk of unsupervised dialysis.",
+      "direction": "Does too much by making the licence contingent on a discretionary private agreement with a scarce specialist, rather than on the facility meeting an objective, independently verifiable clinical-supervision standard that does not hand incumbents a veto over entry."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)-(3), p.3 and Regulation 4(9)-(10), p.5; Regulation 5, p.5-6 (renewal); Regulation 6(1), p.6 (inspection every four years). '(3) Separate licenses are required for facilities not operating on the same premises even though they belong to the same entity or person.' '(9) A license is valid for a period not exceeding four years.'",
+      "provision": "No person may operate a dialysis facility without a provincial licence; a separate licence is required for each premises even within the same company, licences last no more than four years and must be renewed with a fee, and existing facilities must apply within twelve months.",
+      "method": "mechanism",
+      "claim": "A per-premises, time-limited, fee-bearing provincial licensing regime imposes fixed and recurring compliance costs that fall disproportionately on small and multi-site operators and raise the minimum efficient scale of entry.",
+      "mechanism": "Requiring a distinct licence for every premises, plus periodic renewal and fees, converts what could be a firm-level authorisation into a per-site fixed cost that must be re-incurred every four years. Fixed compliance costs of this kind are regressive across firm size: they are trivial for a large national chain amortising them over many patients but can deter a single-site community operator, lowering the number of independent competitors. The cumulative administrative burden raises the minimum efficient scale and tilts market structure toward consolidation.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F., and Shleifer, A. (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+          "supports": "Documents that heavier entry and licensing procedures are associated with reduced entry and higher concentration rather than measurable quality gains."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory and public-health specialists would contend that per-premises licensing is necessary because clinical risk is site-specific (water quality, infection control, equipment are physical to each location), so a firm-level licence would under-regulate. They would also note the four-year term and 90-day renewal window are relatively light. The competing view is that the marginal deterrent effect on entry is small relative to the safety assurance obtained.",
+      "direction": "Does too much of raising per-site and recurring fixed compliance costs; it could achieve equivalent safety with firm-level licensing plus site registration, or with fee schedules scaled to facility size to avoid disproportionately deterring small entrants."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(k), p.4: 'evidence of an arrangement with medical practitioner(s) practising within five kilometres of the renal dialysis facility, who will provide emergency care and resuscitation of patients, if the responsible nephrologist or specialist physician is located off-site'.",
+      "provision": "A facility whose responsible specialist is off-site must, to obtain a licence, provide evidence of an arrangement with a medical practitioner practising within five kilometres who will provide emergency care and resuscitation.",
+      "method": "incentives",
+      "claim": "A fixed five-kilometre proximity requirement for an emergency-care arrangement both entrenches urban incumbents and gives nearby practitioners a location-based bargaining lever over new entrants.",
+      "mechanism": "Requiring a contractual emergency-care arrangement with a practitioner within a fixed radius makes entry depend on the local supply and willingness of nearby doctors. In densely served urban areas incumbents may have pre-empted the available practitioners or those practitioners can charge for exclusivity, while in under-served areas no qualifying practitioner may exist within five kilometres, blocking entry precisely where dialysis capacity is scarcest. The rigid distance rule therefore shapes where new capacity can locate and grants local practitioners a hold-up position over applicants.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical-safety economists would argue that rapid access to resuscitation is life-critical for dialysis patients and that a bright-line distance rule is administratively simpler and safer than a discretionary standard, so the entry effect is a justified cost. The competing view is that the proximity mandate's primary purpose is patient safety and any anti-competitive incidence is incidental and outweighed.",
+      "direction": "Does too much by fixing a rigid distance threshold and requiring an exclusive-seeming arrangement, rather than specifying a maximum guaranteed emergency response time achievable through multiple arrangements, which would avoid both hold-up and the exclusion of remote areas."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)-(2), p.13: facilities must provide identifiable patient data to 'the National Department of Health, or a juristic person assigned by the department' and 'submit requisite patient data and a complete questionnaire ... on an annual basis'. Read with Regulation 17(3), p.12 (records on patients accepted/refused, transplanted, mortality).",
+      "provision": "All dialysis facilities must submit identifiable patient data and a completed questionnaire annually to the national health department or a juristic person it assigns, including counts of patients on chronic dialysis, patients refused, and mortality data.",
+      "method": "strategic",
+      "claim": "Mandatory pooling of granular volume, outcome and refusal data through a central body creates an information channel that can facilitate coordination among facilities and reveal rivals' capacity and patient flows.",
+      "mechanism": "Centralised collection of facility-level volumes, acceptance and refusal counts, and outcomes generates commercially sensitive information about each competitor's scale and utilisation. If aggregated data or benchmarks are fed back to the industry, or if the assigned juristic person is affiliated with market participants, such disclosure can reduce strategic uncertainty and support tacit coordination on capacity or pricing in concentrated local markets. The competition risk depends entirely on the governance and confidentiality arrangements around the assigned data recipient, which are unspecified.",
+      "evidence": [
+        {
+          "citation": "Kühn, K.-U. and Vives, X. (1995), 'Information Exchanges among Firms and their Impact on Competition', European Commission report; and OECD (2010), 'Information Exchanges Between Competitors under Competition Law'.",
+          "supports": "Establishes that exchange of disaggregated, firm-specific and recent information on output, capacity and costs can facilitate coordination, whereas aggregated historical data pose less risk."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health-information and public-health specialists would emphasise that a renal registry with individual-level data is essential for epidemiology, transplant allocation and quality monitoring, and that the collector is a public authority rather than a competitor, so the coordination risk is remote. The competing view is that the data serves patient-safety and planning goals that dominate any speculative competitive harm, provided confidentiality is maintained.",
+      "direction": "Does too little to specify the identity, independence and data-handling rules of the assigned juristic person and whether facility-identifiable data may be shared back to the industry, leaving open a channel whose competitive effect is unconstrained by the drafting."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Clause 4(a), amendment to section 41(2) BCEA, p.13: severance pay increased from '[one] two week's remuneration for each completed year of continuous service'; read with Schedule 3 item 12(2), p.21-24, applying only to service commenced after commencement.",
+      "provision": "Employers must pay workers dismissed for operational reasons or through insolvency severance pay equal to two weeks' remuneration for each completed year of continuous service, doubled from one week, applying only to years of service accruing after the law takes effect.",
+      "method": "incentives",
+      "claim": "Doubling the statutory cost of operational dismissal raises the expected cost of a permanent hire and can reduce hiring at the margin, particularly for workers whose expected tenure and productivity are uncertain.",
+      "mechanism": "Severance pay is a firing cost that firms internalise as part of the expected cost of an employment relationship. When mandated firing costs rise, forward-looking employers reduce the value of marginal hires whose future productivity is uncertain, dampening job creation and slowing job destruction, so both hiring and separations fall. The net employment effect is theoretically ambiguous but the hiring-margin response is a first-order concern in a high-unemployment labour market, and the effect concentrates on marginal, less-established workers.",
+      "evidence": [
+        {
+          "citation": "Autor, Donohue and Schwab (2006), 'The Costs of Wrongful-Discharge Laws', Review of Economics and Statistics 88(2):211-231",
+          "supports": "Finds adoption of firing-cost doctrines is associated with reduced employment, indicating dismissal costs deter hiring."
+        },
+        {
+          "citation": "Kugler and Pica (2008), 'Effects of employment protection on worker and job flows: Evidence from the 1990 Italian reform', Labour Economics 15(1):78-95",
+          "supports": "Shows increased dismissal costs reduce both accessions and separations, with net employment effects concentrated among marginal groups."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "The effect size is contested and often small in the empirical literature; some labour economists argue statutory severance at these levels is modest relative to total employment cost and that firing costs mainly reallocate flows rather than reduce the employment stock. Macro-labour specialists may note that the prospective-only application (new service years only) blunts the immediate cost shock and phases the burden in gradually.",
+      "direction": "The provision does more than the prior regime to raise dismissal costs; the concern is that it does too little to distinguish firms or workers where the deterrent to hiring is strongest, applying a uniform doubling."
+    },
+    {
+      "provision_anchor": "Clause 5, insertion of section 50A BCEA, p.15; Clause 6 (s.62A) p.14; and Labour Relations Bill Schedule 11 items 1-2, p.82-84, with reverse-onus presumption of employee status unless employer proves absence of control, integration and client-facing terms.",
+      "provision": "An individual who performs work or services for another is presumed to be an employee entitled to statutory protections unless the person receiving the work proves the individual is not under its control, is not part of its organisation, and does not serve the recipient's clients under terms it sets.",
+      "method": "incentives",
+      "claim": "A broad reverse-onus employee-status test raises the classification risk and expected cost of engaging independent contractors and platform-mediated workers, which can reduce the volume of such engagements and push some work into informality.",
+      "mechanism": "By shifting the burden of proof onto the engager to disprove employment across a multi-factor test, the provision increases legal uncertainty and expected compliance liability for any relationship resembling dependent work. Engagers respond to higher classification risk by contracting fewer such workers, restructuring relationships to sever indicia of control, or moving activity outside formal contracting. In a labour market with a large informal margin, some of the intended protection is offset by reduced formal engagement of the very workers targeted.",
+      "evidence": [
+        {
+          "citation": "Cunningham-Parmeter (2019) and the broader literature reviewed following California AB5; see also Hall and Krueger (2018), 'An Analysis of the Labor Market for Uber's Driver-Partners', ILR Review 71(3):705-732",
+          "supports": "Documents that reclassification of independent contractors as employees changes engagement volumes and firm cost structures, altering the quantity of flexible work offered."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Legal and some labour economists argue the presumption merely corrects misclassification that suppressed wages and benefits, so the counterfactual 'jobs' were substandard and their reduction is not a welfare loss. Others hold that where demand for flexible engagement is genuine, the binding constraint drives activity into unmonitored informality rather than into protected employment, worsening measured outcomes.",
+      "direction": "The provision does more to expand the protected category than to define its boundaries precisely; the breadth and reverse onus may capture genuine independent contracting, doing too much relative to a narrower dependent-contractor target."
+    },
+    {
+      "provision_anchor": "Clause 2, insertion of section 9B BCEA, p.5-7: on-call employers must specify guaranteed and maximum hours, availability, and notice; must remunerate cancelled work if notice inadequate; may not restrict outside work absent genuine operational reasons; section 9B(11) exempts employers with fewer than ten employees.",
+      "provision": "Employers who use on-call or variable-hours arrangements must fix minimum notice, pay workers for cancelled shifts when insufficient notice is given, and may not stop a worker from taking other work absent stated operational reasons, but the entire regime does not apply to employers with fewer than ten employees.",
+      "method": "incentives",
+      "claim": "Attaching cancellation-pay liability and notice obligations to variable-hours contracts while exempting sub-ten-employee firms creates a threshold at which the cost of on-call scheduling jumps discontinuously, distorting firm-size decisions and the use of flexible contracts.",
+      "mechanism": "The ten-employee exemption creates a notch: an employer crossing from nine to ten employees suddenly incurs the full set of scheduling and cancellation-pay obligations. Firms facing that discontinuity have an incentive to cap headcount below the threshold, split operations, or avoid formal expansion, so the rule can suppress firm growth precisely at the small-firm margin where job creation is concentrated. Separately, the cancellation-pay liability raises the cost of demand-responsive scheduling and may push firms toward fewer, more predictable but less numerous shifts.",
+      "evidence": [
+        {
+          "citation": "Garicano, Lelarge and Van Reenen (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review 106(11):3439-3479",
+          "supports": "Demonstrates that size-contingent labour regulation creates bunching below thresholds and measurable output and employment distortions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some labour economists view the exemption as a proportionate accommodation that shields the smallest firms from compliance cost, and note the bunching distortion may be small if few firms cluster near ten employees. Others counter that even modest notch effects are costly in an economy where small-firm growth is a key employment channel, and that the abrupt on/off design is worse than a graduated obligation.",
+      "direction": "The exemption structure does too little to smooth the transition across the size threshold; a cliff-edge cutoff at ten employees introduces a discontinuity that a graduated phase-in would avoid."
+    },
+    {
+      "provision_anchor": "Clause 22 UIA, section 24-29, p.24-31: parental benefits paid at 66% of earnings (Clause 21, s.3(c), p.24) for 17.32 weeks, extended from maternity to all qualifying parents; Memorandum notes Constitutional Court was 'uncertain as to the financial implications' of the UIF amendment.",
+      "provision": "The Unemployment Insurance Fund must pay parental benefits at 66 percent of the beneficiary's earnings up to a threshold for roughly 17.32 weeks, with eligibility broadened from mothers to all qualifying parents including adoptive, commissioning and second parents.",
+      "method": "fiscal",
+      "claim": "Extending earnings-related parental benefits from mothers to a substantially larger pool of qualifying parents increases the expected draw on the Unemployment Insurance Fund without a stated corresponding contribution change, creating a contingent liability whose scale is not quantified.",
+      "mechanism": "The number of benefit claims rises when eligibility extends to second parents, adoptive parents and commissioning parents who previously had no or minimal entitlement, and the aggregate weeks of paid leave financed by the Fund increase correspondingly. The Memorandum records that the Constitutional Court itself was uncertain about the financial implications, and the Bill's financial-implications section addresses only departmental operating costs, not the Fund's benefit outflows. If contributions are unchanged, the widened entitlement draws down Fund reserves and creates a fiscal contingency.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-finance and social-insurance economists may argue the incremental cost is modest because the total divisible leave period is capped and shared rather than duplicated per couple, so aggregate paid weeks rise less than the eligibility expansion suggests. Others hold that take-up among newly eligible parents is uncertain and could substantially exceed projections, so the unquantified liability is a genuine concern.",
+      "direction": "The provision does too little to quantify or fund the expanded benefit liability; the entitlement is broadened without an accompanying actuarial or contribution adjustment in the drafted text."
+    }
+  ]
+}

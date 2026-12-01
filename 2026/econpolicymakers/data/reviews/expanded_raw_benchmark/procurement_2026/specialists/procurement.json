@@ -1,0 +1,110 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "procurement",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 25(3), p.28: '70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c)' i.e. capability/capacity, functionality/technical, and preference; read with Annexure 1 (p.88-89) which sets minimum thresholds only on functionality (2.1), sections 21-23 measures (2.3) and capability (2.5), and 'None' on cost-effectiveness (2.2).",
+      "provision": "In evaluating bids, a procuring institution must score each of capability, functionality and preference against a minimum pass threshold of 70 percent, while price/cost-effectiveness carries no minimum threshold. A bidder failing any one of the three non-price thresholds is disqualified regardless of the price offered.",
+      "method": "mechanism",
+      "claim": "Imposing high pass thresholds on three non-price dimensions while placing no floor on price weakens the price-selection channel of the auction and mechanically raises the winning price the state pays.",
+      "mechanism": "In a scoring auction, the equilibrium bid and the buyer's expected payment depend on how price enters the award rule. When several non-price criteria are gated at a 70 percent pass mark and price has no comparable floor or guaranteed weight, marginal price competition operates only among the subset of bidders who clear every gate, shrinking the effective bidder pool. A smaller qualified pool raises the expected award price and gives cleared bidders greater margin to bid above cost. The design therefore trades measurable price competition for compliance filtering, and the absence of any minimum on the price dimension means cost-effectiveness can be crowded out entirely at the margin.",
+      "evidence": [
+        {
+          "citation": "Che, Y.-K. (1993). 'Design Competition through Multidimensional Auctions.' RAND Journal of Economics, 24(4), 668-680.",
+          "supports": "Formal analysis showing that how price and quality are combined in the scoring rule determines the buyer's expected payment and the efficiency of the award; pass/fail gating on quality alters the price the buyer pays."
+        },
+        {
+          "citation": "Asker, J. and Cantillon, E. (2008). 'Properties of Scoring Auctions.' RAND Journal of Economics, 39(1), 69-85.",
+          "supports": "Demonstrates that the structure of the scoring rule (weights, thresholds) shapes bidder participation and equilibrium prices in multidimensional procurement."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-economics or transformation-oriented specialist would argue the thresholds deliberately protect quality and developmental objectives that a pure lowest-price rule underprovides, and that value-for-money in the regulation's own definition includes lifecycle quality and outcomes, not just price. The competing view is that price gaming and quality shading under low-price rules are the larger risk, so gating non-price dimensions is defensible.",
+      "direction": "Does too little to preserve price competition: it gates three non-price dimensions at 70 percent but sets no minimum weight or floor on price, tilting award outcomes toward higher expected prices."
+    },
+    {
+      "provision_anchor": "Regulation 29(3)-(4), p.31: variation of scope capped at 15% (infrastructure), 10% (consultancy), 20% (other), but subreg (4): 'An accounting officer or accounting authority may approve a variation or amendment of the scope of a contract in excess of the thresholds ... if there are good grounds for doing so.' Read with reg 12 (competitive dialogue), reg 11 (two-stage bidding) and reg 43-45 (design refinement in infrastructure).",
+      "provision": "A contract's scope may be varied only up to fixed percentage limits of original value, but the accounting officer may approve variations beyond those limits whenever there are good grounds. This applies to infrastructure and other contracts awarded after competitive bidding.",
+      "method": "strategic",
+      "claim": "An open-ended 'good grounds' override on scope-variation caps recreates the classic hold-up problem, because a supplier that wins on a keen initial price can renegotiate upward once relationship-specific investment and switching costs lock the state in.",
+      "mechanism": "Procurement contracts are inherently incomplete: specifications for complex or infrastructure work cannot anticipate every contingency, so variations are inevitable. Once a contract is awarded and the supplier has mobilised, the state's outside option collapses (re-tendering is slow and costly), shifting bargaining power to the incumbent. A discretionary override with no ceiling lets suppliers bid low to win and recover margin through post-award variations approved on 'good grounds', so ex-ante bid prices no longer reflect true expected cost. The fixed caps are the credible commitment device that limits this; the unbounded exception undermines the commitment.",
+      "evidence": [
+        {
+          "citation": "Bajari, P., Houghton, S., and Tadelis, S. (2014). 'Bidding for Incomplete Contracts: An Empirical Analysis of Adaptation Costs.' American Economic Review, 104(4), 1288-1319.",
+          "supports": "Shows empirically in highway procurement that adaptation and change orders are substantial, that bidders anticipate renegotiation, and that these costs are reflected in bidding behaviour and final prices."
+        },
+        {
+          "citation": "Williamson, O.E. (1985). 'The Economic Institutions of Capitalism.' Free Press.",
+          "supports": "Foundational treatment of hold-up under relationship-specific investment and incomplete contracts, motivating credible constraints on ex-post renegotiation."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A contract-management or engineering-economics specialist would argue that rigid variation caps on genuinely uncertain infrastructure force wasteful re-tendering or abandonment when unforeseen ground conditions arise, and that a discretionary override with publication (reg 29(6)) is more efficient than a hard cap. The competing view is that flexibility, not commitment, is the binding constraint on infrastructure delivery.",
+      "direction": "Does too little to constrain ex-post renegotiation: the 'good grounds' exception is unbounded in size and undefined in criteria, removing the commitment value of the percentage caps."
+    },
+    {
+      "provision_anchor": "Regulation 15(1)(a)(i) and 16(4)(a), p.20-22: framework agreements and transversal term contracts may operate 'without secondary competition between suppliers' under stipulated call-off criteria. Reg 14(2)(b), p.20: direct procurement 'to extend or renew existing contracts if changing suppliers is impractical or costly.'",
+      "provision": "A procuring institution may place orders against a framework agreement or transversal term contract without any further competition between the appointed suppliers, relying only on pre-stipulated call-off criteria; and it may extend or renew an existing contract directly where changing suppliers would be impractical or costly.",
+      "method": "incentives",
+      "claim": "Awarding call-offs without secondary competition and renewing incumbents where switching is 'impractical or costly' suppresses the repeated price discipline that framework arrangements are designed to generate and entrenches incumbency rents.",
+      "mechanism": "The economic value of a framework panel comes from retaining a credible competitive threat at the call-off stage; removing secondary competition converts the panel into a set of pre-priced monopolies for the contract term. Suppliers anticipating no call-off competition inflate their framework prices, since the framework price becomes the binding transaction price rather than a ceiling. The 'impractical or costly to switch' renewal ground is self-reinforcing: initial lock-in generates switching costs that then justify further direct renewal, compounding incumbency advantage over successive periods.",
+      "evidence": [
+        {
+          "citation": "Albano, G.L. and Sparro, M. (2010). 'Flexible Strategies for Centralized Public Procurement.' Review of Economics and Institutions, 1(2).",
+          "supports": "Analyses framework agreement design and shows that call-off/second-stage competition is central to realising savings; frameworks without mini-competition forgo much of the potential price discipline."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A transaction-cost or administrative-capacity specialist would argue that secondary competition on every call-off imposes real procurement costs and delay, and that for routine, standardised, low-value repeat purchases pre-priced call-offs are efficient. The competing view is that the transaction-cost saving outweighs the modest price loss on high-frequency low-stakes orders.",
+      "direction": "Does too little to preserve call-off-stage competition: it permits framework and transversal call-offs entirely without secondary competition, and treats prior lock-in as a standing justification for direct renewal."
+    },
+    {
+      "provision_anchor": "Regulation 56(2)(b), 59(2)(b), 62(1)(b), p.57-62: set-asides, pre-qualification and mandatory subcontracting each require only 'at least three potential qualifying suppliers'; Annexure 2, p.90 sets cumulative minimum set-aside targets summing well above 100% of the annual procurement budget across overlapping categories.",
+      "provision": "A procuring institution may reserve a contract for a designated category of persons where there are as few as three potentially qualifying suppliers, and must reserve prescribed minimum percentages of its annual procurement budget across numerous overlapping demographic categories whose stated targets sum to more than the whole budget.",
+      "method": "genequilibrium",
+      "claim": "Restricting competitive fields to a floor of three eligible suppliers, combined with binding budget-share set-aside targets, systematically thins the number of bidders in reserved procurements and raises expected prices, with second-order effects on the overall procurement cost of the state.",
+      "mechanism": "In auction theory the expected price falls sharply as the number of serious bidders rises, and the marginal effect is largest at very low bidder counts; a design that certifies procurement to proceed with only three qualifying suppliers operates precisely in the region where prices are most sensitive to entry. Because the set-aside targets in the schedule are binding shares of the whole budget and overlap across categories, a large fraction of spend is pushed into these thin-field auctions rather than open competition. The general-equilibrium consequence is a higher average unit price paid across the procurement portfolio, financed from the same fiscal envelope.",
+      "evidence": [
+        {
+          "citation": "Bulow, J. and Klemperer, P. (1996). 'Auctions Versus Negotiations.' American Economic Review, 86(1), 180-194.",
+          "supports": "Establishes that adding one more bidder to an auction is worth more than any negotiating leverage, i.e. the number of competitors is the dominant determinant of the price; thin fields are costly."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A development or industrial-policy economist would argue the price premium is the intended and justified cost of building supplier capacity and correcting structural exclusion, and that dynamic entry effects (new firms gaining track record) eventually thicken markets. The competing view holds that the static price loss is a transitional investment, not a deadweight loss, and that this reviewer's frame ignores the policy's distributional objective.",
+      "direction": "Does too much reservation relative to available competition: it authorises reserved awards at a three-supplier floor and mandates budget-share targets summing above 100%, maximising exposure to thin-field pricing."
+    },
+    {
+      "provision_anchor": "Regulation 64(6)(c)-(e), p.64: where subcontracting is a condition of bid, the contract must permit the institution to make direct payment to a subcontractor if the supplier defaults, capped at money due to the supplier, subject to expedited arbitration; reg 64(6)(f): 'the contract ... does not create any contractual relationship between the institution and the subcontractor.'",
+      "provision": "Where subcontracting is a bid condition, the prime supplier's contract must allow the state to pay a subcontractor directly if the prime defaults on paying it, limited to amounts owed to the prime and subject to fast arbitration, while expressly creating no contractual relationship between the state and the subcontractor.",
+      "method": "incentives",
+      "claim": "A mandated direct-payment right to subcontractors, combined with a mandatory 25 percent subcontracting share and no privity, alters the prime contractor's incentives and risk allocation in ways that raise bid prices and weaken the prime's control over performance.",
+      "mechanism": "The prime is made responsible for delivery while losing exclusive control over payment leverage to enforce subcontractor performance, since the state can redirect funds to the subcontractor on a default finding subject only to expedited arbitration. This misallocates the incentive to monitor and coordinate: the party best placed to manage the subcontractor no longer holds the full payment instrument, yet retains delivery liability. Rational primes price this residual risk and the loss of a coordination tool into their bids, and the compulsory 25 percent share means the prime cannot select subcontractors purely on efficiency grounds, further raising expected cost and the probability of interface failures.",
+      "evidence": [
+        {
+          "citation": "Grossman, S.J. and Hart, O.D. (1986). 'The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration.' Journal of Political Economy, 94(4), 691-719.",
+          "supports": "Shows that allocating control and residual rights to the party whose investment and monitoring matter most is efficiency-enhancing; splitting control (payment) from responsibility (delivery) creates incentive distortions."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A specialist in small-enterprise finance or a labour economist would argue that late payment to subcontractors is a severe, well-documented problem that direct-payment rights directly remedy, protecting cash-constrained small firms and improving completion. The competing view is that the coordination and pricing costs raised here are second-order relative to the survival benefit for subcontractors, and that no-privity plus arbitration adequately contains disputes.",
+      "direction": "Does too much reassignment of the payment instrument away from the party bearing delivery risk, while the mandatory subcontracting share does too much to remove efficiency-based subcontractor selection."
+    },
+    {
+      "provision_anchor": "Regulation 26(6)(a), p.29: on extending a bid validity period the institution must 'permit bidders to consent to the extension and to submit revised written proposals on price together with any justification'; reg 26(7): a bid falls away if the bidder fails to consent or to justify a revised price.",
+      "provision": "When a procuring institution extends the bid validity period, bidders may submit revised prices with justification as a condition of remaining in the competition, and a bidder that does not consent or does not justify a revised price is dropped from further consideration.",
+      "method": "strategic",
+      "claim": "Allowing bidders to revise prices upward at the validity-extension stage, after bids are effectively known to be still live, opens a channel for strategic price revision that dilutes the commitment created by sealed bidding.",
+      "mechanism": "A sealed-bid competition works because each bidder commits to a price without further opportunity to adjust in response to how the process is unfolding. Permitting revised price proposals during an extension gives bidders a second move conditioned on the observation that the award has been delayed, which can signal a thin field or administrative difficulty and invites upward revision rather than genuine re-costing. Because the alternative to revising is elimination, the mechanism can be used to legitimise price increases and facilitate tacit coordination among remaining bidders on the extended round.",
+      "evidence": [
+        {
+          "citation": "Klemperer, P. (2002). 'What Really Matters in Auction Design.' Journal of Economic Perspectives, 16(1), 169-189.",
+          "supports": "Argues that opportunities for bidders to revise or signal during a procurement process facilitate collusion and undermine the price discipline of sealed bidding."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A procurement-practice specialist would argue that where genuine delay occurs, input costs move and refusing any price revision would cause bidders to withdraw or pad initial bids with delay risk, so a controlled revision with justification is more efficient than forced expiry. The competing view is that the provision reduces, not increases, the cost of process delay.",
+      "direction": "Does too much to reopen price after bids are submitted: it permits upward price revision at extension under threat of elimination, weakening the sealed-bid commitment."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 45(1), pp. 165-166: 'the Authority may, after consultation with the Director-General and with the concurrence of a governing body, or a club or an organisation affiliated with a governing body, delegate to such, body, club or organisation as an authorised agency' functions including issuing certificates of competence, conducting inspections, and issuing certificates of fitness; and 45(1)(k) 'to conduct skipper qualification training.'",
+      "provision": "A national sport governing body, or a club or organisation affiliated with it, may be delegated the power to inspect vessels, issue and cancel the certificates of fitness that vessels legally require to operate, issue and cancel skipper competence certificates, and also to conduct the skipper qualification training that those certificates depend upon. The same body may therefore both train candidates and certify them.",
+      "method": "incentives",
+      "claim": "Delegating both the training function and the certification and inspection functions to the same private bodies creates a self-certification conflict of interest that weakens the safety screen the regime is designed to provide.",
+      "mechanism": "When the entity that earns revenue from delivering training also decides who passes competence examinations and issues the certificate of fitness required for operation, its financial incentive favours approval rather than accurate screening. Because certification failures are borne by third parties (passengers, crew, rescue services) rather than by the certifying club, the private cost of a lax standard is lower than the social cost. This is a classic regulatory-capture configuration in which the regulated interest supplies its own gatekeeping.",
+      "evidence": [
+        {
+          "citation": "Kwak, James, 'Cultural Capture and the Financial Crisis', in Carpenter and Moss (eds.), Preventing Regulatory Capture (Cambridge University Press, 2014)",
+          "supports": "Documents mechanisms by which regulators internalise the objectives of the regulated industry, including through shared personnel and functions, weakening the intended screening function."
+        },
+        {
+          "citation": "Stigler, George J., 1971, 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21",
+          "supports": "Establishes that regulatory instruments are often acquired and operated to serve the interests of the regulated group rather than the diffuse public."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A market-design economist might argue that co-locating training and certification lowers compliance costs and expands access in a sector where state survey capacity is scarce, and that periodic audits under Regulation 45(2) and the power to revoke under 45(4) offset the conflict. The competing view holds that the residual audit power, if credibly exercised, converts the delegated body into a monitored agent rather than an unaccountable self-certifier.",
+      "direction": "The provision does too little to separate the training function from the certification and inspection functions; it should not permit the same delegated body to both train and certify without a firewall."
+    },
+    {
+      "provision_anchor": "Regulation 45(1) opening words: delegation to a governing body etc. is subject to 'the concurrence of a governing body, or a club or an organisation affiliated with a governing body'; definition of 'governing body', p. 127, requires it to publish rules, certify coaches and officials; Regulation 44(1): 'The Authority may, by written instrument, delegate all or any of its powers.'",
+      "provision": "Delegation of regulatory functions to a private sport governing body can only occur with the concurrence of that governing body, and the eligible governing body is defined as the single national body that certifies coaches and officials for the relevant water sport. Delegated authority thus tends to flow to an incumbent national association whose agreement is required.",
+      "method": "strategic",
+      "claim": "Requiring the concurrence of an incumbent national governing body and routing delegated powers through it entrenches a single gatekeeper and raises entry barriers for competing training providers and clubs.",
+      "mechanism": "Making delegation conditional on the incumbent body's concurrence gives that body a veto over the entry of rivals into the certification and training market, allowing it to protect its position and any associated fee income. A body with statutory-adjacent power to certify skippers and vessels can raise rivals' costs or deny affiliation, converting a safety mandate into a durable market franchise. The dynamic incentive is to expand the scope of activities requiring certification and to resist reciprocal recognition of alternative qualifications.",
+      "evidence": [
+        {
+          "citation": "Olson, Mancur, 1965, The Logic of Collective Action, Harvard University Press",
+          "supports": "Concentrated, well-organised groups such as national governing bodies capture regulatory rents more effectively than the dispersed users who bear the costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Sport-administration specialists would argue that national governing bodies already hold safety expertise and volunteer infrastructure that the state cannot replicate, so concurrence simply recognises operational reality. The competing view is that expertise can be recognised through accreditation open to multiple providers without granting any single incumbent a concurrence veto.",
+      "direction": "The provision does too much to concentrate delegated authority in a single incumbent body; it grants a concurrence veto that could foreclose competing certifiers."
+    },
+    {
+      "provision_anchor": "Regulation 5(1)-(2), p. 135; 6(1)(a), p. 136 ('format specified by the Authority'); 25(2)(d) 'Manning Matrix specified by the Authority'; 32-33 Small Vessel Code 'published on the Authority's website'; 52(1)-(2) equivalents and exemptions 'may be accepted by the Authority if the Authority is satisfied'; multiple Annexure 1 items 'to the satisfaction of the Authority'.",
+      "provision": "Large parts of the operative requirements, such as certificate forms, the manning matrix, the training code, acceptable equivalent standards, and numerous construction standards, are not fixed in the regulation but are left to be specified from time to time by the maritime authority or accepted at its satisfaction. Owners' obligations depend on documents the authority may change without amending the regulation.",
+      "method": "strategic",
+      "claim": "Extensive reliance on discretionary, separately published standards and case-by-case 'satisfaction' determinations creates a commitment problem that reduces regulatory credibility and invites lobbying over each downstream determination.",
+      "mechanism": "When binding content is deferred to marine notices, published codes, and open-ended 'to the satisfaction of the Authority' tests, the effective rule can shift after owners have sunk investment in compliant vessels and training. This time-inconsistency lowers the credibility of the standard and encourages regulated parties to invest in influencing each future determination rather than in compliance itself. Discretion concentrated in a body that also derives fee revenue and that negotiates delegations with industry bodies amplifies the scope for particularistic exemptions under Regulation 52(2).",
+      "evidence": [
+        {
+          "citation": "Kydland, Finn E. and Edward C. Prescott, 1977, 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491",
+          "supports": "Formalises how discretion over future policy produces time-inconsistent outcomes and lowers the credibility of announced rules."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An administrative-law or safety-engineering specialist would argue that maritime safety standards must evolve with technology and local conditions, so incorporation by reference to authority-published codes is efficient and normal international practice. The competing view accepts flexibility but holds that the credibility cost is real where discretion also governs individual exemptions and where the authority is not insulated from the interests it regulates.",
+      "direction": "The provision does too little to constrain and pre-commit the discretionary standard-setting and exemption powers; it leaves too much of the operative obligation to be specified and varied after the fact."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "fiscalfed",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 6(1)-(5), pp. 8-9: 'The HOD has final authority to admit a learner to a public school, after consultation with the governing body' and 'The HOD may only place a learner in a public school if the school has space... can meet the learner's education needs... the necessary resources are available or can be provided'.",
+      "provision": "The provincial head of education is given final authority to place a learner in a public school, conditional on the school having space, being able to meet the learner's education needs, and the necessary resources being available or capable of being provided, after consulting the elected school governing body.",
+      "method": "fiscal",
+      "claim": "The power to compel placement is granted without a matched funding stream, so a placement decision can impose recurrent costs on schools and provincial departments whose budgets were fixed independently of that decision.",
+      "mechanism": "When the authority to increase enrolment at a specific school is separated from the authority that funds that school's staffing, infrastructure and learner-support norms, the placement decision generates a cost that must be absorbed within a pre-set envelope. The 'resources are available or can be provided' clause treats resource provision as discretionary rather than budget-triggering, so the marginal learner may be admitted while the marginal rand to serve that learner is not appropriated. This is the classic unfunded-mandate structure: the decision-maker who benefits politically from expanded access does not bear the full fiscal consequence at the point of decision.",
+      "evidence": [
+        {
+          "citation": "Financial and Fiscal Commission (South Africa), Annual Submissions on the Division of Revenue (recurrent theme across editions, e.g. 2013/14 and later), on unfunded and underfunded mandates across spheres.",
+          "supports": "Documents that provincial education functions in South Africa have repeatedly carried mandates whose cost exceeds allocated conditional and equitable share transfers, producing accruals and service-delivery shortfalls."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An education-access economist would argue the constitutional right to basic education makes the placement obligation binding regardless of budget, so the fiscal gap should be closed by raising transfers rather than by weakening the mandate; the concern here is about design of the fiscal trigger, not the goal. A public-finance economist might counter that the 'resources available or can be provided' condition already gives the HOD a fiscal off-ramp, limiting the mandate's bite.",
+      "direction": "The provision does too little to link the placement power to an automatic budgetary consequence, leaving a placement obligation that can outrun the transfer that funds it."
+    },
+    {
+      "provision_anchor": "Regulation 17(1)-(4), pp. 15-16; Regulation 13(3), p. 11: schools 'must admit the learner' who is undocumented or lacks a birth certificate where otherwise qualifying, while the HOD holds parents 'accountable for acquiring a birth certificate'.",
+      "provision": "Public schools must admit undocumented learners and learners without birth certificates where they otherwise qualify, and the provincial education authority must, while the learner is enrolled, assist parents to obtain documentation, including liaising with the national civil-registration authority.",
+      "method": "mechanism",
+      "claim": "The obligation to enrol and educate undocumented learners is assigned to the education sphere while the cost of the enrolment and the fix for the underlying documentation failure sit in another national department, creating a coordination gap with no cost-sharing rule.",
+      "mechanism": "Educating an undocumented learner draws on the same per-learner funding norms as any other learner, yet these learners are systematically concentrated in particular schools and provinces, so the cost incidence is uneven and unbudgeted at the school level. The regulation assigns the education department the ongoing service cost while the documentation remedy depends on the national civil-registration authority, over which the education HOD has no budgetary or command authority. Absent an intergovernmental transfer or cost-recovery mechanism, the coordinating burden and the fiscal burden fall on the sphere least able to resolve the root cause.",
+      "evidence": [
+        {
+          "citation": "Centre for Child Law v Minister of Basic Education 2020 (3) SA 141 (ECG) (the 'Phakamisa' / undocumented learners judgment), Eastern Cape High Court.",
+          "supports": "Establishes the legal obligation to admit undocumented learners and illustrates that the education sphere bears the enrolment obligation while documentation resolution lies elsewhere, evidencing the cross-sphere coordination and cost problem."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A rights-based education economist would hold that the enrolment obligation must be unconditional and that any cost-sharing debate should not qualify admission; a migration or civil-registration specialist might argue the numbers are small enough that no dedicated transfer is warranted and general equitable-share formulas already absorb the cost. The fiscal-federalism concern is specifically that no mechanism allocates the concentrated marginal cost or funds the inter-departmental coordination.",
+      "direction": "The provision does too little to specify how the marginal cost of educating undocumented learners is financed and how coordination with the civil-registration authority is resourced across spheres."
+    },
+    {
+      "provision_anchor": "Regulation 18(2)-(5), pp. 15-16: 'The HOD must make the necessary arrangements, where reasonably practicable, to ensure that facilities and support at ordinary public schools are accessible to learners with special education needs' and referral to a 'suitable public school' where the department cannot provide facilities.",
+      "provision": "The provincial education authority must, where reasonably practicable, arrange accessible facilities and support at ordinary schools for learners with special education needs, and where the department cannot provide the necessary support must arrange admission to a suitable alternative school in the province.",
+      "method": "fiscal",
+      "claim": "The obligation to provide special-education facilities and support is imposed on the province as a contingent liability whose scale depends on demand the province cannot control, with only a 'reasonably practicable' qualifier standing between the obligation and open-ended cost.",
+      "mechanism": "Special-needs accommodation carries high and lumpy per-learner costs (infrastructure adaptation, specialist staff, assistive support), so a mandate framed as a departmental duty creates a contingent liability that materialises as applications arrive rather than as budgets are set. The 'reasonably practicable' standard shifts the cost boundary into litigation and administrative determination rather than fixing it in the appropriation, making the fiscal exposure uncertain and back-loaded. Because the duty is provincial but the equitable-share formula is set nationally, provinces with higher special-needs demand face asymmetric exposure without a compensating conditional grant.",
+      "evidence": [
+        {
+          "citation": "Western Cape Forum for Intellectual Disability v Government of the Republic of South Africa 2011 (5) SA 87 (WCC).",
+          "supports": "Demonstrates that special-education provision obligations in South Africa generate justiciable resource claims against provincial and national government, evidencing the contingent-liability character of such duties."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A disability-rights or education economist would argue the obligation is already constitutionally required and that 'reasonably practicable' improperly dilutes it, so the concern should be that the provision does too little rather than that it exposes the fisc; they would prioritise the learner's right over budget certainty. A budget economist would note the qualifier is precisely the mechanism that caps the liability.",
+      "direction": "The provision does too little to convert an open-ended and demand-driven service obligation into a costed, transfer-backed commitment, leaving provinces with an unquantified contingent liability."
+    },
+    {
+      "provision_anchor": "Regulation 2(b), p. 6: 'Where a provincial directive on learner admissions is inconsistent with these Regulations, the provisions of these Regulations take precedence'; Regulation 4(2)-(4), p. 7, requiring HODs to run admission-period planning and systems.",
+      "provision": "National admission rules override any inconsistent provincial admissions directive, and provincial heads of education must design and operate annual admission-period systems, online application processes and management plans in accordance with the national framework.",
+      "method": "mechanism",
+      "claim": "Assigning uniform national rules and new administrative systems to provincial implementation without an accompanying implementation transfer risks a mismatch between the standard set nationally and the administrative capacity funded provincially.",
+      "mechanism": "When a national sphere sets a uniform standard and prescribes system-building duties (online application platforms, verification workflows, appeal processing) but the operating budget for those systems is set through the provincial equitable share, the standard-setter and the cost-bearer diverge. Provinces with weaker administrative capacity or thinner budgets must meet the same national standard, so uniformity in rules produces non-uniformity in compliance and quality. This is a standard assignment problem: prescriptive uniformity without matched implementation funding shifts the fiscal and administrative residual to the implementing sphere.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A proponent of national uniformity would argue that consistent admission rules reduce forum-shopping and litigation costs and that the incremental administrative cost is marginal relative to existing provincial administration, so no dedicated transfer is needed. The fiscal-federalism view is that even marginal prescribed system costs, when unfunded and unevenly distributed, produce differential compliance.",
+      "direction": "The provision does too much standard-setting relative to the implementation resources it provides, imposing uniform administrative obligations without a matched capacity transfer to unequal provinces."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "energy",
+  "flags": [
+    {
+      "provision_anchor": "Section 9.1.2.1, 'Energy Preparedness for the AI Age', p.47: 'Take specific measures to ensure the availability of electricity, water and other environmental resources to power the operation of appropriate levels of compute resources (and provide favourable terms for locally based data centres in the national energy mix).'",
+      "provision": "The government commits to ensuring the availability of electricity and water to power compute resources and to offering favourable terms to locally based data centres within the national energy mix.",
+      "method": "opportunity",
+      "claim": "Committing scarce firm generation capacity and favourable energy terms to data centres in a supply-constrained grid imposes an opportunity cost on other electricity users that the provision does not price or quantify.",
+      "mechanism": "South Africa's grid has operated under recurrent load-shedding and a structural reserve-margin deficit, so any incremental firm demand from data centres competes directly with households, industry and existing commitments for a binding supply constraint. Large-scale AI compute is energy-intensive and demands high-availability, near-baseload power, which is the scarcest category of supply in the system. 'Favourable terms' for data centres implies an implicit cross-subsidy or preferential dispatch whose cost falls on other users through higher tariffs or greater curtailment risk. Without an explicit assessment of the marginal cost of the electricity and water diverted, the allocative efficiency of the commitment cannot be evaluated.",
+      "evidence": [
+        {
+          "citation": "International Energy Agency (2024), 'Electricity 2024: Analysis and forecast to 2026', Chapter on data centres and AI electricity demand.",
+          "supports": "Documents the material and rapidly rising electricity intensity of data centres and AI compute, and the challenge of meeting this demand from constrained grids."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A growth-oriented development economist would argue that anchoring hyperscale data centres can attract investment that funds new generation capacity (for example self-supplied renewables and storage), so the net effect on the grid could be neutral or positive if data centres bring their own supply. The concern is strongest if data centres draw on the shared grid at preferential terms rather than adding dedicated capacity.",
+      "direction": "The provision does too little to quantify and internalise the opportunity cost of diverting scarce firm electricity and water to compute, and too much in pre-committing favourable terms before that cost is established."
+    },
+    {
+      "provision_anchor": "Section 4.4(c), Resource Allocations, p.24: 'Invest in AI community hubs, data infrastructure, real-time analytics platforms, and connectivity tools ... as well as energy ... systems.' combined with Section 9.1.2 aim to 'establish effective and affordable supercomputing infrastructure' and 'setting up a national data centre', p.45.",
+      "provision": "The state commits to investing in and setting up national data centre and supercomputing infrastructure and associated energy systems to raise the national computing power index.",
+      "method": "fiscal",
+      "claim": "A state commitment to build and power national data centre and supercomputing infrastructure creates a large, open-ended fiscal exposure and contingent liability, particularly given the energy costs of operating such facilities on an unreliable grid.",
+      "mechanism": "Supercomputing and data centre facilities carry high fixed capital costs and even higher recurring energy and cooling costs, which in a constrained grid may require backup generation, dedicated procurement, or wheeling arrangements that add to the running bill. If the facility is publicly owned or publicly funded, the state absorbs both the construction cost and the volatile ongoing energy cost, and any shortfall in commercial uptake converts into a persistent operating subsidy. The commitment is stated without a costed energy operating model, so the fiscal liability is unbounded and sensitive to electricity price and reliability shocks.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-investment economist would note that shared national compute can correct a genuine market failure, since private firms may underinvest in general-purpose research infrastructure, and that the fiscal cost may be justified by spillovers. The disagreement is about whether the energy operating cost, not the capital cost, has been realistically incorporated into the fiscal case.",
+      "direction": "The provision does too little to bound and cost the recurring energy operating liability of state-supported compute, leaving an open-ended contingent fiscal exposure."
+    },
+    {
+      "provision_anchor": "Section 9.1.2.1, 'Infrastructure-Readiness', p.47: 'Put measures in place to mitigate against the environmental impact on infrastructure (particularly significant consumption of electricity and water by data centres).' and 'encourage the development of energy-efficient data centres', p.48.",
+      "provision": "The state undertakes to put in place measures mitigating the environmental impact of data centres, specifically their significant electricity and water consumption, and to encourage energy-efficient facilities.",
+      "method": "mechanism",
+      "claim": "The commitment to mitigate data centre electricity and water consumption specifies no pricing mechanism, tariff design, or siting rule, so it lacks the market-design instrument needed to actually curb consumption.",
+      "mechanism": "Consumption of a scarce input falls efficiently only when the input is priced at its scarcity value and users face that price at the margin; general encouragement of 'energy-efficient' facilities does not change the marginal price signal. Without demand-response tariffs, time-of-use pricing, water charges reflecting regional scarcity, or siting requirements tied to available capacity, operators face no incentive to locate or schedule load where the grid and water systems can bear it. The provision names the externality but supplies no mechanism to internalise it, so the mitigation objective is unlikely to be met by the drafted means.",
+      "evidence": [
+        {
+          "citation": "Borenstein, S. & Bushnell, J. (2022), 'Do Two Electricity Pricing Wrongs Make a Right? Cost Recovery, Externalities, and Efficiency', American Economic Journal: Economic Policy 14(4).",
+          "supports": "Shows that efficient control of electricity consumption and its externalities depends on marginal prices reflecting true costs, not on non-price exhortation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An environmental economist might accept that standards and efficiency mandates can substitute for pricing where metering or political constraints prevent scarcity pricing. The competing view holds that command-style efficiency encouragement is second-best but administratively feasible, whereas the concern here is that even a second-best instrument is not actually specified.",
+      "direction": "The provision does too little: it identifies the electricity and water externality of data centres but omits the pricing or siting mechanism required to change consumption behaviour."
+    },
+    {
+      "provision_anchor": "Section 9.1.2, Digital Infrastructure, p.45: 'Partner with international cloud providers and regional supercomputing hubs; and use offshore capabilities and strategic partnerships to mitigate against the possibly negative effects of the high energy demand, and to reduce the strain on local infrastructure.' with contrary view immediately following advocating local infrastructure and data sovereignty.",
+      "provision": "The policy proposes using offshore cloud and supercomputing capacity to reduce strain on local energy infrastructure, while simultaneously stating a contrary position that domestic infrastructure is needed to safeguard data sovereignty.",
+      "method": "strategic",
+      "claim": "The policy holds two unreconciled positions on whether compute should be located offshore to spare the grid or onshore for sovereignty, and the unresolved tension prevents any coherent energy-planning signal for generation and transmission investment.",
+      "mechanism": "Grid and generation planning requires a firm forecast of where and how much compute load will materialise, since transmission upgrades and firm capacity procurement have long lead times. If policy simultaneously signals offshoring (implying little new domestic load) and sovereignty-driven onshoring (implying large new domestic load), investors and the system operator cannot form a reliable demand forecast. Strategic actors will delay commitments under this ambiguity, and the resulting under- or over-build of capacity is costly either way.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A trade or data-governance economist would argue the offshore/onshore choice is genuinely context-dependent and should be left flexible, so refusing to pre-commit is prudent rather than incoherent. The competing view is that optionality has value; the concern here is that the absence of any decision rule or triggering criteria leaves energy planners without a usable load forecast.",
+      "direction": "The provision does too little to resolve the siting question into a decision rule, leaving grid and generation planning without a coherent compute-demand signal."
+    }
+  ]
+}

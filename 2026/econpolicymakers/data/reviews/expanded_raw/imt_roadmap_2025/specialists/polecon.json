@@ -1,0 +1,65 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3, para 34, quoting ITA Section 13 (Government Gazette 45628, Notice 717 of 2021): 'In cases where the spectrum is not fully utilised by the licensee within five (5) years of issuance of the Radio Frequency Spectrum Licences, the Authority will initiate the following process for the Licensee: to share unused spectrum in all areas to ECNS licensees...'",
+      "provision": "A holder of a spectrum licence that has not fully used its spectrum within five years of issuance may be required by the regulator to share the unused spectrum with other network licensees, including small and medium enterprises, to address local and rural connectivity.",
+      "method": "strategic",
+      "claim": "A use-it-or-share-it trigger that depends on the regulator's discretionary determination of 'full utilisation' invites strategic behaviour by incumbents and lobbying over the definition, weakening the credibility of the sharing threat.",
+      "mechanism": "Because the trigger is a soft standard ('not fully utilised') enforced by a discretionary regulatory process rather than an automatic, verifiable metric, incumbents have an incentive to invest just enough to argue utilisation, or to contest the determination through litigation and consultation, delaying reallocation. A remedy the regulator is unlikely to impose is not a credible constraint, so the option value of hoarding spectrum to foreclose entrants can exceed the expected cost of sharing. The result is under-deployment of spectrum relative to a regime with a hard, pre-committed threshold.",
+      "evidence": [
+        {
+          "citation": "Cramton, P. (2002). 'Spectrum Auctions,' in Handbook of Telecommunications Economics, Vol. 1, eds. Cave, Majumdar and Vogelsang, Elsevier.",
+          "supports": "Documents how spectrum holders use ambiguous obligations and regulatory processes strategically, and why credible, verifiable licence conditions matter for efficient use."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "An industrial-organisation economist might argue that discretion is desirable because rigid utilisation metrics can be gamed differently and can force premature reallocation before demand materialises, and that case-by-case review better matches heterogeneous deployment costs. The public-choice reply is that discretion is precisely what creates the rent-seeking and capture margin; the disagreement is about whether flexibility or commitment does more damage.",
+      "direction": "The provision does too little to pre-commit: it leaves the utilisation threshold and enforcement to future discretion rather than specifying an automatic, measurable trigger and consequence."
+    },
+    {
+      "provision_anchor": "Section 8.2, paras 132-139, esp. para 138: 'An option is for the Authority to disengage partially from co-ordination and interference management' and para 139: 'the Authority would come into the picture only when licensees are not able to come to an agreement.'",
+      "provision": "The regulator proposes to step back from actively coordinating and resolving radio interference between licensees, relying instead on licensees to self-manage interference and only intervening when licensees cannot reach agreement among themselves.",
+      "method": "strategic",
+      "claim": "Delegating interference resolution to bilateral licensee agreement, with the regulator as backstop only, advantages large incumbents over smaller entrants and creates a bargaining game whose outcomes reflect asymmetric market power rather than efficient spectrum use.",
+      "mechanism": "Coordination outcomes negotiated between licensees are shaped by their relative bargaining power, network footprint and outside options, so a small entrant facing a dominant incumbent may accept unfavourable interference arrangements it cannot credibly contest. The regulator's residual role as arbiter of last resort gives incumbents an incentive to stall negotiations, imposing delay costs disproportionately on the party for whom time-to-market matters most, typically the entrant. Absent published rules on what the backstop arbitration will decide, the shadow of regulatory intervention is too vague to discipline the stronger party.",
+      "evidence": [
+        {
+          "citation": "Coase, R. (1959). 'The Federal Communications Commission,' Journal of Law and Economics 2: 1-40.",
+          "supports": "Establishes that spectrum coordination can in principle be handled by rights-holders' bargaining, while also noting that outcomes depend on well-defined rights and transaction costs, which asymmetric parties face unequally."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A Coasean market-design economist would argue that licensees are better informed and faster than the regulator, that they 'co-operate well on most interference cases' as the document states, and that regulator withdrawal reduces administrative cost and delay. The public-choice concern is distributional and strategic: the same withdrawal that lowers cost in symmetric cases entrenches incumbent advantage in asymmetric ones, and the regulator's mandate to promote competition and new entry cuts against pure delegation.",
+      "direction": "The provision does too little rule-specification: it withdraws regulatory coordination without pre-committing to transparent arbitration criteria, leaving too much to unequal bargaining."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 35, quoting ITA 'Open Access Obligations' (Government Gazette 45628, Section 12.3): 'A Licensee assigned spectrum through this auction process is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons... Licensee... shall be required to submit... within a period of between 3 - 6 months the business plans to ensure that the MVNOs are sustainable for the period of 3 years.'",
+      "provision": "Any licensee assigned spectrum through the auction must provide wholesale open access to mobile virtual network operators that are majority-owned by historically disadvantaged persons, and must submit business plans within three to six months demonstrating that these virtual operators will be sustainable for three years.",
+      "method": "incentives",
+      "claim": "Requiring the host licensee to certify the three-year sustainability of the very virtual operators that compete against it creates a conflict of interest and a capture-prone gatekeeping function that can be used to blunt the intended entry.",
+      "mechanism": "The obligated party is asked to author and vouch for the commercial viability of firms it has a direct incentive to keep marginal, so it controls both the wholesale terms and the paperwork gate that certifies sustainability. This gives the incumbent a low-cost channel to comply nominally while setting access prices and conditions that prevent the entrants from becoming effective competitors. Because sustainability is defined by a business plan rather than by market outcomes or a price benchmark, the obligation is easy to satisfy on paper and hard to enforce in substance.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (2000). Competition in Telecommunications, MIT Press.",
+          "supports": "Analyses how incumbents controlling wholesale access to downstream rivals can set terms that foreclose competition, and why access obligations delegated to the vertically integrated party are difficult to enforce."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A transformation-policy or development economist would argue the ownership requirement addresses a genuine barrier to entry for disadvantaged operators and that requiring host support is the only practical lever available. The competing view from within economics is that mandating the incumbent to certify a rival's viability is the wrong instrument for the goal; an independent wholesale-price benchmark or a separate structural remedy would achieve entry with less scope for strategic non-compliance.",
+      "direction": "The provision does too much delegation of a competition-safeguarding function to the party with the strongest incentive to undermine it, and too little to set an objective, regulator-verified access benchmark."
+    },
+    {
+      "provision_anchor": "Section 3.3, paras 32-34: NG Policy 23.2(g) requires the Authority to report a framework 'within a year (1) of publication' (published 28 May 2024); para 33 states this 'may not be feasible due to the Authority's infrastructure, financial and capacity challenges' and para 34 asserts 'the Authority has already taken care of the issue as per below.'",
+      "provision": "A ministerial policy directs the regulator to investigate and report within one year on a framework for releasing spectrum for community use and free basic data; the regulator states this deadline may not be feasible given its capacity constraints and instead treats an existing auction-invitation provision as having already addressed the matter.",
+      "method": "mechanism",
+      "claim": "The regulator declaring an existing provision sufficient to discharge a distinct ministerial directive it says it cannot meet substitutes a convenient prior instrument for the mandated analysis, degrading the credibility of the commitment to community-use spectrum.",
+      "mechanism": "When an agency reinterprets a binding directive as already satisfied by pre-existing measures it did not design for that purpose, it avoids the costly analysis while claiming compliance, which is a low-cost way to manage a principal it cannot fully satisfy. This weakens the ministerial principal's control over the agency and leaves the community-use and free-basic-data objectives without the dedicated framework the directive intended. The mismatch between the stated capacity constraint and the assertion that the issue is resolved signals that the true output is compliance theatre rather than the analysis specified.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An administrative-efficiency perspective would hold that reusing an existing, functioning instrument is sensible resource management and avoids duplicative process for a small agency, and that the minister's one-year deadline was itself unrealistic. The public-choice concern is that agency self-certification of compliance, especially where the agency openly lacks capacity, is exactly the margin where principals lose control and mandated distributional objectives quietly lapse.",
+      "direction": "The provision does too little to actually deliver the mandated community-use framework, substituting an assertion of prior compliance for the analysis the directive requires."
+    }
+  ]
+}

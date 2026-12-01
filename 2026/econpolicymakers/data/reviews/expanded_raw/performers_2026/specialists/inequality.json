@@ -1,0 +1,44 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Page 1, preamble and item 2: intention to deem 'all performers in the performance of advertising, artistic and cultural activities as employees' for the purposes of the National Minimum Wage Act, 2018.",
+      "provision": "All people performing advertising, artistic and cultural work would be reclassified as employees and thereby brought within statutory minimum wage protection, regardless of their earnings level or bargaining position.",
+      "method": "incidence",
+      "claim": "A blanket reclassification of all performers targets protections at a group defined by occupation rather than by economic vulnerability, so a substantial share of the benefit may accrue to high-earning performers who are not poor.",
+      "mechanism": "Distributional incidence analysis asks who actually captures the gains from a protection. The performer category spans subsistence buskers and session extras at one end and well-remunerated advertising talent and established artists at the other. Because eligibility is defined by activity rather than income or need, universal coverage delivers protections such as leave entitlements and minimum wage floors across the whole earnings distribution, and the poverty-reducing fraction of the intervention is diluted relative to a means- or earnings-targeted design.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Labour economists and legal specialists would argue that universality is deliberate: categorical coverage avoids the administrative cost, stigma and errors of income testing, and the binding protections (minimum wage, leave) are self-targeting because high earners are already above the floor and gain little. On this view the apparent leakage to non-poor performers is inframarginal and costless, so the targeting critique overstates the problem.",
+      "direction": "The provision does too little targeting: it defines eligibility by occupation rather than by earnings or vulnerability, so it extends coverage more broadly than a poverty-focused instrument would require."
+    },
+    {
+      "provision_anchor": "Page 2, item 4: extension of Labour Relations Act section 198B(10)(a) on fixed-term contracts exceeding 24 months; and Page 1 items 1 and 2 (working time, leave, minimum wage).",
+      "provision": "Engagers of performers would face minimum wage obligations, leave and working-time rules, and constraints on fixed-term contracts running beyond 24 months, where previously performers were engaged as independent contractors.",
+      "method": "incentives",
+      "claim": "Raising the cost and rigidity of engaging performers may reduce the number of formal engagements offered, shifting incidence onto the least-skilled and most marginal performers through fewer hires or informal cash arrangements.",
+      "mechanism": "When statutory obligations raise the fixed cost per engagement, engagers respond at the margin by hiring fewer performers, substituting toward established names, or moving engagements off the books. The welfare loss falls hardest on entrants and low-productivity performers whose output does not clearly exceed the new minimum cost, so the group intended to benefit most may bear the adjustment. This is the standard distributional tension between the protected insiders who retain engagements and the excluded outsiders who lose access.",
+      "evidence": [
+        {
+          "citation": "Neumark, D. and Wascher, W. (2008), Minimum Wages, MIT Press.",
+          "supports": "Synthesises evidence that minimum wage floors can reduce employment among the least-skilled workers, illustrating that mandated cost increases redistribute toward retained workers and away from the marginal excluded ones."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Monopsony-oriented labour economists (e.g. the modern minimum wage literature following Card and Krueger) would contend that where engagers hold bargaining power over precarious performers, mandated floors and protections can raise pay without meaningful employment loss, so the disemployment channel may be small in this sector. The magnitude is an empirical question specific to the creative economy and is genuinely contested.",
+      "direction": "The provision may do too much on the cost and rigidity side for the marginal performer, raising the per-engagement cost enough that the least-attached workers are priced out rather than protected."
+    },
+    {
+      "provision_anchor": "Page 1, items 1 (Sections 31 to 35 record-keeping, payslips, deductions; Section 29 written particulars) and 3 (Compensation for Occupational Injuries and Diseases Act).",
+      "provision": "Anyone engaging performers would have to keep employment records, issue written particulars and payslips, and register performers for occupational injury compensation, with the stated aim of protecting workers described as vulnerable.",
+      "method": "mechanism",
+      "claim": "The redistributive benefit depends entirely on enforcement reaching informal and irregular engagements, yet the sector's fragmentation makes the protections most likely to bind where compliance is already high and least likely to reach the most vulnerable.",
+      "mechanism": "A protection redistributes welfare only to the extent it is actually delivered at the point of the transaction. In sectors characterised by short, one-off and cash engagements with no established payroll, the administrative apparatus of written particulars, payslips and compensation registration is costly to monitor and easy to avoid. Consequently the mechanism tends to formalise relationships that were already near-formal while leaving the informal margin, where the poorest performers cluster, largely untouched, inverting the intended distributional gradient.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Implementation and legal specialists may argue that creating the statutory basis for enforcement is a precondition for any future targeting of informal engagements, and that the deeming provision plus enforcement mechanisms will over time raise compliance among currently non-compliant engagers. On that view the coverage gap is transitional rather than structural.",
+      "direction": "The provision does too little to secure the redistributive gains it targets: it extends entitlements on paper but provides no mechanism ensuring they reach the informal, irregular engagements where the most vulnerable performers concentrate."
+    }
+  ]
+}

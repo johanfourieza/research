@@ -1,0 +1,694 @@
+[
+  {
+    "custom_id": "spec--ndc_2025--energy",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "ndc_2025",
+    "returned_subfield": "energyeconomics",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--micro",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--growth",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--chrome_export_2025--polecon",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "chrome_export_2025",
+    "returned_subfield": "publicchoice",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--migration",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--labour_law_2025--behavioural",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--labour_law_2025--public",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--public",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--ndc_2025--environ",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--bela_admissions_2025--urban",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "bela_admissions_2025",
+    "returned_subfield": "urbanspatial",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--labour_law_2025--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--public",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--pie_2026--inequality",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--pie_2026--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--labour_law_2025--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--performers_2026--inequality",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "performers_2026",
+    "returned_subfield": "welfare_poverty_inequality",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--bela_admissions_2025--education",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "bela_admissions_2025",
+    "returned_subfield": "Education and human-capital economics (returns to schooling, skills, quality versus access)",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--io",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--micro",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "small_vessel_2025",
+    "returned_subfield": "pricetheory",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--renal_dialysis_2026--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--performers_2026--labour",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--trade",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--labour",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--marketdesign",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--io",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--renal_dialysis_2026--marketdesign",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "renal_dialysis_2026",
+    "returned_subfield": "infoecon",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--ndc_2025--indpolicy",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "ndc_2025",
+    "returned_subfield": "trade_industrial",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--finance",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--renal_dialysis_2026--inequality",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "renal_dialysis_2026",
+    "returned_subfield": "welfare_poverty_inequality",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--marketdesign",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--procurement",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--environ",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "small_vessel_2025",
+    "returned_subfield": "envresource",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--bela_admissions_2025--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--pie_2026--housing",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--energy_data_2026--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--ndc_2025--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--energy_data_2026--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--labour_law_2025--inequality",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "labour_law_2025",
+    "returned_subfield": "welfare_poverty_inequality",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--energy_data_2026--micro",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "energy_data_2026",
+    "returned_subfield": "pricetheory",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--ndc_2025--inequality",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--digital",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--io",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--health",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--labour_law_2025--io",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "labour_law_2025",
+    "returned_subfield": "io_competition",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--pie_2026--crime",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--renal_dialysis_2026--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--energy_data_2026--environ",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "energy_data_2026",
+    "returned_subfield": "envresource",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--labour",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--finance",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--pie_2026--land",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--marketdesign",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--small_vessel_2025--io",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--renal_dialysis_2026--fiscalfed",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "renal_dialysis_2026",
+    "returned_subfield": "fiscalfederalism",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--ndc_2025--macrofiscal",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "ndc_2025",
+    "returned_subfield": "fiscalmacro",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--fiscalfed",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--chrome_export_2025--micro",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "chrome_export_2025",
+    "returned_subfield": "pricetheory",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--digital",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "capital_flow_2026",
+    "returned_subfield": "digitalnetwork",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--performers_2026--public",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "performers_2026",
+    "returned_subfield": "publicfinance",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--pie_2026--finance",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "pie_2026",
+    "returned_subfield": "banking",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--chrome_export_2025--indpolicy",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "chrome_export_2025",
+    "returned_subfield": "tradeindustrial",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--openmacro",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--capital_flow_2026--monetary",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--procurement",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--polecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--inequality",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--imt_roadmap_2025--digital",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--indpolicy",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--labour_law_2025--lawecon",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--renal_dialysis_2026--io",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "renal_dialysis_2026",
+    "returned_subfield": "io_competition",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--bela_admissions_2025--inequality",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "bela_admissions_2025",
+    "returned_subfield": "welfare_poverty_inequality",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--labour",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--energy_data_2026--io",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--public",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--labour_law_2025--labour",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--behavioural",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--io",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "nhi_governance_2025",
+    "returned_subfield": "iocompetition",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--chrome_export_2025--energy",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "chrome_export_2025",
+    "returned_subfield": "energyeconomics",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--bela_admissions_2025--marketdesign",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--marketdesign",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--chrome_export_2025--environ",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "chrome_export_2025",
+    "returned_subfield": "environmental",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--port_tariff_2025--finance",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--business_licensing_2025--regulation",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--immigration_wp_2025--development",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--nhi_governance_2025--public",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "nhi_governance_2025",
+    "returned_subfield": "publicfinance",
+    "recovered_flags": 3
+  },
+  {
+    "custom_id": "spec--energy_data_2026--marketdesign",
+    "stop_reason": "end_turn",
+    "action": "normalised_identity_to_requested_policy_and_palette_id",
+    "returned_policy_id": "energy_data_2026",
+    "returned_subfield": "market_design",
+    "recovered_flags": 4
+  },
+  {
+    "custom_id": "spec--ai_policy_2026--digital",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 4
+  }
+]

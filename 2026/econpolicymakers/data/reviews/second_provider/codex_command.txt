@@ -1,0 +1,1 @@
+codex exec --skip-git-repo-check -s read-only -m gpt-5.6-sol -c model_reasoning_effort="high" -C <policy_dir>\prompts --color never --json -o <policy_dir>\<subfield>.raw.txt -  < <policy_dir>/prompts/<subfield>.md  > <policy_dir>/<subfield>.events.jsonl

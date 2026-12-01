@@ -1,0 +1,71 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 3(6), page 3, and 10(1)–(6), pages 8–9. A facility may be licensed only if a nephrologist, or where unavailable a suitably experienced specialist physician, accepts responsibility; each facility must also have a nephrology nurse specialist and at least one clinical technologist in nephrology.",
+      "provision": "A dialysis facility may operate only under a nephrologist or, where none is available, a specialist physician with dialysis credentials. Every facility must additionally place a nephrology nurse specialist in charge of nursing and have at least one clinical technologist in nephrology available.",
+      "method": "opportunity",
+      "claim": "Facility-level prescriptions for several scarce professional categories may restrict entry and treatment capacity even where providers could achieve comparable clinical outcomes through alternative staffing arrangements.",
+      "mechanism": "Requiring each facility to secure the specified professionals makes the availability of those professionals a fixed constraint on licensing and operation rather than an input that can be adjusted to facility scale or local conditions. Where qualified personnel are scarce, their opportunity cost rises and smaller or geographically remote facilities may become uneconomic despite unmet demand. The requirements may consequently concentrate provision in larger centres and confer scarcity rents on mandatory professional categories.",
+      "evidence": [
+        {
+          "citation": "Morris M. Kleiner, 2000, “Occupational Licensing,” Journal of Economic Perspectives 14(4): 189–202.",
+          "supports": "The article reviews economic evidence that restrictions tied to licensed occupations can limit entry, raise practitioner earnings and increase service prices, while quality effects depend on the design and context of the restriction."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists may argue that dialysis has severe, difficult-to-observe safety risks and that prescribed professional oversight is therefore an efficient minimum-quality safeguard. They may also contend that substitution toward less specialised staff would expose patients to costs that providers do not fully bear, although disagreement would remain about whether every input must be mandated at facility level.",
+      "direction": "The regulations prescribe too many non-substitutable professional inputs at facility level without scaling the requirements to patient volume, remoteness or demonstrated clinical capability."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(m), page 4; regulations 4(8) and 4(10), page 5. An application must contain “any other information the Head of Department may consider necessary”; expansions require approval, and each provincial licensing office determines the application fee.",
+      "provision": "An applicant for a dialysis-facility licence must provide any additional information that the provincial Head of Department considers necessary. A facility must also obtain provincial approval to expand its services and pay a fee determined by the relevant provincial licensing office.",
+      "method": "mechanism",
+      "claim": "Open-ended information demands, unspecified expansion criteria and provincially determined fees create avoidable discretion over market entry and capacity expansion.",
+      "mechanism": "Because the additional information, expansion criteria and fee-setting principles are not bounded in the regulations, applicants cannot determine the full cost or evidentiary threshold in advance. Provincial authorities can apply materially different burdens to similar facilities, increasing compliance costs and delaying capacity where administrative resources are weak. Incumbents may also have stronger incentives and resources than prospective entrants to influence how discretionary requirements are applied.",
+      "evidence": [
+        {
+          "citation": "Simeon Djankov, Rafael La Porta, Florencio Lopez-de-Silanes and Andrei Shleifer, 2002, “The Regulation of Entry,” Quarterly Journal of Economics 117(1): 1–37.",
+          "supports": "The cross-country study finds that more burdensome official entry procedures are associated with greater corruption and larger unofficial economies, without corresponding evidence of superior public or private goods."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Regulatory specialists may argue that a closed list cannot anticipate changes in technology, ownership structures or local health-system capacity, making residual administrative discretion necessary. They may also view provincial fee autonomy as appropriate cost recovery, although that case is stronger when criteria, fee bases and review procedures are transparent.",
+      "direction": "The regulations grant too much unstructured provincial discretion over required information, expansion approval and fees, and specify too little about uniform decision criteria."
+    },
+    {
+      "provision_anchor": "Regulation 10(4), page 9, states that the “nephrology nurse specialist to patient ratio should be one for every five patients receiving haemodialysis.” Regulation 10(7), page 9, states that the “patient-to-nurse ratio in the peritoneal dialysis facility must not be less than 1:20 patients.”",
+      "provision": "A haemodialysis facility is told that its nephrology nurse-specialist staffing ratio should be one specialist for every five patients. A peritoneal-dialysis facility must maintain a ratio described as a patient-to-nurse ratio that may not be less than 1:20.",
+      "method": "mechanism",
+      "claim": "The inconsistent force and orientation of the staffing ratios make the intended minimum staffing rule economically and administratively indeterminate.",
+      "mechanism": "The word “should” may be treated as advisory, while “must” normally creates an enforceable obligation. In addition, describing 1:20 as a patient-to-nurse ratio and imposing a lower rather than an upper bound permits conflicting interpretations of whether one nurse may serve at most or at least 20 patients. Facilities therefore cannot reliably plan labour costs, and inspectors acquire discretion to impose different staffing interpretations after investments have been made.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical specialists may consider the intended ratios evident from professional convention and expect implementation guidance to resolve the wording. Regulatory economists would nevertheless disagree that informal convention is an adequate substitute for a clear rule when non-compliance can contribute to licence suspension, revocation or closure.",
+      "direction": "The regulations provide too little precision about whether the ratios are binding and which quantity is capped, while leaving too much interpretive discretion to enforcement authorities."
+    },
+    {
+      "provision_anchor": "Regulation 3(2), page 3, provides that a licence is required for all dialysis facilities “except the facilities housed in state health establishments”; state facilities must instead register with the Provincial Department of Health. Regulations 7(2)–(3), page 6, make licence withdrawal, suspension or revocation central enforcement measures.",
+      "provision": "Private and other non-state dialysis facilities must obtain a provincial licence, while facilities housed in state health establishments need only register. The enforcement framework relies partly on suspending, revoking or immediately withdrawing a facility's licence following non-compliance.",
+      "method": "incidence",
+      "claim": "Exempting state facilities from the licence on which major sanctions depend creates an asymmetric compliance regime for providers delivering the same regulated service.",
+      "mechanism": "Licensing exposes non-state facilities to entry costs, renewal costs and an explicit threat of losing operating authority, while registration does not clearly impose equivalent consequences on state facilities. The asymmetry can shift compliance costs and capacity toward one ownership class without reference to patient risk. It also leaves uncertain how licence-based sanctions apply when serious non-compliance occurs at an exempt state facility.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-finance specialists may argue that licensing a state facility by another part of the state duplicates administrative control and that direct budgetary and managerial authority supplies an equivalent enforcement mechanism. The competing concern is that such internal controls may be less transparent or credible unless the regulations identify sanctions equivalent to those imposed on licensed facilities.",
+      "direction": "The regulations impose too much ownership-based asymmetry and provide too little specification of an equivalent enforceable authorisation and sanction regime for state facilities."
+    },
+    {
+      "provision_anchor": "Regulation 6(1) and 6(3), page 6, permit regular and ad hoc inspections as frequently as circumstances, clinical needs, provincial direction or the OHSC require. Regulations 7(1)–(3), page 6, provide a 90-day correction period for non-compliance but require immediate licence withdrawal where non-compliance “threatens the safety of patients or staff.”",
+      "provision": "Inspectors may inspect dialysis facilities as frequently as circumstances, clinical needs, provincial authorities or the national compliance office deem necessary. Ordinary non-compliance receives a 90-day correction period, but non-compliance judged to threaten patient or staff safety requires immediate licence withdrawal.",
+      "method": "incentives",
+      "claim": "Undefined inspection triggers and a largely binary enforcement structure may produce inconsistent deterrence, regulatory bargaining and disproportionate service interruptions.",
+      "mechanism": "The regulations do not define the threshold for a safety threat or distinguish material, repeated and technical violations through a graduated sanction schedule. Similar conduct may therefore receive a lengthy cure period at one facility and immediate withdrawal at another. That uncertainty weakens predictable deterrence, increases the return to influencing enforcement decisions and can interrupt essential treatment when a narrower interim restriction could address the relevant risk.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Patient-safety specialists may argue that prescriptive enforcement tiers could prevent inspectors from responding rapidly to unforeseen hazards and that clinical discretion is indispensable. The competing regulatory view accepts the need for emergency authority but holds that documented thresholds, proportional interim measures and review safeguards can preserve flexibility while reducing inconsistent enforcement.",
+      "direction": "The regulations leave too much discretion over inspection frequency and the safety-threat threshold, while providing too little graduated enforcement between a correction notice and withdrawal of operating authority."
+    }
+  ]
+}

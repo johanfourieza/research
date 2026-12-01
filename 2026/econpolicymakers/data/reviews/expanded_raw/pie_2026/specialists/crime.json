@@ -1,0 +1,58 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "crime",
+  "flags": [
+    {
+      "provision_anchor": "Clause 2, substituted section 3(1)(b) and 3(2), pp. 9-10: creates a new offence for a person who 'incite, arrange, organise or permit any person to occupy land without the consent of the owner...' liable to 'a fine not exceeding R2 000 000.00 or to imprisonment not exceeding two years, or to both'.",
+      "provision": "A person who incites, arranges, organises or permits others to occupy land without the owner's consent, even without receiving any payment, commits a criminal offence punishable by a fine of up to R2 million or up to two years' imprisonment, or both. The court sets the penalty after considering the manner and nature of the occupation and the value of the land occupied.",
+      "method": "incentives",
+      "claim": "Deterrence of an offence depends on the product of the probability of detection and the size of the sanction, and setting a large maximum fine without a corresponding investment in detection and prosecution capacity is unlikely to change the behaviour of organisers who correctly perceive a low probability of conviction.",
+      "mechanism": "The economic model of deterrence (expected sanction equals probability of apprehension multiplied by penalty) implies that raising the statutory maximum penalty raises the deterrent effect only to the extent that offenders are risk-averse and believe apprehension is likely. Organisers of unlawful occupation are typically hard to identify, and proving the mental element of 'incite, arrange, organise or permit' beyond reasonable doubt is evidentiarily demanding, so the realised probability of conviction is likely low. Where detection probability is near zero, even a very large maximum fine produces little marginal deterrence, and enforcement resources may be consumed pursuing the visible, marginal, non-paying participants rather than the organisers the provision targets.",
+      "evidence": [
+        {
+          "citation": "Nagin, D. S. (2013). 'Deterrence in the Twenty-First Century.' Crime and Justice, vol. 42, pp. 199-263.",
+          "supports": "Reviews evidence that the certainty of apprehension, not the severity of punishment, is the primary driver of deterrence, implying large statutory penalties without detection capacity change behaviour little."
+        },
+        {
+          "citation": "Becker, G. S. (1968). 'Crime and Punishment: An Economic Approach.' Journal of Political Economy, 76(2), pp. 169-217.",
+          "supports": "Establishes that the expected sanction is the product of detection probability and penalty severity, so penalty increases are ineffective when detection probability is low."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist might argue that a high maximum penalty is cheap to legislate and that even rare, well-publicised convictions of 'building hijacking' kingpins carry disproportionate signalling value that suppresses organiser activity. Others would counter that severity substitutes poorly for certainty and that the sanction's expressive value is separate from its deterrent value, which remains capacity-constrained.",
+      "direction": "The provision does too much on penalty severity and too little on the detection and prosecution capacity that would make the severity bite; the deterrent gap is between a large nominal maximum and a low realised probability of conviction."
+    },
+    {
+      "provision_anchor": "Clause 2, substituted section 3(1)(b), p. 9: prohibits any person who 'incite, arrange, organise or permit any person to occupy land'. Section 3(1A) enumerates that prohibited consideration 'includes... membership fees of a scheme of unlawful occupiers, legal costs... payment for any socio economic infrastructure'.",
+      "provision": "It becomes a criminal offence to organise or permit unlawful occupation regardless of payment, and prohibited consideration is defined broadly to include membership fees of occupier schemes and payments for services or infrastructure, while carving out only money collected solely to defray the legal costs of opposing an eviction.",
+      "method": "strategic",
+      "claim": "By criminalising organising conduct without a monetary threshold and defining consideration broadly, the provision creates incentives for organisers to substitute toward more concealed, decentralised, or informal coordination methods that are harder to detect and prosecute rather than to cease the conduct.",
+      "mechanism": "When a specific, observable form of an activity is criminalised, sophisticated actors adapt along the dimensions the law does not easily observe rather than exiting the activity. Organisers who previously collected identifiable membership fees can shift to cash, in-kind, or wholly informal coordination, and can fragment leadership so that no single 'arranger' is identifiable. The broad definition of consideration raises the stakes of being caught but does not raise the ease of catching, so the equilibrium response is displacement toward less visible organisational forms, potentially eroding the paper trail that currently supports forfeiture and prosecution.",
+      "evidence": [
+        {
+          "citation": "Nagin, D. S. (2013). 'Deterrence in the Twenty-First Century.' Crime and Justice, vol. 42, pp. 199-263.",
+          "supports": "Discusses displacement and adaptation of offenders to enforcement, supporting the prediction that broadened prohibitions induce substitution toward concealed conduct."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A criminal-law specialist might argue that broad statutory language is deliberately designed to close avoidance loopholes and that courts can adapt to novel concealment. An enforcement economist would respond that the binding constraint is investigative capacity to trace informal flows, not the breadth of the statutory net, so broader definitions without matching forensic capacity mainly redistribute prosecutions toward the least sophisticated actors.",
+      "direction": "The provision does too much in breadth of prohibited conduct relative to the state's capacity to detect concealed substitutes, which risks catching unsophisticated participants while displacing the organised actors it targets."
+    },
+    {
+      "provision_anchor": "Clause 2, substituted section 3(3) and 3(4), pp. 9-11: on conviction the court 'must order any money or any assets acquired with such money... to be forfeited' and, where recipients cannot be identified, paid into the National Revenue Fund or 'the relevant municipal operating account'.",
+      "provision": "On conviction, a court must order forfeiture of money and assets received from arranging unlawful occupation, and where the persons who paid cannot be identified, the proceeds are paid into the National Revenue Fund or into the municipal operating account of the municipality controlling the land.",
+      "method": "incentives",
+      "claim": "Directing forfeited proceeds to the municipal operating account of the municipality that controls the land creates a fiscal self-interest for that municipality, which is often also a joined party and a potential owner in the proceedings, and this can distort enforcement priorities toward revenue-productive cases.",
+      "mechanism": "When the enforcing or interested authority retains the proceeds of forfeiture, it acquires a financial incentive to pursue cases that generate seizable assets rather than cases that maximise deterrence or public-safety benefit. The literature on self-financing enforcement shows that agencies allocate effort toward revenue-generating enforcement when they capture the proceeds. Because the municipality is simultaneously a mandatorily joined party and a beneficiary of forfeiture into its own operating account, its incentives in selecting and prosecuting targets may diverge from the social objective of deterring the most harmful organisers.",
+      "evidence": [
+        {
+          "citation": "Makowsky, M. D., Stratmann, T., & Tabarrok, A. (2019). 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement.' Journal of Legal Studies, 48(1), pp. 189-216.",
+          "supports": "Finds that fiscal pressure and the ability to retain revenue shift enforcement toward revenue-generating activity, supporting the concern about revenue-linked forfeiture distorting enforcement priorities."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A local-public-finance economist might argue that channelling proceeds to the affected municipality is efficient because that municipality bears the costs of unlawful occupation and alternative accommodation, aligning cost and benefit. The enforcement-economics counter is that combining beneficiary status with party status in the same proceeding creates a conflict that can bias case selection independent of where the social harm lies.",
+      "direction": "The provision does too much in tying forfeiture proceeds to the operating budget of an interested party, creating a revenue incentive that risks over-enforcement in asset-rich cases and under-enforcement where organisers hold few seizable assets."
+    }
+  ]
+}

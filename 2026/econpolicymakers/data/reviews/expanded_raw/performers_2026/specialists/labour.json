@@ -1,0 +1,65 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Preamble and item 1-4, p.1-2: 'intention to deem all performers in the performance of advertising, artistic and cultural activities as employees' for BCEA sections 7, 9-25, 29, 31-41, National Minimum Wage Act, COIDA, and LRA s198B(10)(a).",
+      "provision": "All performers engaged in advertising, artistic and cultural work would be classified as employees and thereby covered by minimum wage, working-time limits, paid leave, severance, and notice-of-termination rules regardless of the contractual form under which they are currently engaged.",
+      "method": "incentives",
+      "claim": "Mandating employee status and its associated cost floor for all engagements raises the marginal cost of hiring performers and is likely to reduce the number and duration of engagements offered, particularly for short, project-based work.",
+      "mechanism": "Reclassification attaches minimum wage, overtime, leave accrual, severance and notice obligations to each engagement, raising the per-hour and per-project cost of hiring a performer. When the cost of labour rises relative to its productivity, employers reduce quantity demanded, substitute toward fewer performers, shorter productions, capital and technology, or informal cash arrangements. Because much creative-sector work is genuinely episodic and unpredictable in demand, the fixed obligations attached to an employment relationship are poorly matched to intermittent output and raise the effective cost of each engagement.",
+      "evidence": [
+        {
+          "citation": "Neumark, D. and Wascher, W. (2008), 'Minimum Wages', MIT Press.",
+          "supports": "Survey of evidence that binding wage floors reduce employment among low-wage and marginal workers, the mechanism most relevant to imposing a minimum wage floor on previously uncovered performers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Monopsony-oriented labour economists argue that in concentrated buyer markets (few production houses, agencies) a wage floor and employment protections can raise pay without reducing employment, because employers previously exercised wage-setting power. Others note demand for high-profile performers is inelastic, so disemployment may concentrate among lower-tier and emerging performers rather than the sector as a whole.",
+      "direction": "The provision does too much by attaching the full standard-employment cost bundle uniformly, rather than tailoring obligations to the intermittent structure of creative work, risking a reduction in the quantity of engagements offered."
+    },
+    {
+      "provision_anchor": "Preamble p.2: deeming applies where performers 'operate under conditions characteristic of employment relationships, including fixed working hours, supervision, and payment for services rendered' but the operative text deems 'all performers' without a conditional test.",
+      "provision": "The classification would apply to every performer in the covered sectors as a blanket deeming, rather than only to those whose actual working arrangements display supervision, fixed hours or economic dependence.",
+      "method": "mechanism",
+      "claim": "A blanket deeming that overrides the factual character of the relationship misclassifies genuinely independent operators and creates ambiguity at the boundary of who counts as a 'performer', undermining predictable enforcement.",
+      "mechanism": "Employment status is normally determined by a multi-factor test balancing control, integration and economic dependence. A blanket deeming replaces that test with a categorical rule, so performers who genuinely operate as autonomous businesses (owning equipment, bearing commercial risk, serving many clients) are treated identically to dependent workers. Where the definition of 'performer' and 'artistic activity' is undefined, parties face uncertainty over coverage, which raises compliance costs and invites disputes and avoidance restructuring.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Legal and institutional economists may argue that bright-line rules reduce litigation and enforcement cost relative to case-by-case tests, and that the administrative simplicity of a blanket rule outweighs the misclassification of a minority of genuinely independent operators. The competing view holds that categorical simplicity is worth some over-inclusion.",
+      "direction": "The provision does too much by extending deeming to all performers rather than conditioning it on the factual indicators of dependence it names in its own rationale."
+    },
+    {
+      "provision_anchor": "Item 1, BCEA ss.37-39 (notice and termination) and s.41 (severance pay), p.1; item 4, LRA s198B(10)(a) treating fixed-term contracts beyond 24 months as indefinite, p.2.",
+      "provision": "Performers would gain entitlement to notice periods, termination procedures and severance pay, and fixed-term engagements exceeding twenty-four months would be treated as indefinite employment.",
+      "method": "strategic",
+      "claim": "Attaching firing costs and converting long fixed-term contracts to indefinite status gives producers a strong incentive to keep every engagement short and to churn performers rather than retain them, reducing tenure and continuity.",
+      "mechanism": "Severance and termination obligations, and the conversion rule at 24 months, raise the cost of ending or extending a relationship. Rational employers respond by structuring engagements to fall below the trigger thresholds, terminating and re-engaging performers to avoid accrued entitlements, and avoiding continuity that would create indefinite status. This dynamic substitution can leave performers with shorter, more fragmented engagements than they had before, blunting the intended security gain.",
+      "evidence": [
+        {
+          "citation": "Autor, D. H., Kerr, W. R. and Kugler, A. D. (2007), 'Does Employment Protection Reduce Productivity? Evidence from US States', Economic Journal 117(521).",
+          "supports": "Evidence that stronger dismissal protections alter hiring and separation behaviour and can reduce employment flows and productivity, illustrating the strategic response to firing costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some labour economists hold that employment protection improves worker effort, firm-specific investment and job quality, and that in a sector with high informality the net effect on worker welfare is positive even if flows fall. The direction of the net effect depends on how binding the thresholds are relative to typical engagement length.",
+      "direction": "The provision may do too little to prevent avoidance because the 24-month trigger and severance thresholds create a bright line around which parties can restructure engagements, concentrating churn just below the trigger."
+    },
+    {
+      "provision_anchor": "Item 2, National Minimum Wage Act; item 1, BCEA ss.9-19 (ordinary hours, overtime, rest periods), p.1.",
+      "provision": "Performers would become subject to the statutory minimum wage and to caps and premiums on ordinary and overtime hours, meal intervals and rest periods.",
+      "method": "incidence",
+      "claim": "The burden of the new wage floor and hour rules falls unevenly, protecting incumbent and higher-demand performers while pricing out emerging and part-time performers whose market value or output pattern does not fit standardised hours.",
+      "mechanism": "A binding minimum wage raises pay for those retained but reduces engagements for those whose productivity or negotiating position sits below the floor, so the gains and losses are distributed across different groups within the same sector. Hour caps and overtime premiums are ill-suited to production schedules built around irregular shoots, rehearsals and events, so compliance costs concentrate on productions with intensive but short bursts of work. The result is that protections accrue mainly to established performers already close to compliance, while marginal entrants bear the disemployment cost.",
+      "evidence": [
+        {
+          "citation": "Rani, U. et al. / ILO (2013), 'Minimum wage coverage and compliance in developing countries', International Labour Review 152(3-4).",
+          "supports": "Evidence that minimum wage compliance and effects vary sharply across worker groups and sectors in developing economies, supporting uneven distributional incidence."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Distribution-focused economists may argue that raising the floor for vulnerable performers is precisely the intended and welfare-improving redistribution, and that measured disemployment at the margin is small relative to the wage gains for those covered. The disagreement is about how large the marginal group is and how elastic demand is for their services.",
+      "direction": "The provision does too little to account for the mismatch between standardised hour rules and irregular production schedules, shifting incidence toward marginal entrants who may lose access to engagements."
+    }
+  ]
+}

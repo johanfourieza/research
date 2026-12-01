@@ -1,0 +1,30 @@
+﻿{
+    "economist_id":  "econ5",
+    "policy":  "pie",
+    "flags":  [
+                  {
+                      "provision":  "P1",
+                      "claim":  "The state doesn’t have the capacity to prosecute the ‘new’ offenders.",
+                      "mechanism":  "The state, given serious resource constraints, already struggles to prosecute current offenders timeously.",
+                      "method":  "mechanism"
+                  },
+                  {
+                      "provision":  "P6",
+                      "claim":  "The period specified that the state must provide alternative accommodation/land, could have serious cost implications for the state.",
+                      "mechanism":  "Should the courts be lenient regarding the period in question, the state will require additional funding to that currently expended on this activity.",
+                      "method":  "fiscal"
+                  },
+                  {
+                      "provision":  "P3",
+                      "claim":  "Municipalities, in general, do not have the capacity to undertake the additional task of initiating legal action.",
+                      "mechanism":  "Municipalities, in general, perform poorly due to a combination of, amongst others, a lack of resources, expertise and commitment, and corruption. There is no expectation, given their current situation, that municipalities will be successful in this new endeavour.",
+                      "method":  "mechanism"
+                  },
+                  {
+                      "provision":  "P8",
+                      "claim":  "Only in the case of municipalities owning land, must mediation be undertaken.",
+                      "mechanism":  "Mediation has the potential to lower the cost involved in litigation substantially and thus makes economic sense. But why is it only a ‘must’ when municipalities are involved?",
+                      "method":  "identification"
+                  }
+              ]
+}

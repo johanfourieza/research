@@ -1,0 +1,70 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3.3.3, p.34: skilled worker visa 'would allow South African employers across industries to sponsor foreign workers for the duration of their employment contract, which workers could renew through the sponsoring employer... Workers who opt not to renew, or who fail to successfully renew their visas, would be required to depart South Africa.'",
+      "provision": "Foreign workers may hold a work visa only for the duration of an employment contract with a sponsoring employer, and must renew through that employer by demonstrating continuous employment; those who fail to renew must leave the country.",
+      "method": "incentives",
+      "claim": "Tying visa validity and renewal to a single sponsoring employer creates monopsony power that suppresses wages and mobility for sponsored foreign workers, even though the policy elsewhere tries to mitigate this for permanent residency.",
+      "mechanism": "When a worker's legal right to remain depends on continuous employment with a named sponsor, the cost of quitting or being dismissed rises to include deportation, which sharply lowers the worker's reservation wage and bargaining power. Employers internalise this and can pay below the competitive wage, extract longer hours, or suppress complaints, because the outside option for the worker is exit from the country. The policy partially recognises this by allowing self-sponsored permanent residence applications after renewal, but during the initial contract and renewal cycles the tie remains binding.",
+      "evidence": [
+        {
+          "citation": "Naidu, Nyarko and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy 124(6).",
+          "supports": "Shows that employer-tied visa regimes give firms monopsony power and that relaxing the tie raised migrant wages, directly demonstrating the wage-suppression mechanism of employer-sponsored visas."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A trade or growth economist might argue that employer sponsorship is administratively necessary to verify genuine job offers and prevent fraudulent entry, and that the self-sponsorship pathway to permanent residence adequately limits the duration of tied dependence. The competing view holds that the efficiency gains from verified matching outweigh transitional monopsony costs.",
+      "direction": "The provision does too much tying of legal status to a single employer during the temporary phase, and too little to guarantee portability of the visa between employers within the sponsored period."
+    },
+    {
+      "provision_anchor": "Section 1.1.4, p.11: 'legislative amendments will be made to enable the financial sector and the South African Revenue Service (SARS) to bank and tax all immigrants in the country without regard to immigration status.' Also Section 3.4.7, p.51 on issuing Section 22 visas 'in line with the applicant's needs' restricting work rights.",
+      "provision": "Immigrants will be banked and taxed regardless of immigration status, while asylum seekers will receive work authorisation only where they demonstrate they are seeking employment, with study or business activity excluded from a work-oriented permit.",
+      "method": "incentives",
+      "claim": "Restricting asylum seekers to a single permitted economic activity while simultaneously taxing all immigrants regardless of status may push labour into informal and untaxed work, undermining both the revenue and integration objectives.",
+      "mechanism": "Labour supply responds to the legal channels available: if a permit authorises work but not self-employment or study, workers whose best opportunity is informal trading or micro-enterprise will either operate outside the permit conditions or move into the informal economy. Formal tax registration is more likely when legal formal-sector participation is permitted; narrowing authorised activities raises the share of economic activity that is unrecorded, working against the stated aim of banking and taxing all immigrants.",
+      "evidence": [
+        {
+          "citation": "Minister of Home Affairs v Watchenuka 2004 (4) SA 326 (SCA), cited within the policy at Section 3.4.1, p.46.",
+          "supports": "Establishes that the right to work is central to asylum seekers' means of survival; restricting authorised activity types pushes those without matching work toward informal survival strategies."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance economist might argue that activity-specific permits improve compliance monitoring and that taxing all residents broadens the base regardless of the permit design. The competing view is that the formalisation gains from universal tax registration dominate the marginal informality induced by activity restrictions.",
+      "direction": "The provision does too much in narrowing authorised economic activity for asylum seekers, and too little to align legal work channels with the informalisation risk that universal taxation is meant to reduce."
+    },
+    {
+      "provision_anchor": "Section 3.3.4.1, p.37: 'A quota and window period-based system will be introduced to regulate the number of PR approvals annually' and Section 1.1.2, p.11: 'Introduction of a quota and annual window period for time-bound applications... for economic pathways to citizenship.'",
+      "provision": "The number of permanent residency and citizenship approvals will be capped by an annual quota with a fixed application window period, set periodically by the department in consultation with other government bodies.",
+      "method": "mechanism",
+      "claim": "Fixed annual quotas combined with narrow application windows can create rationing distortions and queuing that deter high-skill applicants whose employment decisions are time-sensitive.",
+      "mechanism": "Skilled workers and investors face outside options in competing destination countries and make location decisions on a short horizon tied to job offers. A binding quota with a discrete application window introduces a lottery-like uncertainty and waiting cost into the residency decision, raising the expected time to secure status. Because the most mobile and marketable workers have the lowest tolerance for such uncertainty, quota rationing can adversely select the applicant pool, retaining lower-mobility applicants and deterring precisely the high-value migrants the policy seeks to attract.",
+      "evidence": [
+        {
+          "citation": "Papademetriou, D.G. and Hooper, K. (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute.",
+          "supports": "Documents that rigid supply-side selection caps and processing delays reduce responsiveness to labour demand and can deter high-demand skilled applicants relative to demand-driven systems."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A political economy or public administration specialist might argue quotas are needed to align intake with absorptive capacity and public services, and that predictability of the quota (which the policy stresses) offsets the queuing cost. The competing view holds that capacity management justifies caps despite the selection distortion.",
+      "direction": "The provision does too much quantity rationing through fixed caps and windows, and too little to guarantee fast throughput for time-sensitive high-skill applicants who face competing offers abroad."
+    },
+    {
+      "provision_anchor": "Section 3.3.1, p.31: general work visa requires 'a certificate from DEL confirming that despite a diligent search, the prospective employer has been unable to find a suitable citizen or permanent resident'; and Section 3.3.3.3, p.34 consolidating critical skills and general work visas into a PBS-adjudicated skilled worker visa.",
+      "provision": "Employers seeking to hire foreign workers must satisfy a labour-market test administered by the labour department confirming no suitable citizen or resident could be found, with these categories to be consolidated into a single points-adjudicated visa.",
+      "method": "opportunity",
+      "claim": "Labour-market-test certification requirements impose large administrative delay costs that the policy's own data show collapsed general work visa uptake, diverting demand toward substitute visa channels rather than eliminating the underlying labour need.",
+      "mechanism": "A binding labour-market test raises the fixed cost and time of a compliant hire, so employers substitute toward lower-friction channels rather than forgoing the worker. The policy's own figures show general work visas fell from 10 percent to 1 percent of issuances after the certificate requirement, while spousal 11(6) and relative's visas rose sharply, indicating that the constraint displaced rather than reduced foreign labour demand. This substitution defeats the labour-protection purpose while adding deadweight administrative cost and channeling workers into visas with weaker labour-market matching.",
+      "evidence": [
+        {
+          "citation": "Draft Revised White Paper on CIRP (2025), Section 3.3.1, p.31, DHA administrative visa issuance statistics 2014-2016 versus 2018-2020 and April 2021-March 2025 section 11(6) versus work-visa application counts.",
+          "supports": "The policy's own data show general work visa share fell to 1 percent while section 11(6) applications reached 122,304 against 18,320 general work applications, evidencing channel substitution under the certification burden."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist favouring labour-market protection would argue the certificate requirement legitimately protects resident workers from displacement and that the observed substitution reflects abuse to be closed, not a reason to loosen testing. The competing view holds displacement protection justifies the friction.",
+      "direction": "The prior labour-market-test design does too much gatekeeping friction on the direct work-visa channel, and the consolidation risks doing too little to prevent the same substitution unless the points system is genuinely lower-cost to use."
+    }
+  ]
+}

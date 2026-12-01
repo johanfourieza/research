@@ -1,0 +1,60 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 13(1)(a) and section 10(1)(p) of the Act, page 14: the Board must cooperate with organs of state to achieve universal access 'related to the Fund's role as single purchaser and single payer of health care services'.",
+      "provision": "A governing board must operate a national fund that acts as the single buyer and single payer of all covered health care services, medicines and health goods, coordinating with government bodies on the strategic purchasing and pricing of those services.",
+      "method": "strategic",
+      "claim": "Concentrating all purchasing of covered health services in a single national buyer creates a monopsony whose pricing decisions can drive provider exit and reduce supply, and whose governance provides no structural check against the exercise of that buyer power.",
+      "mechanism": "A single buyer facing many providers can set reimbursement below the level a competitive purchaser would pay, extracting surplus from providers in the short run. Where administered prices fall below providers' marginal cost or reservation returns, providers exit, reduce capacity, or decline to contract, so the monopsony that lowers unit prices can also contract the quantity and quality of care supplied. The governance regulations create the buyer and its pricing committees but contain no mechanism obliging the buyer to test its administered prices against supply response, so the dynamic risk of provider withdrawal is unaddressed at the design stage.",
+      "evidence": [
+        {
+          "citation": "Gaynor, Ho and Town (2015), 'The Industrial Organization of Health-Care Markets', Journal of Economic Literature 53(2): 235-284.",
+          "supports": "Surveys evidence that buyer concentration and administered pricing affect provider entry, exit and supply in health care markets, and that monopsony power has ambiguous welfare effects depending on the elasticity of provider supply."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists and public finance specialists would argue that a single-payer monopsony is precisely the tool used to counter provider and pharmaceutical market power and to secure lower prices for the public, as in several national systems; on this view concentrated buying is a feature, not a defect. The competition concern is strongest where provider supply is elastic and where the buyer sets prices administratively rather than through negotiation, and weakest where providers earn rents that the buyer can safely compress.",
+      "direction": "The governance design does too little to constrain the downside of concentrated buyer power: it establishes the single-buyer structure and its pricing organs without any provision requiring monitoring of provider exit, supply adequacy, or price-cost tests."
+    },
+    {
+      "provision_anchor": "Regulation 20(1) and 21, pages 20-22: Benefits Advisory Committee and Health Care Benefits Pricing Committee of 16 to 24 members each, with nominees identified by 'Statutory Health Professions Councils, actuarial associations, the South African Institute of Chartered Accountants' and 'health professional associations' (reg 4(2)(b)); decisions incorporated into Benefit or Pricing databases (reg 25(7)).",
+      "provision": "Committees of sixteen to twenty-four members set the covered benefits and the prices paid for health services, and their members are drawn substantially from professional associations and health professional organisations nominated by industry bodies; their decisions, once approved, become the binding benefit and pricing schedule.",
+      "method": "incentives",
+      "claim": "Populating the bodies that fix covered benefits and reimbursement prices with nominees from provider and professional associations creates a channel for regulatory capture in which those setting prices have a direct financial interest in the levels chosen.",
+      "mechanism": "Prices and benefit definitions determine the revenue of the very professional groups from which committee members are drawn, so members have an incentive to favour benefit scopes and reimbursement levels that raise provider incomes. When an industry's own associations nominate those who set the industry's prices, the decision body internalises producer rather than consumer interests, and disclosure-of-interest forms mitigate but do not eliminate this bias because the entire nominee pool shares the aligned interest. The result can be systematically higher administered prices or benefit definitions skewed toward well-represented specialties.",
+      "evidence": [
+        {
+          "citation": "Stigler (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+          "supports": "Establishes the mechanism by which regulated industries capture the bodies that set the terms of their own regulation, so that regulation tends to serve producer interests."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in mechanism design and health economics would counter that clinical and actuarial pricing genuinely requires the technical expertise held only by practising professionals, so excluding them would impair the quality of pricing decisions more than any capture risk it removes. The competing view holds that conflict-of-interest disclosure, fiduciary duties equivalent to Companies Act director standards, and ministerial approval of committee decisions are adequate safeguards against capture.",
+      "direction": "The composition rules do too little to balance producer representation with independent or payer-side expertise on the bodies that set benefits and prices, tilting the nominee pool toward parties with a financial stake in the outcome."
+    },
+    {
+      "provision_anchor": "Regulation 4(3)(a)(iii)-(iv) and eligibility rule, pages 6-7: nominees must meet stated 'education qualifications' and 'membership of professional bodies' and be 'nominated by no fewer than five natural or juristic persons'; Advisory Committee nominees identified only by named entities under reg 2(1) via reg 21(1).",
+      "provision": "To be considered for the board or the benefit and pricing committees, a candidate must hold specified qualifications, hold membership of professional bodies, and secure nomination by at least five persons or be identified by a fixed list of named professional and statutory bodies.",
+      "method": "mechanism",
+      "claim": "Restricting eligibility to holders of specific professional-body memberships and to nominees identified by a closed list of incumbent institutions raises entry barriers to the governance and price-setting bodies and entrenches the influence of established professional gatekeepers.",
+      "mechanism": "Where the pool of eligible decision-makers is defined by membership of existing professional bodies, those bodies acquire gatekeeping power over who may sit on the price-setting committees, which is itself a valuable position that incumbents can use to exclude entrants or dissenters. A closed list of nominating institutions narrows the diversity of viewpoints and forecloses independent or challenger candidates who lack the requisite affiliation, reducing contestability of the pricing and benefit decisions over time. This mechanism can perpetuate the preferences of established interests across successive appointment rounds.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public administration and mechanism-design specialists would argue that professional-body membership and institutional nomination are standard, low-cost screens for competence and probity in appointing technical committees, and that the alternative of open nomination would flood the process with unqualified or strategic candidates. On this view the eligibility screens improve decision quality more than they restrict contestability.",
+      "direction": "The eligibility and nomination rules do too much screening through incumbent professional gatekeepers relative to what competence verification requires, narrowing the field of candidates for the price-setting bodies."
+    },
+    {
+      "provision_anchor": "Regulation 11(3)(c)-(d) and 23(1)(b)-(c), pages 12-13 and 23-24: disclosure of related-person financial interests and prohibition of gifts above a nominal value, with fiduciary duty 'in the best interests of the Fund and its users'.",
+      "provision": "Members of the governing board and of the benefit and pricing committees must disclose financial interests of themselves and related persons, are prohibited from accepting gifts above a nominal value, and owe a fiduciary duty to act in the best interests of the fund and its users.",
+      "method": "mechanism",
+      "claim": "Disclosure and gift rules address individual side-payments but do not detect or deter coordinated conduct among the professional interests represented across the price-setting committees, leaving the risk of collusive influence on administered prices unaddressed.",
+      "mechanism": "Conflict-of-interest instruments target the conduct of a single member whose personal holdings bias a vote, but the more consequential competition risk in an administered-pricing body is coordination among providers who benefit collectively from higher reimbursement, which disclosure of individual interests does not reveal. Because administered prices are common knowledge and apply to all providers in a category, a committee dominated by aligned professional interests can raise prices industry-wide without any member breaching a personal-disclosure rule. The safeguards are therefore mismatched to the collusion risk the single-payer structure creates.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Governance and public finance specialists would argue that ministerial approval of committee decisions, publication of pricing directives, and standard fiduciary duties provide sufficient external discipline, and that treating a statutory pricing committee as a potential cartel misreads a public-interest body as a private conspiracy. They would add that transparency of administered prices is a virtue for accountability even if it also makes coordination visible.",
+      "direction": "The integrity provisions do too little against collective or coordinated producer influence on administered prices, concentrating instead on individual conflicts of interest that are a smaller share of the competition risk."
+    }
+  ]
+}

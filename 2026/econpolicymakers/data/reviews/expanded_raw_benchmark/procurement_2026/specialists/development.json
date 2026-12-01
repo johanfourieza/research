@@ -1,0 +1,97 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 57(1)-(4), p.58-59, read with Annexure 2, p.90: set-aside enterprises 'must be 100% owned by members of the relevant identified category of persons'; 'Bids not meeting these ownership and eligibility requirements must be disqualified.' Annexure 2 lists set-aside targets including 'Small enterprises owned by black women 12%', 'military veterans 2%', etc.",
+      "provision": "Enterprises competing for contracts reserved for a designated group must be wholly (100 percent) owned by members of that group, and public bodies must reserve stated minimum percentages of their annual procurement budget for each of a long list of categories such as black women, people with disabilities, and military veterans. Any bid that does not meet the ownership condition must be rejected.",
+      "method": "incentives",
+      "claim": "A strict 100 percent ownership rule combined with narrow category targets creates strong incentives for fronting and shell arrangements rather than genuine enterprise participation, undermining the transformation objective the targets are meant to serve.",
+      "mechanism": "When eligibility depends on a bright-line ownership threshold that confers large rents (a reserved contract), the rational response of firms that fall just short is to construct nominal ownership arrangements that satisfy the letter of the rule while real control and profits remain elsewhere. This is the classic incentive problem of targeting by an easily manipulable proxy: the harder the eligibility line and the larger the prize, the greater the payoff to misrepresentation. State capacity to verify beneficial ownership across thousands of small contracts is limited, so the observable compliance rate will overstate genuine participation by the intended beneficiaries.",
+      "evidence": [
+        {
+          "citation": "Camdessus-style targeting literature; specifically, Baldwin & Robert-Nicoud on rent-seeking and Kanbur (2009), 'Conceptualising Informality: Regulation and Enforcement', Indian Journal of Labour Economics.",
+          "supports": "Establishes that eligibility thresholds attached to rents generate evasion and misclassification when enforcement capacity is weak."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Specialists in industrial policy and transformation would argue that fronting is an enforcement problem to be solved by beneficial-ownership verification (which the regulations do require in Regulation 5 and 44), not a reason to weaken ownership thresholds; they would also note that a lower threshold dilutes the transfer to intended beneficiaries. The disagreement is empirical: whether verification capacity can rise fast enough to make the strict rule bind on real ownership rather than nominal ownership.",
+      "direction": "The provision does too much precision on the ownership proxy (a 100 percent bright line across many fine-grained categories) relative to the state's demonstrated capacity to verify beneficial ownership, pushing effort toward nominal compliance."
+    },
+    {
+      "provision_anchor": "Regulation 56(2), p.57-58: set-aside applies where 'the estimated value of the contract or unbundled portion specifically apportioned for set-asides does not exceed R20 million' and 'there are at least three potential qualifying suppliers'; Regulation 56(4), p.58: 'A procuring institution must specify a minimum contract value for set-asides ... that does not exceed R30 000.'",
+      "provision": "Contracts (or portions of them) worth up to R20 million must be reserved for designated small and disadvantaged suppliers where at least three qualifying suppliers exist, and public bodies may set a floor as low as R30 000 below which set-asides need not apply.",
+      "method": "incidence",
+      "claim": "Reserving contracts up to R20 million for wholly group-owned small suppliers concentrates benefits on the subset of the disadvantaged who already own registrable, bid-capable enterprises, which may be a relatively advantaged group within the target population.",
+      "mechanism": "Distributional incidence depends on who can actually meet registration, tax, and delivery requirements at the R20 million scale. The truly poor and informal operate below the formal registration and bonding thresholds required to bid at all; the enterprises that capture reserved contracts of this size are more likely to be established, urban, and comparatively capitalised. The transfer embedded in the set-aside therefore accrues disproportionately to the upper tail of the target distribution rather than to the poorest, a within-group regressivity that raw headline targets obscure.",
+      "evidence": [
+        {
+          "citation": "Coady, Grosh & Hoddinott (2004), 'Targeting of Transfers in Developing Countries: Review of Lessons and Experience', World Bank.",
+          "supports": "Documents that targeting instruments frequently exhibit within-group leakage toward the better-off among the eligible when eligibility requires assets or formal capacity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development economists focused on firm growth would counter that supporting emerging suppliers at meaningful contract scale is precisely how firms graduate and create jobs, so channeling to bid-capable SMEs is a feature, not a leakage; the poorest are better reached by cash transfers than by procurement. The disagreement is about whether procurement should be a poverty instrument at all.",
+      "direction": "The provision does too little to ensure incidence reaches the lower tail of the target population, because the eligible unit (a registrable enterprise able to deliver contracts up to R20 million) screens out the informal and poorest."
+    },
+    {
+      "provision_anchor": "Regulation 25(3), p.28: 'A 70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c)' [capability/capacity, functionality/technical, preference]; Annexure 1, item 2.6, p.89: bidders failing the minimum threshold 'must be disqualified.'",
+      "provision": "Bidders must score at least 70 percent on each of three separate evaluation categories — capability and capacity, functionality and technical, and preference — and failing any single one of these thresholds results in automatic disqualification regardless of overall score or price.",
+      "method": "incentives",
+      "claim": "Requiring a 70 percent pass on capability and functionality as gating thresholds systematically excludes new entrants and emerging suppliers who lack track record, contradicting the stated goal of not limiting new entrants.",
+      "mechanism": "Capability and capacity criteria reward prior organisational experience and performance record, which by construction new and emerging suppliers do not have. A hard 70 percent gate on each such category means an inexperienced but low-cost, otherwise-capable entrant is filtered out before price is even considered. This raises effective barriers to entry, reduces the pool of bidders over time, and can entrench incumbents — the opposite of building a competitive supply base and reducing informality-to-formality transitions.",
+      "evidence": [
+        {
+          "citation": "Regulation 24(2), p.27, which itself warns criteria 'may not limit new entrants or emerging suppliers'; and general auction/procurement design literature, e.g. Bulow & Klemperer (1996), 'Auctions Versus Negotiations', American Economic Review, on the value of additional bidders.",
+          "supports": "Bulow-Klemperer shows one additional serious bidder can outweigh optimal mechanism tuning; the regulation's own clause signals awareness that capability gates can exclude entrants."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and quality-assurance specialists would argue that capability gates prevent failed delivery and the fiscal waste of awarding to firms that cannot perform, and that the caveat in Regulation 24(2) provides a safety valve. The competing view is that delivery failure by underqualified entrants is more costly than lost competition.",
+      "direction": "The provision does too much gatekeeping on unproven capability (a hard per-category 70 percent pass) and too little to accommodate the entrants the policy elsewhere says it wants to protect."
+    },
+    {
+      "provision_anchor": "Regulation 5(2), p.12: 'A prospective supplier must self-register on the prospective supplier database ... before it can submit a bid'; Regulation 5(3), p.12 requires identity, industry classification, bank, accreditation, and beneficial-ownership information; Regulation 65(1)(b), p.64-65 requires subcontractors to be 'listed on the supplier database'.",
+      "provision": "No supplier may submit any bid, and no firm may be used as a subcontractor under an empowerment condition, unless it has first self-registered on a central supplier database and supplied identity, banking, accreditation, and beneficial-ownership details.",
+      "method": "mechanism",
+      "claim": "A mandatory pre-registration gate with substantial documentary requirements is a fixed compliance cost that excludes informal and micro-enterprises, working against the policy's own set-aside and subcontracting objectives.",
+      "mechanism": "Registration and documentation impose a fixed cost independent of contract size, which bears disproportionately on informal and micro-suppliers with limited administrative capacity and no formal accounting or accreditation records. Because the same enterprises are the intended beneficiaries of set-asides and mandatory subcontracting, a hard registration gate erects an entry barrier precisely for the group the policy seeks to include. The result is a mechanism-design tension: the redistributive instruments require participation from firms the eligibility gate filters out.",
+      "evidence": [
+        {
+          "citation": "De Soto (1989), 'The Other Path'; and Bruhn & McKenzie (2014), 'Entry Regulation and the Formalization of Microenterprises in Developing Countries', World Bank Research Observer.",
+          "supports": "Documents that fixed registration and formalisation costs suppress participation by informal microenterprises and that take-up of formalisation is low when compliance costs are non-trivial."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Anti-corruption and integrity specialists would argue centralised registration with beneficial-ownership disclosure is indispensable for excluding debarred and conflicted suppliers, and that the fixed cost is justified by fraud reduction. The disagreement is about the relative weight of inclusion versus integrity.",
+      "direction": "The provision does too little to lower the fixed compliance cost of participation for informal and micro-suppliers, imposing a uniform registration burden that scales poorly to very small contracts."
+    },
+    {
+      "provision_anchor": "Regulation 56(6), p.58, 59(4), 62(4): if no qualifying bids received, the institution 'must cancel the bid and readvertise it with no change to its specifications' for another category, or omit preference measures only after 'all reasonable efforts have been made' and a report is submitted.",
+      "provision": "When a reserved bid attracts no qualifying suppliers, the public body must cancel and re-advertise the contract without altering the specifications, cycling through alternative designated categories before it may drop the preference requirement, subject to reporting.",
+      "method": "opportunity",
+      "claim": "Mandatory cancel-and-readvertise cycles when set-asides fail impose delay and administrative cost on service delivery, with the opportunity cost falling on the beneficiaries of the underlying good or service.",
+      "mechanism": "Each failed set-aside triggers a compulsory re-advertisement cycle before an open award is permitted, adding weeks or months to procurement lead times. The opportunity cost is the delayed delivery of the infrastructure, goods, or services the contract was meant to provide, which in a development context often means delayed clinics, water, or school inputs. This cost is borne by end-user populations, who may overlap with but are not identical to the enterprise beneficiaries of the set-aside, so the policy trades service-delivery timeliness for supplier-side transformation.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Transformation-focused analysts would argue the delay cost is modest and temporary, and that tolerating open awards too readily would hollow out the set-aside regime by making 'no qualifying bidder' an easy exit. The disagreement turns on how binding the delay is in practice and how often set-asides fail.",
+      "direction": "The provision does too much procedural rigidity (mandatory readvertisement with unchanged specifications) relative to the service-delivery cost of delay, offering too little flexibility to weigh time-sensitivity of the underlying need."
+    },
+    {
+      "provision_anchor": "Regulation 73(1)-(3) and Annexure 6 item 2, p.101: competency requirements for officials, compulsory courses, and a transitional rule permitting adjudication participation until courses 'developed and conducted', provided the accounting officer is 'satisfied' the member has sufficient knowledge.",
+      "provision": "Officials involved in procurement must meet competency requirements and complete compulsory courses before performing procurement functions, but until those courses exist, committee members may still adjudicate bids if their accounting officer judges them sufficiently skilled.",
+      "method": "identification",
+      "claim": "The regulations impose an extensive competency and gateway-review apparatus without any evidence that the required state capacity exists or can be built, and the open-ended transitional waiver signals that the binding constraint is unaddressed.",
+      "mechanism": "The regulations layer on independent gateway reviews, multidisciplinary panels, probity committees, quarterly risk registers, and competency dictionaries — each requiring scarce specialist personnel. In a setting where the transitional arrangement itself concedes 'uneven competencies of officials', the credible risk is that mandated procedures exist on paper but not in practice, producing either non-compliance or the diversion of scarce skilled staff from delivery to process. There is no impact evaluation cited establishing that such controls reduce corruption or improve value for money net of their capacity cost, so the causal case for the added machinery rests on assertion rather than evidence.",
+      "evidence": [
+        {
+          "citation": "Andrews, Pritchett & Woolcock (2017), 'Building State Capability: Evidence, Analysis, Action', Oxford University Press.",
+          "supports": "Documents 'isomorphic mimicry' whereby reforms adopt the form of best-practice controls without the underlying capacity to implement them, so mandated procedures fail to produce intended outcomes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Governance and public-financial-management specialists would argue that establishing the legal architecture is a necessary precondition even if capacity lags, and that gateway reviews demonstrably caught irregularities in comparable regimes. The disagreement is whether formal controls without capacity are better than nothing or actively harmful by creating false assurance and paralysis.",
+      "direction": "The provision does too much control architecture relative to demonstrated implementation capacity, and provides too little credible evidence that the mandated procedures deliver value for money net of the skilled-staff resources they consume."
+    }
+  ]
+}

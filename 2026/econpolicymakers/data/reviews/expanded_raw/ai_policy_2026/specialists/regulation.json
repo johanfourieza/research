@@ -1,0 +1,74 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.6(c) and 4.7, pp. 26-27: 'AI Regulatory Authority: To monitor compliance, perform audits, and issue certifications'; plus 4.6(a) National AI Commission, 4.6(b) AI Ethics Board, 4.6(f) National AI Safety Institute, 4.6(d) AI Ombudsperson, and 4.7 'National AI Regulatory Forum ... will bring together ICASA, the Information Regulator, Competition Commission, SARB, FSCA, CSIR, and DTIC'.",
+      "provision": "The policy creates several new national bodies to govern artificial intelligence, including a coordinating commission, an ethics board, a regulatory authority that issues certifications and conducts audits, a safety institute, and an ombudsperson, while also assigning overlapping oversight roles to existing sector regulators for communications, data protection, competition and finance. A cross-regulator forum is to coordinate among all of them.",
+      "method": "mechanism",
+      "claim": "Distributing artificial-intelligence oversight across multiple new and existing bodies with overlapping and undefined jurisdictional boundaries creates duplicative compliance obligations and gaps that raise the cost of compliance and weaken accountability.",
+      "mechanism": "When several regulators hold concurrent authority over the same conduct without a clear allocation rule, regulated firms face inconsistent or duplicated requirements, and each regulator can assume another is acting, producing both over-lap and under-coverage. Coordination forums reduce but do not eliminate this because they lack decision rights over member bodies. The resulting uncertainty raises fixed compliance costs disproportionately for smaller developers and startups, the very beneficiaries the policy names.",
+      "evidence": [
+        {
+          "citation": "OECD (2021), 'OECD Regulatory Policy Outlook 2021', OECD Publishing.",
+          "supports": "Documents that fragmented and overlapping regulatory mandates raise administrative burden and compliance cost and reduce regulatory coherence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in innovation policy may argue that a dense institutional architecture signals commitment and builds state capacity, and that redundancy provides useful checks. The competing view holds that for a nascent, resource-constrained regulatory environment, a single lead authority with delegated sector functions minimises fixed institutional cost and jurisdictional dispute.",
+      "direction": "Does too much institution-building relative to the clarity of mandate allocation: it creates more bodies than it assigns non-overlapping powers to."
+    },
+    {
+      "provision_anchor": "Explanatory Note, pp. 2-3: 'the use of open-ended language ... such as \"establish guidelines/standards\"'; and Section 9.4.1.1, pp. 61-62 listing OPTIONS for principles-based regulation, guardrails approach, Just AI approach, and legislation, without selecting among them.",
+      "provision": "The document deliberately leaves core regulatory terms and the choice of regulatory approach open-ended, presenting multiple mutually exclusive regulatory models as unresolved options to be settled later, while stating that guidelines espoused in the policy must be followed.",
+      "method": "strategic",
+      "claim": "Leaving the regulatory approach and key definitions unspecified while asserting binding obligations creates legal and commercial uncertainty that deters irreversible investment and invites strategic delay by regulated parties.",
+      "mechanism": "Investment in artificial-intelligence systems involves sunk costs whose returns depend on the eventual compliance regime; when firms cannot forecast which regime will apply, option value favours waiting rather than committing. Regulated parties also have incentive to lobby during the open period to shape definitions in their favour, and to defer compliance while rules remain contestable. Discretion left this broad shifts risk from the drafter to investors and raises the risk premium on artificial-intelligence projects.",
+      "evidence": [
+        {
+          "citation": "Dixit, A. and Pindyck, R. (1994), 'Investment under Uncertainty', Princeton University Press.",
+          "supports": "Establishes that uncertainty over future policy raises the option value of delaying irreversible investment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Adaptive-regulation scholars argue that open-ended language is appropriate for fast-moving technology and that premature specificity risks locking in obsolete rules; the competing view is that rules provide the predictability firms need to invest, and that the rules-versus-discretion trade-off here tilts too far toward discretion given the stated goal of attracting startups and investment.",
+      "direction": "Does too little to constrain regulatory discretion and specify rules, leaving too much to be determined after the policy takes effect."
+    },
+    {
+      "provision_anchor": "Section 4.6(e) and 9.3.1.1, pp. 26 and 54: 'AI Insurance Superfund: Modelled after the Road Accident Fund, to compensate individuals or entities harmed by AI-driven outcomes ... especially for systems operating in ambiguous decision-making spaces.'",
+      "provision": "A publicly established compensation fund, modelled on the national road accident compensation scheme, would pay individuals or entities harmed by artificial-intelligence outcomes in cases where liability is difficult to attribute.",
+      "method": "fiscal",
+      "claim": "A socialised compensation fund for AI harms creates an open-ended contingent fiscal liability and weakens the incentive of developers and deployers to reduce harm.",
+      "mechanism": "If compensation is paid from a common fund rather than by the party controlling the system, the marginal cost of unsafe design is not borne by the designer, dulling incentives for care (moral hazard). Because AI harm exposure is undefined and potentially large, the fund carries an uncertain and possibly growing liability on the public balance sheet. The cited model has itself accumulated large unfunded liabilities, illustrating the fiscal risk of open-ended statutory compensation schemes.",
+      "evidence": [
+        {
+          "citation": "Auditor-General of South Africa and National Treasury reporting on the Road Accident Fund's accumulated unfunded liability (RAF Annual Reports, 2019-2023).",
+          "supports": "Documents that the model scheme carries very large and growing unfunded liabilities, evidencing the contingent fiscal risk of comparable statutory compensation funds."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Law-and-economics specialists concerned with victim compensation may argue that a fund efficiently pools risk where causation is genuinely untraceable and lowers litigation cost. The competing regulatory-design view is that the fund should be funded by risk-rated levies on deployers so that incentives to prevent harm are preserved, and that a flat socialised fund does too little to internalise harm.",
+      "direction": "Does too much socialising of liability and too little to preserve harm-prevention incentives through risk-based pricing of contributions."
+    },
+    {
+      "provision_anchor": "Section 4.5(a), p. 24: DCDT to 'oversee AI regulatory compliance ... the governance and regulation of AI, as well as the regulation of AI'; combined with 4.5(a) 'facilitate public-private partnerships' and 9.2 pillar on AI for growth, startups and industry promotion.",
+      "provision": "The lead department is simultaneously charged with promoting artificial-intelligence adoption, facilitating public-private partnerships and championing industry growth, and with overseeing regulatory compliance and the regulation of artificial intelligence.",
+      "method": "incentives",
+      "claim": "Vesting both industry-promotion and regulatory-oversight functions in the same body creates a structural conflict of objectives that increases the risk of regulatory capture and lax enforcement.",
+      "mechanism": "A body whose success is measured by adoption and investment has an incentive to relax enforcement that would slow adoption, and its close working relationships with the firms it promotes give those firms privileged influence over rule-making. This combination of promoter and regulator roles is the classic precondition for capture identified in the regulation literature. The effect is systematically weaker enforcement of the safety and fairness obligations the policy also asserts.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Foundational analysis showing regulators tend to be captured by the industries they oversee, especially where their mandate aligns with industry interests."
+        },
+        {
+          "citation": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics, 106(4), 1089-1127.",
+          "supports": "Models how overlapping promotional and regulatory functions increase vulnerability to capture and reduce enforcement stringency."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Some argue that co-location of promotion and regulation improves regulator expertise and industry understanding, which is valuable in a technical field. The competing view from regulatory design is that expertise can be shared without merging objectives, and that separating the promotion mandate from the enforcement mandate better preserves credible enforcement.",
+      "direction": "Does too little to separate the promotional mandate from the enforcement mandate, concentrating conflicting objectives in one department."
+    }
+  ]
+}

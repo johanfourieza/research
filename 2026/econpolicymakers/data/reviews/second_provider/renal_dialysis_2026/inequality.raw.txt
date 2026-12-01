@@ -1,0 +1,68 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "welfare",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14, pages 10–11: Where public dialysis capacity is limited and prioritisation is practised, “preference should be given to patients with a better prognosis” under national clinical guidelines or approved protocols.",
+      "provision": "When a public health establishment lacks sufficient dialysis capacity and prioritises patients, it should give preference to patients assessed as having a better prognosis under nationally approved clinical guidelines or protocols.",
+      "method": "incidence",
+      "claim": "A prognosis-based priority rule may allocate scarce dialysis regressively because socioeconomic disadvantage can itself worsen the clinical indicators used to predict prognosis.",
+      "mechanism": "Lower-income and geographically isolated patients may reach specialist care later and have more untreated comorbidities because they previously faced financial, informational or transport barriers. If those consequences of disadvantage reduce measured prognosis, the allocation rule converts unequal prior access into a lower probability of receiving dialysis. The formally uniform clinical rule can therefore produce unequal benefit incidence even without explicit socioeconomic classification.",
+      "evidence": [
+        {
+          "citation": "Harris, B., Goudge, J., Ataguba, J.E., McIntyre, D., Nxumalo, N., Jikwana, S. and Chersich, M. (2011), “Inequities in access to health care in South Africa,” Journal of Public Health Policy, 32(S1), S102–S123.",
+          "supports": "The study documents socioeconomic and geographic inequalities in South African healthcare access, supporting the mechanism through which disadvantaged patients may enter specialist care later."
+        },
+        {
+          "citation": "Ataguba, J.E. and McIntyre, D. (2012), “Paying for and receiving benefits from health services in South Africa: is the health system equitable?” Health Policy and Planning, 27(Suppl. 1), i35–i45.",
+          "supports": "The benefit-incidence analysis shows that access to and benefits from South African health services are not distributed solely according to healthcare need."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Economists prioritising health maximisation may argue that prognosis is a defensible means of obtaining more survival or health gain from a fixed treatment budget. Others would give weight to severity, fair opportunity or prior disadvantage, while clinical specialists may argue that the referenced national protocols already incorporate relevant equity considerations not stated in the regulations.",
+      "direction": "The provision places too much explicit weight on predicted prognosis and too little explicit weight on how prior disadvantage, medical need or equal opportunity should enter priority setting."
+    },
+    {
+      "provision_anchor": "Regulation 10(1)–(5), pages 8–9: each facility must have an assigned nephrologist, or a credentialed specialist physician where a nephrologist is unavailable; a nephrology nurse specialist must lead nursing; the suggested haemodialysis ratio is one nephrology nurse specialist per five patients; and at least one nephrology clinical technologist must be available at each facility.",
+      "provision": "Every dialysis facility must assign a nephrologist or, where none is available, a suitably credentialed specialist physician; place a nephrology nurse specialist in charge of nursing; and have at least one nephrology clinical technologist available. A nephrology nurse-specialist ratio of one per five haemodialysis patients is also specified.",
+      "method": "genequilibrium",
+      "claim": "Facility-level specialist requirements may reduce dialysis capacity disproportionately in rural and low-volume markets where scarce renal personnel cannot be spread across enough patients.",
+      "mechanism": "A specialist required at each facility is partly a fixed input, so its cost per treatment rises as the number of patients falls. Where the national supply of renal professionals is inelastic, facilities compete for the same personnel rather than collectively creating more staff, potentially drawing workers toward larger urban centres that can offer higher remuneration and fuller utilisation. Closures, delayed entry or higher charges would then fall most heavily on patients with limited ability to travel or purchase private treatment.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical and health-quality economists may argue that minimum staffing prevents adverse events and low-quality entry, and that improved outcomes could be especially valuable to poorer patients who have fewer alternatives after a complication. The distributive result depends on whether providers can share personnel, whether the standards bind in practice, and how quickly specialist training responds.",
+      "direction": "The provisions impose too much facility-specific reliance on scarce specialist inputs without specifying enough flexibility for safe sharing, remote oversight or scale-adjusted compliance in low-volume areas."
+    },
+    {
+      "provision_anchor": "Regulation 16(1)–(4), page 12: an eligible patient or family member may appeal within 10 working days, must “set out clearly the basis for the appeal,” and the chief executive officer must reconvene the Assessment Committee and decide based on that committee’s recommendations.",
+      "provision": "A patient denied access to chronic dialysis, or an eligible family member, may appeal to the institution’s chief executive officer within ten working days and must clearly state the basis of the appeal. The chief executive officer then obtains reasons from and reconvenes the original assessment committee before making an executive decision.",
+      "method": "incentives",
+      "claim": "The appeal procedure may produce unequal effective access because its short deadline and articulation requirement impose greater participation costs on patients with fewer informational and household resources.",
+      "mechanism": "An appeal right affects allocation only when an excluded patient understands the decision, identifies an appealable basis, prepares a representation and meets the deadline. Those steps consume time, literacy, administrative knowledge and family support, all of which are unequally distributed. Consequently, two equally eligible patients may face different probabilities of review, and reliance on the original committee may further reduce the expected return from incurring the appeal cost.",
+      "evidence": [
+        {
+          "citation": "Deshpande, M. and Li, Y. (2019), “Who Is Screened Out? Application Costs and the Targeting of Disability Programs,” American Economic Journal: Economic Policy, 11(4), 213–248.",
+          "supports": "The study shows that procedural and application costs can screen out substantively eligible claimants and alter the targeting of a public programme."
+        },
+        {
+          "citation": "Herd, P. and Moynihan, D.P. (2018), Administrative Burden: Policymaking by Other Means, Russell Sage Foundation.",
+          "supports": "The work synthesises evidence that learning, compliance and psychological costs affect take-up and are often concentrated among people with fewer resources."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A competing view is that a short, reasoned appeal process is necessary because dialysis decisions are time-sensitive and unstructured appeals could delay treatment allocation. Administrative-law specialists may also regard review by the chief executive officer as adequate accountability despite the renewed involvement of the original committee.",
+      "direction": "The procedure places too much of the review burden on excluded patients and families and provides too little protection against socioeconomic differences in the ability to initiate and formulate an appeal."
+    },
+    {
+      "provision_anchor": "Regulation 17(3), page 12, and Regulation 18(1)–(2), page 13: records must report numbers on dialysis, numbers refused and reasons, referrals and transplants, and mortality and morbidity; facilities must also submit “requisite patient data,” but no distributional variables are expressly specified.",
+      "provision": "Dialysis facilities must record patient numbers, refusals and reasons, transplant referrals and completions, morbidity and mortality, and must submit required patient data to the national health authority. The minimum stated dataset does not expressly require socioeconomic, geographic or demographic characteristics for accepted and rejected patients.",
+      "method": "identification",
+      "claim": "The specified information is insufficient to identify whether rationing, appeals and treatment access have unequal incidence across socioeconomic or geographic groups.",
+      "mechanism": "Aggregate counts reveal how many patients were accepted or refused but do not establish whether similarly situated groups experienced different access. Without consistent measures of clinical need alongside socioeconomic and geographic characteristics, analysts cannot distinguish variation in underlying need from variation in selection or service availability. Distributional effects may therefore remain undetected even when all listed reporting duties are satisfied.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Privacy specialists may argue that collecting additional identifiable characteristics raises confidentiality risks, while administrators may regard broader reporting as costly and potentially inaccurate. The open-ended reference to requisite patient data may also permit the national authority to obtain the necessary variables later, although the minimum obligation does not ensure comparable collection.",
+      "direction": "The provisions require too little standardised distributional information to assess whether scarce dialysis services, refusals and appeals are equitably distributed across population groups."
+    }
+  ]
+}

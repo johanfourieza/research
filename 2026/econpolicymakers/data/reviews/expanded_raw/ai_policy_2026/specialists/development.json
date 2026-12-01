@@ -1,0 +1,54 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.6(e) and Section 9.3.1.1, p.28, p.54: 'AI Insurance Superfund: Modelled after the Road Accident Fund, to compensate individuals or entities harmed by AI-driven outcomes... a safety net in cases where liability is difficult to determine.'",
+      "provision": "A state-backed compensation fund would be established to pay individuals or entities harmed by AI-driven decisions in cases where legal liability is hard to establish, modelled on the existing national road-accident compensation scheme.",
+      "method": "fiscal",
+      "claim": "An open-ended fund compensating harms from AI systems with undefined liability creates an uncapped contingent liability on a fiscus with limited administrative capacity, and the chosen model has a documented history of insolvency.",
+      "mechanism": "When a fund promises compensation precisely where liability is ambiguous, it absorbs claims that private insurers would price or refuse, removing the residual-claimant discipline that caps exposure. The reference model, the Road Accident Fund, has run persistent unfunded liabilities in the hundreds of billions of rand, indicating that the design pattern generates open-ended obligations rather than a bounded safety net. Without defined eligibility, caps, and funding sources, the fund transfers diffuse and hard-to-measure AI harms onto the state budget, crowding out other development spending.",
+      "evidence": [
+        {
+          "citation": "Auditor-General of South Africa, annual audit outcomes on the Road Accident Fund; RAF Annual Reports (various years) reporting accumulated unfunded liability exceeding R300 billion.",
+          "supports": "Documents that the named model institution carries a large and growing unfunded liability, evidencing the contingent-liability risk of replicating it."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Law-and-economics scholars may argue a compensation pool improves welfare by pooling unattributable risk and encouraging AI adoption, and that a well-designed levy on AI deployers could fund it actuarially. The concern is not that pooling is wrong in principle but that the drafting specifies no funding mechanism, no cap, and no eligibility test, and anchors itself to an insolvent precedent.",
+      "direction": "Does too much: creates an uncapped state compensation promise without the actuarial funding, eligibility limits, or liability triggers needed to bound fiscal exposure."
+    },
+    {
+      "provision_anchor": "Section 4.6(a)-(g), p.25-28: establishment of a National AI Commission/Office, AI Ethics Board, AI Regulatory Authority, AI Ombudsperson Office, National AI Safety Institute, Integrated AI-Powered Monitoring Centre; Section 4.7, p.26-28: National AI Regulatory Forum coordinating ICASA, Information Regulator, Competition Commission, SARB, FSCA, CSIR, DTIC.",
+      "provision": "Several new national bodies would be created to govern artificial intelligence, including a commission, an ethics board, a regulatory authority, an ombudsperson office, a safety institute, and a monitoring centre, coordinated across numerous existing regulators through a new forum.",
+      "method": "opportunity",
+      "claim": "Standing up six or more new AI-specific institutions simultaneously assumes state administrative capacity that is not evidenced, and the scarce skilled personnel and budget absorbed by institution-building carry a high opportunity cost against direct development delivery.",
+      "mechanism": "Building a functioning regulator requires specialised technical staff, stable funding, and enforcement capacity, all of which are binding constraints in the South African public sector where existing regulators already face capacity shortfalls. Creating multiple overlapping bodies competes for the same thin pool of AI-literate officials, raising the risk of unfilled posts, coordination failure, and institutions that exist on paper but do not function. The resources consumed by governance architecture are diverted from interventions with more direct and measurable development returns, such as connectivity and skills.",
+      "evidence": [
+        {
+          "citation": "Andrews, M., Pritchett, L. & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",
+          "supports": "Documents the pattern of 'isomorphic mimicry' where states adopt the form of best-practice institutions without the function, and argues capacity must be built incrementally rather than through simultaneous institutional proliferation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Governance economists may hold that establishing clear institutional mandates early is a precondition for credible regulation and attracts investment, and that phasing (as the staged 2025-2028 roadmap suggests) mitigates the capacity strain. The competing view is that under severe capacity constraints a single lean coordinating unit outperforms a full institutional suite that risks non-function.",
+      "direction": "Does too much: proliferates new institutions relative to available state capacity, when a leaner sequenced structure would conserve scarce administrative and technical resources."
+    },
+    {
+      "provision_anchor": "Section 4.1(d), p.23: 'Reduction in the digital divide through equitable access to AI education, technologies, and services'; Section 9.1.2.1, p.46-47: universal internet as a socio-economic right, last-mile connectivity, AI community centres in underserved regions; Section 4.3(a)-(b), p.22: beneficiaries include 'marginalized and underserved communities'.",
+      "provision": "The stated aim is to reduce the digital divide and extend AI education, connectivity, and services equitably to marginalized and underserved rural communities, framing universal internet access as a socio-economic right.",
+      "method": "incidence",
+      "claim": "Because AI benefits are conditional on prior access to connectivity, devices, electricity, and digital literacy that the poorest lack, interventions layered on top of this technology are likely to accrue disproportionately to already-connected, better-off populations, widening rather than narrowing the gap the policy targets.",
+      "mechanism": "The distributional incidence of a general-purpose technology depends on the distribution of complementary inputs; where those inputs are themselves unequally held, subsidies to the technology are captured by those who can already use it. Rural and informal-sector households facing connectivity, affordability, and electricity constraints cannot convert AI availability into gains, so the initial incidence favours urban, formal, connected users. The policy asserts inclusive outcomes as a goal but does not sequence connectivity and literacy prerequisites ahead of AI-specific spending, so the reach-the-poorest claim rests on assertion rather than a targeting mechanism.",
+      "evidence": [
+        {
+          "citation": "World Bank (2016). World Development Report 2016: Digital Dividends. Washington, DC: World Bank.",
+          "supports": "Documents that digital technology benefits are captured disproportionately by better-off, better-educated, and better-connected groups absent 'analog complements' such as skills and infrastructure, and that divides can widen without them."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Technology-optimists and some development economists argue that AI tools (for example translation into indigenous languages and diagnostic support in underserved clinics) can leapfrog constraints and reach the poor at low marginal cost, and that stated equity priorities plus community hubs address incidence. The competing view is that stated intent and hubs do not guarantee incidence without measured targeting and prior closure of connectivity gaps.",
+      "direction": "Does too little: specifies equity as an outcome without a concrete targeting mechanism or sequencing that would direct benefits to the unconnected poor rather than the already-connected."
+    }
+  ]
+}

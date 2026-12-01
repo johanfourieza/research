@@ -1,0 +1,50 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "micro",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 13 (p.141) and Regulation 37(1)(b) (p.163): survey/inspection 'at intervals not exceeding 12 months'; Regulation 14(1)(a) (p.142) annual dry-dock or slipway hull survey.",
+      "provision": "Every covered vessel must undergo a full internal and external survey by an accredited surveyor at least once every twelve months to renew its safety certificate, and larger vessels must additionally be lifted onto a slipway or into a dry-dock annually for a hull survey, with only narrow exceptions for outboard-engined and certain plastic-hulled craft.",
+      "method": "opportunity",
+      "claim": "A uniform annual survey and haul-out cycle applies the same inspection frequency regardless of vessel risk, imposing recurring compliance costs that may exceed the marginal safety benefit for low-risk, lightly-used small craft.",
+      "mechanism": "Marginal reasoning holds that inspection frequency is efficient where the marginal expected reduction in accident loss equals the marginal cost of inspection, and this equality differs sharply across a fleet ranging from surf skis to commercial fishing vessels. A fixed twelve-month interval for all classes forces high inspection expenditure onto vessels whose annual accident hazard is low, so the resource cost of surveying and hauling out is spent where its marginal safety return is small. Slipway and dry-dock capacity is also scarce, so mandatory annual haul-outs consume slip time that has an opportunity cost in foregone use by vessels where inspection yields more safety.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A safety engineer or risk regulator would argue that hull and equipment condition degrades on a calendar basis irrespective of use, that annual intervals are the international norm, and that condition-based or risk-tiered intervals create information and enforcement problems that outweigh the efficiency loss. The disagreement turns on whether accident hazard is better predicted by time or by usage and risk class.",
+      "direction": "Does too much inspection for low-risk classes: the provision sets a single high inspection frequency rather than scaling the interval to each category's expected accident hazard and usage intensity."
+    },
+    {
+      "provision_anchor": "Regulation 45(1) (p.165) delegation to authorised agencies; Regulation 46 (pp.166-167) External Appointed Surveyor and Examiner; Regulation 6(1)(a) issue of certificate 'after the satisfactory survey' (p.136); Regulation 27 issue of certificates of competence (p.152).",
+      "provision": "A single national maritime authority controls the issue of the safety certificates, certificates of fitness and skipper competence certificates that a vessel must hold to operate, and it may delegate these functions to designated agencies, clubs or externally appointed surveyors and examiners whom it selects.",
+      "method": "mechanism",
+      "claim": "Concentrating certification and the appointment of surveyors and examiners in one authority with discretionary delegation creates a market with restricted supply of accredited assessors, which can raise the price and waiting time for the mandatory certificates above competitive levels.",
+      "mechanism": "Because operation is prohibited without certificates that only the authority or its chosen delegates can issue, demand for certification is inelastic and supply is administratively rationed. Where the number of accredited surveyors, examiners and authorised agencies is set by discretionary appointment rather than by open entry, the assessors face little competitive pressure on price or turnaround, and rents can accrue to incumbents. Bottlenecks in a scarce assessor pool translate directly into deadweight loss as vessels sit idle waiting for surveys and as owners pay above marginal-cost fees.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An industrial-organisation economist might note that safety certification has credence-good features where unrestricted entry of assessors can drive quality down and produce fraudulent certificates, so restricting the assessor pool trades allocative efficiency for verifiable quality. The competing view is that the loss from restricted supply is smaller than the loss from unreliable certification.",
+      "direction": "Does too little to guarantee competitive supply of assessors: the provision leaves the number of accredited surveyors, examiners and agencies to administrative discretion rather than setting transparent open-entry criteria that would discipline certification price and waiting time."
+    },
+    {
+      "provision_anchor": "Regulation 6(4)(c) (p.136): 'The survey lapses upon failure to comply with the period ... and the owner shall be liable for the fees of the lapsed survey.' Regulation 8(4)(b) five-day application window; Regulation 14(9) two-day application window (p.143).",
+      "provision": "If deficiencies found in a survey are not rectified within the period set by the surveyor, the survey lapses and the owner must pay the fees for the lapsed survey again, and applications to extend a certificate must be lodged several days before expiry with no discretion for late applications.",
+      "method": "incentives",
+      "claim": "Charging owners the full survey fee again when a survey lapses, combined with rigid pre-expiry application windows, penalises marginal delays disproportionately and can push owners toward operating on expired certificates rather than re-entering a costly process.",
+      "mechanism": "When the cost of a lapsed survey is the full fee rather than the marginal cost of re-inspecting only the outstanding item, the private cost of a short administrative delay jumps discontinuously, distorting the owner's decision at the margin. Facing a large sunk-fee penalty and a closed extension window, some owners will rationally compare the fine and detection probability for operating without a valid certificate against the cost of full re-survey, weakening compliance rather than strengthening it. The provision thereby misprices the incremental verification actually required.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An enforcement-minded regulator would argue that full re-fee and hard deadlines reduce administrative gaming and give owners a strong incentive to rectify promptly. The disagreement is whether the deterrence gain outweighs the risk of pushing marginal owners into non-compliance and the deadweight loss from over-penalising trivial delay.",
+      "direction": "Does too much penalising of delay: the provision charges a full fresh fee for a lapsed survey rather than pricing only the marginal re-inspection of unrectified items."
+    },
+    {
+      "provision_anchor": "Regulation 2(2) (pp.134-135) compliance timing: equipment, safety management systems and manning effective 'two years after promulgation'; Annexure 2 (pp.216-232) prescribed lists of lifejackets, flares, liferafts, VHF DSC, MF/HF DSC, EPIRB, AIS, NAVTEX and SART equipment.",
+      "provision": "Within two years of the rules taking effect, covered vessels must carry a detailed, prescriptively specified set of safety appliances and radio equipment set out in fixed schedules, including approved liferafts, flare sets, digital selective calling radios, emergency beacons and identification systems, according to vessel category.",
+      "method": "genequilibrium",
+      "claim": "A common compliance deadline requiring simultaneous fleet-wide purchase of highly specified approved equipment creates a demand spike against inelastic short-run supply, likely raising equipment prices and generating shortages that fall hardest on marginal operators.",
+      "mechanism": "When thousands of owners must acquire the same approved appliances by the same date, aggregate demand rises sharply while the supply of type-approved liferafts, DSC radios and beacons and of servicing agents cannot expand instantly, so the market clears through higher prices and queues. This second-order price response is itself a real resource cost that the phased deadline does not internalise, and it can be avoided by staggering compliance dates so that the demand pulse is spread over time. The prescriptive specification of exact approved models further narrows substitution, amplifying the price response relative to a performance-based standard.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A safety regulator would counter that a single firm deadline avoids a prolonged period of mixed compliance and simplifies enforcement, and that suppliers anticipate demand and pre-stock. The competing view is that the transitional price and shortage effects are temporary and outweighed by earlier attainment of a uniformly equipped fleet.",
+      "direction": "Does too much bunching: the provision concentrates equipment demand on a common date and specifies approved items narrowly, rather than staggering deadlines by category or allowing broader performance-equivalent substitutes to dampen the price spike."
+    }
+  ]
+}

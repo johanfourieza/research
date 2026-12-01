@@ -1,0 +1,70 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "crime",
+  "flags": [
+    {
+      "provision_anchor": "Clause 2, proposed section 3(1)(b) and 3(2), page 9: organising, inciting or permitting unlawful occupation becomes an offence punishable by a fine of up to R2,000,000, imprisonment of up to two years, or both.",
+      "provision": "A person who incites, arranges, organises or permits another person to occupy land without the consent of its owner or controller commits an offence, even if no payment is received. A court may impose a fine of up to R2,000,000, imprisonment of up to two years, or both.",
+      "method": "incentives",
+      "claim": "The increase in maximum sanction severity may produce less deterrence than anticipated because it is not accompanied by measures increasing the probability or speed of detecting and prosecuting organisers.",
+      "mechanism": "A prospective offender responds to the expected sanction, which depends on the probability and timing of punishment as well as its statutory maximum. Organisers can operate through informal networks, intermediaries or concealed identities, making detection and attribution difficult. If investigations and prosecutions remain uncommon or slow, a substantially higher maximum fine may have little effect on expected returns while consuming prosecutorial and judicial capacity in contested cases.",
+      "evidence": [
+        {
+          "citation": "Daniel S. Nagin, 2013, \"Deterrence in the Twenty-First Century,\" Crime and Justice, 42(1).",
+          "supports": "The review concludes that the certainty of apprehension has a more consistent deterrent effect than increases in punishment severity."
+        },
+        {
+          "citation": "Aaron Chalfin and Justin McCrary, 2017, \"Criminal Deterrence: A Review of the Literature,\" Journal of Economic Literature, 55(1).",
+          "supports": "The review finds substantial evidence of behavioural responses to enforcement probability and more limited evidence that marginal increases in sentence severity deter crime."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists would argue that the larger statutory maximum is still useful because land occupations can involve high-value property and organised conduct for which the previous penalty was inadequate. They may also contend that visible convictions carrying severe penalties could change beliefs about enforcement even without a separately specified investigative programme.",
+      "direction": "The provision does too much through maximum penalty severity and too little to raise the perceived probability and swiftness of identifying, prosecuting and convicting organisers."
+    },
+    {
+      "provision_anchor": "Clause 1(a), definition of \"alternative accommodation,\" page 7; clause 3(h), proposed section 4(13)-(14), pages 13-14: a court may condition eviction on temporary accommodation or land being made available, but may also evict without requiring state provision.",
+      "provision": "After considering whether relocation land or accommodation can reasonably be made available, a court may require a joined municipality, other state body or landowner to provide it as a condition of eviction. The court may instead order eviction without requiring a municipality or other state body to provide accommodation or land.",
+      "method": "incentives",
+      "claim": "Conditioning some evictions on alternative accommodation may unintentionally increase the expected benefit of unlawful occupation when eligibility and priority relative to other housing applicants are not specified.",
+      "mechanism": "If occupation creates a possibility of obtaining temporary accommodation or relocation land, some households or organisers may treat that possibility as part of the expected payoff from occupation. Organisers can amplify the response by representing occupation as a route into publicly supported accommodation, even though an award remains discretionary. The power to order eviction without accommodation limits the incentive, but uncertain and case-specific outcomes may encourage attempts to obtain the favourable result.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Housing and welfare economists may argue that alternative accommodation primarily prevents severe displacement costs rather than inducing occupation, especially where accommodation is temporary and materially inferior to permanent housing. They may also contend that households facing acute need have few meaningful strategic alternatives and therefore respond weakly to the prospect of accommodation.",
+      "direction": "The provisions create too much potential linkage between unlawful occupation and access to accommodation without specifying eligibility, priority or safeguards against strategic occupation."
+    },
+    {
+      "provision_anchor": "Clause 3(b), proposed section 4(2A), page 11; clause 4(c), proposed section 5(2A), page 15; clause 6(b), proposed section 7(2), page 17: interested state bodies must join eviction proceedings, and a provincial executive council member must appoint a mediator where the municipality controls the land.",
+      "provision": "The relevant provincial human-settlements department, municipality and any other interested state body must become parties to ordinary and urgent eviction proceedings. Where a municipality owns or controls the land, the designated provincial executive council member or nominee must appoint a dispute-resolution specialist to attempt mediation.",
+      "method": "mechanism",
+      "claim": "Mandatory joinder and provincially appointed mediation may reduce the speed and predictability of enforcement if no deadlines, capacity standards or consequence for administrative inaction are specified.",
+      "mechanism": "Each required participant introduces service, representation, scheduling and coordination tasks before a dispute can be resolved. The mediation appointment adds a further administrative dependency whose duration is not bounded in the text. Delays reduce the present value of enforcement to landowners and can strengthen an organiser's bargaining position by allowing an occupation to become larger, more established and more costly to reverse.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Dispute-resolution specialists may argue that early participation by all responsible public bodies can prevent later postponements, improve information and produce settlements faster than contested litigation. The net effect therefore depends on whether provincial and municipal capacity is sufficient and whether mediation substitutes for, rather than merely precedes, litigation.",
+      "direction": "The provisions require too much procedurally unconditional participation while specifying too little about appointment deadlines, sequencing, capacity and continuation when a state body does not act."
+    },
+    {
+      "provision_anchor": "Clause 3(g), proposed section 4(10)(a)-(c), pages 12-13, extended to state-initiated eviction by clause 5(c), proposed section 6(7), page 16: courts may award compensation for structures, improvements, materials or crops, and eviction cannot be executed until ordered compensation is paid or guaranteed.",
+      "provision": "A court ordering eviction may award compensation for improvements, structures, materials or standing crops obtained by one party from another. If compensation is awarded, eviction cannot be executed until payment has been made or guaranteed to the court's satisfaction.",
+      "method": "strategic",
+      "claim": "Making compensation or its guarantee a precondition for executing eviction may encourage occupiers or organisers to create compensable assets that increase the cost and delay of enforcement.",
+      "mechanism": "Once occupants anticipate an eviction dispute, additional structures, improvements or crops may acquire strategic value because they can support a compensation claim or complicate valuation. Even an unsuccessful claim can delay execution when ownership, usefulness, consent or value is contested. The listed judicial factors constrain awards, but the text does not expressly distinguish investments made before and after notice of objection or commencement of proceedings.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Property and development economists may argue that compensation prevents owners from receiving valuable improvements without payment and protects good-faith investment made before occupation became unlawful. Courts can also consider consent, usefulness and hardship, which may be sufficient to reject opportunistic claims.",
+      "direction": "The provision gives too much potential leverage to disputed improvements and specifies too little about the timing or good faith required for an asset to qualify for compensation."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed section 3(1)(a)-(b) and 3(1A), page 9: prohibited conduct includes inciting, arranging, organising or permitting occupation, while consideration includes membership fees, administration costs, services, connection fees and socioeconomic infrastructure, subject to a legal-defence-cost exception.",
+      "provision": "A person may not incite, arrange, organise or permit occupation without the landowner's or controller's consent, whether or not consideration is received. Prohibited consideration includes membership fees, administration and service charges, connection fees and payments for socioeconomic infrastructure, although funds collected solely to oppose eviction proceedings are excluded.",
+      "method": "mechanism",
+      "claim": "The breadth of the offence may displace organising and service provision into less observable channels while deterring some legitimate assistance whose legal boundary is uncertain.",
+      "mechanism": "The terms incite, arrange, organise and permit cover conduct with different relationships to the resulting occupation, while the expanded definition of consideration reaches several activities that may also provide basic services or collective administration. Where participants cannot readily distinguish prohibited organisation from lawful legal, humanitarian or representative assistance, the expected cost of legitimate activity rises. Deliberate organisers can respond by avoiding records and formal payments, making attribution and asset recovery more difficult.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that broad language is necessary because organisers can relabel payments and use nominally social or administrative services to monetise unlawful occupation. They may also expect prosecutorial discretion and proof of the connection to non-consensual occupation to protect legitimate assistance.",
+      "direction": "The provision defines prohibited organising and consideration too broadly relative to the guidance supplied for distinguishing culpable coordination from lawful legal, representative or humanitarian support."
+    }
+  ]
+}

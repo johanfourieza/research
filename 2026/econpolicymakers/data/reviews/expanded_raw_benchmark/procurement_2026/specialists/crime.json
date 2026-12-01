@@ -1,0 +1,94 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "crime",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 83(1), p. 80: debarment periods of five years for paragraphs (a),(b),(e),(h) and ten years for (c),(d),(f),(g); read with Regulation 83(2) permitting reduction 'on good grounds' or revocation, and Regulation 82 debarment register.",
+      "provision": "A body that awards public contracts may bar a supplier from bidding for fixed maximum periods of five or ten years depending on the offence, and may reduce that period 'on good grounds' or revoke it entirely.",
+      "method": "incentives",
+      "claim": "Debarment operates as the principal market-exclusion sanction for procurement misconduct, but its deterrent value depends on the certainty and consistency of application, which the open-ended reduction and revocation discretion undermines.",
+      "mechanism": "In economic models of deterrence, the expected sanction equals the probability of detection multiplied by the severity of the penalty, and rational suppliers discount a nominal ten-year bar by the probability that it will be reduced or revoked. Because each procuring institution issues its own debarment orders and can lower the period 'on good grounds', an offender anticipates negotiation and heterogeneous enforcement rather than a fixed cost, which flattens the deterrent gradient. Fragmented issuing authority also invites the very capture and coercion the regulations elsewhere aim to prevent, since a supplier facing exclusion has strong incentives to pressure the single institution controlling its fate.",
+      "evidence": [
+        {
+          "citation": "Becker, G. (1968) 'Crime and Punishment: An Economic Approach', Journal of Political Economy 76(2).",
+          "supports": "Establishes that deterrence depends on the product of probability and severity of sanction; discretionary reductions lower the expected penalty and weaken deterrence."
+        },
+        {
+          "citation": "Nagin, D. (2013) 'Deterrence in the Twenty-First Century', Crime and Justice 42(1).",
+          "supports": "Evidence that certainty and consistency of punishment deter more effectively than nominal severity, which cuts against discretionary and variable debarment application."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law and proportionality-oriented specialists would defend the discretion as necessary to avoid disproportionate penalties for minor or first-time contraventions and to preserve competition where the supplier base is thin. A competition economist might add that overly rigid long debarments can reduce the number of bidders and raise prices, so some flexibility is efficient. The disagreement is about whether the marginal deterrence lost to discretion exceeds the allocative cost of rigid exclusion.",
+      "direction": "The provision does too little to guarantee sanction certainty: it fixes ceilings but supplies no floor and disperses discretion across institutions, so the expected penalty faced by an offender is diluted and variable."
+    },
+    {
+      "provision_anchor": "Regulation 21, p. 25, esp. 21(2)(d) direct procurement in emergencies; Regulation 14(2)(a) direct procurement in emergencies; Regulation 7(3)(a) RFQ from fewer than three bidders in emergencies. Reporting is ex post: Regulation 21(3)(c) publish post-emergency report within 30 days.",
+      "provision": "In an emergency a body awarding public contracts may procure directly from a single supplier or request quotations from fewer than three bidders, and its only accountability step is to publish a report on the emergency after the award has already been made.",
+      "method": "strategic",
+      "claim": "Emergency provisions that suspend competitive tendering with only ex post reporting create a low-cost, high-value channel that officials and suppliers can strategically exploit by manufacturing or overstating urgency.",
+      "mechanism": "Because the enforcement check occurs only after the contract is awarded and money committed, the sanction for wrongful invocation arrives late and is easily contested, so the expected cost of gaming the emergency route is small relative to the rents available. Suppliers and officials who anticipate weak ex post scrutiny will reclassify routine or foreseeable needs as emergencies to escape the three-quote and open-bidding constraints. The regulations require a 'post-emergency report' but attach no automatic price benchmarking or independent pre-award sign-off, so the strategic incentive to declare emergencies is structurally underpriced.",
+      "evidence": [
+        {
+          "citation": "Bandiera, O., Prat, A. and Valletti, T. (2009) 'Active and Passive Waste in Government Spending: Evidence from a Policy Experiment', American Economic Review 99(4).",
+          "supports": "Documents substantial waste in public procurement and shows discretion-heavy channels are associated with higher prices, supporting the concern that discretion without pre-award checks invites abuse."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Disaster-management and public-finance specialists would argue that genuine emergencies require speed that pre-award review would fatally delay, and that ex post reporting is the only workable control. Some would note South Africa's specific COVID-era experience cuts both ways: it shows both the need for speed and the scale of abuse. The disagreement is whether adding pre-award triggers deters abuse enough to justify the delay cost in true emergencies.",
+      "direction": "The provision does too little enforcement at the point where the incentive to abuse is strongest: it relies on delayed disclosure rather than any real-time or automatic price and eligibility check before the award commits funds."
+    },
+    {
+      "provision_anchor": "Regulation 29(3)-(4), p. 31: scope variations capped at 15% (infrastructure), 10% (consultancy), 20% (other goods and services), but 29(4) allows an accounting officer or authority to approve variations 'in excess of the thresholds ... if there are good grounds'.",
+      "provision": "Contract scope changes are capped at fixed percentages of the original contract value, but the head of the awarding body may approve changes above those caps whenever they judge there to be good grounds.",
+      "method": "strategic",
+      "claim": "Percentage caps on variations that are overridable by the same official who manages the contract create an incentive to win contracts on lowball bids and recover margin through post-award variations, evading the competitive discipline of the original tender.",
+      "mechanism": "When variations can be approved above the cap at the discretion of the awarding authority, the effective ceiling is not binding, and a bidder can rationally underprice to win and then negotiate expansions once locked in as the incumbent. This 'bid low, vary later' strategy transfers the competitive contest from the observable tender price to the unobservable renegotiation stage where fewer eyes and no rival bidders discipline the outcome. The single-approver structure concentrates the decision in a party the supplier can lobby, raising the risk of collusive variation and defeating the deterrent purpose of the caps.",
+      "evidence": [
+        {
+          "citation": "Bajari, P., Houghton, S. and Tadelis, S. (2014) 'Bidding for Incomplete Contracts: An Empirical Analysis of Adaptation Costs', American Economic Review 104(4).",
+          "supports": "Shows bidders anticipate and price adaptation and change orders, and that renegotiation is a systematic channel through which final costs diverge from bid prices."
+        },
+        {
+          "citation": "Guasch, J.L. (2004) 'Granting and Renegotiating Infrastructure Concessions: Doing it Right', World Bank.",
+          "supports": "Documents that a large share of infrastructure concessions are renegotiated shortly after award, often opportunistically, undermining the competitive tender."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Contract-theory and infrastructure specialists would argue that complex projects genuinely require flexibility because contracts are incomplete and rigid caps force inefficient re-tendering. They would say the override is efficient adaptation, not evasion. The disagreement is empirical: what share of over-cap variations reflect genuine unforeseen contingencies versus strategic underbidding, and whether the publication requirement in 29(6) supplies adequate ex post deterrence.",
+      "direction": "The provision does too little to constrain the override: it sets caps but hands the exception to the same official who awarded and manages the contract, so the deterrent ceiling is only as firm as that official's unreviewed judgement."
+    },
+    {
+      "provision_anchor": "Regulation 27(5), p. 30: mandatory security vetting of shortlisted bidders 'must be completed within 30 days, unless it extends the period on good grounds'; 27(2) vetting includes criminal checks, beneficial-ownership verification and financial due diligence. Read with Regulation 44(3)-(5) due diligence by gateway team.",
+      "provision": "A body awarding public contracts must subject shortlisted bidders to criminal, ownership and financial vetting to be completed within thirty days, extendable on good grounds, before any award is made.",
+      "method": "opportunity",
+      "claim": "The vetting mandate imposes a substantial enforcement-capacity burden whose feasibility is unfunded and unbenchmarked, so under capacity constraints the sanction either becomes a paper exercise that deters no one or a bottleneck that delays every award.",
+      "mechanism": "Effective deterrence requires that beneficial-ownership and criminal checks actually detect excluded or compromised bidders, which depends on investigative capacity, data access and skilled personnel that the regulations assume but do not provision. When capacity is scarce, institutions face a binding constraint: the opportunity cost of thorough vetting on one bid is the delay imposed on all others, so rational officials will either rubber-stamp checks (eliminating deterrence) or let the 30-day clock slip via 'good grounds' extensions (eliminating timeliness). Either equilibrium degrades the credibility of the sanction that misconduct will be caught before award.",
+      "evidence": [
+        {
+          "citation": "Nagin, D. (2013) 'Deterrence in the Twenty-First Century', Crime and Justice 42(1).",
+          "supports": "Establishes that perceived certainty of detection, which depends on real enforcement capacity, is the key determinant of deterrence; a nominal check without capacity does not deter."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Anti-corruption and financial-integrity specialists would argue that mandatory beneficial-ownership vetting is a high-value control worth the cost, and that the 30-day standard is disciplining rather than burdensome. Public-administration economists might counter that the binding constraint is skilled personnel, not rules, so the provision demands more than the state can supply. The disagreement is whether the vetting requirement raises or merely relocates the enforcement gap.",
+      "direction": "The provision does too much relative to enforcement capacity: it mandates comprehensive vetting on every shortlisted bidder within a fixed window without resourcing it, inviting either superficial compliance or systematic delay."
+    },
+    {
+      "provision_anchor": "Regulation 48, p. 50, 'Prevention of organised crime and extortion', esp. 48(4)(a) 'report all incidents ... as soon as practically possible to the South African Police Service', read with Regulation 45(2)(b) supplier obligations to report threats and cooperate with law enforcement.",
+      "provision": "Bodies awarding infrastructure contracts and their suppliers must report incidents of extortion, intimidation and collusion to the police and cooperate with law enforcement, with contractual penalties for non-compliance.",
+      "method": "incentives",
+      "claim": "Placing reporting duties on suppliers who are the direct targets of extortion, without protection or credible enforcement response, may suppress rather than surface reporting because the private cost of reporting exceeds the private benefit.",
+      "mechanism": "A supplier facing an extortion racket weighs the expected reprisal from reporting against the expected penalty for concealment, and where organised-crime enforcement is weak the reprisal risk dominates, so the mandatory-report rule shifts liability onto the victim without changing the underlying threat. If the state cannot credibly protect reporting suppliers or convict extorters, the reporting mandate becomes a compliance trap that penalises victims who fail to report while leaving the criminal incentive intact. Deterrence of the extorter requires raising the extorter's expected sanction, not the victim's, so the mechanism is misaligned with the target of deterrence.",
+      "evidence": [
+        {
+          "citation": "Pinotti, P. (2015) 'The Economic Costs of Organised Crime: Evidence from Southern Italy', Economic Journal 125(586).",
+          "supports": "Demonstrates that organised crime imposes large economic costs and persists where enforcement is weak, underlining that victim-side reporting duties alone do not deter entrenched extortion."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Law-enforcement and criminology specialists would argue that mandatory reporting with anonymous channels (which 48(3)(b)(ii) provides) is a necessary information-generating step and that whistleblower mechanisms mitigate reprisal risk. They would say some reporting is better than none. The disagreement is whether the anonymity and escalation channels are sufficient to overcome the victim's reprisal calculus given actual enforcement capacity against construction-sector extortion.",
+      "direction": "The provision does too little to shift the deterrent burden onto offenders and too much onto victims: it compels reporting and cooperation by targets without a commensurate, credible enforcement and protection response that would make reporting the dominant strategy."
+    }
+  ]
+}

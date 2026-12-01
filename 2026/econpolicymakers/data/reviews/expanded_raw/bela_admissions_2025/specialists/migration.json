@@ -1,0 +1,60 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "migration",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 17(1)-(2), pp. 15-16: 'The right to basic education extends to everyone within the boundaries of South Africa, regardless of their nationality and immigration status. Learners without valid documentation are equally entitled to admission to public schools as documented learners...'",
+      "provision": "Children present in the country must be admitted to public schools regardless of nationality or immigration status, and children without valid documentation are entitled to admission on the same basis as documented children provided their parents submit whatever documents are available or a sworn affidavit explaining why documents cannot be provided.",
+      "method": "fiscal",
+      "claim": "Guaranteeing enrolment irrespective of immigration status creates a per-learner public expenditure obligation for a population whose size and inflow are determined outside the education system, generating an uncosted and demand-driven fiscal liability for provincial education budgets.",
+      "mechanism": "Basic-education provision is a largely non-excludable public service financed from general revenue; extending an enforceable admission right to all children within the borders means the fiscal cost scales with the migrant and undocumented child population rather than with any budgeted target. Because school-age migration and asylum flows respond to conditions outside the Department's control, the marginal cost per additional learner (teacher posts, infrastructure, learner-teacher support material) becomes a contingent liability that provincial budgets must absorb ex post. Migrant households also tend to concentrate in specific provinces and urban districts, so the fiscal incidence falls unevenly on those education departments.",
+      "evidence": [
+        {
+          "citation": "Organisation for Economic Co-operation and Development (2013), 'The fiscal impact of immigration in OECD countries', International Migration Outlook 2013, Chapter 3.",
+          "supports": "Documents that the net fiscal position of migrant households depends heavily on the age structure and the cost of publicly provided services such as education, with child-heavy populations raising per-capita education expenditure."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and human-capital economists would counter that educating migrant children is among the highest-return public investments available, since schooling raises the future productivity, tax contribution and earnings of a young population and reduces the fiscal and social costs of an uneducated cohort. On this view the near-term budgetary claim is offset or dominated by the discounted lifetime fiscal contribution, so framing it primarily as a liability understates the intertemporal net benefit.",
+      "direction": "The provision creates an open-ended demand-driven spending commitment while attaching no costing, budget mechanism or intergovernmental funding-flow adjustment to accommodate migrant-driven enrolment, doing too little to make the fiscal liability explicit and provinceable."
+    },
+    {
+      "provision_anchor": "Regulation 14(6)-(7), pp. 14-15: a learner without proof of immunisation or exemption 'will not be permitted on school premises or admitted to the school' and if proof is not submitted within thirty days the principal 'must ... not admit the learner'.",
+      "provision": "A child who cannot show proof of specified immunisations or an approved exemption may not be admitted or allowed on school premises, and if the parent does not supply proof of immunisation or exemption within thirty days the child must not be admitted to the school.",
+      "method": "incidence",
+      "claim": "A hard documentary immunisation barrier falls disproportionately on migrant, refugee and asylum-seeker children whose vaccination records are held abroad or were interrupted by displacement, effectively excluding a subgroup that the enrolment guarantee elsewhere seeks to include.",
+      "mechanism": "Migrant and displaced children are systematically less likely to possess retrievable immunisation records from origin-country or transit health systems, so a documentation-conditioned admission rule imposes its cost most heavily on exactly this population. Unlike the birth-certificate provisions, which allow provisional admission while documents are obtained, the immunisation rule mandates non-admission after thirty days, converting a health objective into an enrolment exclusion whose distributional incidence is concentrated on foreign-born and unaccompanied children. This creates a within-policy inconsistency in which the undocumented-learner right of admission is undercut for those unable to produce health records.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Health economists and public-health specialists would argue the externality justification is strong: unvaccinated entrants raise herd-immunity risk, and free catch-up immunisation is offered, so the burden is temporary and remediable rather than exclusionary. They would contend the thirty-day window plus free primary-health-care access resolves most migrant cases, making the distributional concern small relative to the communicable-disease benefit.",
+      "direction": "The provision does too much in converting a health requirement into a mandatory non-admission trigger without a provisional-admission pathway for children whose records are unavailable due to migration, unlike the parallel treatment of missing birth certificates."
+    },
+    {
+      "provision_anchor": "Regulation 16(7), p. 16-17 and 13(8), p. 12: documents subject to 'reasonable doubt' about authenticity are referred to Home Affairs 'while the learner concerned receives education in the school'; submission of false or misleading documentation 'may result in the rejection of the admission application or the cancellation of admission'.",
+      "provision": "Where a school has reasonable doubt about the authenticity of a foreign learner's documents, it must refer them to the immigration authority for verification while the child continues to attend, and the submission of false or misleading documentation by a parent may lead to rejection or cancellation of the child's admission.",
+      "method": "incentives",
+      "claim": "Routing school-admission documents of foreign nationals to the immigration authority and threatening cancellation for suspect documents raises the effective cost of enrolment for irregular-status families and may deter enrolment despite the formal right to attend.",
+      "mechanism": "Households weigh the benefit of schooling against the perceived risk that contact with school authorities exposes their immigration status to enforcement agencies. When admission documents are forwarded to the immigration authority and admission can be cancelled on document grounds, irregular-status or mixed-status families face an expected cost of detection that can exceed the value they place on immediate schooling, producing enrolment chilling even where the law entitles the child to attend. This behavioural response is a standard consequence of linking a universal service to an enforcement channel, and it undermines the take-up of the very access the regulations grant.",
+      "evidence": [
+        {
+          "citation": "Watson, Tara (2014), 'Inside the Refrigerator: Immigration Enforcement and Chilling Effects in Medicaid Participation', American Economic Journal: Economic Policy 6(3): 313-338.",
+          "supports": "Demonstrates that linking a public service to immigration-enforcement risk reduces take-up of that service among immigrant families and their citizen children (chilling effect), even when eligibility is unchanged."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Institutional and rule-of-law economists would argue verification is necessary to prevent document fraud and trafficking (a concern the regulations themselves invoke), and that allowing the child to remain in school during verification minimises the access cost. They would hold that some enforcement linkage is unavoidable and that the chilling magnitude in this design is limited because attendance is not suspended pending the referral.",
+      "direction": "The provision does too much in creating an enforcement-referral and cancellation channel tied to enrolment for foreign nationals, which risks suppressing take-up more than a firewall between education records and immigration enforcement would."
+    },
+    {
+      "provision_anchor": "Regulation 16(3)(a)-(f) and 16(4)(a)-(d), pp. 15-16: extensive lists of certified foreign birth certificates, passports, identity documents, study/residence permits and refugee or asylum visas 'must be submitted as part of an application for admission'.",
+      "provision": "Applications to admit the children of foreign nationals must include certified copies of a specified set of documents, including the learner's foreign birth certificate, passport or foreign identity document, study or residence permit, and certified copies of the parents' passports and residence, refugee or asylum documents.",
+      "method": "mechanism",
+      "claim": "The lengthy certified-document requirements for foreign learners create administrative access frictions that may bind before the fallback affidavit route in the undocumented-learner provision is reached, weakening the effective admission guarantee for migrant children.",
+      "mechanism": "Access to a service is governed not only by the stated entitlement but by the ordeal cost of the application process; requiring multiple certified foreign-issued documents raises that ordeal cost sharply for displaced and mobile households. Because the certified-document schedule for foreign nationals sits alongside a separate undocumented-learner affidavit route, front-line principals face ambiguity about which pathway applies, and the more demanding list can become the default screen. The result is that documented-but-under-resourced migrant families and asylum seekers with incomplete paperwork encounter higher rejection or delay probabilities than the headline right implies.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Market-design and administrative economists would note that document requirements reduce fraudulent placement, protect against trafficking, and enable accurate grade placement and record-keeping, and that the affidavit fallback plus provisional-admission provisions are designed precisely to absorb incomplete cases. On this view the design already contains the safety valve, so the residual friction is an implementation-training issue rather than a design flaw.",
+      "direction": "The provision does too much documentary screening at the front door for foreign nationals relative to the lighter affidavit pathway available to undocumented learners, creating an access asymmetry that can under-deliver the stated universal admission right."
+    }
+  ]
+}

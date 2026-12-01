@@ -1,0 +1,244 @@
+{
+  "policy_id": "small_vessel_2025",
+  "policy_summary": "The draft regulations replace the 2007 small vessel safety regime under the Merchant Shipping Act, imposing a comprehensive licensing, certification, survey, crewing, training, and equipment regime on commercial and pleasure vessels under 25/100 gross tonnage (including fishing boats, dive boats, passenger ferries, off-port-limit supply launches, jet-skis and inland-water craft). It mandates annual surveys, hull-thickness testing, safety and fitness certificates, prescribed construction standards (per Annexure 1), extensive safety appliances and radio/GMDSS equipment (Annexure 2), certificates of competence and manning matrices, statutory rest-hour limits for seafarers, drug/alcohol rules, and creates offences carrying fines or imprisonment. Economically, it reallocates resources toward compliance capital (equipment retrofits, surveys, training) and administrative capacity in SAMSA, delegates certifying/enforcement functions to authorised agencies and external surveyors/examiners, and shifts risk and cost onto vessel owners, small operators, informal fishers, and recreational users, with two-year phase-ins for equipment and manning.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Core lens: the policy is a prescriptive safety-standards regime with survey/certification cycles, compliance costs, and heavy reliance on 'to the satisfaction of the Authority' discretion versus bright-line rules."
+    },
+    {
+      "subfield": "development",
+      "reason": "Many affected operators are small-scale and informal fishers with low state-capacity reach; targeting, informality, and whether costly compliance drives activity underground are central, and this diverges from the pure safety-standard framing."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Assesses liability rules, the strict-liability offences with due-diligence defences, enforcement-officer powers, and how litigation and sanction design shape owner/skipper compliance incentives."
+    },
+    {
+      "subfield": "io",
+      "reason": "Fixed compliance costs (two-engine rules, GMDSS radio, annual dry-dock surveys) act as entry barriers and scale economies that can consolidate the small-vessel and charter market, reducing competition."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Delegation of certifying and enforcement functions to governing bodies, clubs, and external appointed surveyors raises capture, self-dealing, and rent-extraction risks in implementation; convened to probe who benefits from the delegated regime."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Part IV crewing and Regulation 31 rest-hour limits directly regulate seafarer/fisher working conditions, manning levels, and fatigue, with employment and wage-cost consequences—likely to diverge from IO on where the burden falls."
+    },
+    {
+      "subfield": "environ",
+      "reason": "Sewage (Annex IV), garbage (Annex V), and harmful-substance discharge provisions price and constrain marine pollution externalities; evaluates whether the abatement requirements match the harm."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Provides the baseline cost-benefit and opportunity-cost framing—whether prescribed standards are proportionate to accident-risk reduction and where deadweight loss from over-specification arises."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Regulation 45(1), pp.165-166: delegation to a governing body, or a club or organisation affiliated with a governing body, of functions including issuing and cancelling certificates of competence and certificates of fitness, conducting inspections, determining safe carrying capacity, approving controlled events, and (45(1)(k)) conducting skipper qualification training; Regulation 44(1)-(3), p.165; Regulation 45(4); definition of 'governing body', p.127.",
+      "provision": "The maritime safety regulator may delegate to a national water-sport governing body, or a club or organisation affiliated with it, the power to inspect vessels, issue and cancel the fitness and competence certificates that vessels and operators legally require, determine safe carrying capacity, approve competitive events, and conduct the skipper qualification training on which those certificates depend, with delegation requiring the concurrence of the governing body concerned. That delegated body may therefore both train candidates and certify them, and certifies operators who are also its own members.",
+      "subfields": [
+        "polecon",
+        "regulation",
+        "lawecon"
+      ],
+      "method": "strategic",
+      "claim": "Delegating certification, inspection and training functions to sport governing bodies and their affiliated clubs, which also represent and derive revenue from the operators being certified, creates a self-certification conflict of interest and a structural risk of regulatory capture in which safety standards are set and enforced by parties with an interest in leniency.",
+      "mechanism": "When the entity that certifies and inspects vessels, and that earns revenue from delivering the required training, is the same organisation whose members own and operate those vessels, its financial incentive favours cheap, fast, permissive approval rather than accurate risk screening. The certifier internalises fee revenue and member goodwill but not the full accident externality, which falls on third parties, crew, passengers and rescue services, so it under-invests in stringency and the certificate's informational value as a signal of seaworthiness degrades. Absent strong audit, liability exposure and structural separation of training from certification, the delegated agency competes for members by minimising the burden it imposes, eroding the standard over time.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971). 'The Theory of Economic Regulation.' Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Foundational account of how regulation is captured by the regulated interest when the regulator's constituency is the industry it governs."
+        },
+        {
+          "citation": "Laffont, J.-J. & Tirole, J. (1991). The Politics of Government Decision-Making: A Theory of Regulatory Capture. Quarterly Journal of Economics, 106(4), 1089-1127.",
+          "supports": "Formal analysis of how regulators and delegated bodies aligned with the regulated interest under-enforce and generate biased enforcement and information rents."
+        },
+        {
+          "citation": "Kwak, James, 'Cultural Capture and the Financial Crisis', in Carpenter and Moss (eds.), Preventing Regulatory Capture (Cambridge University Press, 2014)",
+          "supports": "Documents mechanisms by which regulators internalise the objectives of the regulated industry, including through shared personnel and functions, weakening the intended screening function."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-administration, self-regulation or industrial-organisation economist would argue that governing bodies and clubs hold specialised technical knowledge, local information and volunteer monitoring capacity that a central regulator lacks, that co-locating training and certification lowers total compliance cost and expands access where state survey capacity is scarce, and that the retained audit and revocation powers in Regulations 44(3) and 45(4) convert the delegated body into a monitored agent and constitute a sufficient backstop. The competing view holds that these residual powers offset the conflict only if credibly exercised, and that certification placed with bodies whose members it certifies requires mandatory independence, conflict-of-interest rules and a firewall between training and certification.",
+      "direction": "Does too little to insulate the delegated certification and inspection function from the commercial and membership interests of the delegate; it lacks mandatory independence requirements, conflict-of-interest rules, a firewall between training and certification, and published performance metrics tied to the delegation."
+    },
+    {
+      "provision_anchor": "Regulation 2(1)(a) and (c), p.134, read with Reg 4, p.135; Reg 13, p.141; Reg 14(1)(a), p.142; Reg 36, p.162; Reg 37(1)(b), p.163; Annexure 2 (pp.216-232).",
+      "provision": "Every commercial and pleasure vessel used on inland waters, regardless of size, must hold a valid safety certificate or certificate of fitness renewed through a survey at intervals not exceeding twelve months, and must carry and annually service a prescribed schedule of safety and radio equipment. This brings small subsistence, artisanal and low-value recreational craft on dams, lagoons and rivers into a mandatory, fee-bearing certification regime.",
+      "subfields": [
+        "development",
+        "regulation"
+      ],
+      "method": "incidence",
+      "claim": "Extending mandatory, fee-bearing annual certification and a uniform prescribed-equipment schedule to all inland-water vessels regardless of size or value places the largest compliance burden, relative to income and asset value, on the poorest and most informal operators and on the cheapest craft, incentivising exit or informal operation rather than compliance.",
+      "mechanism": "Certification, survey fees, equipment mandates, annual servicing and travel to inspection points are largely fixed costs that do not scale with vessel value or operator income, so the ratio of compliance cost to vessel value or operator income rises sharply as vessel size falls and can approach or exceed one for the smallest craft. For a subsistence fisher or informal ferry operator, this incidence is regressive, and the predictable response is exit from the licensed sector or migration into unrecorded operation, concentrating the cost on low-income households whose livelihoods depend on small craft and shrinking the regulated population that the safety objective depends upon. Annual rather than risk-based intervals amplify the recurring cost without evidence that low-use inland craft deteriorate on a twelve-month cycle.",
+      "evidence": [
+        {
+          "citation": "de Soto, H. (2000). The Mystery of Capital. Basic Books.",
+          "supports": "Documents how fixed formalisation and registration costs disproportionately exclude low-income operators and push activity into informality."
+        },
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F., & Shleifer, A. (2002). 'The Regulation of Entry.' Quarterly Journal of Economics, 117(1), 1-37.",
+          "supports": "Shows that higher fixed regulatory entry and compliance costs are associated with larger informal sectors rather than measurable quality gains, especially where administrative capacity is weak."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A safety, maritime or public-health economist would argue that drowning, vessel-loss and search-and-rescue externalities on inland waters impose large external and fiscal costs, that uniform minimum standards are justified even for small craft because a size-based exemption would leave the highest-fatality craft such as overloaded small ferries unregulated, and that the graduated categories and existing exemptions already scale requirements to risk. The competing view is that the distributional and informality cost is worth bearing because the affected population also bears the mortality risk the rule addresses.",
+      "direction": "Does too much uniform recurring compliance burden at the small-vessel end: it applies a fixed twelve-month survey cycle and a broad equipment schedule uniformly rather than tapering requirements or scaling the interval to each craft's value, usage intensity and expected accident hazard."
+    },
+    {
+      "provision_anchor": "Regulation 45(1), pp.165-166 (concurrence of a governing body, or a club or organisation affiliated with a governing body); Regulation 44(1); definition of 'governing body', p.127 (single national body that publishes rules and certifies coaches and officials).",
+      "provision": "Delegation of inspection, certification and training powers to a private sport governing body, or an affiliated club, can only occur with the concurrence of that governing body, and the eligible governing body is defined as the single national body that certifies coaches and officials for the relevant water sport. Because holding a certificate is a legal precondition to operate, delegated authority tends to flow to and be gated by an incumbent national association whose agreement is required.",
+      "subfields": [
+        "io",
+        "polecon"
+      ],
+      "method": "strategic",
+      "claim": "Vesting mandatory certification and inspection powers in incumbent governing bodies and requiring the concurrence of the single incumbent national body gives that body a veto over rivals, entrenching a single gatekeeper and raising entry barriers for competing training providers, clubs and unaffiliated operators.",
+      "mechanism": "When a certification gateway that every operator must pass through is controlled by an industry body composed of incumbents, and delegation to any other body is conditional on the incumbent's concurrence, the incumbent can set standards, fees or affiliation requirements that favour its members, deny affiliation, and raise rivals' costs. Because holding a certificate is a legal precondition to operate, control of the certificate is control of market access, converting a safety function into a durable market franchise. The dynamic incentive is to expand the scope of activities requiring certification and to resist reciprocal recognition of alternative qualifications, protecting the incumbent's position and associated fee income.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes that regulatory and licensing powers are frequently captured by incumbents and used to restrict entry and raise rents."
+        },
+        {
+          "citation": "Kleiner, M. and Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).",
+          "supports": "Documents that occupational licensing controlled by incumbents restricts entry and raises prices without clear quality gains."
+        },
+        {
+          "citation": "Olson, Mancur, 1965, The Logic of Collective Action, Harvard University Press.",
+          "supports": "Concentrated, well-organised groups such as national governing bodies capture regulatory rents more effectively than the dispersed users who bear the costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-interest-regulation, safety-engineering or sport-administration specialist would argue that delegating to specialised sport bodies economises on the state's limited technical capacity, that these bodies already hold safety expertise and volunteer infrastructure the state cannot replicate, and that concurrence simply recognises operational reality; a safety engineer would add that concentration standardises competence. The competing view is that the concern is strongest only where delegation is exclusive or fees and affiliation conditions are undisciplined, and that expertise can instead be recognised through accreditation open to multiple providers without granting any single incumbent a concurrence veto.",
+      "direction": "Does too little to constrain the delegated body's discretion over entry and too much to concentrate delegated authority in a single incumbent: it lacks open-access criteria, fee caps, non-discrimination duties toward unaffiliated operators, and a bar on tying certification to club membership, and grants a concurrence veto that could foreclose competing certifiers."
+    },
+    {
+      "provision_anchor": "Definitions 'approved', 'specified by the Authority', 'suitable', 'safety management system', pp.125-133; Regulation 5(1)-(2), p.135; 6(1)(a), p.136; 10(4); 12(1)(c) 'to the satisfaction of the Authority'; 25(2)(b) manning 'in the opinion of the Authority' and 25(2)(d) 'Manning Matrix specified by the Authority'; Regulations 32-33 Small Vessel Code 'published on the Authority's website'; 52(1)-(2); Annexure 1 items repeatedly 'to the satisfaction of the Authority' and 'as determined by the Authority'.",
+      "provision": "Numerous substantive requirements for vessel construction, equipment, acceptable equivalent standards, manning adequacy, certificate forms and the training code are not fixed in the regulation but are left to be specified from time to time by the maritime authority through forms, marine notices and published codes, or resolved case by case at the authority's satisfaction. Owners' obligations therefore depend on documents the authority may change without amending the regulation.",
+      "subfields": [
+        "regulation",
+        "polecon"
+      ],
+      "method": "mechanism",
+      "claim": "Pervasive reliance on open-ended discretion in place of published rules raises compliance uncertainty and the risk of inconsistent, non-transparent decisions, and creates a commitment problem that reduces regulatory credibility and invites lobbying over each downstream determination.",
+      "mechanism": "Where the binding standard is not written down but resolved administratively at the point of survey, regulated parties cannot compute their compliance cost in advance, must engage in costly back-and-forth with individual surveyors, and face outcomes that vary by decision-maker and between the central authority and delegated agencies. Because binding content is deferred to marine notices, published codes and open-ended satisfaction tests, the effective rule can shift after owners have sunk investment in compliant vessels and training, producing time-inconsistency that lowers the credibility of the standard and encourages regulated parties to invest in influencing each future determination rather than in compliance itself. Discretion concentrated in a body that also derives fee revenue and negotiates delegations with industry bodies amplifies the scope for particularistic exemptions.",
+      "evidence": [
+        {
+          "citation": "Kaplow, L. (1992). 'Rules versus Standards: An Economic Analysis.' Duke Law Journal, 42(3), 557-629.",
+          "supports": "Analysis of when precise rules economise on private compliance and enforcement costs relative to open-ended standards resolved after the fact."
+        },
+        {
+          "citation": "Kydland, Finn E. and Edward C. Prescott, 1977, 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+          "supports": "Formalises how discretion over future policy produces time-inconsistent outcomes and lowers the credibility of announced rules."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An adaptive-regulation, administrative-law or safety-engineering specialist would argue that maritime technology and vessel designs are heterogeneous and evolving, so incorporation by reference to authority-published codes and 'satisfaction of the Authority' tests preserves flexibility to accept equivalents and novel designs at lower cost than repeatedly amending detailed rules, and is normal international practice. The competing view accepts flexibility but holds that the credibility and consistency cost is real where the underlying engineering norms are stable and knowable, where discretion also governs individual exemptions, and where the authority is not insulated from the interests it regulates.",
+      "direction": "Relies too much on ex-post administrative discretion and too little on published, ascertainable standards and pre-commitment, particularly where it defers core construction and manning norms to unpublished forms and case-by-case determination."
+    },
+    {
+      "provision_anchor": "Regulation 6(3), p.136 (certificate holder shall conform to these Regulations and any additional measures deemed appropriate by the Authority throughout the period of validity); Regulation 5(3); Regulation 52(2), p.170 (Authority may after reasonable notice alter or cancel any exemption); Regulation 53(1), p.170.",
+      "provision": "A vessel holding a safety certificate must comply not only with the published requirements but also with any additional measures the maritime authority deems appropriate during the certificate's validity, and the regulator may grant exemptions from any provision, or exempt vessels in an approved controlled event from the entire body of regulations, and may alter or cancel any exemption after reasonable notice. Owners must therefore maintain compliance with obligations that may change after the certificate is issued, and exemptions are discretionary without a published standard tying them to the harm foregone.",
+      "subfields": [
+        "lawecon",
+        "environ"
+      ],
+      "method": "strategic",
+      "claim": "Allowing the regulator to impose unspecified additional measures and to grant or revoke open-ended exemptions during a certificate's term creates regulatory hold-up risk that discourages sunk, vessel-specific investment, and creates scope for pollution and waste-containment duties to be waived where private compliance costs are highest, undermining the abatement they secure.",
+      "mechanism": "Owners make large, non-recoverable investments in hull, equipment and modifications to obtain a certificate; if the right conferred can be unilaterally augmented by additional measures deemed appropriate, the owner faces a hold-up problem in which, once investment is sunk, the regulator can extract further compliance spending that cannot be avoided without abandoning the asset, so rational owners under-invest, delay upgrading or shift to informal operation. Symmetrically, when exemptions can be granted case by case without a transparent criterion pricing the environmental harm released, the parties with the greatest incentive to seek exemption are those for whom compliance is most costly and whose activities may concentrate discharge, and a blanket event-wide exemption removes even the discharge prohibition precisely when many vessels congregate and the marginal environmental harm of discharge is highest.",
+      "evidence": [
+        {
+          "citation": "Williamson, O. E. (1985). The Economic Institutions of Capitalism. Free Press.",
+          "supports": "Analysis of hold-up and asset specificity: sunk, relationship-specific investment is deterred when the counterparty can later impose additional terms."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A safety, administrative-law or regulatory-flexibility specialist would argue that maritime risk is dynamic, that broad powers to impose new measures and grant exemptions are standard and necessary when latent defects emerge or to avoid disproportionate application, and that 'reasonable notice', judicial review and the authority's ability to condition exemptions adequately constrain discretion, so the option value of flexibility exceeds the investment-chilling cost. The environmental counter is that discretion without a published harm-based criterion invites selective waiver of exactly the pollution duties that generate the largest external costs and provides no audit trail linking a waiver to the harm permitted.",
+      "direction": "Does too much on open-ended discretion and too little on constraint: it grants power to add obligations mid-certificate and to exempt from every provision, including pollution controls, without certainty of the property right the certificate confers and without ring-fencing the environmental duties or requiring the harm foregone to be assessed."
+    },
+    {
+      "provision_anchor": "Regulation 44(1)-(3), p.165; Regulation 45(1), pp.165-166; Regulation 46, pp.166-167 (External Appointed Surveyor and Examiner); Regulation 6(1)(a), p.136; Regulation 27, p.152; Regulation 51(1), p.170.",
+      "provision": "A single national maritime authority controls the issue of the safety certificates, certificates of fitness and skipper competence certificates a vessel must hold to operate, and may delegate any or all of these inspection, certification and examination powers to designated agencies, clubs and externally appointed surveyors and examiners whom it selects, without the rules specifying the number, funding, geographic distribution or open-entry criteria for these assessors.",
+      "subfields": [
+        "development",
+        "micro"
+      ],
+      "method": "mechanism",
+      "claim": "Concentrating certification and the appointment of surveyors and examiners in one authority with discretionary, unsized delegation restricts the supply of accredited assessors, which raises the price and waiting time for the mandatory certificates and leaves inspection capacity thinnest exactly where dispersed poor and informal operators are located.",
+      "mechanism": "Because operation is prohibited without certificates that only the authority or its chosen delegates can issue, demand for certification is inelastic while supply is administratively rationed by discretionary appointment rather than open entry, so assessors face little competitive pressure on price or turnaround and rents can accrue to incumbents, with bottlenecks translating directly into deadweight loss as vessels sit idle. Universal certification of small craft on remote inland waters additionally requires surveyors and inspection points physically near operators, yet the rules delegate this to voluntary clubs and appointed agents without specifying number, funding or geographic distribution; where organised clubs cluster around higher-income recreational venues, effective inspection supply is lowest where poor subsistence operators are located, so access to lawful certification is rationed by proximity and binding requirements fall unevenly, undermining both the safety objective and equal treatment.",
+      "evidence": [
+        {
+          "citation": "Andrews, M., Pritchett, L., & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",
+          "supports": "Documents the gap between the legal design of implementation mandates and the administrative capacity to deliver them, especially for dispersed field-level functions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-administration, institutional or industrial-organisation economist would argue that delegation to existing clubs and private surveyors is the pragmatic, low-fiscal-cost way to extend reach where building a state inspectorate is slower and more expensive, and that because safety certification is a credence good, restricting the assessor pool trades some allocative efficiency for verifiable quality and guards against fraudulent certificates. The competing view holds that leveraging private capacity is a feature only if oversight is adequate and open-entry criteria discipline price and waiting time, and that without minimum inspection-point density and geographic-coverage obligations the target population cannot in fact obtain certification.",
+      "direction": "Does too little to guarantee competitive and adequately distributed supply of assessors: it specifies extensive delegation powers but leaves the number of accredited surveyors, examiners and agencies to administrative discretion, without transparent open-entry criteria or minimum inspection-point density, funding and geographic-coverage obligations for the target population of small and informal vessels."
+    },
+    {
+      "provision_anchor": "Regulation 2(2)(c)-(e), pp.134-135 (equipment, safety management systems, manning and environmental requirements effective two years after promulgation); Annexure 2 (pp.216-232), including approved liferafts, flare sets, fixed VHF DSC, MF/HF DSC, EPIRB, AIS, NAVTEX and SART equipment and associated ICASA operator licensing.",
+      "provision": "Within two years of the rules taking effect, covered vessels must acquire and carry a detailed, prescriptively specified schedule of approved safety appliances and radio equipment according to vessel category, including approved liferafts, flares, fixed digital-selective-calling radios, emergency beacons and identification systems, with each radio operator holding a certificate from the communications and maritime authorities.",
+      "subfields": [
+        "development",
+        "micro"
+      ],
+      "method": "genequilibrium",
+      "claim": "Bundling multiple electronic-equipment and licensing mandates behind a single fleet-wide two-year deadline creates a demand spike against inelastic short-run supply that raises equipment prices and generates shortages, while for low-margin operators the stacked cost creates a strong incentive to avoid the licensed regime entirely rather than comply.",
+      "mechanism": "When thousands of owners must acquire the same approved appliances by the same date, aggregate demand rises sharply while the supply of type-approved liferafts, DSC radios and beacons and of servicing agents cannot expand instantly, so the market clears through higher prices and queues that fall hardest on marginal operators, and the prescriptive specification of exact approved models narrows substitution and amplifies the price response relative to a performance-based standard. At the operator level, each mandated item carries its own purchase, maintenance and examination cost, and these stack, so where the aggregate exceeds the value or annual cash flow of a small commercial craft the rational response is non-compliance or informal operation; where enforcement capacity is limited, the binding constraint becomes detection probability, raising costs for compliant formal operators while informal operators continue unaffected and worsening the competitive position of those who comply.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",
+          "supports": "Analyses how firms sort across compliance, evasion and adjustment margins depending on the cost of the mandate relative to enforcement intensity."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A maritime-safety or environmental regulator would argue that these equipment items are directly life-saving in distress situations and that a single firm deadline avoids a prolonged period of mixed compliance, simplifies enforcement and lets suppliers anticipate and pre-stock demand, so any transitional price, shortage or informality effects are temporary and outweighed by earlier attainment of a uniformly equipped fleet; environmental economists would separately defend the pollution-prevention requirements on externality grounds. The competing view is that the transitional price spike and the informality response are real, avoidable resource costs that a graduated, means-differentiated or staggered pathway with broader performance-equivalent substitutes would dampen.",
+      "direction": "Does too much on a compressed timeline and with narrow specification: it concentrates equipment demand on a common two-year date and prescribes exact approved items, without a graduated, means-differentiated or category-staggered pathway or broader performance-equivalent substitutes for the lowest-value craft."
+    },
+    {
+      "provision_anchor": "Annexure 1 items 14(1), 16(1), 22(2), 24(1), 25(f), 26.1(1); Regulation 12(1)(c) 'to the satisfaction of the Authority'; Regulation 52(1) equivalents 'may be accepted by the Authority if the Authority is satisfied'; repeated 'applicable SANS or equivalent, to the satisfaction of the Authority'.",
+      "provision": "Numerous construction, equipment and material requirements are defined by reference to a single national standards body's standards, or an equivalent accepted only at the authority's discretion, and vessels must satisfy these standards to obtain the certificate required to operate.",
+      "subfields": [
+        "io"
+      ],
+      "method": "opportunity",
+      "claim": "Pervasive reliance on a single national standard as the default, with equivalents admitted only at the authority's discretion, can foreclose competing standards, suppliers and imported equipment, raising input costs above the least-cost mix that meets the safety objective.",
+      "mechanism": "When compliance defaults to one national standard and alternatives require case-by-case discretionary approval, the cost and uncertainty of demonstrating equivalence discourages use of otherwise-adequate cheaper or imported products, effectively steering demand to standard-compliant suppliers and raising the price of hulls, windows, valves, radios and safety gear above the efficient level while misallocating resources toward documentation rather than safety. The discretionary gate also creates scope for inconsistent decisions that favour established products and suppliers.",
+      "evidence": [
+        {
+          "citation": "OECD (2019), 'Competition Assessment Toolkit', Volume 1 Principles.",
+          "supports": "Identifies standards that mandate a single technical solution rather than performance outcomes, and discretionary equivalence approval, as measures that restrict supplier competition and raise costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Standards economists and safety regulators would argue that common standards reduce transaction costs, ensure interoperability and lower the buyer's information burden, and that the 'or equivalent' clause already preserves flexibility. Whether foreclosure is material depends on how readily, cheaply and predictably equivalence is granted in practice.",
+      "direction": "Leans too far toward prescriptive single-standard compliance and does too little to guarantee low-cost, timely, predictable recognition of equivalent international standards and suppliers."
+    },
+    {
+      "provision_anchor": "Part V Regulation 32, pp.158-160 (accreditation of small vessel training providers), read with Regulation 33, p.160 (Small Vessel Code) and Regulation 27(1), p.152; Reg 32(2)(a)(ii) accreditation 'for a period not exceeding 3 years'; Reg 32(9) and (11) refusal where a contravention cannot be rectified and five-year refusal for an involved person.",
+      "provision": "A person may only provide the training required for the competence certificates that operators must hold if accredited by the maritime authority for renewable periods of up to three years, with the training content set by an authority-published code, and accreditation must be refused, for five years in the case of an involved person, following certain unrectifiable contraventions.",
+      "subfields": [
+        "io"
+      ],
+      "method": "incentives",
+      "claim": "Discretionary, time-limited accreditation of training providers combined with authority-set curriculum concentrates control over the supply of a required input and raises entry costs for new training firms, softening competition among providers.",
+      "mechanism": "Where training is a compulsory input into a licence and its supply is rationed by discretionary accreditation with fixed audit cycles and severe multi-year debarment, incumbent providers face reduced entry threat and can sustain higher prices and lower service quality, while the authority's exclusive control of the curriculum removes a dimension on which providers could differentiate and compete. New entrants must incur fixed compliance and quality-system costs before earning revenue, which deters small entrants and tilts the market toward established providers.",
+      "evidence": [
+        {
+          "citation": "Kleiner, M. (2006), Licensing Occupations: Ensuring Quality or Restricting Competition?, W.E. Upjohn Institute.",
+          "supports": "Shows that licensing and mandated training regimes raise entry costs and reduce the number and price competitiveness of service suppliers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Human-capital and safety specialists would argue that standardised accredited training corrects information asymmetry about instructor quality and that the externalities of unsafe skippering justify gatekeeping. The competition concern turns on whether accreditation criteria are objective and non-discretionary; if they are transparent and open, the entry-restricting effect is small.",
+      "direction": "Does too much rationing of training supply through discretion and long debarment, and too little to guarantee open, criteria-based accreditation and portability of the curriculum to new entrants."
+    }
+  ],
+  "disagreements": []
+}

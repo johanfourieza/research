@@ -1,0 +1,58 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Section 5d, page 23: 'A structural transformation requires diversifying our economy away from a dependence on fossil fuels... We aim to achieve low unemployment, net zero carbon emissions and zero hazards, with social protection especially for vulnerable workers and communities.' Also Section 5c targets: emissions range 350-420 MtCO2eq in 2030, 320-380 in 2035 (Table 2, page 20).",
+      "provision": "The government commits to reducing national greenhouse gas emissions to a defined range by 2030 and a lower range by 2035, driven substantially by diversifying the economy away from fossil fuels, while simultaneously aiming to achieve low unemployment. The affected workforce is concentrated in coal mining, coal-fired electricity generation, and associated supply chains.",
+      "method": "opportunity",
+      "claim": "The transition away from fossil-fuel sectors will displace workers whose skills, wage levels, and geographic location are poorly matched to the renewable and diversified sectors expected to absorb them, so gross job losses will materialise faster and more locally than gross job gains.",
+      "mechanism": "Coal-sector employment in South Africa is spatially concentrated (notably in Mpumalanga) and involves specific occupational human capital that does not transfer costlessly to renewable generation, which is more capital-intensive per unit of output and located differently. Job destruction from plant decommissioning follows a fixed decarbonisation timetable, whereas job creation in new value chains depends on investment inflows that are uncertain and lagged. The mismatch in timing, skill and place means displaced workers face extended unemployment spells and wage losses even if aggregate employment eventually recovers.",
+      "evidence": [
+        {
+          "citation": "Cahill, B. and Allen, M. (2020), 'Just Transition Concepts and Relevance for Climate Action', Center for Strategic and International Studies; and International Labour Organization (2015), 'Guidelines for a just transition towards environmentally sustainable economies and societies for all'.",
+          "supports": "Documents that green-transition job losses are concentrated by sector and region while gains are dispersed and delayed, producing transitional unemployment and requiring active labour-market policy."
+        },
+        {
+          "citation": "Presidential Climate Commission (2022), 'A Framework for a Just Transition in South Africa'.",
+          "supports": "Identifies coal-region employment concentration in South Africa and the risk of localised job loss outpacing replacement employment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Environmental and growth economists would argue that avoided climate damages, air-quality co-benefits, and new renewable value chains generate net positive long-run employment, and that the transition simply reallocates labour rather than destroying it. A labour economist's counter is that net long-run figures conceal the concentrated, persistent adjustment costs borne by specific cohorts, and that adjustment frictions are the relevant policy object, not the equilibrium endpoint.",
+      "direction": "The policy sets binding emissions targets and a decommissioning trajectory but specifies too little in the way of concrete, funded, and time-sequenced labour-market absorption mechanisms (retraining, wage insurance, placement) to match the pace of displacement it commits to."
+    },
+    {
+      "provision_anchor": "Section 2a, page 9: 'our objectives for structural transformation are low employment, low emissions and zero hazards' (repeated as 'low unemployment' in Section 5d, page 23); Section 5c, page 21: renewable buildout '36 GW of new renewable energy capacity will be installed by 2035... contributing to green industrialisation'. Section 5d, page 23: 'Industrial policy will include beneficiation of critical transition minerals, ensuring national employment creation'.",
+      "provision": "The government asserts that decarbonisation and green industrialisation, including mineral beneficiation and localisation of renewable-energy component manufacturing, will simultaneously create national employment and reduce emissions. Employment creation is presented as a co-benefit of the mitigation programme rather than as a separately evidenced outcome.",
+      "method": "identification",
+      "claim": "The claim that mitigation measures and green industrialisation will raise employment rests on assertion rather than on causal evidence, and localisation requirements can raise costs that reduce total labour demand.",
+      "mechanism": "Localisation and beneficiation mandates raise the domestic cost of renewable deployment relative to imported components, which can slow the buildout and reduce the total scale of activity that generates jobs; the employment effect of local-content rules is theoretically ambiguous and empirically mixed. The document treats employment gains as following automatically from green industrial policy without a counterfactual estimate of jobs that would exist absent the intervention. Without identification of the causal employment effect, the co-benefit claim cannot support labour-market planning.",
+      "evidence": [
+        {
+          "citation": "Hanni, M., et al. and UNCTAD analyses of local content requirements in renewable energy; also Rodrik, D. (2014), 'Green Industrial Policy', Oxford Review of Economic Policy 30(3), 469-491.",
+          "supports": "Rodrik notes green industrial policy can raise employment under specific conditions but that local-content and localisation rules frequently raise costs and the net employment effect is uncertain and context-dependent."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Development and industrial-policy economists hold that coordinated green industrialisation can build genuinely new comparative advantage and durable employment in a resource-rich economy, especially given critical-minerals endowments. A labour economist's reservation is not that this is impossible but that the document offers no causal estimate, no counterfactual, and no acknowledgement of the cost-raising channel through which localisation can suppress the very labour demand it invokes.",
+      "direction": "The policy asserts too much certainty about positive employment effects and provides too little causal evidence or acknowledgement of the offsetting cost channel from localisation mandates."
+    },
+    {
+      "provision_anchor": "Section 3c and Table 1 (pages 12-16): adaptation goals reference 'Number of green jobs created, with focus on youth and gender inclusion' as a way of tracking progress; Section 4b, page 16: 'Climate change has contributed to reduced economic growth... through impacts on working hours of low-skilled labour in highly exposed sectors, especially among women'.",
+      "provision": "The government will track adaptation progress partly by counting green jobs created, with emphasis on youth and women, and identifies low-skilled workers in exposed sectors, particularly women, as bearing the labour-market burden of climate impacts through reduced working hours. Adaptation interventions are directed toward these vulnerable-worker categories.",
+      "method": "incidence",
+      "claim": "Using a green-jobs headcount as the tracking metric for adaptation obscures the wage and job-quality dimensions of who is actually made better off, and can misdirect adaptation resources toward measurable job counts rather than toward the low-wage, informal workers who bear the incidence of climate shocks.",
+      "mechanism": "A raw job-count metric rewards creating any recorded position regardless of its wage, durability, or whether it reaches the informal and low-skilled workers most exposed to heat and disaster shocks. Because the workers identified as most vulnerable are disproportionately in informal, rain-fed-agricultural and low-skilled work, jobs generated by formal adaptation programmes may accrue to a different, better-positioned labour pool, leaving the incidence of adaptation benefits regressive relative to the incidence of climate harm. The metric therefore risks measuring activity rather than distributional protection.",
+      "evidence": [
+        {
+          "citation": "International Labour Organization (2018), 'World Employment and Social Outlook 2018: Greening with Jobs'.",
+          "supports": "Shows that green-jobs headcounts vary widely in quality and wage level and that distributional and informality dimensions determine whether vulnerable workers actually benefit."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-administration and monitoring economists would defend a simple job count as an implementable, verifiable indicator that avoids the measurement burden and manipulability of wage-adjusted or quality-weighted metrics. A labour economist's response is that a headcount that ignores wages, hours, formality and the target population's actual access can be satisfied while the intended beneficiaries see no improvement in their labour-market position.",
+      "direction": "The tracking framework does too little to condition the green-jobs indicator on wage level, job durability, and reach to the informal and low-skilled workers it names as most vulnerable, and risks doing too much crediting of formal-sector job counts."
+    }
+  ]
+}

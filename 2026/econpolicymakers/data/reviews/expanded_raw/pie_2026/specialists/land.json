@@ -1,0 +1,69 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "land",
+  "flags": [
+    {
+      "provision_anchor": "Clause 5, amendment to section 6(1) of Act 19 of 1998, page 15-16: deletion of the phrase '[except where the unlawful occupier is a mortgagor and the land in question is sold in a sale of execution pursuant to a mortgage]'.",
+      "provision": "The prior exclusion that prevented a defaulting mortgage borrower whose property is sold at a court-ordered execution sale from being treated under the unlawful-occupier eviction regime is removed, so that a purchaser at such a sale must now proceed through the full just-and-equitable eviction process, including consideration of alternative accommodation, to obtain vacant possession.",
+      "method": "incentives",
+      "claim": "Removing the carve-out for mortgage execution sales weakens the enforceability of the lender's security interest, which raises the expected cost of recovering collateral and can reduce the willingness of lenders to extend mortgage credit against land.",
+      "mechanism": "Land functions as collateral only to the extent that a lender can realise vacant possession predictably and cheaply upon default. When a purchaser at an execution sale can no longer rely on a streamlined route to possession and must instead run the full eviction inquiry, the time-to-possession and legal cost rise, lowering the price bidders will pay at execution and the recoverable value of the security. Lenders anticipating lower and more uncertain recovery will price this into mortgage terms or ration credit, particularly at the lower end of the market where alternative-accommodation duties are most likely to bind.",
+      "evidence": [
+        {
+          "citation": "Djankov, McLiesh and Shleifer (2007), 'Private Credit in 129 Countries', Journal of Financial Economics 84(2)",
+          "supports": "Cross-country evidence that stronger legal rights of creditors to enforce collateral are associated with deeper private credit markets."
+        },
+        {
+          "citation": "World Bank Doing Business methodology on 'Getting Credit' and 'Enforcing Contracts'",
+          "supports": "Documents the link between the speed and predictability of collateral realisation and the supply and cost of secured credit."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A housing-rights or social-policy economist would argue that the constitutional protection against arbitrary eviction under section 26(3) should not be suspended merely because possession arises from a mortgage sale, and that the distributional harm of homelessness outweighs a marginal increase in credit cost. The empirical magnitude of any credit contraction is also contested, since South African mortgage pricing depends on many factors beyond execution-sale procedure.",
+      "direction": "The provision does too much in extending occupier protections to mortgage execution purchasers, thereby weakening collateral enforceability more than is required to achieve the anti-hijacking aims stated elsewhere in the Bill."
+    },
+    {
+      "provision_anchor": "Clause 3, amendment to section 4(6) and deletion of section 4(7), pages 11-12 and Memorandum paragraph 3.8, page 23: 'to remove different considerations or any stipulation of time periods for unlawful occupation under section 4(6) and 4(7)'.",
+      "provision": "The distinction between occupiers who have been in place for less than six months and those in place for more than six months is deleted, so that a court applies a single just-and-equitable test to all unlawful occupiers regardless of how long occupation has persisted.",
+      "method": "incentives",
+      "claim": "Eliminating the time-graduated eviction thresholds reduces the marginal benefit to an occupier of establishing long-duration occupation but simultaneously flattens the deterrent gradient against very recent, rapid occupations, with ambiguous but potentially adverse effects on tenure security for lawful owners.",
+      "mechanism": "Under the previous graduated regime the strength of an occupier's claim rose with duration, which created a dynamic incentive to consolidate occupation quickly and then wait. A single uniform test removes the sharp six-month threshold but leaves duration as one 'relevant circumstance' among many, so the outcome for any given case becomes less predictable to both owners and prospective occupiers. Reduced predictability of the eviction outcome raises the option value of attempting occupation and lowers the certainty with which an owner can protect possession, weakening the security-of-tenure signal that supports investment in and improvement of land.",
+      "evidence": [
+        {
+          "citation": "Besley (1995), 'Property Rights and Investment Incentives: Theory and Evidence from Ghana', Journal of Political Economy 103(5)",
+          "supports": "Establishes that the security of an owner's expected right to retain and control land raises investment in that land."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A legal-equality perspective, reflected in the Memorandum's reliance on section 9 of the Constitution, holds that uniform treatment is required regardless of duration and that graduated thresholds were arbitrary. A behavioural economist might also argue that the six-month threshold itself created a perverse incentive to entrench occupation quickly, so its removal could reduce rather than increase strategic occupation.",
+      "direction": "The provision does too little to preserve a predictable, rules-based eviction threshold, substituting a wholly discretionary standard that increases outcome uncertainty for owners."
+    },
+    {
+      "provision_anchor": "Clause 3, inserted section 4(10)(c), page 13: 'the order for eviction may not be executed unless the compensation has been paid or guaranteed to the satisfaction of the court' for improvements, structures, materials or standing crops.",
+      "provision": "Where a court's eviction order includes an award of compensation for improvements, structures, materials or crops made by the occupier, the eviction may not be carried out until the party liable has paid that compensation or provided a guarantee acceptable to the court.",
+      "method": "strategic",
+      "claim": "Conditioning execution of an eviction on prior payment of compensation for occupier-built improvements creates an incentive to invest in improvements specifically to raise the cost of removal and delay eviction.",
+      "mechanism": "By making the occupier's compensation claim a precondition to recovering possession, the rule gives occupiers a lever to increase the owner's cost of eviction by erecting structures or planting crops after entry. Because the compensation must be paid up front rather than set off or recovered later, a cash-constrained owner or municipality may be unable to execute at all, effectively converting the improvement into a durable occupation right. This inverts the usual improver-in-good-faith doctrine, which conditions compensation on the good faith and consent surrounding the improvement, and rewards strategic investment by parties who entered without consent.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A property lawyer would note that inserted section 4(10)(b) directs the court to weigh whether improvements were made with the owner's consent, which should filter out bad-faith investments, so the strategic-investment channel may be small in practice. An equity-oriented economist would add that uncompensated expropriation of genuine improvements is itself an efficiency loss and that protecting good-faith improvers is standard.",
+      "direction": "The provision does too much by making full prior payment a hard precondition to execution, rather than permitting deferred or offset compensation, thereby enabling occupiers to raise removal costs strategically."
+    },
+    {
+      "provision_anchor": "Clause 2, amendment to section 3(1)(b) and 3(1A), pages 8-9: prohibition on any person who 'incite, arrange, organise or permit any person to occupy land without the consent of the owner', with fine up to R2,000,000 and imprisonment up to two years, and 3(1A) sweeping 'membership fees', 'services connection fees', and 'socio-economic infrastructure' into confiscatable consideration.",
+      "provision": "It becomes a criminal offence, punishable by a fine of up to two million rand or up to two years' imprisonment, to incite, arrange, organise or permit occupation of land without the owner's consent even where no payment is received, and a wide range of amounts collected from occupiers, including service-connection fees and infrastructure spending, may be forfeited.",
+      "method": "incentives",
+      "claim": "Broad criminalisation of arranging or permitting occupation, combined with confiscation of infrastructure spending, raises the expected penalty for informal land-access intermediaries and may suppress informal settlement formation, but it also chills legitimate collective self-provisioning that substitutes for absent formal tenure.",
+      "mechanism": "In a setting where formal titling and affordable housing supply are limited, informal arrangement and collective infrastructure provision are the main channels through which low-income households obtain de facto access to land. Attaching heavy criminal liability and asset forfeiture to those who 'organise or permit' such access, and defining even service-connection fees and infrastructure investment as forfeitable consideration, increases the cost and legal risk of informal tenure arrangements. This raises the deterrent against organised occupation but, at the margin, also destroys the value of investments occupiers make in basic services, reducing the incentive to upgrade informal settlements toward tenure regularisation.",
+      "evidence": [
+        {
+          "citation": "de Soto (2000), The Mystery of Capital, Basic Books",
+          "supports": "Argues that formalising informal property arrangements unlocks investment and collateral value, implying that suppressing informal tenure channels without a formal substitute forgoes those gains."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A public-order or urban economist would emphasise that the target is professional 'building hijacking' syndicates that extract rents from vulnerable occupiers, and that raising penalties on organised extraction improves rather than harms occupier welfare. The strength of de Soto's titling thesis is itself contested, with several studies finding weak investment effects of titling in some contexts.",
+      "direction": "The provision does too much in its breadth, sweeping non-commercial organisers and occupiers' own infrastructure spending into a criminal-forfeiture regime aimed at commercial hijacking syndicates, potentially eroding the value of tenure-improving investment."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "policy_summary": "The regulations create a provincial licensing regime for all public and private renal dialysis facilities in South Africa, imposing entry requirements (licences valid up to four years, fees, ownership disclosure, mandatory nephrologist or specialist physician oversight), facility standards (water quality, infection control, equipment, contingency plans), and binding staffing ratios (e.g. nephrology nurse 1:5 for haemodialysis, 1:20 for peritoneal dialysis). It also mandates OHSC inspections, corrective-action and revocation procedures, patient-rights disclosures, transfer protocols, and—critically—explicit rationing of scarce public dialysis slots by prognosis via Assessment Committees with appeal rights, plus compulsory reporting of identifiable patient data to the national department. Economically, the policy reallocates a life-sustaining but capacity-constrained health service by raising fixed compliance costs of entry, tightening the market for scarce specialist labour, and formalising how a rationed public good is allocated among competing patients.",
+  "panel": [
+    {
+      "subfield": "health",
+      "reason": "Core viewpoint: rationing of a scarce life-sustaining service, provider incentives, access, moral hazard, and the public/private treatment margin are the heart of this policy."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Licensing, inspection cycles, corrective-action windows, and revocation are a classic regulatory-design problem raising compliance-cost, rules-versus-discretion, and capture questions."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Prioritisation 'by better prognosis' and the exclusion of low-prognosis patients raises distributional and equity-versus-efficiency concerns; convened to diverge from health/micro's efficiency framing of triage."
+    },
+    {
+      "subfield": "io",
+      "reason": "Fixed licensing costs, per-premises licences, non-transferability, and 5km emergency-cover requirements shape entry, exit, and market power among dialysis providers, especially in underserved areas."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Binding staffing ratios and mandatory nephrologist/specialist and nephrology-nurse requirements bind against a scarce specialist-labour supply, potentially constraining facility capacity."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "The Assessment Committee's admission/prioritisation and transplant-waitlisting is a matching and mechanism-design problem with information asymmetry and appeal incentives."
+    },
+    {
+      "subfield": "development",
+      "reason": "State-capacity, targeting, informality, and rural/underserved access concerns: whether provinces can administer licensing and whether rationing worsens geographic inequity in a resource-constrained health system."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "Functions are assigned to provinces (licensing, fees, enforcement) while standards are set nationally, raising unfunded-mandate and inter-provincial capacity-variation questions."
+    }
+  ]
+}

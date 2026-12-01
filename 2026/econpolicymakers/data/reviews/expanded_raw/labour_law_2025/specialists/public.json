@@ -1,0 +1,53 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "public",
+  "flags": [
+    {
+      "provision_anchor": "Clause 22, UIA new sections 24-29 (pp. 25-31), esp. s24(2)(a) '17.32 weeks'; s24(3) parental benefit capped so combined receipt 'may not exceed the remuneration the contributor would have received'; Memorandum p. 37 (e) noting Constitutional Court was 'uncertain as to the financial implications'",
+      "provision": "The Unemployment Insurance Fund must pay parental benefits of up to 17.32 weeks (roughly four months) to any qualifying contributor, and where both parents contribute an additional 10 days, replacing the previous shorter parental-benefit entitlement for fathers and non-birth parents with a substantially longer shared entitlement.",
+      "method": "fiscal",
+      "claim": "Extending a four-month replacement benefit from birth mothers to a much larger pool of eligible parents materially increases annual claims on the Unemployment Insurance Fund, yet the accompanying documents assert no financial implications and provide no actuarial costing.",
+      "mechanism": "Before the amendment, the long benefit period was available principally to birth mothers while the second parent received a short entitlement; equalising and lengthening the entitlement for adoptive, commissioning and second parents raises both the number of eligible claimants and the average duration claimed. Because benefits are paid from a contributory fund with a fixed contribution rate, a rise in aggregate benefit outflow without a matched contribution or reserve adjustment creates a contingent liability on the Fund's solvency. The Memorandum records that the Constitutional Court itself declined to impose an interim UIA arrangement precisely because it could not gauge the fiscal consequences, which signals the cost is non-trivial and unquantified.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A labour economist or public-finance colleague might argue the net cost is modest because total leave taken per birth is capped near four months and simply reallocated between parents rather than multiplied, and because take-up of paternity and adoptive leave is historically low. The competing view is that behavioural take-up will rise precisely because the benefit is now more generous, so ex-ante low take-up is a weak guide to post-reform cost.",
+      "direction": "The provision does too little to quantify and provision for the increased benefit outflow: it expands entitlements without an actuarial costing, a contribution-rate review, or a stated funding source."
+    },
+    {
+      "provision_anchor": "Clause 4, BCEA s41(2) (p. 13): severance pay increased from '[one] two week's remuneration for each completed year of continuous service'; Clause 2, BCEA s9B (pp. 5-7) obligations on on-call employers; s9B(11) exemption for employers with fewer than ten employees",
+      "provision": "An employer must pay severance equal to two weeks' remuneration for each completed year of service to an employee dismissed for operational reasons or on insolvency, doubling the previous statutory minimum of one week per year.",
+      "method": "incentives",
+      "claim": "Doubling statutory severance raises the fixed cost of employment separations, which discourages permanent hiring at the margin and shifts the incidence of the cost partly onto wages and onto workers who are never hired.",
+      "mechanism": "Severance is a tax on the employment relationship that is levied at termination; raising it increases the expected cost of a permanent hire, particularly for firms facing uncertain product demand. Employers respond by substituting toward fixed-term, casual or contractor arrangements, by lowering entry wages to offset the expected future liability, or by hiring less. Standard incidence reasoning implies the burden of a mandated separation payment is partly shifted to workers through lower wages and to would-be entrants through reduced job creation, so the distributional benefit to incumbents is offset by costs to labour-market outsiders.",
+      "evidence": [
+        {
+          "citation": "Heckman, J. and Pagés, C. (2004), 'Law and Employment: Lessons from Latin America and the Caribbean', NBER / University of Chicago Press",
+          "supports": "Empirical finding that higher job-security and severance mandates reduce employment and shift costs, with disproportionate effects on younger and less-skilled workers."
+        },
+        {
+          "citation": "Lazear, E. (1990), 'Job Security Provisions and Employment', Quarterly Journal of Economics 105(3)",
+          "supports": "Shows mandated severance reduces employment and can be partly offset by wage adjustment, establishing the incidence mechanism."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists disagree on magnitude: some argue severance provisions have small employment effects when firms can adjust wages freely (Lazear's offset), and that in a high-informality economy the binding constraint is enforcement, not the statutory level. Others emphasise that where wage floors bind (a national minimum wage exists here), the wage-offset channel is blocked and the employment effect is larger.",
+      "direction": "The provision does more on the size of the mandated transfer to dismissed incumbents while doing too little to consider the deterrent effect on permanent hiring and the shifting of incidence onto non-employed outsiders."
+    },
+    {
+      "provision_anchor": "Clause 5, BCEA new s50A (pp. 13-14) reverse-onus employee definition for Chapter 8; LRA Schedule 11 items 1-2 (pp. 82-85) parallel presumption; Memorandum 2.44 (pp. 111-115) rationale of extending rights to 'dependent contractors'",
+      "provision": "For enforcement and collective-bargaining purposes an individual who works for another person is presumed to be an employee, and the person receiving the work bears the burden of proving the worker is not under its control, not part of its organisation, and does not serve the recipient's clients on terms the recipient sets.",
+      "method": "incentives",
+      "claim": "A broad reverse-onus reclassification of contractors as employees changes relative factor prices and can induce firms to reorganise or reduce their use of genuinely independent labour rather than absorb the new obligations.",
+      "mechanism": "Reclassifying dependent contractors as employees attaches minimum-wage, benefit-contribution and dispute-resolution obligations to relationships that were previously outside them, raising the effective price of that labour. Where the recipient firm can restructure the relationship to satisfy the three statutory carve-outs, it will do so, and where it cannot it faces higher costs that reduce demand for such workers or push the relationship into less formal arrangements. The reverse onus is a mechanism-design choice that lowers the cost of assertion for workers but raises compliance and litigation uncertainty for firms, and the general-equilibrium response is a reallocation of work across contract forms rather than a pure transfer to reclassified workers.",
+      "evidence": [
+        {
+          "citation": "Katz, L. and Krueger, A. (2019), 'The Rise and Nature of Alternative Work Arrangements in the United States', ILR Review 72(2)",
+          "supports": "Documents the growth and heterogeneity of dependent and alternative-contract work that reclassification rules attempt to capture, and the responsiveness of contract form to regulatory boundaries."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist focused on worker protection would argue the reclassification corrects a market failure where firms misclassify to evade obligations, so the efficiency loss from reduced contractor use is small relative to the welfare gain from coverage. The competing public-economics view is that the deadweight loss from distorted contract choice and enforcement uncertainty can be large where the boundary is vague, and that broad presumptions catch genuinely independent traders whose reclassification is pure cost.",
+      "direction": "The provision does more to expand coverage through a broad presumption while doing too little to bound the definition, leaving the efficiency cost of distorted contract choice unaddressed."
+    }
+  ]
+}

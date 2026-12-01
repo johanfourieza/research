@@ -1,0 +1,66 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Clause 4(1)-(2), p.10: \"A business must possess a business licence if it carries on a business undertaking that has been designated... The Minister may, by notice in the Gazette, designate a business undertaking as requiring a business licence if the business undertaking falls within the scope of the functional areas listed in Schedule 4 to the Constitution.\"",
+      "provision": "A business must hold a licence only once the responsible national Minister designates its category of activity, by gazette notice, as requiring one; the Minister may designate any activity falling within a broad constitutional list of functional areas. No fixed schedule of licensable activities is set out in the statute itself.",
+      "method": "strategic",
+      "claim": "Placing the entire scope of the licensing regime in open-ended ministerial discretion, rather than a fixed statutory schedule, creates regulatory uncertainty that raises the option value of delaying investment and invites lobbying to designate or spare particular activities.",
+      "mechanism": "When the set of licensable activities can expand at ministerial discretion at any time, firms cannot price the future regulatory burden of an investment, so the expected cost of irreversible entry rises and marginal investment is deferred. The discretion also converts the boundary of the regime into a contestable political prize: incumbents can petition for designation of rivals' activities (Clause 4(4)(a) lets industry associations initiate designation), and the payoff to rent-seeking scales with the discretion available. Rules that fix scope ex ante suppress both effects; broad enabling discretion amplifies them.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Establishes that regulatory instruments whose scope is set by discretionary authority are acquired and shaped by organised interests, supporting the capture and designation-by-petition concern."
+        },
+        {
+          "citation": "Bloom, N., Bond, S., & Van Reenen, J. (2007). Uncertainty and Investment Dynamics. Review of Economic Studies, 74(2), 391-415.",
+          "supports": "Documents that policy and demand uncertainty raises the option value of waiting and depresses investment, supporting the deferral mechanism from open-ended designation power."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-interest regulatory economist would argue that a flexible designation power is efficient because it lets the regulator add licensing only where market failure emerges, avoiding an over-inclusive fixed schedule that ossifies. The disagreement turns on whether the gain from targeting exceeds the investment-chilling and capture costs of open-ended scope; those who trust the consultative safeguards in Clause 4(3) will weigh the uncertainty cost lower.",
+      "direction": "Too much discretion and too little ex ante certainty: scope should be more constrained by statute or by binding criteria than an open Schedule 4 grant provides."
+    },
+    {
+      "provision_anchor": "Clause 21(1), p.27: \"an authorised officer, who reasonably suspects that a business is being conducted without a business license... may, without a warrant, confiscate and remove any goods from the premises of a business\"; Clause 20(4), p.26 (warrantless inspection); Clause 18, p.24 (appointment by licensing authority).",
+      "provision": "An officer appointed by the licensing authority may, without a warrant and on reasonable suspicion that a business lacks a licence, confiscate and remove goods from the premises, and may also inspect premises without a warrant where the officer believes delay would defeat the search.",
+      "method": "incentives",
+      "claim": "Granting locally appointed officers warrantless confiscation and inspection powers on a self-assessed reasonable-suspicion standard, with no independent gatekeeper at the moment of seizure, creates strong incentives for extortion and selective enforcement against small and informal traders.",
+      "mechanism": "The economic value of a discretionary power to seize a trader's entire stock, exercised on the officer's own suspicion, is exactly the leverage needed to extract side-payments; the trader's willingness to pay to avoid confiscation is bounded by the value of the goods and forgone trade. Because the target population is disproportionately informal and cash-based with weak recourse, monitoring of officers is costly and the probability of sanction for abuse is low. The absence of an ex ante warrant or third-party authorisation at the seizure stage removes the standard check that raises the cost of illegitimate action.",
+      "evidence": [
+        {
+          "citation": "Olken, B., & Barron, P. (2009). The Simple Economics of Extortion: Evidence from Trucking in Aceh. Journal of Political Economy, 117(3), 417-452.",
+          "supports": "Shows that officials with discretionary stopping and seizure powers extract bribes at levels predicted by the value they can withhold, supporting the extortion-incentive mechanism."
+        },
+        {
+          "citation": "Bertrand, M., Djankov, S., Hanna, R., & Mullainathan, S. (2007). Obtaining a Driver's License in India: An Experimental Approach to Studying Corruption. Quarterly Journal of Economics, 122(4), 1639-1676.",
+          "supports": "Demonstrates that discretionary licensing and inspection interactions with front-line officials generate bribe payments and distort compliance, supporting the selective-enforcement concern."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A law-and-enforcement economist would counter that warrantless seizure is necessary because perishable and mobile goods can disappear before a warrant is obtained (the concern Clause 20(4) and 21 address), so requiring a warrant would render enforcement toothless and reward evasion. The dispute is empirical: whether the deterrence gain from swift seizure outweighs the rent-extraction cost, which depends on the quality of the code of conduct and oversight required under Clause 18(4).",
+      "direction": "Too much enforcement discretion and too little procedural safeguard: the seizure power is exercisable at a lower evidentiary and authorisation threshold than the abuse risk warrants."
+    },
+    {
+      "provision_anchor": "Clauses 28-29, p.32-34 and Chapter 7, p.35-38: provinces \"must enact legislation on business licensing\" (28(1)); municipalities \"must enact business licensing by-laws\" (29(1)); Minister and MECs may each make regulations (31, 33); plus municipal preferential-licensing and exclusive-trading by-laws (15, 16).",
+      "provision": "The framework requires each province to enact its own licensing legislation and each municipality to enact its own by-laws, while both the national Minister and provincial executives may issue their own regulations and directives on overlapping subject matter, and municipalities may separately create preferential licensing and exclusive trading areas.",
+      "method": "mechanism",
+      "claim": "Layering national regulations, mandatory provincial statutes, and mandatory municipal by-laws over the same licensing subject matter multiplies the number of instruments a firm must satisfy and raises cumulative compliance cost, working against the stated aim of uniformity.",
+      "mechanism": "A firm operating in multiple jurisdictions must learn and comply with a distinct by-law in each of the several hundred municipalities plus nine provincial statutes plus national regulations, so fixed compliance costs are incurred repeatedly rather than once. Because compliance cost has a large fixed component, this multiplication falls hardest on small firms per unit of turnover and deters geographic expansion. The design permits divergence at each layer even while asserting harmonisation, so the coordination mechanism relies on committees and monitoring rather than a single binding instrument.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F., & Shleifer, A. (2002). The Regulation of Entry. Quarterly Journal of Economics, 117(1), 1-37.",
+          "supports": "Finds that heavier and more numerous entry procedures raise costs and informality without commensurate quality gains, supporting the compliance-cost concern from multiplied instruments."
+        },
+        {
+          "citation": "Crain, W. M., & Crain, N. V. (2010). The Impact of Regulatory Costs on Small Firms. U.S. Small Business Administration Office of Advocacy report.",
+          "supports": "Documents that per-employee regulatory compliance costs are substantially higher for small firms because of the fixed-cost component, supporting the disproportionate incidence on small enterprises."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A fiscal-federalism economist would argue that decentralised by-law-making permits Tiebout-style tailoring to local conditions (explicitly enabled by the municipal-differentiation clause) and that local information gains can exceed the cost of heterogeneity. The disagreement is over whether the harmonisation machinery genuinely converges the instruments or merely adds a coordination layer on top of persistent local variation.",
+      "direction": "Too little genuine standardisation relative to the number of mandatory instruments created: the design produces more overlapping layers than a uniformity objective requires."
+    }
+  ]
+}

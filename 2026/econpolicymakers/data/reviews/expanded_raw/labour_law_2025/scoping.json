@@ -1,0 +1,38 @@
+{
+  "policy_id": "labour_law_2025",
+  "policy_summary": "This is an omnibus amendment to South Africa's core labour statutes (BCEA, EEA, NMWA, UIA, and LRA) that reallocates resources and risk between employers, workers, unions, and dispute-resolution institutions. It raises statutory severance pay from one to two weeks per year of service, mandates minimum protections and paid sick leave for 'on-call'/zero-hours workers (firms with 10+ employees), equalises and extends parental leave (four months, divisible) with corresponding UIF parental benefits at 66% of earnings, broadens the 'employee' definition to capture dependent contractors for enforcement and collective-bargaining purposes, extends freedom of association and collective bargaining to these workers, restructures the National Minimum Wage Commission, excludes deferred payments from minimum-wage compliance calculations, increases fines for underpayment, exempts small new businesses from bargaining-council agreements for two years, caps unfair-dismissal remedies and reinstatement for high earners (above ~R1.8m), relaxes probationary dismissal procedures, and reforms CCMA/bargaining-council/Labour Court dispute processes. It directs administrative and adjudicative resources (CCMA, bargaining councils, labour inspectorate, courts) and shifts the incidence of employment costs and the boundary of the formal-employment relationship.",
+  "panel": [
+    {
+      "subfield": "labour",
+      "reason": "Core subfield: severance, parental leave, minimum wage, on-call rules, and dismissal thresholds directly change hiring, firing, wage-setting, and the elasticity of labour demand."
+    },
+    {
+      "subfield": "development",
+      "reason": "Convened to weigh informality, state enforcement capacity, and targeting of vulnerable/unprotected workers; likely to diverge from labour on whether broadened coverage protects or pushes workers further into informal work."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Assesses distributional incidence of higher severance, parental benefits, and the high-earner remedy cap versus universality; who bears the cost and who gains protection."
+    },
+    {
+      "subfield": "io",
+      "reason": "Entry/exit and firm-size effects: the 10-employee on-call exemption and two-year bargaining-council exemption for new small firms create thresholds affecting market structure and firm growth incentives."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Dispute-resolution redesign, litigation incentives, duplication-of-claims rules, CCMA fine/enforcement powers, and liability limitations are classic liability-rule and enforcement-incentive questions."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Union accompaniment of inspectors, closed-shop ballots, bargaining-council funding extensions, and NMW Commission recomposition raise interest-group, capture, and commitment concerns; likely to diverge from labour/development on union power."
+    },
+    {
+      "subfield": "public",
+      "reason": "UIF parental-benefit expansion and the fiscal/administrative burden on CCMA and the labour inspectorate raise public-finance incidence and cost-of-compliance questions."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Notice periods, default apportionment of parental leave, secret-ballot requirements, and postponement-fee deterrents turn on how agents actually respond to defaults and procedural design rather than assumed rationality."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 27(1)(a)(i) (p.152): certificate of competence for a commercial vessel requires that the applicant 'is not under the age of 18 years'; Regulation 29(1) (p.154): 'It is prohibited for any person under the age of 18 years to serve in the capacity as skipper of a commercial vessel.'",
+      "provision": "A person may not serve as the skipper of any commercial vessel, and may not hold the skipper's certificate of competence for such a vessel, unless that person is at least 18 years of age. This applies regardless of prior sea experience or family involvement in the trade.",
+      "method": "incentives",
+      "claim": "A firm 18-year floor on commercial skipper certification excludes 16- and 17-year-olds who would otherwise have entered skippering roles through the small-vessel and artisanal fishing labour market, delaying human-capital accumulation and licensed labour supply in a sector where entry is often early and informal.",
+      "mechanism": "In small-vessel fishing and charter work, occupational skills are acquired on the water over years, and licensing at the point of independent command consolidates that experience into wage-earning capacity. Barring under-18s from the skipper certificate raises the effective age of entry into the highest-paid on-board role, reducing early human-capital returns and pushing some young workers into unlicensed operation or out of the sector. Where household fishing enterprises rely on younger family members to command a second vessel, the constraint reduces the pool of licensed skippers and the labour available to the enterprise.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Safety and child-protection specialists would argue the age floor is justified because command responsibility over crew and passengers requires maturity and legal accountability, and that the human-capital cost is small relative to accident externalities. A labour economist accepts the floor may be optimal; the disagreement is only about whether the drafters weighed the foregone early-career licensing path, which the provision does not acknowledge.",
+      "direction": "Does too much restriction at the margin of youth entry: it forecloses the licensed skipper path entirely for 16- and 17-year-olds rather than permitting supervised or restricted commercial command as a transitional category."
+    },
+    {
+      "provision_anchor": "Regulation 25(3)(a) (p.151): owner of a commercial vessel going to sea must ensure 'the skipper and every crew member on the vessel hold documentary evidence of having successfully completed approved safety induction training'; Part V Regulation 32 (p.158) accreditation of training providers; Regulation 27(1) certificates of competence.",
+      "provision": "The owner of a commercial vessel going to sea must ensure that the skipper and every crew member hold documentary proof of completed approved safety induction training, and skippers of most powered or larger vessels must hold a valid certificate of competence issued through accredited providers.",
+      "method": "opportunity",
+      "claim": "Mandatory pre-employment training and certification for every crew member raises the fixed cost of hiring labour in a sector with high labour turnover and seasonal crewing, which will reduce hiring at the margin and lengthen job search for uncertified workers.",
+      "mechanism": "When each hire must already hold accredited training and induction documentation, the employer bears a screening and compliance cost per worker that does not vary with the length of the job. In seasonal fishing with short engagements and crew churn, this fixed cost is spread over few days of work, so the effective hourly cost of an uncertified applicant rises sharply. Employers respond by hiring fewer, more experienced already-certified workers and by extending vacancies, which lengthens unemployment spells for new entrants who cannot self-finance the training up front.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Human-capital economists would note that certification can raise productivity and reduce fatal-accident rates, partly offsetting the hiring cost, and that portable credentials improve worker mobility across employers. The direction of the net employment effect depends on who bears the training cost and whether subsidised training capacity exists; a labour economist and a safety regulator would disagree on the size of the offset, not its existence.",
+      "direction": "Does too much per-head compliance burden without a graduated or subsidised entry route: the requirement applies uniformly to every crew member rather than scaling induction depth to voyage risk or vessel category."
+    },
+    {
+      "provision_anchor": "Regulation 31(2)-(4), (9)-(11) (p.156-157): minimum rest of 10 hours in any 24-hour period and 77 hours in any 7-day period, with exceptions allowing a floor of 70 hours per 7-day period; subregulation (4) applies rest rules 'to all seafarers on fishing vessels remaining at sea for more than 3 days'.",
+      "provision": "All persons on duty on a vessel must receive at least 10 hours of rest in any 24-hour period and at least 77 hours in any 7-day period, dividable into no more than two blocks, with limited exceptions that may not reduce weekly rest below 70 hours; these limits bind on fishing-vessel crews on trips longer than three days.",
+      "method": "incentives",
+      "claim": "Binding hours-of-rest ceilings on effective working time will, in a piece-rate and catch-share fishing labour market, reduce the number of productive fishing hours per trip and therefore the per-trip earnings of crew paid by the catch, changing the composition of crews and voyages rather than simply improving safety.",
+      "mechanism": "Much small-vessel fishing pay is a share of the catch, so worker income is tied to time spent actively fishing rather than to a fixed wage. A hard rest floor caps productive hours per crew member, which either reduces the catch per voyage or forces owners to carry additional crew to maintain fishing time, raising labour cost per unit of catch. Owners and skippers respond by lengthening trips to amortise the fixed cost of an extra hand, by favouring fewer higher-productivity workers, or by using the emergency and 'overriding operational' exceptions routinely, which erodes the intended safety effect and creates measurement disputes over recorded versus actual rest.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Occupational-health specialists would argue fatigue is a leading cause of vessel casualties and that the rest floor internalises a real accident externality, so any reduction in fishing hours is a corrective, not a distortion. A labour economist would agree fatigue rules can be welfare-improving but flags that under catch-share pay the incidence falls on crew earnings and that weakly monitored exceptions may make the rule non-binding in practice; the disagreement is about enforceability and incidence rather than the safety rationale.",
+      "direction": "Does too little to address enforceability and pay-structure interaction: the rule sets a ceiling on hours but the broad emergency and operational-condition exceptions, combined with self-recorded logs, may leave it under-binding for the highest-fatigue voyages while still constraining compliant operators."
+    },
+    {
+      "provision_anchor": "Regulation 2(2)(c),(d) (p.134): equipment, safety management systems and manning requirements 'become effective two years after promulgation'; Regulation 2(2)(g)(iii) (p.135): for off port limit supply launch vessels, 'Manning - upon promulgation of these Regulations.'",
+      "provision": "New manning and crewing requirements take effect two years after the rules come into force for most vessels, but for off-port-limit supply launch vessels the manning requirements apply immediately upon commencement, with no phase-in period.",
+      "method": "strategic",
+      "claim": "The immediate manning obligation for off-port-limit launch operators, contrasted with the two-year phase-in for other vessels, creates an abrupt demand for certified crew in one segment that the training pipeline cannot supply on commencement, producing a short-run wage spike and hoarding of scarce certified skippers.",
+      "mechanism": "Certified skippers and crew are a stock that grows only as slowly as the accredited training system can produce them, and the phase-in periods elsewhere signal that the drafters expect adjustment to take about two years. Requiring full manning compliance in one segment on day one, while the stock of qualified crew is fixed, forces those operators to bid for the existing pool, raising wages transiently and drawing certified labour away from other segments. Because the segment is small and specialised, operators unable to secure certified crew immediately face a binary choice between suspending operations and non-compliance, a classic timing mismatch between a rule's effective date and the speed of labour-supply adjustment.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A maritime-safety regulator would argue off-port-limit launches operate in higher-risk ship-to-ship transfer conditions where immediate manning standards are warranted and any transitional under-supply is a price worth paying. A labour economist does not dispute the risk ranking but notes the transition cost is a real, avoidable adjustment friction; the two views differ on how heavily to weight the short-run supply constraint against the safety urgency.",
+      "direction": "Does too little to smooth the labour-market transition for the immediately-binding segment: it grants a two-year adjustment window to most operators but none to off-port-limit launch manning, ignoring the fixed short-run supply of certified crew."
+    }
+  ]
+}

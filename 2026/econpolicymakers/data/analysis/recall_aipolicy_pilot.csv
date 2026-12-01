@@ -1,0 +1,11 @@
+benchmark_issue_id,surfaced,matched_flag,note
+ai_01,yes,"Flag 14 (commit to certify/license/assess ahead of settled definitions; Hayek)","Knowledge-problem concern surfaced against the specific ex-ante commitments"
+ai_02,yes,"Flag 3 (fixed compliance costs regressive in firm size)","Small-firm incidence surfaced and tied to the policy's own MSME aim"
+ai_03,yes,"Flag 5 (institutions behave per internal incentives; capture/expansion; Buchanan-Tullock)","Public-choice / institutions-as-actors concern surfaced"
+ai_04,yes,"Flag 5 (silent on appointment, removal, budget caps, sunset, appeals)","Missing meta-rules surfaced"
+ai_05,yes,"Flag 13 (six pillars, fifteen building blocks, no prioritisation)","Sequencing / no-prioritisation concern surfaced"
+ai_06,partial,"Flag 1 (seven-plus new bodies assume capacity not demonstrated)","Capacity-proliferation surfaced; the 'withdrawal itself is evidence of the capacity gap' sub-argument was NOT surfaced, and cannot be by a document reviewer that sees only the draft text. Honest scope limit."
+ai_07,yes,"Flag 8 (large consumer surplus accrues to users; access-cost incidence)","Consumer-surplus / user-incidence concern surfaced with Brynjolfsson-Collis-Eggers"
+ai_08,partial,"Flag 6 (localization costs); Flag 7 (reallocation)","Reallocation and input-cost points surfaced, but the specific 'binding frictions (electricity, spectrum, exchange control, VC, skilled-labour mobility) need no new regulator' argument was only partly surfaced; the explicit energy-grid constraint flag was dropped in this run"
+ai_09,yes,"Flag 6 (data-localization / sovereignty raises compute cost; slows diffusion)","Knowledge-circulation / localization concern surfaced"
+ai_10,yes,"Flag 2 (AI Insurance Superfund modelled on the RAF)","RAF-template concern surfaced with the fiscal-liability mechanism"

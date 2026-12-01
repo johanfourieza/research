@@ -1,0 +1,55 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "environ",
+  "flags": [
+    {
+      "provision_anchor": "Annexure 1, item 34(3) and (2), pp. 210-211: \"It is prohibited to discharge sewage in the sea, inclusive of sheltered waters\" and toilet facilities required only on passenger vessels and vessels on continuous voyages of 16 hours or more.",
+      "provision": "Discharging sewage into the sea or sheltered waters is prohibited, and holding tanks or treatment systems are required, but only passenger vessels and vessels on continuous voyages of sixteen hours or more must be fitted with toilet and holding-tank facilities at all. Smaller and shorter-voyage vessels face the discharge prohibition without any required onboard containment capacity.",
+      "method": "incentives",
+      "claim": "A blanket discharge prohibition unaccompanied by required containment equipment on most of the fleet creates an incentive to discharge illicitly rather than a workable means to abate the harm.",
+      "mechanism": "The externality here is contamination of shared coastal and inland waters. Pricing or preventing the harm works only where the abating party has a lower-cost compliant alternative; a vessel with no holding tank and no accessible reception facility faces a very high private cost of compliance and a near-zero probability of detection at sea, so the least-cost private response is to discharge and hope not to be caught. The prohibition therefore shifts nominal liability without changing the marginal cost calculus that generates the discharge, and abatement will be under-supplied relative to the stated environmental goal.",
+      "evidence": [
+        {
+          "citation": "Sutinen, J.G. and Andersen, P. (1985), 'The Economics of Fisheries Law Enforcement', Land Economics 61(4), 387-397.",
+          "supports": "Establishes that compliance with maritime regulation depends on expected penalty (detection probability times sanction) relative to the private gain from non-compliance, so prohibitions with low detection probability produce weak abatement."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A pollution-control specialist might argue that reception-facility provision is governed elsewhere and that the prohibition sets a necessary legal baseline even where enforcement is imperfect, since a standard can shift norms over time. An enforcement economist might add that spot inspection of holding-tank seals at harbours partially restores detection probability, weakening the concern.",
+      "direction": "The provision does too little on the abatement-cost side: it imposes a prohibition without mandating or subsidising the containment and reception infrastructure that would make compliance the cheaper option for the bulk of the fleet."
+    },
+    {
+      "provision_anchor": "Annexure 1, item 35, p. 211: garbage discharge at sea must comply with Annex V of the Convention and on sheltered waters with local legislation; item 34(2)(a): holding-tank waste \"shall be safely discharged ashore\".",
+      "provision": "Vessel owners and skippers must ensure garbage and sewage are retained and discharged only ashore at reception facilities rather than into the water. The rule assumes that adequate shore reception facilities exist and are accessible at the relevant harbours, launch sites and inland waters.",
+      "method": "mechanism",
+      "claim": "The requirement to discharge waste ashore depends on a complementary market for reception facilities whose availability the regulation neither guarantees nor prices, leaving a gap between the mandated behaviour and the infrastructure needed to perform it.",
+      "mechanism": "Effective abatement of a discharge externality requires a functioning disposal channel; if reception facilities are scarce, congested or costly at small launch sites and inland dams, the owner cannot comply at reasonable cost. The regulation places the full duty on the vessel operator while leaving the supply side of the disposal market unaddressed, so the implicit price of compliance varies enormously by location and is highest exactly where facilities are thinnest. This is a market-design mismatch: the demand for reception service is mandated but its supply is neither provisioned, priced nor obligated on any party.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A specialist in intergovernmental coordination might hold that reception-facility provision is a municipal and ports-authority function properly kept outside a vessel-safety instrument, so the omission is appropriate division of labour rather than a design flaw. Others would counter that a duty without a means of discharge is unenforceable and generates the very leakage it forbids.",
+      "direction": "The provision does too little on complementary market design: it mandates shore disposal without assigning any obligation to provide, or any mechanism to price, the reception capacity on which compliance depends."
+    },
+    {
+      "provision_anchor": "Regulation 18(1), p. 147; Annexure 1, item 12(1) and item 23(4), p. 198: vessels going to sea must be painted in a colour contrasting the water and machinery/fuel installations must meet manufacturer and SANS standards; harmful substance defined at p. 127 to include oil.",
+      "provision": "Owners and skippers of vessels going to sea must ensure the hull is painted or pigmented in a colour contrasting with the water surface, and fuel and propulsion systems must be installed and maintained to manufacturer and standards specifications. The definitions treat oil released from vessels as a harmful substance whose escape into the water is a regulated discharge.",
+      "method": "opportunity",
+      "claim": "The regulation devotes detailed prescriptive attention to visibility colouring and equipment standards but treats the oil and fuel discharge externality only as an incidental definitional matter, misallocating regulatory effort relative to the relative marginal harms.",
+      "mechanism": "Environmental economics ranks interventions by the marginal harm abated per unit of regulatory cost. Fuel and oil leakage from small craft is a recurrent low-level pollution externality on shared waters, yet the operative provisions specify colouring dimensions and standards compliance in fine detail while leaving oil-discharge control to a definition and a general prohibition, with no bilge-oil separation, no bunkering-spill requirement and no monitoring. The allocation of prescriptive effort therefore does not track where the environmental marginal harm concentrates, so scarce compliance and inspection resources are steered toward safety-visibility rather than pollution abatement.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A safety economist would reasonably argue that these are safety regulations whose primary externality is loss of life, not pollution, and that colouring for aerial visibility saves lives at low cost, so the allocation is correct for the instrument's purpose. The environmental concern is that the same instrument governs discharge but declines to price or prevent it with comparable specificity.",
+      "direction": "The provision does too little on the pollution margin relative to the safety-visibility margin: oil and fuel discharge externalities receive definitional recognition but almost no operative abatement requirement."
+    },
+    {
+      "provision_anchor": "Regulation 52(2), p. 170: \"The Authority may grant exemptions ... from any of the provisions of these Regulations\"; Regulation 53(1), p. 170: vessels in an approved controlled event are \"exempt from these Regulations\" for the event's duration.",
+      "provision": "The regulator may grant exemptions from any provision for individual cases or classes of case, and vessels participating in an approved controlled event are exempted from the entire body of regulations for the duration of the event. These exemptions are granted on discretionary terms without a published standard tying the exemption to the environmental harm foregone.",
+      "method": "strategic",
+      "claim": "Open-ended discretionary exemptions from all provisions, including the discharge and waste-containment rules, create scope for the environmental duties to be waived where private compliance costs are highest, undermining the abatement they are meant to secure.",
+      "mechanism": "When exemptions can be granted case by case without a transparent criterion pricing the environmental harm being released, the parties with the greatest incentive to seek exemption are precisely those for whom compliance is most costly and whose activities may concentrate discharge. A blanket event-wide exemption removes even the discharge prohibition during periods when many vessels congregate in one water body, which is when the marginal environmental harm of a discharge is often highest. Without a rule that carves the pollution provisions out of the exemption power, the discretionary regime is vulnerable to erosion of exactly the environmental obligations that generate the largest external costs.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An administrative-law or regulatory-flexibility specialist would argue that broad exemption powers are standard and necessary to avoid absurd or disproportionate application, and that the Authority can be trusted to condition exemptions appropriately. The environmental counter is that discretion without a published harm-based criterion invites selective waiver of pollution duties and provides no audit trail linking the waiver to the harm permitted.",
+      "direction": "The provision does too much on discretion and too little on constraint: it permits exemption from every provision, including pollution controls, without ring-fencing the environmental duties or requiring the harm foregone to be assessed."
+    }
+  ]
+}

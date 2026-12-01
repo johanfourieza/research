@@ -1,0 +1,58 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Section 8.2, paras 132-139, pg. 38: 'An option is for the Authority to disengage partially from co-ordination and interference management... the Authority would come into the picture only when licensees are not able to come to an agreement.' Also Section 33(3) ECA, para 26, pg. 12, on a process for expedited dispute resolution.",
+      "provision": "The regulator would step back from actively mediating radio interference between mobile network operators, leaving licensees to resolve interference disputes bilaterally, with the regulator intervening only when the parties cannot reach agreement.",
+      "method": "strategic",
+      "claim": "Delegating interference resolution to bilateral negotiation between licensees creates a bargaining regime whose efficiency depends critically on the default entitlement and the credibility of the regulatory backstop, and asymmetries in bargaining power can produce inefficient or strategically delayed outcomes rather than the cooperative resolution assumed.",
+      "mechanism": "When the regulator withdraws from active mediation, interference resolution becomes a Coasean bargain between licensees whose outcome depends on the assignment of the initial entitlement (who must tolerate or abate interference) and on transaction costs. Where operators are asymmetric in size, spectrum holdings, or the value of the contested capacity, a larger incumbent can use hold-out or delay as a strategic lever against a smaller rival, because the cost of unresolved interference falls unevenly. The provision does not specify the default rule that governs while parties negotiate, so the party favoured by the status quo has weak incentive to settle quickly, and the vague backstop ('come into the picture only when licensees are not able to come to an agreement') invites strategic invocation of impasse.",
+      "evidence": [
+        {
+          "citation": "Coase, R. (1959). 'The Federal Communications Commission.' Journal of Law and Economics, 2, 1-40.",
+          "supports": "Foundational analysis showing that spectrum interference is a reciprocal externality whose efficient resolution depends on clearly defined and enforceable rights and low transaction costs, not merely on delegation to private parties."
+        },
+        {
+          "citation": "Hazlett, T. W. (2008). 'Optimal Abolition of FCC Spectrum Allocation.' Journal of Economic Perspectives, 22(1), 103-128.",
+          "supports": "Argues that well-defined exclusive spectrum rights reduce interference disputes but that the content of the underlying entitlement and enforcement mechanism drives whether private coordination is efficient."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Engineering economists and many spectrum regulators would push back: modern cellular standards tolerate more interference, operators do cooperate in most routine cases, and regulator-led mediation is slow and costly, so a self-management regime with a backstop may lower administrative cost and speed resolution. The disagreement turns on whether the residual hard cases (asymmetric operators, high-value contested capacity) are frequent enough and costly enough to outweigh the efficiency gains in the common cooperative cases.",
+      "direction": "Does too little to specify the default entitlement and the trigger and timeline for regulatory intervention, leaving the backstop under-defined and open to strategic exploitation."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 34, pg. 14, quoting ITA Section 13: 'In cases where the spectrum is not fully utilised by the licensee within five (5) years of issuance of the Radio Frequency Spectrum Licences, the Authority will initiate the following process for the Licensee: to share unused spectrum in all areas to ECNS licensees...'",
+      "provision": "A holder of a spectrum licence that has not fully used its assigned spectrum within five years of issuance may be required to share the unused portion with other network licensees, including small enterprises, to address local and rural connectivity.",
+      "method": "incentives",
+      "claim": "A use-it-or-share-it obligation triggered by a vague 'not fully utilised' standard weakens the security of the spectrum property right and can distort the incentive to invest in and roll out network capacity in the marginal areas the rule targets.",
+      "mechanism": "Spectrum value to a licensee depends on the exclusivity and durability of the right; introducing a contingent sharing obligation that hinges on an undefined 'fully utilised' threshold effectively converts part of an exclusive right into a conditional one. Facing the prospect that under-used spectrum will be shared, a licensee may either hoard capacity to demonstrate use in ways that are privately wasteful, or discount its bid at auction to reflect the expropriation risk, reducing the revenue the state captures and the price signal that guides efficient allocation. Because the trigger is qualitative and its enforcement discretionary, licensees face regulatory-taking risk that raises the cost of capital for exactly the rural build-out the provision seeks to encourage.",
+      "evidence": [
+        {
+          "citation": "Cramton, P. (2002). 'Spectrum Auctions.' In Handbook of Telecommunications Economics (Cave, Majumdar & Vogelsang eds.), Elsevier, ch. 14.",
+          "supports": "Establishes that bidders value and pay for the certainty and exclusivity of the licensed right, and that post-award conditions and expropriation risk are discounted into bids and can distort deployment incentives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Competition economists and universal-service advocates would argue the opposite: unused spectrum in rural areas is a deadweight loss and hoarding by incumbents is itself an efficiency problem, so a credible share obligation can improve allocative efficiency and coverage. The disagreement is empirical, over whether observed non-use reflects genuine hoarding or the absence of a viable commercial case, and whether sharing can be arranged without prohibitive coordination costs.",
+      "direction": "Does too much conditioning of the exclusive right on a vague utilisation standard, and too little to define the trigger, compensation, and enforcement so that the expropriation risk is bounded and predictable."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 35, pg. 14, quoting ITA 'Open Access Obligations': 'A Licensee assigned spectrum through this auction process is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons... The Licensee... shall be required to submit... business plans to ensure that the MVNOs are sustainable for the period of 3 years.'",
+      "provision": "A licensee that acquires spectrum through the auction must give wholesale open access to mobile virtual network operators that are majority-owned by historically disadvantaged persons, and must submit business plans intended to ensure those virtual operators remain sustainable for three years.",
+      "method": "incentives",
+      "claim": "Placing on the host network the duty to ensure a legally distinct counterparty's three-year commercial sustainability creates ill-defined liability and enforcement exposure whose boundaries the drafting leaves open, distorting the host's incentive to bid for and invest in the spectrum.",
+      "mechanism": "A liability rule works efficiently only when the obligated party controls the outcome for which it is held responsible; here the host network is made accountable for the sustainability of an independent MVNO whose commercial success depends on the MVNO's own pricing, management, and market conduct, which the host does not control. This mismatch between control and liability means the host cannot price the risk accurately and will either over-comply through costly ongoing support, decline to bid, or discount its bid to reflect the open-ended exposure. Because 'ensure that the MVNOs are sustainable' is not translated into a measurable, enforceable standard, the provision generates litigation and enforcement uncertainty over what non-compliance means and who bears the loss when an MVNO fails for its own reasons.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1984). 'Liability for Harm versus Regulation of Safety.' Journal of Legal Studies, 13(2), 357-374.",
+          "supports": "Develops the principle that liability should be placed on the party that controls and can least-cost affect the outcome; misallocated liability produces distorted incentives and inefficient precaution."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Development and competition economists would defend the obligation as a proportionate transformation and market-entry mechanism whose benefits (broadening ownership, increasing downstream competition) exceed the incentive distortion, and would note that open-access wholesale duties are common and workable. The disagreement is over whether 'ensure sustainability' is genuinely a strict liability for outcomes or, in practice, a lighter duty of good-faith facilitation, which materially changes the incentive analysis.",
+      "direction": "Does too much by assigning open-ended responsibility for a third party's commercial outcome to the host, and too little to specify the measurable access terms and the limits of the host's liability."
+    }
+  ]
+}

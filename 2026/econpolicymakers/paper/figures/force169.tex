@@ -1,0 +1,9 @@
+% Pads the current tikzpicture's bounding box to exactly 16:9, centred on the content,
+% with a 6pt margin. Use as the last line inside a tikzpicture; set standalone border=0pt.
+\newcommand{\forcesixteennine}{%
+  \path let \p1=(current bounding box.south west), \p2=(current bounding box.north east),
+            \n1={\x2-\x1+12}, \n2={\y2-\y1+12},
+            \n3={max(\n1,\n2*16/9)}, \n4={\n3*9/16},
+            \n5={(\x1+\x2)/2}, \n6={(\y1+\y2)/2} in
+    ({(\n5-\n3/2)*1pt},{(\n6-\n4/2)*1pt}) rectangle ({(\n5+\n3/2)*1pt},{(\n6+\n4/2)*1pt});%
+}

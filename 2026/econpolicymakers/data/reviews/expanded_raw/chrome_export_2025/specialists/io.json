@@ -1,0 +1,65 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 2: \"the Commission will establish a permit processing system for chrome ore ... prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit.\"",
+      "provision": "Anyone wishing to export raw chrome ore must first obtain a permit from a national commission, which issues the permit once the application is completed and other requirements are met. Exporting without such a permit is prohibited.",
+      "method": "genequilibrium",
+      "claim": "Restricting raw ore exports transfers market power to domestic ferrochrome smelters, who become the residual buyers of ore that can no longer freely leave the country, depressing the domestic ore price below the world price.",
+      "mechanism": "When export is constrained, ore that would have been sold at world prices is diverted to the domestic market, shifting the domestic supply curve outward relative to domestic demand and lowering the price paid to miners. Domestic smelters, who are far fewer than the many mining and tailings producers, gain monopsony power as the captive buyers of this diverted volume. The intended beneficiaries (smelters) capture a rent transferred from ore producers, which is the explicit mechanism of an export restriction acting as an implicit input subsidy.",
+      "evidence": [
+        {
+          "citation": "OECD (2010), 'The Economic Impact of Export Restrictions on Raw Materials', OECD Trade Policy Studies.",
+          "supports": "Documents that export restrictions on raw materials lower domestic input prices and transfer rents to downstream processors, functioning as an implicit subsidy."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Industrial policy economists and some development economists argue that a temporary wedge favouring downstream processing can be justified where beneficiation generates learning externalities or economies of scale that markets underprovide. The competing view is that the rent transfer is a feature, not a bug, provided the downstream sector becomes competitive; the disagreement turns on whether smelter viability reflects genuine comparative advantage or merely a policy-created margin.",
+      "direction": "The provision does too much to strengthen the bargaining position of a concentrated set of domestic smelters relative to a dispersed set of ore producers, without any offsetting safeguard on the price paid to producers."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: \"Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.\"",
+      "provision": "A national commission decides whether to grant export permits for raw chrome ore, and issuance is conditional on the application being complete and on unspecified \"other requirements\" being met.",
+      "method": "mechanism",
+      "claim": "The permit criterion is undefined beyond \"other requirements,\" creating discretionary allocation that can raise entry barriers into exporting and favour incumbents over new or smaller producers.",
+      "mechanism": "A permit regime with unspecified qualifying conditions gives the administering body discretion over who may export and how much, converting a market allocation into an administrative one. Discretionary allocation raises the fixed cost of compliance and creates uncertainty that disproportionately deters smaller exporters and new entrants who lack the resources to navigate opaque criteria. This can entrench the market position of established exporters and creates scope for rent-seeking directed at influencing how permits are granted.",
+      "evidence": [
+        {
+          "citation": "Krueger, A. O. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3).",
+          "supports": "Establishes that quantitative trade licences generate rents whose value induces costly rent-seeking and can favour those able to capture licences."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law and public-economics specialists may argue that unspecified requirements are standard enabling language later filled by regulation, and that discretion permits case-by-case tailoring superior to rigid rules. The competing view holds that flexibility is valuable and the concern is premature until implementing rules are published.",
+      "direction": "The provision does too little to constrain administrative discretion, leaving allocation criteria undefined in a way that can raise barriers to entry into the export market."
+    },
+    {
+      "provision_anchor": "Section 1 and 3, page 1-2: policy \"aimed at reviving South Africa's Chrome industry\" via \"value addition of raw minerals close to source of mining extraction.\"",
+      "provision": "The stated purpose of restricting raw ore exports is to encourage domestic processing and value addition of the mineral close to the point of extraction, on the premise that this will improve the competitiveness of the downstream value chain.",
+      "method": "incentives",
+      "claim": "By insulating domestic smelters from having to compete for ore at world prices, the measure weakens their incentive to address the underlying cost drivers the policy itself identifies, notably electricity costs.",
+      "mechanism": "The policy attributes the industry's decline partly to rising electricity costs, yet an export restriction addresses none of that; it instead lowers smelters' input costs through cheaper captive ore. If the binding constraint on competitiveness is energy rather than ore price, a margin created by cheaper ore substitutes for, rather than resolves, the productivity problem and can prolong the survival of high-cost operations. Protected margins blunt the dynamic incentive to invest in efficiency, so the intended revival may not materialise while resource misallocation persists.",
+      "evidence": [
+        {
+          "citation": "OECD (2010), 'The Economic Impact of Export Restrictions on Raw Materials', OECD Trade Policy Studies.",
+          "supports": "Finds that export restrictions intended to promote downstream industry often do not achieve competitive downstream sectors and can sustain inefficient processing capacity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Proponents of infant-industry and beneficiation strategies argue that a protected input margin buys time for scale and learning that eventually lowers costs, and that competitiveness gains are dynamic rather than immediate. The disagreement concerns whether the constraint is a temporary financing gap that protection can bridge or a structural cost disadvantage that protection merely masks.",
+      "direction": "The provision does too little to target the identified binding constraint on competitiveness and risks doing too much to sustain high-cost processing through an input-price subsidy."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: permit system administered so that ore is retained for domestic smelters, a small and concentrated set of downstream buyers.",
+      "provision": "Raw chrome ore that can no longer be freely exported is channelled toward domestic ferrochrome producers, who are few in number relative to the many ore and tailings suppliers.",
+      "method": "strategic",
+      "claim": "Concentrating ore purchases among a small number of domestic smelters facing a fragmented supply base creates conditions conducive to coordinated buyer behaviour and monopsonistic price suppression.",
+      "mechanism": "Oligopsony coordination is easier when buyers are few, repeatedly interacting, and facing suppliers with limited outside options; removing the export alternative eliminates the most important outside option for ore producers. With the world market foreclosed, smelters need not compete against export demand and can more readily sustain a suppressed purchase price, whether through explicit coordination or tacit parallel conduct. The reduction in producers' bargaining outside option is the structural change that makes such conduct sustainable.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Some economists would note that South Africa retains competition-law tools that can address collusive buyer conduct directly, so the structural risk need not be addressed through trade policy. Others would argue that even absent coordination, ordinary competition among several smelters may be sufficient to keep the domestic price near a competitive level.",
+      "direction": "The provision does too much to remove the outside option that disciplines domestic buyer conduct, without any accompanying safeguard against coordinated monopsony in the domestic ore market."
+    }
+  ]
+}

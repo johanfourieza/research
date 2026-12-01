@@ -1,0 +1,62 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Section 5.1.1(d), pp. 20-21: 'The Regulator will retain the discretion to reduce the change to the RAB associated with the introduction of HC valuation' where 'The Board/governing body of the NPA requests a deviation from this methodology in order to ensure the good credit ratings of the Authority.'",
+      "provision": "The regulated port entity may request that the regulator reduce a scheduled downward adjustment to the value of the assets on which the entity earns a return, on the grounds that the reduction would threaten the entity's credit rating; the request and the regulator's decision must both be published.",
+      "method": "strategic",
+      "claim": "A standing, entity-initiated discretionary escape hatch from the asset-value transition invites the regulated firm to invoke credit-rating concerns strategically to preserve a larger revenue base, converting a rules-based transition into a repeated negotiation the firm has strong incentive and superior information to win.",
+      "mechanism": "The regulated entity holds private information about its own credit metrics and faces a direct financial reward from a larger asset base, so it will invoke the deviation whenever the expected revenue gain exceeds the reputational cost of asking. Because the regulator cannot independently verify the counterfactual credit outcome and bears blame for any downgrade or sustainability failure, the discretion is asymmetric: the firm proposes, the regulator can only accept or bear the risk of refusal. Publication mitigates but does not remove this, since credit-metric arguments are technical and hard for third parties to contest.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Establishes that regulated firms use their concentrated stake and informational advantage to shape regulatory decisions in their favour, the core dynamic when a single firm can repeatedly petition for favourable asset valuation."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.",
+          "supports": "Formalises regulatory capture and information asymmetry between regulator and regulated firm, showing discretionary adjustments dependent on firm-supplied information are systematically exploited."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A financial or credit economist would argue that a genuine ratings cliff during corporatisation is a real risk to investment and borrowing costs, so preserving discretion to avoid a downgrade is prudent and the published-motivation requirement supplies adequate discipline. The competing view is that removing the escape hatch would impose avoidable financing costs and undermine the very structural reform the methodology is meant to support.",
+      "direction": "Too much discretion left open to the regulated entity: the provision creates an entity-initiated, recurring avenue to soften a rules-based asset-value reduction, rather than binding the transition to a pre-committed cap schedule."
+    },
+    {
+      "provision_anchor": "Section 5.6, pp. 37-38: standard for applying corporate tax rate requires 'Evidence of consultation with and concurrence from the Department of Transport and National Treasury, as regards the incorporation plans' and a 'detailed and credible plan for incorporation'; 'Should the switch to the corporate tax rate be agreed to... and then the incorporation... does not in fact occur... the Regulator reserves the right to return to use of the equitable tax rate in the next tariff period.'",
+      "provision": "The regulated entity may have its tax allowance set at the full corporate rate rather than a lower shared-group rate once it presents a credible incorporation plan and evidence of departmental concurrence, but if incorporation then fails to occur the regulator may revert to the lower rate and claw back the difference in the following period.",
+      "method": "strategic",
+      "claim": "Basing the tax allowance on a promised but repeatedly-delayed incorporation event, mitigated only by a lagged clawback, transfers value to the entity during each period of delay because the higher allowance is collected upfront from port users while correction is deferred and incomplete.",
+      "mechanism": "The policy itself records that several years of corporate-rate taxation occurred 'to the disadvantage of port users, the impact of which is not fully mitigated by the claw-back.' Because incorporation timing depends on actors (Department of Transport, National Treasury, Transnet) whose deadlines have slipped repeatedly since 2021, a 'credible plan' is a weak commitment device: the entity and its principals face little cost from optimistic timelines, while users finance the higher allowance in the interim and recover it only later and only in part. The time value of the over-recovered revenue accrues to the entity.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977). Rules Rather than Discretion: The Inconsistency of Optimal Plans. Journal of Political Economy, 85(3), 473-491.",
+          "supports": "Shows that decisions conditioned on promised future actions are subject to time-inconsistency, supporting the concern that a tax allowance tied to a discretionary, deferrable incorporation date will be exploited."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A tax or corporate-finance economist would argue that once incorporation is imminent the standalone corporate rate is the economically correct forward-looking basis, that anchoring the allowance to actual audited outcomes via clawback is the standard regulatory remedy, and that requiring departmental concurrence is a reasonable gate. The competing view is that the interim mispricing is a small and self-correcting cost relative to the distortion of applying the wrong tax structure once the entity is genuinely standalone.",
+      "direction": "Too little pre-commitment against delay: the trigger relies on a soft 'credible plan' standard and a lagged, admittedly-incomplete clawback rather than tying the rate change to a verified, completed incorporation event."
+    },
+    {
+      "provision_anchor": "Section 4.1, pp. 12-14: decision to retain rate-of-return methodology and not adopt price-cap regulation, justified in part because 'the intensive and ongoing oversight of firm expenditures associated with rate of return regulation is highly desirable' post state capture, and because WEGO evidence 'suggests that the Authority would not respond strongly to the increased efficiency incentives associated with price cap regulation.'",
+      "provision": "The regulator proposes to continue setting tariffs by allowing the entity to recover its costs plus a regulated return, rather than fixing a price and letting the entity keep efficiency savings, on the grounds that intensive expenditure oversight guards against misappropriation and that the entity has not responded to existing efficiency incentives.",
+      "method": "incentives",
+      "claim": "Retaining cost-recovery regulation entrenches the gold-plating and cost-inflation incentives the document itself identifies, and the observed non-responsiveness to efficiency incentives may itself be an artefact of the cost-plus regime rather than a reason to keep it.",
+      "mechanism": "Under cost-recovery regulation the entity earns a return on its asset base and recovers costs, so its private incentive is to expand and inflate the base rather than minimise cost, exactly the 'gold plating' the document acknowledges. The regulator infers weak efficiency responsiveness from the WEGO record, but that record was generated under the same cost-plus regime, so citing it to justify continuing the regime risks circular reasoning: the muted response may reflect the absence of retained-savings incentives, not their futility. The stated reliance on line-by-line oversight to deter capture also presumes the regulator can outmatch the entity's informational advantage over its own costs.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962). Behavior of the Firm Under Regulatory Constraint. American Economic Review, 52(5), 1052-1069.",
+          "supports": "Demonstrates that rate-of-return regulation induces over-capitalisation and inflation of the rate base, the gold-plating incentive the document concedes exists."
+        },
+        {
+          "citation": "Joskow, P. (2014). Incentive Regulation in Theory and Practice. In Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press.",
+          "supports": "Reviews evidence that incentive (price-cap) regulation can elicit efficiency gains and that observed firm behaviour under cost-of-service regimes reflects the incentives of those regimes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist focused on the state-capture context would agree with the document that dense expenditure oversight is a defensible safeguard where firm cost data may be manipulated, and that a poorly-benchmarked price cap could invite underinvestment in maintenance and safety. The competing view is that in a low-integrity, weak-governance environment the verification advantages of cost-of-service regulation outweigh its efficiency costs, at least until corporatisation matures.",
+      "direction": "Too little movement toward efficiency incentives: the methodology preserves cost-recovery and its embedded incentive to expand the asset base, deferring incentive regulation indefinitely on evidence drawn from within the incentive-poor regime itself."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 24(1), 25(1), 25(3)-(4), and 27, pages 24-28 and 30. Regulation 24 permits attachment or account blocking where the National Treasury or an authorised person has \"reasonable grounds\" for suspicion; regulation 25 permits administrative forfeiture; regulation 27 leaves an aggrieved person to institute judicial-review proceedings.",
+      "provision": "The National Treasury or an authorised person may attach property or block an account on reasonable suspicion that the assets are connected to a contravention, including through transformation or enrichment. The authority may subsequently order forfeiture after administrative process and publication, while the affected owner must initiate judicial review to obtain court scrutiny.",
+      "method": "mechanism",
+      "claim": "Allowing economically disabling attachment before independent adjudication creates excessive false-positive and bargaining costs for owners, creditors and businesses.",
+      "mechanism": "Attachment can remove working capital, prevent performance of contracts and impair collateral even if no contravention is ultimately established. Because the owner must initiate and finance review, an erroneous attachment can induce settlement or abandonment of a valid claim when delay and litigation costs exceed the asset's recoverable value. The broad tracing language also increases uncertainty for counterparties receiving assets through otherwise ordinary transactions.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that advance judicial approval would permit rapid transfers, dissipation of crypto assets or concealment of proceeds, making ex post review and the delayed-disposal rules a better balance. The competing view depends on whether prompt review and compensation for erroneous attachment are sufficiently accessible to constrain enforcement errors.",
+      "direction": "The provisions permit too much prejudgment control over property and provide too little independent screening or protection against the economic cost of an erroneous attachment."
+    },
+    {
+      "provision_anchor": "Regulation 26(1)-(3), pages 28-30. Regulation 26(1)(c)(ii) permits recovery from a person whom the authority \"on reasonable grounds suspects\" committed the contravention, and regulation 26(1)(c)(iv) permits joint and several recovery from multiple suspected or enriched persons.",
+      "provision": "The National Treasury or an authorised person may attach assets to recover the value associated with a contravention from a person suspected of committing it, from a person alleged to have benefited, or jointly and severally from multiple suspected or enriched persons. The power may be used even when no property has previously been forfeited.",
+      "method": "incentives",
+      "claim": "Suspicion-based and joint-and-several recovery extends liability beyond adjudicated responsibility and can over-deter legitimate counterparties from dealing with persons exposed to enforcement risk.",
+      "mechanism": "A counterparty that may become liable for the full recoverable amount will price the risk of another person's conduct into credit, custody and transactional decisions. Joint and several exposure can encourage each participant to over-monitor others or withdraw from transactions where responsibility cannot be contractually verified. Recovery based on suspicion rather than an adjudicated causal contribution also gives the authority leverage to pursue the most solvent or accessible party instead of the party whose conduct generated the loss.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Supporters of broad recovery may contend that capital-flow contraventions commonly use nominees, related parties and rapid asset substitutions, so liability limited to proven direct actors would make recovery ineffective. The competing law-and-economics view is that contribution rules, innocent-recipient defences or adjudicated benefit measures can preserve tracing without placing the full loss on a peripheral party.",
+      "direction": "The provision imposes too much collective and suspicion-based liability and specifies too little apportionment according to causation, benefit received or capacity to prevent the contravention."
+    },
+    {
+      "provision_anchor": "Regulation 6(3)-(8), pages 11-12. On reasonable suspicion concerning a creditor, debtors and custodians must redirect money or property within seven days; regulation 6(4) makes that transfer a valid discharge, and regulation 6(8) requires an affected person to give notice within 72 hours of an intention to approach a court.",
+      "provision": "When an authority reasonably suspects that a creditor contravened the regulations, it may direct the creditor's debtors and custodians to transfer amounts or property into a controlled account or another prescribed arrangement. Compliance discharges the underlying debt, and every affected person must notify the authority within 72 hours if intending to seek court relief.",
+      "method": "mechanism",
+      "claim": "Redirecting an entire payment stream on suspicion can impair a creditor's liquidity and contractual property rights before responsibility or the amount at risk has been determined.",
+      "mechanism": "The directive changes who controls contractual receipts and may encompass payments unrelated to the suspected conduct. A creditor deprived of cash flow may default on employees, suppliers or secured lenders, spreading enforcement costs to parties that had no role in the alleged contravention. The 72-hour litigation-notice obligation adds a procedural cost at precisely the point when the affected person must investigate the directive and arrange representation.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An enforcement specialist may argue that redirecting debts is less destructive than seizing operating assets and is necessary to stop receivables from being dissipated. The competing view would regard the mechanism as proportionate if directives are limited to the estimated exposure, permit essential payments and receive rapid independent review.",
+      "direction": "The provision captures too much of a suspected creditor's payment stream and supplies too little calibration to the estimated exposure, operational needs or urgency of judicial protection."
+    },
+    {
+      "provision_anchor": "Regulations 19(3)-(4), 21(1)-(4), and 29, pages 21-23 and 30-31. Security forfeiture does not preclude other proceedings; administrative sanctions include an authority-determined financial sanction; and any regulatory noncompliance may attract a fine, imprisonment, or a property-value fine.",
+      "provision": "A person who breaches a regulatory duty or a condition may face forfeiture of compliance security as well as criminal, civil or administrative proceedings. Authorised intermediaries may receive an authority-determined financial sanction or lose their appointment, while a general offence carries imprisonment, a fixed maximum fine or, for asset-related offences, a fine linked to the asset's value.",
+      "method": "incentives",
+      "claim": "Undifferentiated and potentially cumulative sanctions can produce over-deterrence because expected liability is not expressly calibrated to harm, culpability or duplication across enforcement routes.",
+      "mechanism": "Optimal enforcement normally balances sanction magnitude against detection probability and the social harm caused by the conduct. When technical noncompliance, negligent error and deliberate evasion share broad sanction channels, intermediaries have incentives to reject lawful but difficult transactions and invest in defensive documentation rather than risk assessment. Unspecified administrative amounts and cumulative proceedings also increase settlement leverage and make expected liability harder to price.",
+      "evidence": [
+        {
+          "citation": "Gary S. Becker, 1968, \"Crime and Punishment: An Economic Approach,\" Journal of Political Economy.",
+          "supports": "The article establishes the economic relationship among sanction severity, probability of detection, deterrence and enforcement cost."
+        },
+        {
+          "citation": "A. Mitchell Polinsky and Steven Shavell, 2000, \"The Economic Theory of Public Enforcement of Law,\" Journal of Economic Literature.",
+          "supports": "The review explains why sanctions should be calibrated to harm, enforcement probability, risk-bearing costs and the availability of monetary versus nonmonetary penalties."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Enforcement economists may respond that illicit capital transfers can generate large gains, are difficult to detect and require sanctions capable of exceeding the amount transferred. They may also argue that prosecutorial discretion and ordinary criminal-law requirements will distinguish technical breaches from culpable evasion even though the regulations do not expressly provide that calibration.",
+      "direction": "The provisions authorize too much overlapping and open-ended liability while providing too little express differentiation by culpability, harm, cooperation and sanctions already imposed."
+    },
+    {
+      "provision_anchor": "Regulation 23(1)-(4), regulation 28, and regulation 31, pages 23-24, 30 and 35. Exemptions may be withdrawn; permissions may carry authority-determined conditions and retrospective effect; powers may be delegated and decisions withdrawn or amended; transaction thresholds are left to later Gazette notices.",
+      "provision": "The National Treasury or a delegated person may grant, condition or withdraw exemptions and permissions for regulated transactions, including with retrospective effect, while the Minister determines operative monetary thresholds through later notices. The National Treasury may also withdraw or amend a delegate's decision without being divested of the underlying power.",
+      "method": "strategic",
+      "claim": "Broad revisable discretion and thresholds external to the operative rules reduce the reliability of permissions as property and contracting signals.",
+      "mechanism": "Firms will delay transactions, demand protective conditions or route applications toward officials when the governing threshold, permission conditions or durability of an approval cannot be inferred from stable criteria. A permission that may be altered by the principal authority after a delegate acts weakens reliance on the apparent finality of administrative approval. Variation across applicants can consequently replace rule-based planning with relationship-specific bargaining and later litigation.",
+      "evidence": [
+        {
+          "citation": "Mary Hallward-Driemeier and Lant Pritchett, 2015, \"How Business Is Done in the Developing World: Deals versus Rules,\" Journal of Economic Perspectives.",
+          "supports": "The article documents substantial differences between formal regulatory rules and firm-level implementation, supporting concern about unpredictable, deal-specific administration."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Macroeconomic and regulatory specialists may argue that capital-flow management requires rapid, transaction-specific adjustment and that published permissions, written decisions and judicial review provide adequate discipline. The competing concern is smaller if published criteria, transition rules and consistent delegation practices make the discretion predictable in application.",
+      "direction": "The framework supplies too much revisable transaction-specific discretion and too little ex ante guidance on thresholds, decision criteria, reliance protection and the finality of delegated permissions."
+    },
+    {
+      "provision_anchor": "Regulation 13(3)-(4), pages 16-17, and regulation 14(3)-(4), page 17. The authority may compel cession of unsold exports, unrepatriated proceeds or foreign goods not consigned within four months, with compensation no less than the amount it realises after deducting realisation costs.",
+      "provision": "If exported goods remain unsold or their proceeds are not repatriated within six months, or paid-for foreign goods are not consigned to South Africa within four months, an authority may compel the purchaser or exporter to cede the relevant rights. Compensation may equal the authority's eventual net realisation proceeds, with disputes determined by a court.",
+      "method": "opportunity",
+      "claim": "Compensation based on the authority's net realisation rather than an independently determined value places liquidation timing, sale effort and enforcement-cost risk on the dispossessed owner.",
+      "mechanism": "Once cession occurs, the former owner loses control over when and how the asset is sold but bears the result through the compensation formula. The authority does not receive an expressly stated residual reward for maximising the sale price and may deduct its realisation costs, creating weaker sale incentives than an owner would have. Court proceedings can correct some valuation disputes, but their cost may exceed the contested shortfall for smaller transactions.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A capital-flow specialist may argue that market value is difficult to establish for unsold foreign goods and that actual net proceeds are the least contestable valuation measure. The competing view is stronger where the authority uses transparent auctions, independently verifies costs and demonstrates commercially reasonable timing and sale effort.",
+      "direction": "The provisions transfer too much valuation and liquidation risk to the compelled transferor and provide too little assurance about sale method, cost discipline and commercially reasonable realisation."
+    }
+  ]
+}

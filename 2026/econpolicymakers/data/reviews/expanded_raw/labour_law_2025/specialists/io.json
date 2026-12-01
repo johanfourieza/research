@@ -1,0 +1,60 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Clause 2, s9B(11) of BCEA (p.7): \"This section does not apply to employers who employ less than ten employees.\" Read with Clause 2 (Memorandum, p.33) applying s9B to on-call/zero-hours contracts.",
+      "provision": "New minimum standards for on-call and zero-hours contracts (guaranteed and maximum hours, notice of work and cancellation, paid sick leave, non-exclusivity) apply only to employers with ten or more employees, exempting all firms below that headcount.",
+      "method": "incentives",
+      "claim": "A sharp headcount threshold for regulatory obligations creates an incentive for firms to stay just below ten employees, distorting firm-size distribution and entry/growth decisions at the margin.",
+      "mechanism": "When a bundle of costly obligations attaches discretely at a headcount threshold, the marginal cost of hiring the tenth employee includes the full compliance cost of the new regime for all employees, producing a notch in the labour cost schedule. Firms respond by capping employment below the threshold, splitting into smaller legal entities, or substituting toward informal or subcontracted labour. This bunching distorts the size distribution of firms and can slow the growth of small firms that would otherwise cross the threshold.",
+      "evidence": [
+        {
+          "citation": "Garicano, Lelarge and Van Reenen (2016), \"Firm Size Distortions and the Productivity Distribution: Evidence from France,\" American Economic Review 106(11).",
+          "supports": "Documents bunching of firms just below a size threshold at which labour regulations bind, and estimates the associated output and productivity losses."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists would argue the threshold protects the smallest and most credit-constrained employers from fixed compliance costs and that the affected population of sub-ten-employee firms is small in wage-bill terms, so distortions are second-order relative to the worker-protection gains. The magnitude of bunching also depends on how tightly the threshold binds and on enforcement, which may be weak for the smallest firms.",
+      "direction": "The provision does too little to smooth the discontinuity: a discrete cliff at ten employees rather than a phased or size-graduated obligation over-concentrates the incentive to avoid growth at exactly that margin."
+    },
+    {
+      "provision_anchor": "LRA Bill Clause 2, s32(12)-(13) (p.51-52): bargaining council collective agreements do not bind \"an employer of a new business that employs less than 50 employees\" for businesses \"in operation for less than two years,\" excluding transfers and businesses formed by division or dissolution of an existing business.",
+      "provision": "Newly established businesses with fewer than fifty employees are, for their first two years of operation, not bound by extended bargaining council collective agreements, except where the business results from a transfer, division or dissolution of an existing business.",
+      "method": "strategic",
+      "claim": "Exempting new small firms from extended sector agreements alters the competitive dynamics of entry and may be used strategically by incumbents to structure entry, while also affecting the market power that extension confers on established firms.",
+      "mechanism": "Extension of bargaining council agreements to non-parties is a recognised mechanism by which incumbent firms and unions raise rivals' costs and deter entry by smaller, lower-cost competitors. Carving out new small firms lowers this entry barrier for genuine entrants, which is pro-competitive, but the anti-avoidance exclusions (transfers, division, dissolution) are the only guard against incumbents restructuring to capture the exemption. If the exclusions are incomplete, the carve-out can be gamed; if the extension mechanism itself is preserved for established firms, the underlying entry-deterrence problem persists after two years.",
+      "evidence": [
+        {
+          "citation": "Magruder (2012), \"High Unemployment Yet Few Small Firms: The Role of Centralized Bargaining in South Africa,\" American Economic Journal: Applied Economics 4(3).",
+          "supports": "Finds that extension of South African bargaining council agreements to non-party firms reduces employment and the number of small firms in affected sectors, consistent with extension operating as an entry barrier."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Industrial relations specialists and some labour economists hold that extension sustains sectoral collective bargaining and prevents a low-wage race to the bottom, and that a temporary, size-limited carve-out is a reasonable compromise. They would also argue the two-year, fifty-employee limit is too narrow to meaningfully reduce entry barriers, so the competitive effect is modest in either direction.",
+      "direction": "The carve-out does too little to address the standing entry-deterrence effect of agreement extension: relief expires after two years and at fifty employees, so firms that survive re-enter the extended-agreement regime precisely as they begin to constrain incumbents."
+    },
+    {
+      "provision_anchor": "LRA Bill Clause 3, s32A(2) (p.52-53): the Minister \"may renew a funding agreement for up to [12] 36 months.\" Read with Memorandum 2.3 (p.88).",
+      "provision": "The maximum period for which the responsible Minister may renew a bargaining council funding agreement, which compels non-party employers and employees in a sector to fund the council, is extended from twelve months to thirty-six months.",
+      "method": "incentives",
+      "claim": "Lengthening the maximum renewal term for compulsory funding agreements reduces the frequency of scrutiny of a levy imposed on non-members, weakening the discipline on bargaining council cost structures and the associated barrier to entry.",
+      "mechanism": "A funding agreement compels non-party firms to contribute to a bargaining council, functioning as a mandatory sector levy that raises the fixed cost of operating in the sector. More frequent renewal reviews force periodic justification of the levy against the collective bargaining rationale and give affected firms a recurring point of contestation. Tripling the renewal horizon reduces the frequency of that review, entrenching the levy and the institutional cost it imposes on entrants and non-members without a commensurate increase in oversight.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Institutional and public-finance economists would argue that short renewal cycles create administrative churn and funding uncertainty that undermine councils' ability to deliver dispute resolution and administration, and that the Minister's obligation to consider the impact on sectoral collective bargaining is an adequate safeguard. On this view the longer term is efficiency-enhancing rather than a competitive concern.",
+      "direction": "The provision does too little to preserve periodic contestability of a compulsory sector levy: extending the review interval to three years removes two of every three prior renewal-scrutiny points."
+    },
+    {
+      "provision_anchor": "NMWA Bill Clause 26, s9(1)(c) deletion and s9(2A) (p.31): removal of NEDLAC Community constituency representation and requirement that nominees demonstrate \"appropriate knowledge, skills and experience.\" Memorandum 2.26 (p.104).",
+      "provision": "The body that recommends adjustments to the national minimum wage and proposes sectoral wage determinations is reconstituted to comprise a chairperson, representatives of organised business and organised labour, and three independent experts, removing the community-constituency representatives previously seated.",
+      "method": "mechanism",
+      "claim": "Narrowing the wage-setting commission to organised business, organised labour and appointed experts concentrates influence in incumbent insiders whose interests may not align with unrepresented outsiders such as the unemployed and informal-sector participants.",
+      "mechanism": "A wage-setting body dominated by organised business and organised labour is a bilateral bargaining structure in which both seated parties can share an interest in wage floors that protect incumbent firms and employed insiders while raising costs for potential entrants and pricing out marginal (often unemployed or informal) workers. Removing the community constituency, which proxied for those outside the insider bargain, reduces the representation of the group most exposed to disemployment effects. The design therefore risks producing recommendations that reflect an insider consensus rather than the full incidence of the wage floor.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Labour economists and ILO-oriented specialists would counter that tripartite-plus-expert structures are international best practice and that streamlining improves deliberative quality, and that the unemployed are better represented through the independent experts and the Minister's ultimate decision than through a community constituency. Whether insider capture actually shifts the wage recommendation is contested and depends on the expert appointments.",
+      "direction": "The provision does too little to represent labour-market outsiders in wage setting: it removes the one non-insider constituency without adding a mechanism to weight the interests of the unemployed and informal workers."
+    }
+  ]
+}

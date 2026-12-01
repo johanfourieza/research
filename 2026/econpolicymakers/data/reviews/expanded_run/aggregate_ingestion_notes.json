@@ -1,0 +1,114 @@
+[
+  {
+    "custom_id": "agg--nhi_governance_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 9,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--pie_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 9,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--capital_flow_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 8,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--renal_dialysis_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 9,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--energy_data_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 8,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--port_tariff_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 9,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--labour_law_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 8,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--imt_roadmap_2025",
+    "stop_reason": "max_tokens",
+    "action": "fallback_to_unmerged_complete_specialist_flags_after_aggregate_preamble_exhausted_output",
+    "recovered_flags": 25,
+    "limitation": "No complete merged flag was available. Specialist flags are preserved unchanged and tagged with their originating subfield, but true duplicates remain unmerged and top-level disagreements are unavailable."
+  },
+  {
+    "custom_id": "agg--business_licensing_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 9,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--small_vessel_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 9,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--ndc_2025",
+    "stop_reason": "max_tokens",
+    "action": "fallback_to_unmerged_complete_specialist_flags_after_aggregate_preamble_exhausted_output",
+    "recovered_flags": 26,
+    "limitation": "No complete merged flag was available. Specialist flags are preserved unchanged and tagged with their originating subfield, but true duplicates remain unmerged and top-level disagreements are unavailable."
+  },
+  {
+    "custom_id": "agg--ai_policy_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 10,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--performers_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 11,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--immigration_wp_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 10,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--chrome_export_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 10,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  },
+  {
+    "custom_id": "agg--bela_admissions_2025",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 10,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  }
+]

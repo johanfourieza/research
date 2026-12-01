@@ -1,0 +1,183 @@
+{
+  "policy_id": "labour_law_2025",
+  "policy_summary": "The consultation package amends several employment statutes. It regulates on-call work, parental leave and unemployment-insurance benefits, severance pay, minimum-wage calculations, collective bargaining, strikes in essential services, dismissal procedures and remedies, and the collective rights of workers currently treated as contractors. It reallocates income risk and adjustment costs among workers, employers and the Unemployment Insurance Fund, while expanding the responsibilities of the labour inspectorate, bargaining councils and the Commission for Conciliation, Mediation and Arbitration.",
+  "panel": [
+    {"subfield": "labour", "reason": "The package directly changes hiring, dismissal, scheduling, leave, wages and collective bargaining."},
+    {"subfield": "micro", "reason": "Several thresholds and mandates can change firms' choices at the hiring, hours and organisational margins."},
+    {"subfield": "regulation", "reason": "The package relies on exemptions, presumptions, discretionary standards and multiple enforcement institutions."},
+    {"subfield": "lawecon", "reason": "Procedural rights, remedies, presumptions and forum choices alter litigation and compliance incentives."},
+    {"subfield": "inequality", "reason": "The incidence differs across low-paid and high-paid workers, firm sizes, parents and non-standard workers."},
+    {"subfield": "public", "reason": "Parental benefits and expanded enforcement functions affect a public insurance fund and administrative resources."},
+    {"subfield": "io", "reason": "Firm-size and firm-age exemptions can affect entry, restructuring and competition between otherwise similar firms."}
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Employment Laws Amendment Bill clause 2, proposed BCEA section 9B(2)-(5), Gazette PDF pp. 5-6.",
+      "provision": "Employers using on-call employees must state when those employees must be available, specify notice periods for work and cancellation, and pay for cancelled hours when the required notice was not given. The required notice must be reasonable in light of listed factors.",
+      "subfields": ["labour", "regulation", "lawecon"],
+      "method": "mechanism",
+      "claim": "Leaving the notice period to an open-ended reasonableness test may weaken compliance and make the value of the new scheduling protection uncertain.",
+      "mechanism": "The employer and employee cannot determine from the rule itself how much advance notice is sufficient. Disputes will therefore turn on case-specific adjudication, which is costly for workers with small claims and produces uncertainty for firms. The cancellation-payment right may consequently be underused until decisions establish a practical standard.",
+      "evidence": [
+        {
+          "citation": "Mas, Alexandre, and Amanda Pallais. 2017. 'Valuing Alternative Work Arrangements.' American Economic Review 107(12): 3722-3759. DOI: 10.1257/aer.20161500.",
+          "supports": "The experiment finds substantial average willingness to pay to avoid schedules set by employers on short notice, confirming that the notice dimension regulated here has material value to workers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulation economist may prefer a fixed minimum notice because it is easier to enforce, while a labour economist may defend a flexible standard because feasible notice differs materially across industries and demand conditions.",
+      "direction": "The rule specifies too little ex ante about the minimum notice that triggers work and cancellation rights."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill clause 2, proposed BCEA section 9B(11), Gazette PDF p. 7.",
+      "provision": "The new rights governing on-call work, including written availability periods, reasonable notice, cancellation pay, outside work and equal treatment, do not apply to employers with fewer than ten employees.",
+      "subfields": ["labour", "inequality", "regulation", "io"],
+      "method": "incidence",
+      "claim": "The firm-size exemption concentrates the absence of scheduling protection among workers in the smallest firms and creates a behavioural margin around ten employees.",
+      "mechanism": "Workers do not become less exposed to unpredictable scheduling because their employer is small. A sharp exemption changes the cost of employing the tenth worker and may encourage firms near the threshold to restrict payroll employment, use contractors or divide operations. The rule therefore shifts protection away from a group likely to have limited bargaining power while creating unequal regulatory costs between competing firms.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A small-business economist may argue that fixed compliance and record-keeping costs justify an exemption, while an inequality economist may argue that a phased obligation or targeted assistance would address those costs without removing the substantive rights.",
+      "direction": "The exemption removes too much protection at a sharp firm-size threshold instead of scaling compliance obligations."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill clause 3, proposed BCEA sections 25(3) and 25B(1)-(4), Gazette PDF pp. 8 and 12.",
+      "provision": "When both parents are employees they share four months and ten days of parental leave. If birth parents cannot agree on the division, the mother may take four months and the other parent receives ten days plus any leave the mother does not take; adoptive and commissioning parents instead divide the leave as equally as possible.",
+      "subfields": ["labour", "inequality"],
+      "method": "incentives",
+      "claim": "The default allocation for birth parents may preserve unequal leave-taking and its associated gender differences in caregiving and employment outcomes.",
+      "mechanism": "Defaults matter when parents face disagreement, administrative burden or workplace pressure. Giving the birth mother first claim on almost the entire period makes unequal leave the fallback even though the total entitlement is formally shared. Employers may therefore continue to expect longer absences from mothers than from other parents, which can affect assignments, promotion and hiring.",
+      "evidence": [
+        {
+          "citation": "Patnaik, Ankita. 2019. 'Reserving Time for Daddy: The Consequences of Fathers' Quotas.' Journal of Labor Economics 37(4): 1009-1059. DOI: 10.1086/703115.",
+          "supports": "The study finds that leave reserved for fathers substantially increased fathers' participation and reduced household sex specialisation, showing that the allocation rule can change leave-taking behaviour."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An inequality economist may prefer a non-transferable allocation to each parent, while a labour economist may give greater weight to household choice and to the birth mother's health and recovery needs.",
+      "direction": "The default reserves too little leave for the parent who did not give birth when the parents do not agree."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill clause 3, proposed BCEA section 25(6), Gazette PDF p. 9; proposed UIA parental-benefit amendments, Gazette PDF pp. 22-29.",
+      "provision": "Eligible employees receive statutory parental leave, but the amount of income replacement during that leave is left for the Minister to determine under the unemployment-insurance system rather than fixed in the amendment package.",
+      "subfields": ["labour", "public", "inequality"],
+      "method": "fiscal",
+      "claim": "Deferring the parental-benefit amount prevents assessment of effective access to leave and the resulting liability of the Unemployment Insurance Fund.",
+      "mechanism": "A legal right to unpaid time away from work is less usable by low-income households when income replacement is low or delayed. A higher replacement rate increases take-up but also raises claims on the Fund, while a lower rate shifts the cost to families and produces unequal use of the entitlement. Deferring the benefit parameters therefore prevents an assessment of incidence, take-up and fiscal sustainability alongside the leave right.",
+      "evidence": [
+        {
+          "citation": "Ruhm, Christopher J. 1998. 'The Economic Consequences of Parental Leave Mandates: Lessons from Europe.' Quarterly Journal of Economics 113(1): 285-317. DOI: 10.1162/003355398555586.",
+          "supports": "The cross-country evidence links paid parental-leave rights to employment and wage outcomes, supporting the importance of analysing payment terms jointly with leave duration."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A public-finance economist may defend delegated benefit setting because actuarial information changes, while an inequality economist may argue that a minimum replacement rule is necessary for the statutory leave right to have predictable value.",
+      "direction": "The package specifies too little about benefit levels and funding when it expands the leave entitlement."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill clause 4, amended BCEA section 41(2), Gazette PDF p. 13, with transition described at p. 43.",
+      "provision": "Employers dismissing workers for operational requirements or through specified insolvency proceedings must pay at least two weeks of remuneration for each completed year of service, double the existing one-week statutory amount; the increase accrues only for service after commencement.",
+      "subfields": ["labour", "micro"],
+      "method": "incentives",
+      "claim": "The higher severance entitlement improves insurance after retrenchment but can reduce hiring and worker reallocation by increasing the expected cost of future workforce adjustment.",
+      "mechanism": "Severance transfers resources to workers precisely when employment ends, which is valuable when private insurance and credit are limited. Employers anticipate the accrued liability when hiring and retaining workers, however, and may respond with fewer permanent hires, greater use of non-covered arrangements or earlier retrenchment. The prospective transition limits existing liabilities but also makes the marginal cost of retaining post-commencement workers rise with tenure.",
+      "evidence": [
+        {
+          "citation": "Kugler, Adriana D., and Giovanni Pica. 2008. 'Effects of Employment Protection on Worker and Job Flows: Evidence from the 1990 Italian Reform.' Labour Economics 15(1): 78-95. DOI: 10.1016/j.labeco.2006.11.002.",
+          "supports": "The study finds that an increase in dismissal costs reduced hiring and firing among covered firms, illustrating the labour-flow margin created by higher adjustment costs."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist may place greater weight on income insurance and longer employment relationships, while a microeconomist may place greater weight on reduced hiring and slower movement from less productive to more productive jobs.",
+      "direction": "The rule may require too much employer-funded insurance if the doubled accrual is not assessed against hiring and reallocation effects."
+    },
+    {
+      "provision_anchor": "Labour Relations Amendment Bill clause 2, proposed LRA section 32(12)-(13), Gazette PDF p. 52.",
+      "provision": "An extended bargaining-council collective agreement does not bind a new business with fewer than fifty employees or its workers during the business's first two years, excluding transfers, divisions and dissolutions of existing businesses.",
+      "subfields": ["labour", "io", "regulation", "micro"],
+      "method": "strategic",
+      "claim": "The two-part age-and-size exemption can support entry but also invites organisational responses and creates unequal labour costs among firms in a common market.",
+      "mechanism": "A genuine entrant receives a temporary cost advantage that may offset early fixed costs and improve entry. The benefit ends discontinuously at either fifty employees or two years, which can delay expansion and produce a cost shock unrelated to productivity. Firms also have incentives to design new entities or contractual relationships to fall within the exemption despite the stated anti-avoidance exclusions.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An industrial-organisation economist may support temporary relief as an entry policy, while a labour economist may object that workers performing equivalent work receive different collectively negotiated conditions solely because of firm age and size.",
+      "direction": "The exemption may provide too broad and abrupt a cost preference instead of a gradual, verifiable transition for entrants."
+    },
+    {
+      "provision_anchor": "Labour Relations Amendment Bill clause 33, proposed LRA section 188(4), Gazette PDF p. 71.",
+      "provision": "Ordinary statutory unfair-dismissal protection does not apply during an employee's first three months, or during a longer contractual probation period when that longer period is reasonable and operationally justifiable.",
+      "subfields": ["labour", "lawecon", "micro", "inequality"],
+      "method": "incentives",
+      "claim": "The exclusion may encourage hiring by lowering initial separation costs, but the extendable probation rule also creates incentives for repeated short-tenure employment and disputes over probation length.",
+      "mechanism": "Lower dismissal costs during an initial screening period make an uncertain hire less risky and can increase entry into employment. Employers can also avoid ordinary protection by terminating workers before coverage begins or by specifying longer probation, particularly where workers have little bargaining power. The open-ended reasonableness test moves part of the saving into later disputes about whether the contractual period was justified.",
+      "evidence": [
+        {
+          "citation": "Kugler, Adriana D., and Giovanni Pica. 2008. 'Effects of Employment Protection on Worker and Job Flows: Evidence from the 1990 Italian Reform.' Labour Economics 15(1): 78-95. DOI: 10.1016/j.labeco.2006.11.002.",
+          "supports": "The study shows that changes in dismissal costs affect both hiring and separation flows, supporting the two-sided screening-versus-security mechanism."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist may emphasise churn and worker vulnerability, while a microeconomist may emphasise that a credible low-cost trial period can convert uncertain vacancies into actual hires.",
+      "direction": "The rule may remove too much protection because longer probation has no numerical limit or additional safeguard against repeated use."
+    },
+    {
+      "provision_anchor": "Labour Relations Amendment Bill clauses 37-38 and Schedule 7 item 38, proposed LRA sections 193(2A), 194 and transition, Gazette PDF pp. 76-77 and 82.",
+      "provision": "Employees earning above a ministerially prescribed threshold cannot obtain reinstatement for an ordinary unfair dismissal, and unfair-dismissal and unfair-labour-practice compensation is capped by a common prescribed amount. The initial threshold is set at R1.8 million a year and indexed to consumer prices.",
+      "subfields": ["lawecon", "labour", "inequality"],
+      "method": "strategic",
+      "claim": "A single nominal earnings threshold may distort remuneration contracts near the boundary and does not measure an employee's actual ability to insure or litigate against job loss.",
+      "mechanism": "Crossing the threshold changes the available remedy discontinuously even when workers on either side have similar responsibilities and bargaining power. Employers and employees can alter the mix or timing of remuneration to affect coverage, while inflation indexing preserves the real boundary but not its relationship to occupation, wealth or replacement-job prospects. The threshold therefore simplifies administration at the cost of imperfect targeting and a new contracting margin.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A law-and-economics specialist may support a bright-line rule that reduces adjudication costs, while a labour economist may prefer a remedy test based on the circumstances of dismissal and practical re-employment prospects.",
+      "direction": "The rule relies too much on a sharp earnings proxy when limiting reinstatement and compensation remedies."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill clauses 5-6, proposed BCEA sections 50A and 62A, Gazette PDF pp. 14-15; Labour Relations Amendment Bill clause 46, Schedule 11 items 1-7, Gazette PDF pp. 82-85.",
+      "provision": "A worker who is not operating an independent business for a client is presumed to be an employee unless the engager proves lack of control, lack of organisational integration and lack of work for the engager's customers on terms set by the engager. The broader category receives specified enforcement and collective-bargaining rights rather than one uniform set of employment rights.",
+      "subfields": ["labour", "regulation", "io", "lawecon"],
+      "method": "mechanism",
+      "claim": "Using a broad presumption across separate statutory chapters may reduce false contracting but create uncertain and inconsistent legal status for genuinely independent and dependent workers.",
+      "mechanism": "The engager must satisfy all three listed factors to rebut the presumption, so a worker can be covered when only one feature resembles employment. Coverage nevertheless differs between enforcement provisions and collective rights, leaving parties to determine which obligations follow from a single working relationship. Firms can respond by changing control, customer contact or organisational form rather than the economic substance of the work.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A labour economist may accept a wide presumption because firms possess the relevant information and can otherwise misclassify workers, while a regulation economist may prefer a more explicit intermediate category with a stable bundle of rights.",
+      "direction": "The package specifies too little about the consistent legal consequences of the expanded employee presumption."
+    },
+    {
+      "provision_anchor": "Labour Relations Amendment Bill clause 1, proposed LRA sections 26(15)-(15A), Gazette PDF pp. 51-52.",
+      "provision": "A representative union must conduct a secret ballot on a closed-shop agreement every three years, and the agreement lapses automatically if the union does not hold the ballot by the deadline, even without evidence that majority support has ended.",
+      "subfields": ["labour", "regulation"],
+      "method": "mechanism",
+      "claim": "Automatic lapse converts an administrative failure into termination of the agreement and can therefore make bargaining arrangements depend on procedure rather than current worker preferences.",
+      "mechanism": "Periodic secret ballots reveal whether a closed shop retains majority support and protect dissenting employees. Automatic lapse is a strong enforcement device, but it treats missed administration as evidence of lost support even when a majority would vote to continue. A strategic party may also exploit a technical defect in the timing or conduct of the ballot instead of contesting support directly.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A political-economy view may regard automatic lapse as necessary to discipline entrenched representatives, while a labour-relations view may prefer a short cure period followed by a supervised ballot to preserve demonstrated worker choice.",
+      "direction": "The enforcement rule imposes too severe an automatic consequence for failure to complete the periodic ballot on time."
+    }
+  ],
+  "disagreements": [
+    {
+      "provision": "Employers with fewer than ten employees are exempt from all of the new written-notice, cancellation-pay, outside-work and equal-treatment rights created for on-call employees.",
+      "positions": [
+        {"subfield": "regulation", "position": "A firm-size exemption can prevent fixed compliance costs from discouraging very small formal businesses."},
+        {"subfield": "inequality", "position": "The exemption denies substantive protection to workers whose bargaining power may be weakest and should be replaced by simpler compliance support."}
+      ]
+    },
+    {
+      "provision": "When birth parents who are both employed cannot agree on sharing parental leave, the birth mother may take four months and the other parent receives ten days plus any unused portion.",
+      "positions": [
+        {"subfield": "inequality", "position": "A non-transferable allocation to each parent would more directly reduce unequal caregiving and employer expectations."},
+        {"subfield": "labour", "position": "The birth mother's recovery needs and household autonomy support retaining a flexible allocation with maternal priority."}
+      ]
+    },
+    {
+      "provision": "Ordinary unfair-dismissal protection does not apply for the first three months of work or for a longer reasonable and operationally justifiable contractual probation period.",
+      "positions": [
+        {"subfield": "micro", "position": "A low-cost screening period can increase hiring when a worker's suitability is initially uncertain."},
+        {"subfield": "labour", "position": "An extendable exclusion can produce churn and shift the cost of screening to workers with weak bargaining power."}
+      ]
+    }
+  ]
+}

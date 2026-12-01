@@ -1,0 +1,88 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "urban_spatial",
+  "flags": [
+    {
+      "provision_anchor": "Clause 1(a), insertion of section 1 definition of “alternative accommodation”, page 7; and clause 3(h), proposed section 4(13), pages 13–14. Alternative accommodation must be reasonable considering “minimum standards prescribed in the National Housing Code 2009, location, and availability of land and resources”, and a court may require such accommodation or land as a condition of eviction.",
+      "provision": "A court may condition an eviction on an owner or public body making temporary alternative accommodation or land available, with its duration specified where reasonable. The accommodation must prevent homelessness and be reasonable in light of minimum standards, location, and available land and resources.",
+      "method": "incidence",
+      "claim": "The location standard is too indeterminate to protect displaced households against relocation to places with substantially worse access to employment, transport and urban services.",
+      "mechanism": "Accommodation can satisfy minimum physical standards while imposing large commuting, job-search and service-access costs through its location. Relocation from an agglomeration with dense employment and social networks to inexpensive peripheral land can reduce effective labour-market access and transfer fiscal costs into household transport costs and lost earnings. Because these losses are not specified as measurable considerations, land availability and immediate accommodation cost may dominate the spatial consequences.",
+      "evidence": [
+        {
+          "citation": "Gobillon, Laurent, Harris Selod and Yves Zenou. 2007. “The Mechanisms of Spatial Mismatch.” Urban Studies 44(12): 2401–2427.",
+          "supports": "The article identifies distance from employment, weak information networks and costly commuting as mechanisms through which residential location can reduce labour-market outcomes."
+        },
+        {
+          "citation": "Franklin, Simon. 2018. “Location, Search Costs and Youth Unemployment: Experimental Evidence from Transport Subsidies.” The Economic Journal 128(614): 2353–2379.",
+          "supports": "The experiment shows that transport costs can constrain geographically extensive job search, supporting the mechanism linking peripheral relocation to weaker employment access."
+        },
+        {
+          "citation": "Turok, Ivan. 2001. “Persistent Polarisation Post-Apartheid? Progress towards Urban Integration in Cape Town.” Urban Studies 38(13): 2349–2377.",
+          "supports": "The study documents the persistence of spatial separation between disadvantaged residential areas and economic opportunities in a major South African city."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Housing economists may argue that a flexible reasonableness standard is necessary because well-located land is scarce and costly, and that temporary shelter near jobs may accommodate fewer households. A competing view is that preventing immediate homelessness should take priority, with spatial access addressed later through transport or permanent housing policy.",
+      "direction": "The provisions require too little explicit consideration of changes in commuting costs, job accessibility, service accessibility and the loss of location-specific networks."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed sections 3(1)(a), 3(1)(b) and 3(1A), page 9. Prohibited consideration includes “administration costs, services, services connection fees, payment for any socio economic infrastructure”, while only money collected solely to oppose eviction proceedings is expressly excluded.",
+      "provision": "A person commits an offence by arranging, organising or permitting occupation without the land controller’s consent, whether or not payment is received. Prohibited payments expressly include administration, services, service connections and socioeconomic infrastructure, subject to an exception for legal costs collected solely to oppose eviction proceedings.",
+      "method": "mechanism",
+      "claim": "The offence does too little to distinguish predatory occupation markets from resident-funded service coordination, risking suppression of basic infrastructure in established informal settlements.",
+      "mechanism": "Informal settlements often face collective-action problems because individual households cannot efficiently provide shared water, sanitation, drainage, waste removal or access routes. Treating payments for services and socioeconomic infrastructure as evidence of the offence can deter intermediaries and resident organisations from coordinating those goods, even where no one is selling access to the land. Lower service provision can intensify health, fire and congestion externalities and raise the eventual cost of upgrading or relocation.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Law-and-economics specialists may contend that service and administration charges are common devices through which organisers monetise unlawful occupation, so a broad definition is needed to prevent easy evasion. The competing view is that prosecutorial discretion and the requirement that the payment relate to arranging or permitting occupation sufficiently protect legitimate resident activity.",
+      "direction": "The provision defines prohibited consideration too broadly and provides too little operational separation between payments for unlawful access to land and payments for collectively supplied services."
+    },
+    {
+      "provision_anchor": "Clause 3(g), proposed section 4(10)(a)–(c), pages 12–13. A court may order compensation for an improvement, structure, materials or standing crops, and an eviction order containing compensation “may not be executed unless the compensation has been paid or guaranteed”.",
+      "provision": "When ordering an eviction, a court may determine whether structures, improvements or crops should be retained or removed and may award compensation for benefits obtained by one party from the other. If compensation is awarded, eviction cannot be executed until payment has been made or guaranteed to the court’s satisfaction.",
+      "method": "incentives",
+      "claim": "Conditioning execution on compensation creates an insufficiently bounded incentive to make or expand unauthorised improvements that increase the cost and delay of recovering strategically located land.",
+      "mechanism": "Where occupants anticipate possible compensation or bargaining leverage, investment in durable structures can increase the expected payoff from remaining on contested land. The payment-or-guarantee precondition can also turn disputes over valuation into a binding constraint on redevelopment, increasing delay precisely where urban land has high opportunity value. Although consent, usefulness and hardship must be considered, the provision does not establish a clear rule preventing strategically incurred costs from affecting compensation.",
+      "evidence": [
+        {
+          "citation": "Brueckner, Jan K. and Harris Selod. 2009. “A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries.” American Economic Journal: Economic Policy 1(1): 28–51.",
+          "supports": "The model demonstrates that urban squatting and land-use outcomes respond strategically to the expected benefits and costs associated with occupation, eviction and tenure policy."
+        },
+        {
+          "citation": "Besley, Timothy. 1995. “Property Rights and Investment Incentives: Theory and Evidence from Ghana.” Journal of Political Economy 103(5): 903–937.",
+          "supports": "The study supports the broader proposition that expected property rights and claims over investment returns affect investment behaviour, although it does not examine the proposed compensation rule directly."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Property-rights economists may argue that compensation is efficient when an owner retains a useful improvement and would otherwise receive an uncompensated windfall. The competing view is that judicial consideration of consent, usefulness and hardship can screen out opportunistic investment while preserving incentives to maintain occupied property.",
+      "direction": "The provision places too strong an execution constraint on compensation and supplies too little guidance for excluding strategically created or unauthorised improvements from compensable value."
+    },
+    {
+      "provision_anchor": "Clause 3(b), proposed section 4(2A), page 11; and clause 4(c), proposed section 5(2A), page 15. The provincial human-settlements department, municipality and “any other organ of state having an interest in the proceedings” must join or be joined in ordinary and urgent eviction proceedings.",
+      "provision": "The relevant municipality and provincial human-settlements authority must become parties to ordinary and urgent eviction proceedings, as must any other public body with an interest in the case. Their participation is mandatory rather than conditional on whether their presence is necessary to determine relief.",
+      "method": "opportunity",
+      "claim": "Blanket mandatory joinder risks using scarce administrative and court capacity in low-complexity cases while delaying the return or redevelopment of well-located urban land.",
+      "mechanism": "Each additional compulsory party creates service, filing, representation and scheduling requirements even when no accommodation or public-land decision is contested. Where municipal and provincial legal capacity is constrained, simultaneous participation in many cases can create a common administrative bottleneck. Delay preserves the current occupation, increases carrying costs and uncertainty, and can discourage development of parcels exposed to occupation risk.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public and institutional economists may argue that mandatory joinder internalises costs that courts would otherwise impose on absent municipalities and reduces later litigation over accommodation. The competing view is that early multi-agency participation can shorten the complete dispute even if it lengthens the initial proceeding.",
+      "direction": "The provisions require too much public-body participation irrespective of case complexity and provide too little scope to excuse parties whose presence is unnecessary for the available remedies."
+    },
+    {
+      "provision_anchor": "Clause 3(e)–(f), proposed section 4(6) and deletion of section 4(7), page 12; memorandum paragraphs 3.8, page 23. The amendment removes the separate statutory treatment of occupation exceeding six months, although “the period of occupation” remains one relevant circumstance.",
+      "provision": "A court deciding whether eviction is just and equitable must consider the circumstances and duration of occupation, available alternative accommodation or land, and the needs of specified vulnerable groups. The former separate decision rule for occupation lasting at least six months is removed.",
+      "method": "strategic",
+      "claim": "Removing the explicit duration threshold may do too little to differentiate recent coordinated occupation from long-established settlement, despite their different spatial and behavioural consequences.",
+      "mechanism": "A recent occupation can sometimes be reversed before structures, service networks and local economic ties make relocation substantially more costly, whereas an established settlement may generate agglomeration benefits and reliance interests. Collapsing both situations into a single open-ended balancing test makes the expected response to the initial occupation less predictable. If rapid consolidation increases bargaining leverage, organisers and occupants may have stronger incentives to establish durable facts on the ground before adjudication.",
+      "evidence": [
+        {
+          "citation": "Brueckner, Jan K. and Harris Selod. 2009. “A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries.” American Economic Journal: Economic Policy 1(1): 28–51.",
+          "supports": "The theoretical analysis shows that expectations about government responses and the benefits obtainable through occupation shape strategic squatting and urban land allocation."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Legal and distributional specialists may argue that a fixed six-month discontinuity is arbitrary and invites unequal treatment of otherwise similar households. The competing view is that judicial consideration of duration and circumstances permits finer distinctions than a statutory threshold and avoids incentives to litigate around a single date.",
+      "direction": "The amendment removes too much explicit differentiation by settlement maturity and provides too little guidance on how duration should alter the weight attached to relocation costs and strategic behaviour."
+    }
+  ]
+}

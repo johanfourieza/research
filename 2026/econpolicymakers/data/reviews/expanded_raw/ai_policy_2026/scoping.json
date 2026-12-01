@@ -1,0 +1,38 @@
+{
+  "policy_id": "ai_policy_2026",
+  "policy_summary": "The draft policy sets a national framework to guide South Africa's development, deployment, and regulation of AI, aiming for 'inclusive economic growth, job creation, cost reduction, and a developing Africa.' It directs substantial public resources: funding for supercomputing/data-centre infrastructure, national and regional 'AI factories', last-mile connectivity (5G/6G, fibre, LEO satellites), AI research grants, startup accelerators and an AI Innovation Fund, tax breaks and subsidies for private participation, and preferential procurement carve-outs for MSMEs and youth/women-led firms. It embeds AI across education, healthcare, agriculture, and public administration; establishes new institutions (National AI Commission, AI Ethics Board, AI Regulatory Authority, AI Ombudsperson, AI Insurance Superfund, National AI Safety Institute) and repositions ICASA and other regulators into a cross-sectoral forum. It adopts a risk-based regulatory model (EU AI Act-inspired), data-protection and data-sovereignty rules aligned to POPIA, labour-market transition/reskilling strategies, cross-border data-flow protocols, and energy/critical-minerals provisions to power compute. It reallocates data (treating non-private data as a public good), imposes accountability, transparency, and bias-mitigation obligations on developers, and seeks to redress historical inequities.",
+  "panel": [
+    {
+      "subfield": "growth",
+      "reason": "The policy is fundamentally about technology diffusion, R&D returns, productivity, and reallocation; central to assessing whether the innovation-ecosystem interventions will actually raise growth."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Core of the policy is regulatory design—risk-based tiers, sandboxes, new authorities, compliance costs, and rules-versus-discretion; can flag capture and compliance-burden trade-offs against innovation."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Policy repeatedly addresses job displacement, reskilling/upskilling, labour-market transition, and wages for digital workers; assesses employment effects and human-capital responses."
+    },
+    {
+      "subfield": "development",
+      "reason": "Policy targets poverty, informality, the digital divide, state capacity, and targeting of marginalised communities; brings credible-evidence scrutiny on whether interventions reach intended beneficiaries."
+    },
+    {
+      "subfield": "indpolicy",
+      "reason": "Heavy use of subsidies, tax incentives, procurement carve-outs, AI Centres of Excellence and 'AI factories' is classic industrial policy; convened to scrutinise rent creation, targeting, and external constraints, likely diverging from the growth specialist's optimism."
+    },
+    {
+      "subfield": "digital",
+      "reason": "The subject is platforms, data as an input, network effects, cross-border digital services, and treating data as a public good—directly its domain and central to data-sovereignty and platform-regulation provisions."
+    },
+    {
+      "subfield": "energy",
+      "reason": "Policy makes explicit commitments on electricity, water, grid capacity, and critical minerals to power data centres in an energy-constrained country; flags supply-security and cost realism the tech-focused fields miss."
+    },
+    {
+      "subfield": "public",
+      "reason": "Novel fiscal instruments (AI Insurance Superfund, tax breaks, subsidies, open-data 'public good' treatment, funding new agencies) raise incidence, externality-pricing, and optimal-policy questions and their fiscal cost."
+    }
+  ]
+}

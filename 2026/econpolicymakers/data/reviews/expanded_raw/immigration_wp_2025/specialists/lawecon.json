@@ -1,0 +1,58 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Section 1.1.4 and Section 3.2, p.12 and pp.20-22: legislative amendments to \"enable the financial sector and the South African Revenue Service (SARS) to bank and tax all immigrants in the country without regard to immigration status\" combined with compulsory biometric civil registration \"for all who live in the country\", with the assurance that \"[c]ivil registration will not be used as a basis for progressing to a different immigration or citizenship status\".",
+      "provision": "All persons resident in the country, including those without lawful immigration status, would be compulsorily recorded with biometric data in a central population register and enrolled into the banking and tax systems, with a stated assurance that the data captured will not be used to change or determine their immigration status.",
+      "method": "strategic",
+      "claim": "The value of the data-collection scheme depends on the credibility of the promise that registration data will not be used for immigration enforcement, and this promise is not backed by any enforceable legal barrier separating the register from the deportation apparatus.",
+      "mechanism": "Undocumented residents will only register and open bank accounts if they believe the data cannot later trigger detention or deportation, but the same document establishes a specialised enforcement authority, immigration courts and integrated intelligence-sharing databases. Because the non-use assurance is a policy statement rather than a binding firewall, rational agents anticipating future policy reversal or inter-agency data sharing will under-comply, defeating the register's completeness goal. A credible commitment problem of this kind is resolved only by an enforceable legal separation and independent oversight, which the draft does not create.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977). 'Rules Rather than Discretion: The Inconsistency of Optimal Plans.' Journal of Political Economy 85(3): 473-492.",
+          "supports": "Establishes the time-inconsistency problem: a promise a government has an incentive to break later will not be believed today, undermining the behaviour the promise was meant to induce."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist might argue the tax-base and financial-inclusion gains justify the design regardless of the firewall, and that partial registration still improves on the status quo. Others would counter that without a statutory firewall the scheme collects data on the compliant while missing the population it most needs to reach, and may reduce trust in registration generally.",
+      "direction": "Does too little: it asserts a data-use limitation but provides no enforceable mechanism or liability rule to make the limitation credible, weakening the incentive to register."
+    },
+    {
+      "provision_anchor": "Section 3.3.7.4, p.41: \"Re-introduction of administrative fines for overstayers ... DHA could impose substantial overstay fines that must be paid before re-entry is allowed ... importantly, it generates income for the Department while reducing the administrative burden.\"",
+      "provision": "Foreign nationals who overstay their visas would be subject to administrative fines rather than being banned, with fines payable before re-entry and with revenue accruing to the enforcing department, which is also framed as a source of income for that department.",
+      "method": "incentives",
+      "claim": "Assigning overstay-fine revenue to the enforcing department creates an enforcement incentive tied to fine collection rather than to compliance, which can distort the level and targeting of enforcement.",
+      "mechanism": "When a penalty is calibrated as a revenue source for the body that levies it, that body's incentive shifts from minimising violations toward maximising collectable violations. This can produce over-enforcement against payers, under-deterrence of genuinely undesirable overstays who simply pay to re-enter, and pressure to set fine levels by revenue considerations rather than by the social cost of overstaying. The liability-rule literature holds that penalties should track harm and detection probability, not the fiscal appetite of the enforcer.",
+      "evidence": [
+        {
+          "citation": "Makowsky, M.D. and Stratmann, T. (2009). 'Political Economy at Any Speed: What Determines Traffic Citations?' American Economic Review 99(1): 509-527.",
+          "supports": "Shows empirically that when fine revenue accrues to the enforcing jurisdiction, citation issuance responds to the jurisdiction's fiscal position rather than solely to underlying violations."
+        },
+        {
+          "citation": "Becker, G.S. (1968). 'Crime and Punishment: An Economic Approach.' Journal of Political Economy 76(2): 169-217.",
+          "supports": "Provides the framework in which optimal penalties are set by expected harm and probability of detection, distinct from the enforcer's revenue objective."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A fiscal economist would note that earmarking cost-recovery revenue to the administering agency is a common and defensible way to fund enforcement capacity, and that fines are less distortionary than blanket bans that clog the appeals system. The competing concern is that revenue-linked enforcement biases both the level and the targeting of penalties away from the harm they are meant to price.",
+      "direction": "Does too much of one thing and too little of another: it emphasises revenue generation while providing no rule tying the fine to the social cost of overstaying or insulating enforcement intensity from the department's fiscal interest."
+    },
+    {
+      "provision_anchor": "Sections 3.3.7.2 and 3.3.7.3, pp.40-41: establishment of a single Home Affairs Review/Appeals/Waivers/Exemptions Authority that \"report[s] to the Minister of Home Affairs; however, it will retain its independence\", alongside specialised Immigration Courts, motivated by the observation that \"[u]rgent High Court interdicts are frequently filed ... which halts enforcement actions\" and applicants \"disappear before completing their legal review process\".",
+      "provision": "A single internal review body that both reviews departmental decisions and reports to the same Minister who heads the department would hear appeals on visas, deportation, citizenship and civil registration, while new specialised courts are created partly to reduce urgent court interventions that currently halt deportations.",
+      "method": "mechanism",
+      "claim": "Housing the appeal body inside the department it reviews, while framing reform around curbing interdicts that stop enforcement, creates a structure in which the incentive to expedite removals may compromise the impartiality and reliability of first-instance review.",
+      "mechanism": "An adjudicator that reports to the Minister whose officials made the original decision lacks the institutional independence that makes review a credible constraint on error. If the design's stated purpose is to reduce the frequency with which courts halt deportations, the review body faces an incentive to clear enforcement rather than to correct wrongful decisions, raising the error rate of removals. Because non-refoulement and wrongful deportation impose severe and partly irreversible costs, the litigation channel exists precisely as a backstop against those errors; weakening it without a genuinely independent first-instance filter shifts risk onto the least protected parties.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1995). 'The Appeals Process as a Means of Error Correction.' Journal of Legal Studies 24(2): 379-426.",
+          "supports": "Models appeal and review as error-correction mechanisms whose value depends on the reviewer being able to detect and reverse first-instance mistakes, which requires independence from the original decision-maker."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An administrative-efficiency perspective would argue that a dedicated internal authority plus specialised courts reduces backlogs and forum-shopping, and that judicial review of the Authority's decisions preserves the ultimate independent check. The competing view is that judicial review is a costly and slow backstop, and that a first-instance reviewer reporting to the same Minister does not add the independent error-correction that justifies an appeal layer.",
+      "direction": "Does too little on independence: it labels the review body independent while placing it under the Minister who oversees the challenged decisions, and simultaneously seeks to narrow the external litigation route that currently constrains enforcement error."
+    }
+  ]
+}

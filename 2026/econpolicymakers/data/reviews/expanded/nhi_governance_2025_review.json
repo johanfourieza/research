@@ -1,0 +1,269 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "policy_summary": "The regulations establish the governance architecture of South Africa's National Health Insurance Fund: an ad hoc advisory panel and nomination committee to vet and shortlist Board candidates, appointment/removal/dissolution procedures for the Board, the CEO recruitment and removal process, mandatory Board committees (audit, finance, nominations, remuneration, social and ethics), conflict-of-interest and ethics codes, performance-scoring tools, and two Advisory Committees (Benefits Advisory and Health Care Benefits Pricing) that shape what services the Fund purchases and at what price. The Fund is designated the single purchaser and single payer of health care services, so these governance rules allocate control over a very large future pool of public health spending, define who selects and disciplines the people making purchasing and pricing decisions, and set the incentives, transparency, and accountability structures around that concentrated buying power.",
+  "panel": [
+    {
+      "subfield": "health",
+      "reason": "Core subject: the Fund is a monopsony single purchaser/payer whose Benefits and Pricing committees ration access and set provider incentives, moral hazard, and coverage design."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "The document is fundamentally regulatory design—rules versus discretion, compliance cost, and the structure of the vetting/appointment machinery for a new regulator-purchaser."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Heavy Ministerial and Cabinet control over appointments, dissolution, and CEO selection raises capture, credibility, and commitment concerns; convened to stress political-economy risks the governance text may understate."
+    },
+    {
+      "subfield": "procurement",
+      "reason": "As single purchaser the Fund's pricing committee and Board make buyer-side contracting decisions vulnerable to hold-up and incomplete-contract problems; brings the state-as-buyer lens."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "The nomination, shortlisting, and skill-set matching machinery is a screening/mechanism-design problem with asymmetric information about candidate fitness and probity; divergent view on whether the multi-stage vetting achieves good selection."
+    },
+    {
+      "subfield": "io",
+      "reason": "Governance of a monopsony purchaser affects market structure, entry/exit and market power in the health-provider and supplier markets; convened to surface competition effects the pricing committee could distort."
+    },
+    {
+      "subfield": "finance",
+      "reason": "Fund manages systemic financial risk and credit/solvency of a large payer; audit/finance/risk committee design and accounting-authority succession on dissolution bear on financial-stability and risk-control incentives."
+    },
+    {
+      "subfield": "public",
+      "reason": "Assesses fiscal governance, PFMA accountability, and optimal-policy trade-offs in how a large public entity's oversight structures allocate scarce public resources; may diverge from the health lens on centralisation versus efficiency."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Regulation 8(1)-(3), Regulation 7(1)-(2), Regulations 16-17 and section 18(1), pp. 8-9, 16-19: dissolution 'if the Minister loses confidence in the ability of the Board'; ministerial appointment of the board from a ministerially appointed panel; ministerial appointment and removal of the CEO; combined removal inquiry initiated on ministerial 'reasonable grounds'.",
+      "provision": "The Minister appoints all governing board members from a panel the Minister also appoints, appoints and may remove the Chief Executive Officer, may reject recommended candidates and require the process to restart, and may dissolve the entire board after an inquiry the Minister establishes on the ground of having lost confidence in the board. That office therefore controls the entry, tenure and exit of the governing body of a single-payer fund purchasing all publicly financed health care.",
+      "subfields": [
+        "finance",
+        "polecon",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "Concentrating appointment, rejection, removal and dissolution powers over the board and chief executive in a single political office weakens the board's ability to make credible, independent, long-horizon commitments and exposes a systemically important single-payer monopsony to political and regulatory capture.",
+      "mechanism": "The fund is a single-payer intermediary channelling large pooled contributions into provider payments, so its governance credibility functions like that of a systemic financial intermediary whose independence supports commitment and risk control. A board whose members can be removed or whose board can be dissolved when the appointing Minister loses confidence faces an incentive to align decisions with the Minister's near-term preferences rather than with the fund's long-run solvency, its counterparties and its users. Independence of a purchasing and disbursing body is what makes its commitments to providers, fiscal limits and benefit rules time-consistent; when appointment, tenure and exit are all controlled by the political principal whose spending the board is meant to discipline, those commitments are discounted by all counterparties. The ad hoc panel and nomination committee are advisory only, so the independence buffers are procedural rather than binding, and the three-month interregnum under a single accounting authority further concentrates decision rights at moments of maximum political salience.",
+      "evidence": [
+        {
+          "citation": "Cukierman, Webb and Neyapti (1992), 'Measuring the Independence of Central Banks and Its Effect on Policy Outcomes', World Bank Economic Review 6(3).",
+          "supports": "Establishes that legal provisions allowing easy dismissal of governing bodies by the executive correlate with weaker institutional independence and worse policy outcomes, a mechanism transferable to any large financial intermediary board."
+        },
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3).",
+          "supports": "Establishes that discretionary control by a political principal undermines the credibility of a body's commitments, the general mechanism applied here to board tenure controlled by the Minister."
+        },
+        {
+          "citation": "Alesina, A. and Tabellini, G. (2007), 'Bureaucrats or Politicians? Part I: A Single Policy Task', American Economic Review 97(1).",
+          "supports": "Analyses when tasks should be delegated to insulated agencies versus retained under political control, bearing on the loss of independence when tenure is politically contingent."
+        },
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Foundational account of how concentrated control over a regulator's personnel and decisions generates capture by parties with the most at stake."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+          "supports": "Formal model showing that agency structure and appointment control shape the vulnerability of a regulator to capture by interest groups and by the political principal."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-administration and some fiscal economists argue that a Minister accountable to Parliament must retain appointment and removal powers over a fund spending large public sums, that the nomination panel, due diligence, public interviews, inquiry and Cabinet-approval steps are adequate safeguards, and that fully insulated boards create their own accountability gaps and provider-capture risk. On that view ministerial control substitutes one capture risk for another rather than adding one. The competing view holds that democratic accountability of a tax-financed purchaser is a feature rather than a defect.",
+      "direction": "The provision does too little to separate and insulate appointment, removal and dissolution from the executive: it concentrates all three in one political office and lacks fixed staggered terms protected from ministerial discretion, binding limits on rejecting panel recommendations, or an independent confirming authority."
+    },
+    {
+      "provision_anchor": "Regulation 20(1) and 21, pp. 20-22; Regulation 4(2)(b), reg 2(1) and Annexures 1.1-1.3 nominator diversity fields, pp. 5-6, 29-33; Regulation 11(3)(c)-(d) and 23(1)(b)-(c), pp. 12-13, 23-24; Regulation 25(7), p. 26; Annexures 2.1 and 4, pp. 34-50.",
+      "provision": "Two committees of sixteen to twenty-four members decide the health benefits a single national purchaser will cover and the prices it pays providers, with members drawn substantially from provider and professional associations that nominate them. Members must disclose their own and related persons' financial interests but such interests do not disqualify them, there is no mandatory recusal, divestment, sector-representation cap or independent-majority requirement, and approved decisions become the binding benefit and pricing schedule.",
+      "subfields": [
+        "health",
+        "io",
+        "polecon",
+        "public"
+      ],
+      "method": "incentives",
+      "claim": "Vesting binding benefit-definition and provider price-setting in large committees populated by sector nominees whose financial interests are disclosed but not disqualifying creates a standing channel for regulatory capture that tilts coverage and reimbursement toward provider rents and raises the fiscal cost of the single-purchaser fund.",
+      "mechanism": "In a single-purchaser system the benefit package and the fee schedule are the levers that determine both access and provider revenue, so committee decisions move large rents toward providers, manufacturers and professional groups. Because nominees are identified by professional councils, actuarial associations and health faculties, members and their nominating constituencies retain a private stake in setting broader benefits and higher prices, and because the entire nominee pool shares that aligned interest, disclosure reveals a conflict but does not neutralise the incentive it creates. Absent mandatory recusal, divestment, a representation cap or an independent majority, the equilibrium response is for members to shade decisions toward their interests while satisfying the letter of the disclosure rule, and because output becomes an enforceable database entry rather than a negotiated contract, even small tilts in relative prices or coverage transfer large rents and propagate directly into supply distortions.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes the mechanism by which regulated industries capture the bodies that set their prices and terms, applied here to price and benefit committees staffed by sector nominees."
+        },
+        {
+          "citation": "Dal Bó, E. (2006), 'Regulatory Capture: A Review', Oxford Review of Economic Policy 22(2).",
+          "supports": "Reviews conditions under which advisory and rate-setting bodies are captured, including reliance on industry-nominated experts and weak conflict-of-interest firewalls."
+        },
+        {
+          "citation": "Olson, M. (1965), The Logic of Collective Action, Harvard University Press.",
+          "supports": "Explains the asymmetry between concentrated organised interests and diffuse users that predicts provider dominance of stakeholder-nominated bodies."
+        },
+        {
+          "citation": "Grande, D. (2010), 'Limiting the Influence of Pharmaceutical Industry Gifts on Physicians: Self-Regulation or Government Intervention?', Journal of General Internal Medicine 25(1):79-83.",
+          "supports": "Reviews evidence that disclosure and voluntary gift limits are weak instruments for neutralising financial conflicts of interest relative to structural separation."
+        },
+        {
+          "citation": "Clemens, J. and Gottlieb, J.D. (2014), 'Do Physicians' Financial Incentives Affect Medical Treatment and Patient Health?', American Economic Review 104(4):1320-1349.",
+          "supports": "Demonstrates that administratively set relative prices in a single-payer-style fee schedule causally shift the volume and mix of services physicians provide."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health-systems, public-administration and mechanism-design specialists argue that competent clinical and actuarial benefit and price design requires exactly the sector expertise these bodies concentrate, that excluding all financially interested experts would leave the committees without competent members, and that disclosure plus fiduciary duties, published reasons, performance reporting and ministerial approval provide sufficient discipline. The competing view is that the rents at stake in national pricing decisions are large enough that the loss of some expertise is an acceptable price for removing the incentive channel through recusal, divestment or an independent majority.",
+      "direction": "The provision does too little to neutralise conflicts of interest and producer dominance: it requires disclosure but sets no recusal rule, no divestment or decision-specific exclusion, no cap on sector representation, and no independent-majority or independent counterweight requirement on the bodies that set binding benefits and prices."
+    },
+    {
+      "provision_anchor": "Regulation 13(1)(a) and (c), section 10(1)(p) of the Act, and Regulation 25(7), pp. 14-15, 26: single purchaser and single payer conducting strategic purchasing; committee decisions on benefits and pricing incorporated into the Fund's databases once Minister-approved.",
+      "provision": "A single national fund is designated as the sole purchaser and payer for all covered health care services, medicines and related products, with its board directed to conduct strategic purchasing and provider price-setting on behalf of the entire covered population.",
+      "subfields": [
+        "io",
+        "procurement"
+      ],
+      "method": "strategic",
+      "claim": "Concentrating all purchasing of covered health services and goods in a single monopsony buyer creates buyer power and reciprocal hold-up exposure whose downside the governance rules do not address, so administered pricing can drive provider exit and reduce supply while relationship-specific investment is left unprotected.",
+      "mechanism": "A single buyer removes the outside options that discipline price in competitive procurement, so contract terms become the outcome of bilateral bargaining rather than auction-like competition and the buyer can set reimbursement below the level a competitive purchaser would pay. Where administered prices fall below providers' marginal cost or reservation returns, providers exit, reduce capacity or decline to contract, so the same power that lowers unit prices can also contract quantity and quality. Where providers make relationship-specific investments and the Fund can subsequently revise tariffs, providers face hold-up and under-invest ex ante unless the contract structure commits the buyer credibly, while essential suppliers of scarce goods can conversely hold up a buyer with no alternative source. The governance regulations create the buyer and its pricing organs but specify no procurement mechanism, tariff-commitment device, contract-completeness safeguard, or requirement to test administered prices against supply response.",
+      "evidence": [
+        {
+          "citation": "Gaynor, Ho and Town (2015), 'The Industrial Organization of Health-Care Markets', Journal of Economic Literature 53(2): 235-284.",
+          "supports": "Surveys evidence that buyer concentration and administered pricing affect provider entry, exit and supply in health care markets, and that monopsony power has ambiguous welfare effects depending on the elasticity of provider supply."
+        },
+        {
+          "citation": "Williamson, O. E. (1985), The Economic Institutions of Capitalism, Free Press.",
+          "supports": "Establishes that relationship-specific investment plus incomplete contracts generates hold-up, and that governance structures rather than prices must resolve it."
+        },
+        {
+          "citation": "Grossman, S. and Hart, O. (1986), 'The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration', Journal of Political Economy 94(4).",
+          "supports": "Formalises how the allocation of residual control rights under incomplete contracts affects investment incentives on both sides of a bilateral relationship."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists and public-finance specialists argue that monopsony purchasing is precisely the intended lever to counter provider and pharmaceutical market power, secure lower prices and capture volume discounts, as in several national systems, so concentrated buying is a feature rather than a defect. The competing view is that the concern is second-order relative to the allocative gains from countervailing buyer power. The procurement and IO response is that these gains depend on the design of the purchasing mechanism, contract commitment and the elasticity of provider supply, which this governance instrument does not specify, so the risk is strongest where supply is elastic and prices are set administratively rather than negotiated.",
+      "direction": "The governance design does too little to constrain the downside of concentrated buyer power: it establishes the single-buyer structure and its pricing organs without any provision for monitoring provider exit and supply adequacy, price-cost tests, a procurement mechanism, a tariff-commitment device, or contract-completeness safeguards proportionate to that concentration."
+    },
+    {
+      "provision_anchor": "Regulation 13(1), p. 13 and Regulation 25(7), p. 26: board charged with 'sustainable and affordable universal access', 'sustainability of funding' and 'strategic purchasing' as single purchaser and single payer; committee decisions on benefits and pricing become effective on a Fund-determined date once Minister-approved.",
+      "provision": "The governing board is charged with securing sustainable and affordable universal access to quality care while acting as the single purchaser and payer, but benefit-package and price changes become binding once ministerially approved, with no provision requiring a fiscal or affordability assessment, a budget envelope, National Treasury concurrence, or an explicit rationing rule to reconcile the promised entitlement with the funds available.",
+      "subfields": [
+        "health",
+        "public",
+        "finance"
+      ],
+      "method": "fiscal",
+      "claim": "Combining an open-ended access mandate and a monopsony fund with benefit and price decisions that become binding without an affordability constraint, budget envelope or Treasury sign-off exposes the fiscus to an open-ended contingent liability and leaves excess demand to be rationed by opaque non-price means.",
+      "mechanism": "In a single-payer system each addition to the covered package and each upward price adjustment is a recurring claim on the fund financed from taxation, so if committees can expand coverage or raise prices without a binding budget envelope or a required cost-of-changes estimate, expenditure commitments can outrun revenue and produce arrears or emergency tax adjustments. Where an entitlement to comprehensive care is promised but the purchaser operates under a binding budget, the difference between demand at zero price and affordable supply must be closed by some rationing device; if the governance rules do not specify that device, rationing occurs implicitly through waiting times, referral gatekeeping and discretionary denial, whose incidence falls unevenly and whose deadweight cost is invisible in the accounts. The mechanism therefore decides benefits and prices on a separate track from the revenue decision.",
+      "evidence": [
+        {
+          "citation": "Chalkidou, K., Glassman, A., et al. (2016), 'Priority-setting for achieving universal health coverage', Bulletin of the World Health Organization 94(6).",
+          "supports": "Argues that benefit-package and pricing decisions in universal-coverage systems must be tied to explicit budget constraints and cost-effectiveness assessment to remain fiscally sustainable."
+        },
+        {
+          "citation": "Cullis, J.G., Jones, P.R. and Propper, C. (2000), 'Waiting Lists and Medical Treatment: Analysis and Policies', in Culyer and Newhouse (eds.), Handbook of Health Economics, Vol. 1B, Elsevier, ch. 23.",
+          "supports": "Analyses waiting lists as the non-price rationing equilibrium of a fixed-budget publicly funded system with a demand-side entitlement, establishing that absent explicit rationing rules queues emerge with welfare costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health-policy and public-finance specialists argue that the enabling Act, the appropriations process, the PFMA and the CEO's accounting-authority duties impose budget discipline elsewhere and that specifying rationing rules, budget envelopes and cost-effectiveness thresholds is the task of the benefits and pricing committees and the annual budget process rather than of a governance regulation, so the omission is not a genuine gap. The competing view is that the access and sustainability mandate is aspirational and that non-price rationing, while imperfect, can be more equitable than price rationing for essential care.",
+      "direction": "The provision does too little to bind benefit and pricing decisions to the revenue side and to make rationing explicit: it asserts both universal access and funding sustainability without any required affordability test, budget envelope, Treasury concurrence, or stated priority-setting rule before a costly change becomes effective."
+    },
+    {
+      "provision_anchor": "Regulation 25(7), p. 26: 'A decision of an Advisory Committee approved by the Minister must be incorporated into the Benefit or Pricing data bases of the Fund and will become effective on the date determined by the Fund in a directive published in terms of section 56(1) of the Act.'",
+      "provision": "Prices paid for health goods and services are set by a committee decision that, once approved by the responsible Minister, is entered into a pricing database and becomes binding on a date the fund itself unilaterally chooses, with no binding notice period, adjustment rule or commitment mechanism.",
+      "subfields": [
+        "procurement"
+      ],
+      "method": "mechanism",
+      "claim": "Administratively set prices published unilaterally and effective on a date the buyer chooses give the buyer discretionary control over the terms of trade after providers have committed resources, which is the classic condition for buyer-side hold-up.",
+      "mechanism": "In procurement, the timing and revisability of price-setting determine whether suppliers face expropriation of quasi-rents. Here the price is set by a committee and the buyer unilaterally determines the effective date, so a provider who has already invested in capacity to serve Fund patients cannot renegotiate and cannot easily exit. Anticipating that administered tariffs can be lowered after entry, rational suppliers will either under-invest, demand a risk premium, or decline to participate, raising the Fund's effective cost or shrinking supply. The absence of a commitment mechanism, notice period, or independent adjustment rule leaves the buyer's price-setting discretion unconstrained.",
+      "evidence": [
+        {
+          "citation": "Klein, B., Crawford, R. and Alchian, A. (1978), 'Vertical Integration, Appropriable Rents, and the Competitive Contracting Process', Journal of Law and Economics 21(2).",
+          "supports": "Shows that once specific investments are sunk, the party controlling the terms can appropriate quasi-rents, and that anticipation of this distorts ex ante investment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-pricing proponents note that most national health systems set tariffs administratively rather than through auctions and that provider participation is sustained by the sheer size of the covered population, which itself substitutes for an outside option, and that predictable rule-based updating can supply the missing commitment even without a market mechanism. The disagreement is about whether scale and reputation substitute adequately for contractual commitment.",
+      "direction": "The provision does too little to constrain the buyer: it grants unilateral discretion over price effectiveness without a binding notice, adjustment or commitment rule that would protect provider investment incentives."
+    },
+    {
+      "provision_anchor": "Regulation 10(1), p. 11 and Regulation 10(3), pp. 11-12: the Board 'must establish ... an audit and risk committee; a finance committee' and must itself 'determine their composition, functions and terms of reference ... operating procedures ... including quorums for decisions', subject only to each committee including at least one board member.",
+      "provision": "The board of a national single-payer health fund must establish an audit and risk committee and a finance committee, but the board itself determines each committee's composition, functions, terms of reference, quorums and operating procedures, subject only to a requirement that each committee include at least one board member.",
+      "subfields": [
+        "finance"
+      ],
+      "method": "mechanism",
+      "claim": "Leaving the mandate, independence and minimum composition of the risk and finance committees almost entirely to board self-determination provides no floor on risk-management capacity for an institution managing very large financial flows.",
+      "mechanism": "For a large financial intermediary, the effectiveness of risk oversight depends on independent, adequately resourced and clearly mandated risk and audit functions with defined authority, not merely on their nominal existence. Because the regulation delegates composition, terms of reference and quorum design back to the board it oversees, the risk-oversight function can be structurally weak or self-referential, and its stringency will vary with each successive board. Absent a specified minimum standard for risk-committee independence and technical composition, the mechanism does not guarantee that concentration, reserving, provider-payment and liquidity risks are systematically identified and constrained.",
+      "evidence": [
+        {
+          "citation": "Basel Committee on Banking Supervision (2015), 'Corporate governance principles for banks'.",
+          "supports": "Sets out that board risk and audit committees of large financial institutions require defined mandates, independence and technical competence rather than discretionary self-design, because internally-set risk governance tends to be weaker than externally-anchored standards."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Corporate-governance specialists would defend delegation to the board as consistent with standard company-law practice, where boards design their own committee terms of reference, and would argue that the Companies Act and PFMA cross-references supply an adequate baseline. The competing view is that flexible self-governance allows the board to tailor risk oversight to evolving circumstances better than a fixed regulatory template.",
+      "direction": "The provision does too little: it mandates that the risk and finance committees exist but sets no minimum standard for their independence, technical composition, resourcing or authority relative to the institution's scale of financial risk."
+    },
+    {
+      "provision_anchor": "Regulation 13(1), p. 13 (single purchaser, single payer, sustainability of funding, strategic purchasing); Regulation 20(1), p. 20 and Regulation 25(7), p. 26 (committee decisions on benefits and pricing incorporated into Fund databases once Minister-approved).",
+      "provision": "A single national fund is the sole purchaser and payer for health care services, its committees set the benefits and the prices it pays, and the board is charged with ensuring the sustainability of that funding, yet no accompanying provision sets a reserving standard, liquidity buffer or payment-arrears contingency to manage the risk that a fund-level revenue shortfall becomes a sector-wide payment failure.",
+      "subfields": [
+        "finance"
+      ],
+      "method": "genequilibrium",
+      "claim": "Concentrating benefit definition and provider pricing in one monopsony purchaser without governance provisions addressing systemic funding-shortfall and payment-arrears risk exposes the entire health-provider ecosystem to a single point of financial failure.",
+      "mechanism": "A single-payer fund is a monopsony credit-and-payment node on which the solvency and liquidity of hospitals, clinics, pharmacies and suppliers across the country depend. If the fund's revenue falls short of the benefits and prices committed, provider payments become the adjustment margin, transmitting a fund-level shortfall into sector-wide arrears, provider insolvency and credit contraction, much as a distressed dominant payer transmits stress through a supply chain. The governance regulations assign responsibility for sustainability of funding to the board but contain no explicit mechanism, reserving standard, or contingency provision to prevent a funding gap from becoming a systemic payment failure.",
+      "evidence": [
+        {
+          "citation": "Checherita-Westphal and Rother (2012), 'The impact of high government debt on economic growth and its channels', European Economic Review; and IMF work on government payment arrears (Flynn and Pessoa, IMF Technical Notes on expenditure arrears).",
+          "supports": "Documents how public payment arrears propagate financial distress to private suppliers and contractors dependent on a single public payer, illustrating the transmission channel from a public financing shortfall to private-sector illiquidity."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists and public-finance specialists would note that monopsony purchasing is precisely the intended cost-containment mechanism and that funding adequacy is set by fiscal and enabling legislation outside these governance regulations, so raising systemic-risk concerns here is arguably misplaced. The competing view is that concentration of purchasing improves allocative efficiency and bargaining power, and that payment risk is a fiscal question rather than a governance-regulation question.",
+      "direction": "The provision does too little to embed systemic-risk management: it establishes a single point of purchasing and payment for the whole sector without governance requirements for reserving, liquidity buffers, or payment-arrears contingency proportionate to that concentration."
+    },
+    {
+      "provision_anchor": "Regulation 5(1), pp. 7-8 (nomination committee of senior departmental officials plus National Treasury and DPME representatives; Director-General conducts due diligence and shortlisting) and Regulation 8(1), p. 9 (Minister submits panel-recommended candidates to Cabinet for approval).",
+      "provision": "The committee that shortlists board candidates and conducts due diligence is composed entirely of serving officials of the sponsoring department and central government, with the departmental head performing verification and preparing the shortlists that reach the independent panel, and with the executive approving the final board. No external or user-side member sits on this gatekeeping committee.",
+      "subfields": [
+        "polecon",
+        "procurement"
+      ],
+      "method": "mechanism",
+      "claim": "Placing the shortlisting gate entirely in the hands of departmental officials lets the executive determine the feasible set before the independent panel ever sees candidates, reducing the panel's screening to a choice among pre-filtered options and weakening the separation between the political principal and the commercial buyer.",
+      "mechanism": "In sequential selection, the actor controlling the shortlist controls the outcome far more than the actor making the final pick, because options excluded at the gate are never recoverable. An entirely official gatekeeping committee has both the means and, given that the board is meant to constrain departmental spending, the incentive to filter out independent-minded candidates, so the independent panel's public interviews confer legitimacy on a set already narrowed by the party the board is meant to hold to account. Because the value of the monopsony buyer's contracts depends on counterparties believing the buyer will honour agreed terms rather than adjust them for political or fiscal convenience, this weakened insulation also makes the buyer's commitments less credible, so suppliers and providers price the discretion in, raising the cost of contracting or reducing participation.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+          "supports": "Formalises how control over agenda and information in a multi-stage regulatory selection process enables the interested principal to steer outcomes."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Analyses how the relationship between political principals and procurement agents shapes commitment and the ability to sustain efficient contracts over time."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Administrative-capacity and accountability specialists argue that due diligence on probity, tax status and criminal records is properly a government function requiring access to state records unavailable to outsiders, that the retired-judge-chaired independent panel plus Cabinet approval provide the substantive check, and that executive appointment with parliamentary notification is the appropriate democratic control over a body spending public money. On this view the official composition of the shortlisting committee reflects necessary information access rather than capture risk, and excessive insulation creates its own agency problem.",
+      "direction": "The provision does too little to introduce independent or user-side membership at the shortlisting gate, leaving the feasible candidate set under the control of the department the board is meant to oversee and weakening the arm's-length insulation that would make the buyer's contractual commitments credible."
+    },
+    {
+      "provision_anchor": "Regulation 5(3)(d) and 21(3), pp. 7-8, 20-22; Annexure 2.1 Part 3, pp. 36-37; Annexure 4, pp. 49-50: due diligence 'verifying their references, qualifications, financial interests', fitness-and-probity self-declarations and sworn disclosure of financial interests, verified by departmental staff against candidate-supplied answers.",
+      "provision": "Candidates for the governing board, board committees and advisory committees of a national health-funding body must self-declare their financial interests, disciplinary history and probity on standardised forms and sworn affidavits, and officials verify references, qualifications and background against those candidate-supplied answers before shortlisting.",
+      "subfields": [
+        "marketdesign"
+      ],
+      "method": "mechanism",
+      "claim": "The screening design relies heavily on candidate self-reported binary declarations of interests and probity, which under asymmetric information invites strategic non-disclosure by exactly the candidates whose undisclosed interests matter most.",
+      "mechanism": "Individuals hold private information about their financial ties to health providers, insurers and suppliers that the screener cannot observe directly. A self-declaration mechanism with weak independent verification creates an adverse-selection problem: a candidate with a concealable conflict faces low expected penalty for a 'no' answer, so the separating condition that distinguishes conflicted from unconflicted candidates fails. Because the body sets benefits and prices as a single purchaser, the rents from an undisclosed conflict are large, sharpening the incentive to misreport unless verification is independent and penalties are credible.",
+      "evidence": [
+        {
+          "citation": "Akerlof, G. (1970). 'The Market for Lemons: Quality Uncertainty and the Market Mechanism.' Quarterly Journal of Economics 84(3).",
+          "supports": "Establishes that self-reported quality signals without independent verification produce adverse selection when the informed party gains from misreporting."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-administration specialists would argue that sworn affidavits before a commissioner of oaths plus criminal liability for perjury and Companies Act cross-checks are standard and adequate, and that most conflicts are detectable through registries. The competing view is that the marginal gain from more elaborate independent verification is small relative to its administrative cost and chilling effect on the candidate pool.",
+      "direction": "The provision does too little independent verification: the mechanism leans on candidate self-report where the stakes of an undisclosed conflict are highest, so it under-invests in screening precisely where information rents are largest."
+    }
+  ],
+  "disagreements": []
+}

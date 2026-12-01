@@ -1,0 +1,73 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "housing_real_estate",
+  "flags": [
+    {
+      "provision_anchor": "Clause 1(a), proposed definition of “alternative accommodation”, p. 7; clause 3(h), proposed section 4(13)–(14), pp. 13–14: a court may condition eviction on accommodation or land being made available by a municipality, organ of state or “another landowner”, while subsection (14) expressly permits dispensing with provision by a municipality or organ of state.",
+      "provision": "A court considering an eviction may require a joined municipality, organ of state or other landowner to make temporary accommodation or land available, and may specify its duration. After finding that an occupier is unlawful, the court may instead allow eviction without requiring a municipality or organ of state to provide accommodation.",
+      "method": "genequilibrium",
+      "claim": "Uncertain exposure to accommodation obligations functions as an eviction-contingent cost on property ownership and may contract formal rental supply in markets serving households at greatest risk of unlawful occupation.",
+      "mechanism": "Owners and lenders will price the expected cost and delay associated with a possible accommodation condition into decisions about letting, redevelopment and finance. Where rental supply is elastic, the response may include stricter tenant screening, higher required rents, conversion to non-residential uses or withdrawal of marginal units. These responses can shift lower-income households toward informal rentals and occupations, partly recreating the housing insecurity that the accommodation condition is intended to limit.",
+      "evidence": [
+        {
+          "citation": "Diamond, Rebecca, Tim McQuade, and Franklin Qian. 2019. “The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco.” American Economic Review 109(9): 3365–3394.",
+          "supports": "The study provides causal evidence that landlords can reduce rental-housing supply in response to regulation that raises the cost of recovering or reallocating occupied units; the regulatory instrument and institutional setting differ from the proposed accommodation obligation."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Housing and public economists may argue that making displacement costs relevant to eviction decisions corrects an externality otherwise borne by homeless households and municipalities. They may also expect judicial reasonableness tests, temporary provision and the option to dispense with state accommodation to keep the expected burden small, particularly where rental supply is locally inelastic.",
+      "direction": "The provisions impose too much indeterminate accommodation exposure on owners and third-party landowners without clearly allocating the obligation, limiting its duration or specifying how private liability is selected."
+    },
+    {
+      "provision_anchor": "Clause 3(e)–(f), proposed section 4(6) and deletion of section 4(7), p. 12; clause 3(h), proposed section 4(14), p. 14. The separate statutory treatment of occupation exceeding six months is removed, duration becomes one general factor, and a court may evict without state-provided alternative accommodation after determining unlawfulness.",
+      "provision": "A court may evict an unlawful occupier when eviction is just and equitable after considering the circumstances and duration of occupation, available alternative accommodation, and specified household vulnerabilities. Long occupation no longer activates a separate legal test, and a court may order eviction without requiring the state to provide alternative accommodation.",
+      "method": "strategic",
+      "claim": "Replacing graduated duration-based protection with broad discretion may reduce predictable tenure security for established informal households and weaken incentives to invest in dwellings, local employment and neighbourhood ties.",
+      "mechanism": "Households make housing improvements and location-dependent investments according to the expected probability and timing of displacement. If long occupation no longer produces a predictable increment in protection, established households may face a higher or less certain hazard of removal, reducing investment and maintenance even when eviction does not occur. Actual relocation can also destroy access to job-search networks, customers, schools and informal risk-sharing arrangements that are capitalised into the value of a settlement location.",
+      "evidence": [
+        {
+          "citation": "Field, Erica. 2007. “Entitled to Work: Urban Property Rights and Labor Supply in Peru.” Quarterly Journal of Economics 122(4): 1561–1602.",
+          "supports": "The study identifies changes in household labour allocation following stronger urban property rights, supporting the proposition that tenure security affects economic behaviour beyond the dwelling itself."
+        },
+        {
+          "citation": "Galiani, Sebastian, and Ernesto Schargrodsky. 2010. “Property Rights for the Poor: Effects of Land Titling.” Journal of Public Economics 94(9–10): 700–729.",
+          "supports": "The natural experiment finds that stronger property rights increased housing investment, supporting the link between expected tenure security and dwelling improvements."
+        },
+        {
+          "citation": "Barnhardt, Sharon, Erica Field, and Rohini Pande. 2017. “Moving to Opportunity or Isolation? Network Effects of a Randomized Housing Lottery in Urban India.” American Economic Review 107(12): 3714–3746.",
+          "supports": "The randomized study shows that relocation can impose important social-network and location costs, although its housing programme and national setting differ from South African eviction proceedings."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Some economists would favour removing the six-month threshold because a sharp cutoff rewards strategic delay, encourages occupiers or organisers to prolong proceedings, and treats otherwise similar households differently around an arbitrary date. They may argue that retaining duration as a judicial factor preserves tenure sensitivity while avoiding this discontinuity.",
+      "direction": "The provisions provide too little predictable, duration-sensitive tenure security for long-established occupiers, although they appropriately avoid an abrupt entitlement arising exactly at six months."
+    },
+    {
+      "provision_anchor": "Clause 3(g), proposed section 4(10)(a)–(c), pp. 12–13: a court may order compensation for improvements, structures, materials or crops, and an eviction order containing compensation “may not be executed unless the compensation has been paid or guaranteed”.",
+      "provision": "When granting eviction, a court may order compensation for structures, improvements, materials or crops obtained by one party from another, after considering consent, usefulness, hardship and related circumstances. If compensation is ordered, eviction cannot be executed until payment has been made or guaranteed to the court’s satisfaction.",
+      "method": "incentives",
+      "claim": "Allowing uncompensated or unconsented additions to delay eviction until compensation is secured may encourage strategic construction, planting or asset placement after occupation has become disputed.",
+      "mechanism": "An occupier who expects possible compensation obtains an option value from adding structures or crops, especially when payment or a guarantee is a precondition for executing eviction. This can increase both the claimed value of the occupied site and the owner’s cost of recovering it, even when the additions have low social value. Anticipating that response, owners may accelerate enforcement, invest in exclusion or leave vulnerable land undeveloped rather than tolerate temporary occupation while a dispute is resolved.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Other economists may view compensation as necessary to prevent owners from receiving valuable improvements without payment and to protect good-faith household investment. They may also argue that the required consideration of consent, usefulness and hardship gives courts enough information to reject opportunistic claims and that most occupiers lack the resources to construct strategically.",
+      "direction": "The provision gives too much potential leverage to post-occupation improvements by making compensation a possible precondition for eviction without an explicit valuation date, cutoff for disputed additions or exclusion for strategically created assets."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed section 3(1)(a) and 3(1A), pp. 9–10: prohibited consideration includes “services connection fees” and “payment for any socio economic infrastructure”, subject to the underlying requirement that it be charged for arranging, organising or permitting occupation without consent.",
+      "provision": "A person commits an offence by receiving consideration for arranging, organising or permitting occupation without the landholder’s consent. The consideration expressly includes service-connection fees and payments for socioeconomic infrastructure, while money collected solely to defend eviction proceedings is excluded.",
+      "method": "mechanism",
+      "claim": "The express inclusion of infrastructure and service payments may chill legitimate collective provision in informal settlements if residents or organisers cannot reliably distinguish cost-sharing from payment for arranging occupation.",
+      "mechanism": "Informal settlements commonly require collective financing or an intermediary to organise water, sanitation, electricity and other shared facilities. If organisers face imprisonment, a substantial fine and forfeiture when such payments are characterised as facilitating occupation, risk-averse providers may refuse to collect funds even where no access fee or rent is being charged. Service provision may then become more fragmented, expensive or dominated by actors able to enforce transactions outside formal institutions, worsening living conditions while leaving occupation unchanged.",
+      "evidence": [
+        {
+          "citation": "Marx, Benjamin, Thomas Stoker, and Tavneet Suri. 2013. “The Economics of Slums in the Developing World.” Journal of Economic Perspectives 27(4): 187–210.",
+          "supports": "The review documents insecure tenure, weak public-service provision and collective-action problems as central economic features of slums, supporting concern about rules that may impede resident-financed infrastructure; it does not evaluate this offence design."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Law-and-economics specialists may argue that the offence is already confined to payments connected to arranging, organising or permitting occupation and therefore does not reach genuine service transactions. They may place greater weight on suppressing extortionate informal landlords and organisers who disguise occupation charges as infrastructure fees.",
+      "direction": "The definition of prohibited consideration is too broad because it names genuine service and infrastructure payments without an explicit safe harbour for independently priced, cost-based provision unrelated to permission to occupy."
+    }
+  ]
+}

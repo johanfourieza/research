@@ -1,0 +1,54 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "public",
+  "flags": [
+    {
+      "provision_anchor": "Section 1.1.4, p.12: \"legislative amendments will be made to enable the financial sector and the South African Revenue Service (SARS) to bank and tax all immigrants in the country without regard to immigration status, thereby enabling government to monitor, tax and enforce legal compliance on all financial flows\"",
+      "provision": "Financial institutions and the revenue authority would be empowered to open bank accounts for and levy tax on all foreign nationals present in the country irrespective of whether they hold legal immigration status.",
+      "method": "incentives",
+      "claim": "Taxing and banking people irrespective of immigration status while other provisions criminalise and penalise that same status creates contradictory incentives that may drive undocumented economic activity further into the cash economy rather than into the tax net.",
+      "mechanism": "A rational undocumented migrant weighs the benefit of a bank account and tax registration against the risk that the resulting financial and biometric record is used to locate, fine, or deport them, given that the same document declares overstayers 'undesirable' and mandates biometric registration. When the tax authority and the enforcement authority draw on the same records, the expected cost of becoming visible rises and voluntary registration falls, so the revenue base the provision seeks to capture may not materialise. The intended fiscal gain depends on separating the tax function from the enforcement function, which the drafting explicitly fuses.",
+      "evidence": [
+        {
+          "citation": "Kleven, Kreiner and Saez (2016), 'Why Can Modern Governments Tax So Much? An Agency Model of Firms as Fiscal Intermediaries', Economica 83(330), 219-246.",
+          "supports": "Compliance and revenue capture depend on third-party reporting through formal firms and banks; actors expecting adverse consequences from visibility exit to informal or cash arrangements where third-party trails do not exist."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A tax administration economist may argue that broadening the registered base and using financial-sector reporting is precisely how grey-list compliance and revenue are improved, and that the incentive to hide is weaker than assumed because most undocumented workers already transact informally and gain from formal access. The disagreement turns on the elasticity of formalisation with respect to enforcement risk, which is empirically contested in high-informality settings.",
+      "direction": "The provision attempts to do too much at once: it bundles revenue capture with enforcement in a way that may deliver less taxable formalisation than a stand-alone, enforcement-firewalled registration channel would."
+    },
+    {
+      "provision_anchor": "Section 3.3.7.4, p.41: \"impose substantial overstay fines that must be paid before re-entry is allowed... it generates income for the Department while reducing the administrative burden\"; Table 4, p.43: \"it generates income for the Department\"",
+      "provision": "Instead of banning visa overstayers, a substantial administrative fine would be levied that must be paid before the person is permitted to re-enter, with the stated aim of generating revenue for the administering department and reducing its workload.",
+      "method": "incentives",
+      "claim": "Designating an enforcement penalty as a revenue source for the enforcing department creates a fiscal incentive to maximise fine collection rather than to minimise overstays, which can distort enforcement toward the outcome that produces payments.",
+      "mechanism": "When a penalty is explicitly justified as departmental income, the agency's budget becomes partly contingent on the behaviour it is meant to deter, so deterring overstays fully would reduce its own revenue. This is a classic misalignment between the corrective purpose of a Pigouvian-style charge and its use as an earmarked funding stream, and it can lead to fine levels set to raise money rather than to price the true external cost of overstaying. The optimal penalty for deterrence and the revenue-maximising penalty generally differ, and tying the receipts to the department pushes toward the latter.",
+      "evidence": [
+        {
+          "citation": "Makowsky and Stratmann (2009), 'Political Economy at Any Speed: What Determines Traffic Citations?', American Economic Review 99(1), 509-527.",
+          "supports": "Fine-generating enforcement responds to the fiscal position of the enforcing jurisdiction, showing that penalty issuance rises when authorities face budget pressure rather than tracking the underlying harm."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-administration economist may counter that replacing bans with priced fines is welfare-improving because bans impose deadweight losses and clog appeals, and that revenue earmarking is second-order relative to the efficiency gain of a monetary instrument over a quantity ban. The disagreement concerns whether the distortion from earmarking outweighs the efficiency gain of switching from a ban to a price.",
+      "direction": "The provision does too little to separate the penalty's corrective function from its revenue function; the fine should be anchored to the external cost of overstaying, not to departmental funding needs."
+    },
+    {
+      "provision_anchor": "Section 3.1.1, p.19 and Section 3.3.4.2, p.37: Points-Based System granting citizenship/PR prioritising \"Economic contribution (investment)\" and \"Applicants who create jobs, invest in businesses\"; Section 3.3.3.2, p.33-34: investment-based financially independent residence visa and net-worth visa",
+      "provision": "Pathways to permanent residency and citizenship would be scored to favour investors and high-net-worth applicants, and a residence visa would be granted on condition that a prescribed portion of an applicant's net worth is invested locally for a set period.",
+      "method": "incidence",
+      "claim": "Selling residence and citizenship rights to capital holders confers a scarce public entitlement whose true value is not fully captured by the prescribed investment, transferring rents to wealthy applicants and raising equity questions about who bears the cost of the granted access to public goods.",
+      "mechanism": "Citizenship and residency bundle access to non-excludable public goods, courts, and eventual voting and social entitlements, so their economic value typically exceeds any minimum capital threshold set administratively. If the threshold is set below willing-to-pay, the state under-prices a scarce asset and the surplus accrues to the applicant rather than the fiscus; if investment quality is not verified, nominal capital inflows may be recycled or unproductive. The distributional incidence favours mobile wealth-holders while the ongoing fiscal cost of the public goods they access falls on the general taxpayer.",
+      "evidence": [
+        {
+          "citation": "OECD (2021), 'Golden Visas: Investor Migration Policies and Economic Growth' (listed in the White Paper references, item 99).",
+          "supports": "Investor-migration schemes frequently deliver overstated economic benefits and create pricing, verification and integrity risks, indicating the granted right is often under-priced relative to its value."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A growth or development economist may argue that attracting scarce capital and entrepreneurial talent yields dynamic gains (jobs, tax base, spillovers) that dominate static rent-transfer concerns, and that under-pricing is preferable to deterring investors entirely. The disagreement is about whether the marginal investor migrant generates net fiscal and productivity gains large enough to justify the discounted right.",
+      "direction": "The provision risks doing too little to price and verify the granted entitlement: thresholds set administratively without reference to the fiscal value of access, and investment quality left unverified, under-capture value for the fiscus."
+    }
+  ]
+}

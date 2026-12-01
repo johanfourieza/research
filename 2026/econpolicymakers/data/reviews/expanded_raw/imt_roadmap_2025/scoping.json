@@ -1,0 +1,38 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "policy_summary": "The IMT Roadmap 2025 is ICASA's medium-to-long-term plan for allocating and assigning radio-frequency spectrum (450 MHz–71 GHz) to International Mobile Telecommunications in South Africa. It identifies bands for IMT, sets out feasibility-study and migration processes for moving incumbent users (fixed links, satellite, BFWA, DECT, railway) out of bands earmarked for mobile broadband, and proposes issuing Radio Frequency Spectrum Assignment Plans over 2025–2028+. It directs a scarce, high-value public resource—spectrum—toward its 'highest-value use,' typically via competitive auctions, while imposing licensee obligations (coverage/'coverage lots,' universal service, open access to majority-HDP-owned MVNOs, quality-of-service reporting, unused-spectrum sharing) and pursuing rural coverage through auction design and HIBS. It thereby reallocates spectrum rights and migration costs among incumbents, new entrants, satellite operators, Wi-Fi users, and consumers, and shapes investment incentives across the mobile sector.",
+  "panel": [
+    {
+      "subfield": "marketdesign",
+      "reason": "Core of the policy is auctioning/assigning spectrum; auction format, block sizes, coverage lots, and information asymmetries determine whether the resource reaches highest-value use."
+    },
+    {
+      "subfield": "io",
+      "reason": "Assignment shapes market structure among mobile operators—entry, concentration, hoarding, and the competitive effects of who wins high-demand bands."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Judges regulatory-design choices: technology neutrality, EIRP-vs-TRP limits, self-managed interference, migration governance, and risk of capture or under-enforcement."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Provides the efficiency/opportunity-cost frame for band reallocation, guard-band 'waste,' spectrum sharing versus exclusive use, and deadweight loss from misallocation."
+    },
+    {
+      "subfield": "development",
+      "reason": "Universal-service, rural-coverage gaps, free-basic-data, community networks and HDP/MVNO transformation obligations raise targeting, state-capacity, and access questions distinctive to a developing economy; likely diverges from IO on set-asides."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Migration of incumbents raises property-rights, compensation, takings, and enforcement questions (e.g., inconsistent compensation across bands, protection of astronomy areas)."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Assesses interest-group pressure (incumbents vs entrants, satellite vs mobile vs Wi-Fi), commitment/credibility of timelines, and the political economy of set-asides and coverage obligations."
+    },
+    {
+      "subfield": "digital",
+      "reason": "Network effects and the mobile-vs-Wi-Fi/RLAN and satellite-vs-terrestrial contests (esp. 6 GHz) are platform/data questions where its conclusions likely diverge from IO and market-design on exclusive assignment."
+    }
+  ]
+}

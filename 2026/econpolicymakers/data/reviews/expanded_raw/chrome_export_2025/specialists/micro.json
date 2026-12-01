@@ -1,0 +1,65 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "micro",
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 2: \"prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit\" in terms of section 6(1)(d) of the International Trade Administration Act 71 of 2002.",
+      "provision": "Anyone wishing to export raw chrome ore must first obtain a permit from a state commission before any shipment may leave the country; without such a permit, export is prohibited.",
+      "method": "opportunity",
+      "claim": "Restricting raw chrome ore exports diverts ore from its highest-value buyers to lower-value domestic smelters, creating a deadweight loss equal to the surplus destroyed on trades that no longer occur.",
+      "mechanism": "An export restriction drives a wedge between the world price ore commands abroad and the depressed domestic price it fetches at home, so units that a foreign buyer values above a domestic smelter are no longer traded. The forgone gains from those trades are a pure allocative loss, not a transfer. Domestic beneficiation is only welfare-improving if the value added in smelting exceeds the export price forgone; if smelting is uncompetitive precisely because of high input costs (electricity), the policy forces ore into a use whose marginal value is below its opportunity cost.",
+      "evidence": [
+        {
+          "citation": "Kim, J. (2010), \"Recent Trends in Export Restrictions on Raw Materials,\" in OECD, The Economic Impact of Export Restrictions on Raw Materials, OECD Publishing.",
+          "supports": "Documents that export restrictions on raw materials lower domestic input prices and generate static welfare losses by distorting the allocation of the restricted good between domestic and foreign users."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Industrial-policy and development economists argue that if beneficiation generates learning-by-doing, agglomeration, or dynamic scale economies not captured by current prices, the static deadweight loss may be outweighed by long-run productivity gains; the value-chain rationale in the policy reflects this view. Price theorists counter that such external benefits must be demonstrated rather than assumed, and are more efficiently addressed by targeting the externality directly than by suppressing the export price.",
+      "direction": "Does too much: it suppresses ore exports across the board rather than pricing or correcting the specific market failure (if any) that makes domestic beneficiation privately unprofitable."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: the Commission \"will establish a permit processing system\" and \"the Commission will issue an applicant with an export permit\" where \"any other requirements have been duly met.\"",
+      "provision": "A government commission will run a permit system that decides which chrome ore export applications are approved, based on completed applications and unspecified further requirements it may set.",
+      "method": "incentives",
+      "claim": "A discretionary permit regime with an artificially depressed domestic price and higher external price creates rents that invite lobbying, queuing, and rent-seeking to capture permits, dissipating resources on unproductive activity.",
+      "mechanism": "When domestic and world prices diverge, each export permit carries a scarcity rent equal to the price gap. If permits are allocated administratively rather than auctioned, firms will spend real resources competing for that rent through lobbying, application effort, and relationship-building. Under the Tullock logic, up to the full value of the rent can be dissipated in the contest, adding to the deadweight loss and generating no offsetting output.",
+      "evidence": [
+        {
+          "citation": "Krueger, A. O. (1974), \"The Political Economy of the Rent-Seeking Society,\" American Economic Review 64(3): 291-303.",
+          "supports": "Shows that quantitative import and export licence regimes generate rents whose competitive pursuit consumes real resources, with estimated welfare costs on top of the static trade distortion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some public-economics scholars hold that a well-designed permit system with transparent, rules-based criteria and low administrative discretion can minimize rent dissipation and even raise revenue if permits are auctioned. The concern is strongest where criteria are vague, as the reference to unspecified \"other requirements\" suggests; a mechanism-design economist might argue the fix is auctioned or tradable permits rather than abandoning the instrument.",
+      "direction": "Does too little to specify allocation rules: leaving criteria open and permits non-tradable maximizes the discretionary rent and the resources spent chasing it."
+    },
+    {
+      "provision_anchor": "Section 2, page 1 and Section 3, page 2: decline \"attributed to a combination of binding constraints, including rising electricity costs, global market pressures and the unregulated export of raw chrome ore\"; intervention aimed at \"reviving South Africa's Chrome industry.\"",
+      "provision": "The stated rationale identifies rising electricity costs, global market pressures, and unregulated ore exports as joint causes of the industry's decline, and export control is adopted as a remedy.",
+      "method": "identification",
+      "claim": "The policy treats export volumes as a cause of ferrochrome sector decline without isolating them from the electricity-cost constraint it also names, so the chosen instrument may not address the binding constraint.",
+      "mechanism": "If the binding constraint on domestic smelting is the cost of electricity, then lowering the domestic ore price via export control does not restore smelter competitiveness; it merely transfers income from miners to smelters while output remains constrained by power costs. Marginal reasoning requires acting on the constraint that is actually binding at the margin. Absent evidence that ore availability rather than energy cost limits smelting, the instrument is mismatched to the diagnosed problem.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Analysts who believe multiple constraints bind simultaneously would argue that cheaper domestic ore is a genuine partial offset to high energy costs and can be pursued in parallel with electricity reform. The counterview from price theory is that relieving a non-binding constraint yields little output response while imposing full distortionary cost on the upstream mining sector.",
+      "direction": "Does too little to target the binding constraint: it acts on export volumes while the named electricity-cost constraint is left unaddressed by this instrument."
+    },
+    {
+      "provision_anchor": "Section 1, page 1: intervention intended to \"improve the long-term viability and competitiveness of the Chrome value chain\"; Section 3, page 2: \"more strategic management of this critical mineral resource.\"",
+      "provision": "The measure aims to raise the long-term competitiveness of the domestic smelting sector by reserving raw ore supply for it through export control.",
+      "method": "genequilibrium",
+      "claim": "Reserving low-cost ore for domestic smelters shields them from world competition and weakens their incentive to reduce costs, and depressing miners' returns reduces investment in extraction, contracting the upstream sector.",
+      "mechanism": "A guaranteed cheaper input is an implicit subsidy that dulls the pressure on smelters to improve productivity, so \"competitiveness\" may fall rather than rise as protection persists. Simultaneously, mining firms facing a lower domestic price and constrained export outlet earn lower marginal revenue on ore, reducing incentives to invest in and expand extraction. The general-equilibrium result is a redistribution across the value chain that can shrink total ore output and employment upstream even as smelting margins improve.",
+      "evidence": [
+        {
+          "citation": "OECD (2010), The Economic Impact of Export Restrictions on Raw Materials, OECD Publishing.",
+          "supports": "Finds that export restrictions on raw materials lower producer prices and investment incentives in the upstream extractive sector while providing input subsidies to downstream processors, with ambiguous or negative net effects on the value chain."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Strategic-trade theorists note that where a country has market power in a globally concentrated ore market, an export restriction can shift terms of trade in its favour and raise national income despite domestic distortions. Whether South Africa's share of world chrome ore is large enough to exercise such power is an empirical question on which economists would differ.",
+      "direction": "Does too much protection downstream and too little to preserve upstream extraction incentives, risking a net contraction of ore output."
+    }
+  ]
+}

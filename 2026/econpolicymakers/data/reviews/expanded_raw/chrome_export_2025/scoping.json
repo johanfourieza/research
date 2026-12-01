@@ -1,0 +1,38 @@
+{
+  "policy_id": "chrome_export_2025",
+  "policy_summary": "The policy places chrome ore (tariff subheading 2610.00) under export control via a mandatory export-permit system administered by the International Trade Administration Commission, invoking section 6(1)(d) of the ITA Act. Its stated aim is to revive South Africa's declining chrome value chain and promote domestic beneficiation ('value addition close to source') by restricting raw ore exports. In effect it reallocates rents from upstream chrome-ore miners/exporters (who face restricted market access and depressed domestic prices) toward downstream ferrochrome smelters (who gain cheaper feedstock), while creating a discretionary permitting bureaucracy and interacting with the electricity-cost constraint cited as a driver of the decline.",
+  "panel": [
+    {
+      "subfield": "trade",
+      "reason": "Core instrument is an export restriction; brings comparative advantage, trade diversion, retaliation, WTO/GATT Article XI consistency, and global-value-chain effects."
+    },
+    {
+      "subfield": "indpolicy",
+      "reason": "This is textbook beneficiation-driven industrial policy; assesses rent creation, learning effects, targeting, and whether forced downstream processing delivers durable competitiveness."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Quantifies the price wedge, deadweight loss, and allocative distortion of shifting a mineral rent from miners to smelters; convened to diverge from the industrial-policy case for intervention."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "A discretionary permit-issuance system raises compliance cost, rules-versus-discretion, and administrative-burden questions central to how the control actually operates."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Permit discretion and rent reallocation invite lobbying and regulatory capture; assesses interest-group dynamics, credibility, and implementation political economy."
+    },
+    {
+      "subfield": "io",
+      "reason": "Examines how the restriction reshapes market structure, entry/exit and market power along a concentrated ore-to-ferrochrome chain, including monopsony effects on domestic miners."
+    },
+    {
+      "subfield": "energy",
+      "reason": "The policy itself names rising electricity costs as a binding constraint on smelting; energy specialist judges whether the export control can succeed given grid and power-price realities."
+    },
+    {
+      "subfield": "environ",
+      "reason": "Chrome is a depletable resource being 'strategically managed'; brings resource-rent, extraction-timing, and externality reasoning that may diverge from the pure trade view on optimal export policy."
+    }
+  ]
+}

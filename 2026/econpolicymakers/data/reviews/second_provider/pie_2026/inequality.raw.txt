@@ -1,0 +1,75 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "welfare_poverty_inequality",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3, proposed sections 4(6)(c)-(d), 4(13) and 4(14), pages 12-14: courts consider suitable alternative accommodation and vulnerable groups; may condition eviction on accommodation being made available; but may also grant eviction \"without requiring the municipality or any organ of state to provide alternative accommodation or land.\"",
+      "provision": "When deciding an eviction case, a court must consider the availability of suitable alternative accommodation and the needs of specified vulnerable groups. The court may require accommodation as a condition of eviction but may instead allow eviction without requiring any public body to provide it.",
+      "method": "incidence",
+      "claim": "The absence of an operational rule for prioritising alternative accommodation may expose similarly poor households to materially different risks of homelessness.",
+      "mechanism": "Housing scarcity requires rationing, whether explicitly or through court decisions, municipal capacity and the evidence that individual occupiers can present. Listing vulnerable groups does not specify how income, homelessness risk, disability, household composition and competing claims should be weighted. Consequently, access may depend partly on jurisdiction, administrative capacity or legal representation rather than comparative need, producing horizontal inequity among low-income households.",
+      "evidence": [
+        {
+          "citation": "Alatas, V., Banerjee, A., Hanna, R., Olken, B. A. and Tobias, J. (2012), \"Targeting the Poor: Evidence from a Field Experiment in Indonesia,\" American Economic Review 102(4).",
+          "supports": "The field experiment shows that alternative targeting mechanisms identify different beneficiaries and entail distinct trade-offs between measured poverty accuracy and community perceptions of need."
+        },
+        {
+          "citation": "Hanna, R. and Olken, B. A. (2018), \"Universal Basic Incomes versus Targeted Transfers: Anti-Poverty Programs in Developing Countries,\" Journal of Economic Perspectives 32(4).",
+          "supports": "The analysis establishes that targeting design determines exclusion, leakage and administrative costs when scarce resources are allocated among poor households."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A legal economist may argue that open judicial discretion is necessary because housing need is multidimensional and rigid eligibility rules create new exclusion errors. A targeting specialist would respond that discretion still constitutes a rationing system and may generate less transparent geographic and socioeconomic variation.",
+      "direction": "The provisions provide too little guidance on need-based prioritisation and allow too much variation in whether otherwise comparable low-income households receive accommodation."
+    },
+    {
+      "provision_anchor": "Clause 3, proposed sections 4(2A) and 4(13), pages 11 and 13-14; clause 6, proposed section 7(2), page 17; Memorandum section 5, page 25: mandatory joinder of relevant organs of state, possible accommodation orders, mandatory provincial appointment of mediators, and an estimated state implementation cost of R1.3 billion.",
+      "provision": "Relevant provincial and municipal bodies must participate in eviction proceedings, and a provincial executive authority must appoint a mediator when a municipality controls the affected land. A joined municipality or other body may also be ordered to make alternative accommodation or land available.",
+      "method": "fiscal",
+      "claim": "The duties may impose a larger service and administrative burden on poorer jurisdictions without specifying how the R1.3 billion aggregate cost will be funded or distributed.",
+      "mechanism": "Places with more housing deprivation are likely to face more eviction disputes and alternative-accommodation claims while often possessing weaker revenue and administrative capacity. If additional intergovernmental funding does not track caseload, poverty and accommodation costs, these jurisdictions must ration assistance more tightly or displace other services used by poor residents. The result could be a geographically regressive incidence despite formally uniform duties.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-finance economists may argue that existing provincial and municipal transfers can absorb the duties and that mandatory participation prevents larger downstream costs. The competing concern is that an aggregate cost estimate alone does not establish that resources will follow unevenly distributed needs and liabilities.",
+      "direction": "The draft specifies too little about fiscal assignment, funding sources and poverty-sensitive allocation while imposing procedural duties whose costs are likely to vary substantially across jurisdictions."
+    },
+    {
+      "provision_anchor": "Clause 1(a), definition of \"alternative accommodation,\" page 7: accommodation is \"temporary\" and must take account of minimum standards, location, land and resources; clause 3, proposed section 4(13)(b), pages 13-14: a court must, where reasonable, stipulate the period for temporary accommodation.",
+      "provision": "Alternative accommodation intended to prevent homelessness is defined as temporary and resource-dependent, and a court should specify its duration when it is provided temporarily. The draft does not prescribe renewal, transition or exit arrangements when that period expires.",
+      "method": "strategic",
+      "claim": "Time-limited accommodation without specified transition rules may defer rather than prevent homelessness and can create abrupt losses concentrated among households least able to secure market housing.",
+      "mechanism": "A fixed expiry creates a benefit cliff if the household cannot obtain affordable housing before the stipulated date. Anticipating displacement can also reduce investment in employment links, schooling and local support networks, while relocation may impose transport and job-search costs. Because poorer households have fewer liquid assets and weaker access to credit, they bear a disproportionate share of these adjustment costs.",
+      "evidence": [
+        {
+          "citation": "Chetty, R., Hendren, N. and Katz, L. F. (2016), \"The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment,\" American Economic Review 106(4).",
+          "supports": "The randomized housing-mobility evidence shows that the timing and destination of relocation can have substantial long-run effects on children's education and earnings, while later moves can carry disruption costs."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A fiscal economist may contend that open-ended accommodation creates dependency, reduces turnover and prevents assistance from reaching new households. The competing welfare view is that credible time limits can improve rationing, but abrupt expiry without an assessed transition path may concentrate costs on households facing the strongest housing constraints.",
+      "direction": "The provisions place too much reliance on a court-set temporary period and specify too little about reassessment, transition support and the consequences when a poor household cannot secure housing before expiry."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed sections 3(1)(b) and 3(1A), page 9: it is an offence to \"incite, arrange, organise or permit\" occupation without consent, and covered consideration includes membership fees, administration costs, services, connection fees and payments for socioeconomic infrastructure.",
+      "provision": "A person commits an offence by organising, arranging, inciting or permitting occupation without the land controller's consent, even without receiving payment. Payments treated as prohibited consideration include membership fees and contributions for services, connections or socioeconomic infrastructure.",
+      "method": "incentives",
+      "claim": "The breadth of the offence may suppress collective financing of basic services among unlawful occupiers as well as the exploitative intermediation it is intended to deter.",
+      "mechanism": "Residents lacking formal service access may pool money for sanitation, water, security or other shared goods because individual provision is costly or infeasible. Treating these contributions as evidence of prohibited organisation raises the expected legal cost for organisers and service intermediaries, reducing both rent extraction and potentially welfare-enhancing collective provision. The loss of shared services would fall most heavily on residents unable to purchase private substitutes.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A law-and-economics specialist may argue that collective charges sustain occupation syndicates, expose residents to unsafe services and increase the durability of unlawful settlements. The competing view is that the welfare effect depends on whether enforcement can distinguish coercive or profit-seeking intermediation from resident-controlled provision of essential shared goods.",
+      "direction": "The provision criminalises too broad a range of organising and pooled payment activity without economically distinguishing extraction by intermediaries from non-profit collective provision by poor residents."
+    },
+    {
+      "provision_anchor": "Clause 3, proposed sections 4(10)(a)(iii), 4(10)(b) and 4(10)(c), pages 12-13: courts may order compensation for improvements, structures, materials or crops, must consider consent, usefulness, hardship and other circumstances, and may prevent execution of eviction until compensation is paid or guaranteed.",
+      "provision": "A court ordering eviction may award compensation for structures, improvements, materials or crops transferred between the parties. If compensation is awarded, eviction cannot proceed until payment has been made or guaranteed to the court's satisfaction.",
+      "method": "incidence",
+      "claim": "Asset-linked compensation may distribute more protection to occupiers with valuable structures or crops than to poorer occupiers whose principal loss is shelter, location and access to livelihoods.",
+      "mechanism": "Compensation tied to observable assets rises with the value of investments an occupier was able to finance before eviction. Households with little capital may therefore receive less even when displacement causes a larger proportional welfare loss through lost shelter, employment access or social networks. Judicial consideration of hardship can mitigate this pattern, but the enumerated compensation base remains more readily measurable for asset-owning occupiers.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Property economists may argue that compensation should track the value actually transferred to the landowner and that hardship is separately addressed through the broader equitable inquiry. The competing distributional view is that transferred asset value and welfare loss are different objects and can rank affected households in opposite orders.",
+      "direction": "The compensation framework places too much measurable weight on owned improvements and too little explicit weight on displacement losses borne by asset-poor households."
+    }
+  ]
+}

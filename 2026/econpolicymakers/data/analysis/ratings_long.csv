@@ -1,0 +1,1501 @@
+rater_id,set,flag_id,dimension,answer
+A1,A,EF05,validity,Valid
+A1,A,EF05,confidence,High
+A1,A,EF05,mechanism,Yes
+A1,A,EF05,importance,Should address
+A1,A,EF05,method_req,Yes
+A1,A,EF11,validity,Valid
+A1,A,EF11,confidence,High
+A1,A,EF11,mechanism,Partly
+A1,A,EF11,importance,Should address
+A1,A,EF11,method_req,Yes
+A1,A,EF02,validity,Valid
+A1,A,EF02,confidence,High
+A1,A,EF02,mechanism,Yes
+A1,A,EF02,importance,Should address
+A1,A,EF02,method_req,Yes
+A1,A,EF09,validity,Valid
+A1,A,EF09,confidence,Moderate
+A1,A,EF09,mechanism,Partly
+A1,A,EF09,importance,Should address
+A1,A,EF09,method_req,No
+A1,A,EF04,validity,Can't judge
+A1,A,EF04,confidence,Low
+A1,A,EF04,mechanism,Can't judge
+A1,A,EF04,importance,N/A — I did not judge it valid
+A1,A,EF04,method_req,Unsure
+A1,A,EF07,validity,Not supported
+A1,A,EF07,confidence,High
+A1,A,EF07,mechanism,No
+A1,A,EF07,importance,N/A — I did not judge it valid
+A1,A,EF07,method_req,Yes
+A1,A,EF03,validity,Valid
+A1,A,EF03,confidence,Moderate
+A1,A,EF03,mechanism,Partly
+A1,A,EF03,importance,Minor
+A1,A,EF03,method_req,No
+A1,A,EF01,validity,Valid
+A1,A,EF01,confidence,Moderate
+A1,A,EF01,mechanism,Yes
+A1,A,EF01,importance,Should address
+A1,A,EF01,method_req,No
+A1,A,EF12,validity,Valid
+A1,A,EF12,confidence,High
+A1,A,EF12,mechanism,Yes
+A1,A,EF12,importance,Should address
+A1,A,EF12,method_req,Yes
+A1,A,EF08,validity,Valid
+A1,A,EF08,confidence,High
+A1,A,EF08,mechanism,Yes
+A1,A,EF08,importance,Should address
+A1,A,EF08,method_req,Yes
+A1,A,EF10,validity,Valid
+A1,A,EF10,confidence,High
+A1,A,EF10,mechanism,Yes
+A1,A,EF10,importance,Should address
+A1,A,EF10,method_req,No
+A1,A,EF06,validity,Valid
+A1,A,EF06,confidence,High
+A1,A,EF06,mechanism,Yes
+A1,A,EF06,importance,Should address
+A1,A,EF06,method_req,Yes
+A2,A,EF05,validity,Valid
+A2,A,EF05,confidence,Moderate
+A2,A,EF05,mechanism,Yes
+A2,A,EF05,importance,Should address
+A2,A,EF05,method_req,Yes
+A2,A,EF11,validity,Valid
+A2,A,EF11,confidence,High
+A2,A,EF11,mechanism,Yes
+A2,A,EF11,importance,Should address
+A2,A,EF11,method_req,Yes
+A2,A,EF02,validity,Valid
+A2,A,EF02,confidence,High
+A2,A,EF02,mechanism,Yes
+A2,A,EF02,importance,Should address
+A2,A,EF02,method_req,Unsure
+A2,A,EF09,validity,Valid
+A2,A,EF09,confidence,Low
+A2,A,EF09,mechanism,Yes
+A2,A,EF09,importance,Should address
+A2,A,EF09,method_req,Yes
+A2,A,EF04,validity,Valid
+A2,A,EF04,confidence,High
+A2,A,EF04,mechanism,Partly
+A2,A,EF04,importance,Should address
+A2,A,EF04,method_req,Yes
+A2,A,EF07,validity,Not supported
+A2,A,EF07,confidence,Moderate
+A2,A,EF07,mechanism,No
+A2,A,EF07,importance,N/A — I did not judge it valid
+A2,A,EF07,method_req,Yes
+A2,A,EF03,validity,Not supported
+A2,A,EF03,confidence,Moderate
+A2,A,EF03,mechanism,Partly
+A2,A,EF03,importance,Should address
+A2,A,EF03,method_req,Yes
+A2,A,EF01,validity,Valid
+A2,A,EF01,confidence,Moderate
+A2,A,EF01,mechanism,Partly
+A2,A,EF01,importance,Should address
+A2,A,EF01,method_req,No
+A2,A,EF12,validity,Valid
+A2,A,EF12,confidence,High
+A2,A,EF12,mechanism,Yes
+A2,A,EF12,importance,Should address
+A2,A,EF12,method_req,Yes
+A2,A,EF08,validity,Valid
+A2,A,EF08,confidence,High
+A2,A,EF08,mechanism,Yes
+A2,A,EF08,importance,Should address
+A2,A,EF08,method_req,Yes
+A2,A,EF10,validity,Valid
+A2,A,EF10,confidence,High
+A2,A,EF10,mechanism,Yes
+A2,A,EF10,importance,Should address
+A2,A,EF10,method_req,Yes
+A2,A,EF06,validity,Valid
+A2,A,EF06,confidence,High
+A2,A,EF06,mechanism,Yes
+A2,A,EF06,importance,Should address
+A2,A,EF06,method_req,Yes
+A3,A,EF05,validity,Valid
+A3,A,EF05,confidence,Moderate
+A3,A,EF05,mechanism,Partly
+A3,A,EF05,importance,Should address
+A3,A,EF05,method_req,Yes
+A3,A,EF11,validity,Can't judge
+A3,A,EF11,confidence,Moderate
+A3,A,EF11,mechanism,Can't judge
+A3,A,EF11,importance,N/A — I did not judge it valid
+A3,A,EF11,method_req,Yes
+A3,A,EF02,validity,Valid
+A3,A,EF02,confidence,High
+A3,A,EF02,mechanism,Partly
+A3,A,EF02,importance,Should address
+A3,A,EF02,method_req,Yes
+A3,A,EF09,validity,Not supported
+A3,A,EF09,confidence,Moderate
+A3,A,EF09,mechanism,No
+A3,A,EF09,importance,N/A — I did not judge it valid
+A3,A,EF09,method_req,Unsure
+A3,A,EF04,validity,Valid
+A3,A,EF04,confidence,Moderate
+A3,A,EF04,mechanism,Yes
+A3,A,EF04,importance,Should address
+A3,A,EF04,method_req,Yes
+A3,A,EF07,validity,Not supported
+A3,A,EF07,confidence,High
+A3,A,EF07,mechanism,No
+A3,A,EF07,importance,N/A — I did not judge it valid
+A3,A,EF07,method_req,Unsure
+A3,A,EF03,validity,Outside scope
+A3,A,EF03,confidence,Moderate
+A3,A,EF03,mechanism,Can't judge
+A3,A,EF03,importance,N/A — I did not judge it valid
+A3,A,EF03,method_req,No
+A3,A,EF01,validity,Valid
+A3,A,EF01,confidence,High
+A3,A,EF01,mechanism,No
+A3,A,EF01,importance,Should address
+A3,A,EF01,method_req,Yes
+A3,A,EF12,validity,Valid
+A3,A,EF12,confidence,High
+A3,A,EF12,mechanism,Partly
+A3,A,EF12,importance,Should address
+A3,A,EF12,method_req,Yes
+A3,A,EF08,validity,Valid
+A3,A,EF08,confidence,High
+A3,A,EF08,mechanism,No
+A3,A,EF08,importance,Should address
+A3,A,EF08,method_req,Yes
+A3,A,EF10,validity,Valid
+A3,A,EF10,confidence,High
+A3,A,EF10,mechanism,Partly
+A3,A,EF10,importance,Should address
+A3,A,EF10,method_req,Yes
+A3,A,EF06,validity,Valid
+A3,A,EF06,confidence,Moderate
+A3,A,EF06,mechanism,Partly
+A3,A,EF06,importance,Should address
+A3,A,EF06,method_req,Yes
+A4,A,EF05,validity,Valid
+A4,A,EF05,confidence,Moderate
+A4,A,EF05,mechanism,Partly
+A4,A,EF05,importance,Should address
+A4,A,EF05,method_req,Yes
+A4,A,EF11,validity,Not supported
+A4,A,EF11,confidence,Low
+A4,A,EF11,mechanism,No
+A4,A,EF11,importance,Not worth addressing
+A4,A,EF11,method_req,Unsure
+A4,A,EF02,validity,Valid
+A4,A,EF02,confidence,High
+A4,A,EF02,mechanism,Partly
+A4,A,EF02,importance,Should address
+A4,A,EF02,method_req,Yes
+A4,A,EF09,validity,Not supported
+A4,A,EF09,confidence,Moderate
+A4,A,EF09,mechanism,No
+A4,A,EF09,importance,N/A — I did not judge it valid
+A4,A,EF09,method_req,Unsure
+A4,A,EF04,validity,Valid
+A4,A,EF04,confidence,Moderate
+A4,A,EF04,mechanism,Yes
+A4,A,EF04,importance,Should address
+A4,A,EF04,method_req,Yes
+A4,A,EF07,validity,Not supported
+A4,A,EF07,confidence,Moderate
+A4,A,EF07,mechanism,No
+A4,A,EF07,importance,N/A — I did not judge it valid
+A4,A,EF07,method_req,Yes
+A4,A,EF03,validity,Outside scope
+A4,A,EF03,confidence,Moderate
+A4,A,EF03,mechanism,No
+A4,A,EF03,importance,N/A — I did not judge it valid
+A4,A,EF03,method_req,No
+A4,A,EF01,validity,Valid
+A4,A,EF01,confidence,Moderate
+A4,A,EF01,mechanism,No
+A4,A,EF01,importance,Should address
+A4,A,EF01,method_req,Yes
+A4,A,EF12,validity,Valid
+A4,A,EF12,confidence,High
+A4,A,EF12,mechanism,Partly
+A4,A,EF12,importance,Should address
+A4,A,EF12,method_req,Yes
+A4,A,EF08,validity,Valid
+A4,A,EF08,confidence,Moderate
+A4,A,EF08,mechanism,Partly
+A4,A,EF08,importance,Should address
+A4,A,EF08,method_req,Yes
+A4,A,EF10,validity,Valid
+A4,A,EF10,confidence,High
+A4,A,EF10,mechanism,Yes
+A4,A,EF10,importance,Should address
+A4,A,EF10,method_req,Yes
+A4,A,EF06,validity,Valid
+A4,A,EF06,confidence,Moderate
+A4,A,EF06,mechanism,Partly
+A4,A,EF06,importance,Not worth addressing
+A4,A,EF06,method_req,Unsure
+B1,B,EF21,validity,Outside scope
+B1,B,EF21,confidence,Moderate
+B1,B,EF21,mechanism,Partly
+B1,B,EF21,importance,Minor
+B1,B,EF21,method_req,Yes
+B1,B,EF13,validity,Valid
+B1,B,EF13,confidence,Moderate
+B1,B,EF13,mechanism,Yes
+B1,B,EF13,importance,Minor
+B1,B,EF13,method_req,Yes
+B1,B,EF16,validity,Outside scope
+B1,B,EF16,confidence,Moderate
+B1,B,EF16,mechanism,Yes
+B1,B,EF16,importance,Minor
+B1,B,EF16,method_req,Yes
+B1,B,EF05,validity,Valid
+B1,B,EF05,confidence,Moderate
+B1,B,EF05,mechanism,Yes
+B1,B,EF05,importance,Minor
+B1,B,EF05,method_req,Yes
+B1,B,EF20,validity,Not supported
+B1,B,EF20,confidence,Low
+B1,B,EF20,mechanism,Partly
+B1,B,EF20,importance,Should address
+B1,B,EF20,method_req,Yes
+B1,B,EF23,validity,Outside scope
+B1,B,EF23,confidence,Moderate
+B1,B,EF23,mechanism,Partly
+B1,B,EF23,importance,Minor
+B1,B,EF23,method_req,Yes
+B1,B,EF22,validity,Outside scope
+B1,B,EF22,confidence,Moderate
+B1,B,EF22,mechanism,Partly
+B1,B,EF22,importance,Minor
+B1,B,EF22,method_req,Yes
+B1,B,EF18,validity,Outside scope
+B1,B,EF18,confidence,Moderate
+B1,B,EF18,mechanism,Partly
+B1,B,EF18,importance,Minor
+B1,B,EF18,method_req,Yes
+B1,B,EF15,validity,Valid
+B1,B,EF15,confidence,Moderate
+B1,B,EF15,mechanism,Partly
+B1,B,EF15,importance,Minor
+B1,B,EF15,method_req,Yes
+B1,B,EF17,validity,Valid
+B1,B,EF17,confidence,Moderate
+B1,B,EF17,mechanism,Partly
+B1,B,EF17,importance,Minor
+B1,B,EF17,method_req,Yes
+B1,B,EF14,validity,Valid
+B1,B,EF14,confidence,High
+B1,B,EF14,mechanism,Yes
+B1,B,EF14,importance,Minor
+B1,B,EF14,method_req,Yes
+B1,B,EF19,validity,Valid
+B1,B,EF19,confidence,High
+B1,B,EF19,mechanism,Yes
+B1,B,EF19,importance,Minor
+B1,B,EF19,method_req,Yes
+B2,B,EF21,validity,Valid
+B2,B,EF21,confidence,Moderate
+B2,B,EF21,mechanism,Partly
+B2,B,EF21,importance,Should address
+B2,B,EF21,method_req,Yes
+B2,B,EF13,validity,Valid
+B2,B,EF13,confidence,High
+B2,B,EF13,mechanism,Yes
+B2,B,EF13,importance,Should address
+B2,B,EF13,method_req,Unsure
+B2,B,EF16,validity,Can't judge
+B2,B,EF16,confidence,Low
+B2,B,EF16,mechanism,Can't judge
+B2,B,EF16,importance,N/A — I did not judge it valid
+B2,B,EF16,method_req,Unsure
+B2,B,EF05,validity,Valid
+B2,B,EF05,confidence,High
+B2,B,EF05,mechanism,Partly
+B2,B,EF05,importance,Should address
+B2,B,EF05,method_req,Yes
+B2,B,EF20,validity,Valid
+B2,B,EF20,confidence,Moderate
+B2,B,EF20,mechanism,Yes
+B2,B,EF20,importance,Minor
+B2,B,EF20,method_req,No
+B2,B,EF23,validity,Valid
+B2,B,EF23,confidence,High
+B2,B,EF23,mechanism,Yes
+B2,B,EF23,importance,Should address
+B2,B,EF23,method_req,Yes
+B2,B,EF22,validity,Valid
+B2,B,EF22,confidence,High
+B2,B,EF22,mechanism,Yes
+B2,B,EF22,importance,Should address
+B2,B,EF22,method_req,Unsure
+B2,B,EF18,validity,Valid
+B2,B,EF18,confidence,Moderate
+B2,B,EF18,mechanism,Partly
+B2,B,EF18,importance,Minor
+B2,B,EF18,method_req,Unsure
+B2,B,EF15,validity,Valid
+B2,B,EF15,confidence,High
+B2,B,EF15,mechanism,Yes
+B2,B,EF15,importance,Should address
+B2,B,EF15,method_req,Yes
+B2,B,EF17,validity,Valid
+B2,B,EF17,confidence,High
+B2,B,EF17,mechanism,Partly
+B2,B,EF17,importance,Should address
+B2,B,EF17,method_req,Yes
+B2,B,EF14,validity,Can't judge
+B2,B,EF14,confidence,Low
+B2,B,EF14,mechanism,Can't judge
+B2,B,EF14,importance,N/A — I did not judge it valid
+B2,B,EF14,method_req,Unsure
+B2,B,EF19,validity,Can't judge
+B2,B,EF19,confidence,Low
+B2,B,EF19,mechanism,Can't judge
+B2,B,EF19,importance,N/A — I did not judge it valid
+B2,B,EF19,method_req,Unsure
+B3,B,EF21,validity,Valid
+B3,B,EF21,confidence,Moderate
+B3,B,EF21,mechanism,Yes
+B3,B,EF21,importance,Should address
+B3,B,EF21,method_req,No
+B3,B,EF13,validity,Valid
+B3,B,EF13,confidence,Moderate
+B3,B,EF13,mechanism,Yes
+B3,B,EF13,importance,Should address
+B3,B,EF13,method_req,Yes
+B3,B,EF16,validity,Can't judge
+B3,B,EF16,confidence,High
+B3,B,EF16,mechanism,Can't judge
+B3,B,EF16,importance,N/A — I did not judge it valid
+B3,B,EF16,method_req,Yes
+B3,B,EF05,validity,Valid
+B3,B,EF05,confidence,High
+B3,B,EF05,mechanism,Partly
+B3,B,EF05,importance,Should address
+B3,B,EF05,method_req,Yes
+B3,B,EF20,validity,Valid
+B3,B,EF20,confidence,High
+B3,B,EF20,mechanism,Yes
+B3,B,EF20,importance,Should address
+B3,B,EF20,method_req,Yes
+B3,B,EF23,validity,Valid
+B3,B,EF23,confidence,High
+B3,B,EF23,mechanism,Yes
+B3,B,EF23,importance,Should address
+B3,B,EF23,method_req,Yes
+B3,B,EF22,validity,Can't judge
+B3,B,EF22,confidence,Moderate
+B3,B,EF22,mechanism,Yes
+B3,B,EF22,importance,Should address
+B3,B,EF22,method_req,Yes
+B3,B,EF18,validity,Valid
+B3,B,EF18,confidence,Moderate
+B3,B,EF18,mechanism,Partly
+B3,B,EF18,importance,Should address
+B3,B,EF18,method_req,Yes
+B3,B,EF15,validity,Valid
+B3,B,EF15,confidence,Moderate
+B3,B,EF15,mechanism,Partly
+B3,B,EF15,importance,Should address
+B3,B,EF15,method_req,Yes
+B3,B,EF17,validity,Valid
+B3,B,EF17,confidence,High
+B3,B,EF17,mechanism,Yes
+B3,B,EF17,importance,Should address
+B3,B,EF17,method_req,No
+B3,B,EF14,validity,Can't judge
+B3,B,EF14,confidence,Low
+B3,B,EF14,mechanism,Can't judge
+B3,B,EF14,importance,N/A — I did not judge it valid
+B3,B,EF14,method_req,No
+B3,B,EF19,validity,Not supported
+B3,B,EF19,confidence,High
+B3,B,EF19,mechanism,Partly
+B3,B,EF19,importance,Not worth addressing
+B3,B,EF19,method_req,Yes
+B4,B,EF21,validity,Valid
+B4,B,EF21,confidence,Moderate
+B4,B,EF21,mechanism,Yes
+B4,B,EF21,importance,Should address
+B4,B,EF21,method_req,No
+B4,B,EF13,validity,Valid
+B4,B,EF13,confidence,High
+B4,B,EF13,mechanism,Yes
+B4,B,EF13,importance,Should address
+B4,B,EF13,method_req,Yes
+B4,B,EF16,validity,Valid
+B4,B,EF16,confidence,Moderate
+B4,B,EF16,mechanism,Partly
+B4,B,EF16,importance,Should address
+B4,B,EF16,method_req,Yes
+B4,B,EF05,validity,Valid
+B4,B,EF05,confidence,High
+B4,B,EF05,mechanism,Yes
+B4,B,EF05,importance,Should address
+B4,B,EF05,method_req,No
+B4,B,EF20,validity,Not supported
+B4,B,EF20,confidence,High
+B4,B,EF20,mechanism,No
+B4,B,EF20,importance,N/A — I did not judge it valid
+B4,B,EF20,method_req,Yes
+B4,B,EF23,validity,Valid
+B4,B,EF23,confidence,High
+B4,B,EF23,mechanism,Partly
+B4,B,EF23,importance,Should address
+B4,B,EF23,method_req,Yes
+B4,B,EF22,validity,Valid
+B4,B,EF22,confidence,Moderate
+B4,B,EF22,mechanism,Partly
+B4,B,EF22,importance,Should address
+B4,B,EF22,method_req,Yes
+B4,B,EF18,validity,Valid
+B4,B,EF18,confidence,Low
+B4,B,EF18,mechanism,Yes
+B4,B,EF18,importance,Minor
+B4,B,EF18,method_req,Yes
+B4,B,EF15,validity,Valid
+B4,B,EF15,confidence,High
+B4,B,EF15,mechanism,Partly
+B4,B,EF15,importance,Should address
+B4,B,EF15,method_req,Yes
+B4,B,EF17,validity,Valid
+B4,B,EF17,confidence,High
+B4,B,EF17,mechanism,Yes
+B4,B,EF17,importance,Should address
+B4,B,EF17,method_req,No
+B4,B,EF14,validity,Valid
+B4,B,EF14,confidence,Moderate
+B4,B,EF14,mechanism,Yes
+B4,B,EF14,importance,Not worth addressing
+B4,B,EF14,method_req,No
+B4,B,EF19,validity,Not supported
+B4,B,EF19,confidence,High
+B4,B,EF19,mechanism,Partly
+B4,B,EF19,importance,N/A — I did not judge it valid
+B4,B,EF19,method_req,Yes
+B5,B,EF21,validity,Can't judge
+B5,B,EF21,confidence,High
+B5,B,EF21,mechanism,Can't judge
+B5,B,EF21,importance,N/A — I did not judge it valid
+B5,B,EF21,method_req,Unsure
+B5,B,EF13,validity,Can't judge
+B5,B,EF13,confidence,High
+B5,B,EF13,mechanism,Can't judge
+B5,B,EF13,importance,N/A — I did not judge it valid
+B5,B,EF13,method_req,Unsure
+B5,B,EF16,validity,Can't judge
+B5,B,EF16,confidence,High
+B5,B,EF16,mechanism,Can't judge
+B5,B,EF16,importance,N/A — I did not judge it valid
+B5,B,EF16,method_req,Unsure
+B5,B,EF05,validity,Can't judge
+B5,B,EF05,confidence,High
+B5,B,EF05,mechanism,Can't judge
+B5,B,EF05,importance,N/A — I did not judge it valid
+B5,B,EF05,method_req,Unsure
+B5,B,EF20,validity,Can't judge
+B5,B,EF20,confidence,High
+B5,B,EF20,mechanism,Can't judge
+B5,B,EF20,importance,N/A — I did not judge it valid
+B5,B,EF20,method_req,Unsure
+B5,B,EF23,validity,Can't judge
+B5,B,EF23,confidence,High
+B5,B,EF23,mechanism,Can't judge
+B5,B,EF23,importance,N/A — I did not judge it valid
+B5,B,EF23,method_req,Unsure
+B5,B,EF22,validity,Can't judge
+B5,B,EF22,confidence,High
+B5,B,EF22,mechanism,Can't judge
+B5,B,EF22,importance,N/A — I did not judge it valid
+B5,B,EF22,method_req,Unsure
+B5,B,EF18,validity,Can't judge
+B5,B,EF18,confidence,High
+B5,B,EF18,mechanism,Can't judge
+B5,B,EF18,importance,N/A — I did not judge it valid
+B5,B,EF18,method_req,Unsure
+B5,B,EF15,validity,Can't judge
+B5,B,EF15,confidence,High
+B5,B,EF15,mechanism,Can't judge
+B5,B,EF15,importance,N/A — I did not judge it valid
+B5,B,EF15,method_req,Unsure
+B5,B,EF17,validity,Can't judge
+B5,B,EF17,confidence,High
+B5,B,EF17,mechanism,Can't judge
+B5,B,EF17,importance,N/A — I did not judge it valid
+B5,B,EF17,method_req,Unsure
+B5,B,EF14,validity,Can't judge
+B5,B,EF14,confidence,High
+B5,B,EF14,mechanism,Can't judge
+B5,B,EF14,importance,N/A — I did not judge it valid
+B5,B,EF14,method_req,Unsure
+B5,B,EF19,validity,Can't judge
+B5,B,EF19,confidence,High
+B5,B,EF19,mechanism,Can't judge
+B5,B,EF19,importance,N/A — I did not judge it valid
+B5,B,EF19,method_req,Unsure
+B6,B,EF21,validity,Valid
+B6,B,EF21,confidence,High
+B6,B,EF21,mechanism,Yes
+B6,B,EF21,importance,Should address
+B6,B,EF21,method_req,No
+B6,B,EF13,validity,Valid
+B6,B,EF13,confidence,High
+B6,B,EF13,mechanism,Yes
+B6,B,EF13,importance,Should address
+B6,B,EF13,method_req,No
+B6,B,EF16,validity,Valid
+B6,B,EF16,confidence,Moderate
+B6,B,EF16,mechanism,Partly
+B6,B,EF16,importance,Should address
+B6,B,EF16,method_req,Yes
+B6,B,EF05,validity,Valid
+B6,B,EF05,confidence,High
+B6,B,EF05,mechanism,Yes
+B6,B,EF05,importance,Should address
+B6,B,EF05,method_req,Yes
+B6,B,EF20,validity,Valid
+B6,B,EF20,confidence,High
+B6,B,EF20,mechanism,Yes
+B6,B,EF20,importance,Should address
+B6,B,EF20,method_req,Yes
+B6,B,EF23,validity,Valid
+B6,B,EF23,confidence,High
+B6,B,EF23,mechanism,Yes
+B6,B,EF23,importance,Should address
+B6,B,EF23,method_req,Yes
+B6,B,EF22,validity,Valid
+B6,B,EF22,confidence,High
+B6,B,EF22,mechanism,Yes
+B6,B,EF22,importance,Should address
+B6,B,EF22,method_req,No
+B6,B,EF18,validity,Can't judge
+B6,B,EF18,confidence,Low
+B6,B,EF18,mechanism,Can't judge
+B6,B,EF18,importance,N/A — I did not judge it valid
+B6,B,EF18,method_req,Unsure
+B6,B,EF15,validity,Valid
+B6,B,EF15,confidence,High
+B6,B,EF15,mechanism,Yes
+B6,B,EF15,importance,Should address
+B6,B,EF15,method_req,Yes
+B6,B,EF17,validity,Valid
+B6,B,EF17,confidence,High
+B6,B,EF17,mechanism,Yes
+B6,B,EF17,importance,Should address
+B6,B,EF17,method_req,No
+B6,B,EF14,validity,Valid
+B6,B,EF14,confidence,High
+B6,B,EF14,mechanism,Yes
+B6,B,EF14,importance,Should address
+B6,B,EF14,method_req,No
+B6,B,EF19,validity,Not supported
+B6,B,EF19,confidence,High
+B6,B,EF19,mechanism,No
+B6,B,EF19,importance,Not worth addressing
+B6,B,EF19,method_req,No
+B7,B,EF21,validity,Outside scope
+B7,B,EF21,confidence,Moderate
+B7,B,EF21,mechanism,Can't judge
+B7,B,EF21,importance,N/A — I did not judge it valid
+B7,B,EF21,method_req,No
+B7,B,EF13,validity,Valid
+B7,B,EF13,confidence,High
+B7,B,EF13,mechanism,Yes
+B7,B,EF13,importance,Should address
+B7,B,EF13,method_req,Yes
+B7,B,EF16,validity,Valid
+B7,B,EF16,confidence,Moderate
+B7,B,EF16,mechanism,Can't judge
+B7,B,EF16,importance,Should address
+B7,B,EF16,method_req,Yes
+B7,B,EF05,validity,Can't judge
+B7,B,EF05,confidence,Low
+B7,B,EF05,mechanism,Partly
+B7,B,EF05,importance,N/A — I did not judge it valid
+B7,B,EF05,method_req,Unsure
+B7,B,EF20,validity,Valid
+B7,B,EF20,confidence,High
+B7,B,EF20,mechanism,Yes
+B7,B,EF20,importance,Should address
+B7,B,EF20,method_req,Yes
+B7,B,EF23,validity,Valid
+B7,B,EF23,confidence,Moderate
+B7,B,EF23,mechanism,Partly
+B7,B,EF23,importance,Should address
+B7,B,EF23,method_req,Yes
+B7,B,EF22,validity,Outside scope
+B7,B,EF22,confidence,Moderate
+B7,B,EF22,mechanism,Can't judge
+B7,B,EF22,importance,N/A — I did not judge it valid
+B7,B,EF22,method_req,No
+B7,B,EF18,validity,Outside scope
+B7,B,EF18,confidence,High
+B7,B,EF18,mechanism,Can't judge
+B7,B,EF18,importance,N/A — I did not judge it valid
+B7,B,EF18,method_req,Yes
+B7,B,EF15,validity,Valid
+B7,B,EF15,confidence,Moderate
+B7,B,EF15,mechanism,Partly
+B7,B,EF15,importance,Should address
+B7,B,EF15,method_req,Yes
+B7,B,EF17,validity,Valid
+B7,B,EF17,confidence,High
+B7,B,EF17,mechanism,Yes
+B7,B,EF17,importance,Should address
+B7,B,EF17,method_req,No
+B7,B,EF14,validity,Valid
+B7,B,EF14,confidence,High
+B7,B,EF14,mechanism,Partly
+B7,B,EF14,importance,Should address
+B7,B,EF14,method_req,No
+B7,B,EF19,validity,Not supported
+B7,B,EF19,confidence,High
+B7,B,EF19,mechanism,Partly
+B7,B,EF19,importance,N/A — I did not judge it valid
+B7,B,EF19,method_req,No
+B8,B,EF21,validity,Valid
+B8,B,EF21,confidence,High
+B8,B,EF21,mechanism,Yes
+B8,B,EF21,importance,Should address
+B8,B,EF21,method_req,No
+B8,B,EF13,validity,Valid
+B8,B,EF13,confidence,High
+B8,B,EF13,mechanism,Yes
+B8,B,EF13,importance,Should address
+B8,B,EF13,method_req,Yes
+B8,B,EF16,validity,Can't judge
+B8,B,EF16,confidence,Low
+B8,B,EF16,mechanism,Can't judge
+B8,B,EF16,importance,N/A — I did not judge it valid
+B8,B,EF16,method_req,Yes
+B8,B,EF05,validity,Valid
+B8,B,EF05,confidence,High
+B8,B,EF05,mechanism,Yes
+B8,B,EF05,importance,Should address
+B8,B,EF05,method_req,No
+B8,B,EF20,validity,Valid
+B8,B,EF20,confidence,High
+B8,B,EF20,mechanism,Yes
+B8,B,EF20,importance,Should address
+B8,B,EF20,method_req,No
+B8,B,EF23,validity,Valid
+B8,B,EF23,confidence,Moderate
+B8,B,EF23,mechanism,Partly
+B8,B,EF23,importance,Should address
+B8,B,EF23,method_req,Yes
+B8,B,EF22,validity,Valid
+B8,B,EF22,confidence,High
+B8,B,EF22,mechanism,Partly
+B8,B,EF22,importance,Minor
+B8,B,EF22,method_req,No
+B8,B,EF18,validity,Valid
+B8,B,EF18,confidence,High
+B8,B,EF18,mechanism,Partly
+B8,B,EF18,importance,Should address
+B8,B,EF18,method_req,Yes
+B8,B,EF15,validity,Valid
+B8,B,EF15,confidence,High
+B8,B,EF15,mechanism,Partly
+B8,B,EF15,importance,Should address
+B8,B,EF15,method_req,Yes
+B8,B,EF17,validity,Valid
+B8,B,EF17,confidence,High
+B8,B,EF17,mechanism,Yes
+B8,B,EF17,importance,Should address
+B8,B,EF17,method_req,No
+B8,B,EF14,validity,Valid
+B8,B,EF14,confidence,High
+B8,B,EF14,mechanism,Yes
+B8,B,EF14,importance,Minor
+B8,B,EF14,method_req,No
+B8,B,EF19,validity,Not supported
+B8,B,EF19,confidence,Moderate
+B8,B,EF19,mechanism,No
+B8,B,EF19,importance,N/A — I did not judge it valid
+B8,B,EF19,method_req,Unsure
+C1,C,EF27,validity,Valid
+C1,C,EF27,confidence,High
+C1,C,EF27,mechanism,Yes
+C1,C,EF27,importance,Should address
+C1,C,EF27,method_req,Yes
+C1,C,EF19,validity,Not supported
+C1,C,EF19,confidence,High
+C1,C,EF19,mechanism,No
+C1,C,EF19,importance,N/A — I did not judge it valid
+C1,C,EF19,method_req,Yes
+C1,C,EF29,validity,Valid
+C1,C,EF29,confidence,High
+C1,C,EF29,mechanism,Yes
+C1,C,EF29,importance,Should address
+C1,C,EF29,method_req,Yes
+C1,C,EF24,validity,Valid
+C1,C,EF24,confidence,Moderate
+C1,C,EF24,mechanism,Yes
+C1,C,EF24,importance,Should address
+C1,C,EF24,method_req,Yes
+C1,C,EF32,validity,Valid
+C1,C,EF32,confidence,Moderate
+C1,C,EF32,mechanism,Yes
+C1,C,EF32,importance,Minor
+C1,C,EF32,method_req,Yes
+C1,C,EF33,validity,Valid
+C1,C,EF33,confidence,Moderate
+C1,C,EF33,mechanism,Yes
+C1,C,EF33,importance,Minor
+C1,C,EF33,method_req,Yes
+C1,C,EF25,validity,Valid
+C1,C,EF25,confidence,High
+C1,C,EF25,mechanism,Yes
+C1,C,EF25,importance,Should address
+C1,C,EF25,method_req,Yes
+C1,C,EF28,validity,Valid
+C1,C,EF28,confidence,High
+C1,C,EF28,mechanism,Yes
+C1,C,EF28,importance,Should address
+C1,C,EF28,method_req,Yes
+C1,C,EF31,validity,Valid
+C1,C,EF31,confidence,High
+C1,C,EF31,mechanism,Yes
+C1,C,EF31,importance,Should address
+C1,C,EF31,method_req,Yes
+C1,C,EF34,validity,Valid
+C1,C,EF34,confidence,High
+C1,C,EF34,mechanism,Yes
+C1,C,EF34,importance,Should address
+C1,C,EF34,method_req,Yes
+C1,C,EF30,validity,Valid
+C1,C,EF30,confidence,High
+C1,C,EF30,mechanism,Yes
+C1,C,EF30,importance,Should address
+C1,C,EF30,method_req,Yes
+C1,C,EF26,validity,Valid
+C1,C,EF26,confidence,High
+C1,C,EF26,mechanism,Yes
+C1,C,EF26,importance,Should address
+C1,C,EF26,method_req,Yes
+C2,C,EF27,validity,Valid
+C2,C,EF27,confidence,High
+C2,C,EF27,mechanism,Yes
+C2,C,EF27,importance,Should address
+C2,C,EF27,method_req,Yes
+C2,C,EF19,validity,Valid
+C2,C,EF19,confidence,High
+C2,C,EF19,mechanism,Partly
+C2,C,EF19,importance,N/A — I did not judge it valid
+C2,C,EF19,method_req,Unsure
+C2,C,EF29,validity,Can't judge
+C2,C,EF29,confidence,Low
+C2,C,EF29,mechanism,Can't judge
+C2,C,EF29,importance,N/A — I did not judge it valid
+C2,C,EF29,method_req,Unsure
+C2,C,EF24,validity,Can't judge
+C2,C,EF24,confidence,Low
+C2,C,EF24,mechanism,Can't judge
+C2,C,EF24,importance,N/A — I did not judge it valid
+C2,C,EF24,method_req,Unsure
+C2,C,EF32,validity,Can't judge
+C2,C,EF32,confidence,Low
+C2,C,EF32,mechanism,Can't judge
+C2,C,EF32,importance,N/A — I did not judge it valid
+C2,C,EF32,method_req,Unsure
+C2,C,EF33,validity,Can't judge
+C2,C,EF33,confidence,Low
+C2,C,EF33,mechanism,Can't judge
+C2,C,EF33,importance,N/A — I did not judge it valid
+C2,C,EF33,method_req,Unsure
+C2,C,EF25,validity,Can't judge
+C2,C,EF25,confidence,Low
+C2,C,EF25,mechanism,No
+C2,C,EF25,importance,N/A — I did not judge it valid
+C2,C,EF25,method_req,Unsure
+C2,C,EF28,validity,Can't judge
+C2,C,EF28,confidence,Low
+C2,C,EF28,mechanism,Can't judge
+C2,C,EF28,importance,N/A — I did not judge it valid
+C2,C,EF28,method_req,Unsure
+C2,C,EF31,validity,Can't judge
+C2,C,EF31,confidence,Low
+C2,C,EF31,mechanism,Can't judge
+C2,C,EF31,importance,N/A — I did not judge it valid
+C2,C,EF31,method_req,Unsure
+C2,C,EF34,validity,Can't judge
+C2,C,EF34,confidence,Low
+C2,C,EF34,mechanism,Can't judge
+C2,C,EF34,importance,N/A — I did not judge it valid
+C2,C,EF34,method_req,Unsure
+C2,C,EF30,validity,Can't judge
+C2,C,EF30,confidence,Low
+C2,C,EF30,mechanism,Can't judge
+C2,C,EF30,importance,N/A — I did not judge it valid
+C2,C,EF30,method_req,Unsure
+C2,C,EF26,validity,Can't judge
+C2,C,EF26,confidence,Low
+C2,C,EF26,mechanism,Can't judge
+C2,C,EF26,importance,N/A — I did not judge it valid
+C2,C,EF26,method_req,Unsure
+C3,C,EF27,validity,Not supported
+C3,C,EF27,confidence,High
+C3,C,EF27,mechanism,Yes
+C3,C,EF27,importance,Should address
+C3,C,EF27,method_req,No
+C3,C,EF19,validity,Valid
+C3,C,EF19,confidence,High
+C3,C,EF19,mechanism,No
+C3,C,EF19,importance,Should address
+C3,C,EF19,method_req,No
+C3,C,EF29,validity,Valid
+C3,C,EF29,confidence,High
+C3,C,EF29,mechanism,Yes
+C3,C,EF29,importance,Should address
+C3,C,EF29,method_req,Yes
+C3,C,EF24,validity,Valid
+C3,C,EF24,confidence,High
+C3,C,EF24,mechanism,Yes
+C3,C,EF24,importance,Minor
+C3,C,EF24,method_req,Yes
+C3,C,EF32,validity,Valid
+C3,C,EF32,confidence,Moderate
+C3,C,EF32,mechanism,Yes
+C3,C,EF32,importance,Should address
+C3,C,EF32,method_req,Yes
+C3,C,EF33,validity,Outside scope
+C3,C,EF33,confidence,High
+C3,C,EF33,mechanism,Can't judge
+C3,C,EF33,importance,N/A — I did not judge it valid
+C3,C,EF33,method_req,Unsure
+C3,C,EF25,validity,Valid
+C3,C,EF25,confidence,High
+C3,C,EF25,mechanism,Yes
+C3,C,EF25,importance,Should address
+C3,C,EF25,method_req,Yes
+C3,C,EF28,validity,Valid
+C3,C,EF28,confidence,Moderate
+C3,C,EF28,mechanism,Yes
+C3,C,EF28,importance,Should address
+C3,C,EF28,method_req,Yes
+C3,C,EF31,validity,Valid
+C3,C,EF31,confidence,High
+C3,C,EF31,mechanism,Yes
+C3,C,EF31,importance,Minor
+C3,C,EF31,method_req,Yes
+C3,C,EF34,validity,Valid
+C3,C,EF34,confidence,High
+C3,C,EF34,mechanism,No
+C3,C,EF34,importance,Should address
+C3,C,EF34,method_req,Yes
+C3,C,EF30,validity,Not supported
+C3,C,EF30,confidence,Moderate
+C3,C,EF30,mechanism,Yes
+C3,C,EF30,importance,Should address
+C3,C,EF30,method_req,No
+C3,C,EF26,validity,Can't judge
+C3,C,EF26,confidence,High
+C3,C,EF26,mechanism,Can't judge
+C3,C,EF26,importance,N/A — I did not judge it valid
+C3,C,EF26,method_req,Unsure
+C4,C,EF27,validity,Valid
+C4,C,EF27,confidence,High
+C4,C,EF27,mechanism,Yes
+C4,C,EF27,importance,Should address
+C4,C,EF27,method_req,Yes
+C4,C,EF19,validity,Can't judge
+C4,C,EF19,confidence,High
+C4,C,EF19,mechanism,Can't judge
+C4,C,EF19,importance,Not worth addressing
+C4,C,EF19,method_req,No
+C4,C,EF29,validity,Valid
+C4,C,EF29,confidence,High
+C4,C,EF29,mechanism,Yes
+C4,C,EF29,importance,Should address
+C4,C,EF29,method_req,Yes
+C4,C,EF24,validity,Valid
+C4,C,EF24,confidence,Moderate
+C4,C,EF24,mechanism,Yes
+C4,C,EF24,importance,Should address
+C4,C,EF24,method_req,Yes
+C4,C,EF32,validity,Valid
+C4,C,EF32,confidence,High
+C4,C,EF32,mechanism,Yes
+C4,C,EF32,importance,Should address
+C4,C,EF32,method_req,Yes
+C4,C,EF33,validity,Can't judge
+C4,C,EF33,confidence,Low
+C4,C,EF33,mechanism,Can't judge
+C4,C,EF33,importance,Should address
+C4,C,EF33,method_req,No
+C4,C,EF25,validity,Valid
+C4,C,EF25,confidence,High
+C4,C,EF25,mechanism,Yes
+C4,C,EF25,importance,Should address
+C4,C,EF25,method_req,Yes
+C4,C,EF28,validity,Valid
+C4,C,EF28,confidence,High
+C4,C,EF28,mechanism,Yes
+C4,C,EF28,importance,Should address
+C4,C,EF28,method_req,Yes
+C4,C,EF31,validity,Valid
+C4,C,EF31,confidence,Moderate
+C4,C,EF31,mechanism,Yes
+C4,C,EF31,importance,Should address
+C4,C,EF31,method_req,Yes
+C4,C,EF34,validity,Valid
+C4,C,EF34,confidence,High
+C4,C,EF34,mechanism,Yes
+C4,C,EF34,importance,Should address
+C4,C,EF34,method_req,Yes
+C4,C,EF30,validity,Valid
+C4,C,EF30,confidence,High
+C4,C,EF30,mechanism,Yes
+C4,C,EF30,importance,Should address
+C4,C,EF30,method_req,No
+C4,C,EF26,validity,Outside scope
+C4,C,EF26,confidence,Low
+C4,C,EF26,mechanism,Can't judge
+C4,C,EF26,importance,N/A — I did not judge it valid
+C4,C,EF26,method_req,Unsure
+D1,D,EF35,validity,Valid
+D1,D,EF35,confidence,Moderate
+D1,D,EF35,mechanism,Yes
+D1,D,EF35,importance,Should address
+D1,D,EF35,method_req,Yes
+D1,D,EF44,validity,Can't judge
+D1,D,EF44,confidence,Moderate
+D1,D,EF44,mechanism,Yes
+D1,D,EF44,importance,N/A — I did not judge it valid
+D1,D,EF44,method_req,Yes
+D1,D,EF38,validity,Not supported
+D1,D,EF38,confidence,Low
+D1,D,EF38,mechanism,No
+D1,D,EF38,importance,N/A — I did not judge it valid
+D1,D,EF38,method_req,Yes
+D1,D,EF42,validity,Valid
+D1,D,EF42,confidence,Moderate
+D1,D,EF42,mechanism,Yes
+D1,D,EF42,importance,Should address
+D1,D,EF42,method_req,Yes
+D1,D,EF39,validity,Valid
+D1,D,EF39,confidence,Moderate
+D1,D,EF39,mechanism,Yes
+D1,D,EF39,importance,Should address
+D1,D,EF39,method_req,Yes
+D1,D,EF45,validity,Can't judge
+D1,D,EF45,confidence,High
+D1,D,EF45,mechanism,Can't judge
+D1,D,EF45,importance,N/A — I did not judge it valid
+D1,D,EF45,method_req,Unsure
+D1,D,EF36,validity,Valid
+D1,D,EF36,confidence,Low
+D1,D,EF36,mechanism,Yes
+D1,D,EF36,importance,Minor
+D1,D,EF36,method_req,Yes
+D1,D,EF43,validity,Valid
+D1,D,EF43,confidence,Moderate
+D1,D,EF43,mechanism,Yes
+D1,D,EF43,importance,Should address
+D1,D,EF43,method_req,Yes
+D1,D,EF30,validity,Valid
+D1,D,EF30,confidence,High
+D1,D,EF30,mechanism,Can't judge
+D1,D,EF30,importance,Should address
+D1,D,EF30,method_req,No
+D1,D,EF41,validity,Valid
+D1,D,EF41,confidence,High
+D1,D,EF41,mechanism,Yes
+D1,D,EF41,importance,Should address
+D1,D,EF41,method_req,Yes
+D1,D,EF40,validity,Not supported
+D1,D,EF40,confidence,Moderate
+D1,D,EF40,mechanism,Yes
+D1,D,EF40,importance,Not worth addressing
+D1,D,EF40,method_req,Yes
+D1,D,EF37,validity,Not supported
+D1,D,EF37,confidence,Moderate
+D1,D,EF37,mechanism,Yes
+D1,D,EF37,importance,N/A — I did not judge it valid
+D1,D,EF37,method_req,Yes
+D2,D,EF35,validity,Valid
+D2,D,EF35,confidence,Moderate
+D2,D,EF35,mechanism,Partly
+D2,D,EF35,importance,Should address
+D2,D,EF35,method_req,Unsure
+D2,D,EF44,validity,Valid
+D2,D,EF44,confidence,Moderate
+D2,D,EF44,mechanism,Partly
+D2,D,EF44,importance,Should address
+D2,D,EF44,method_req,Unsure
+D2,D,EF38,validity,Valid
+D2,D,EF38,confidence,High
+D2,D,EF38,mechanism,Yes
+D2,D,EF38,importance,Should address
+D2,D,EF38,method_req,Yes
+D2,D,EF42,validity,Not supported
+D2,D,EF42,confidence,Moderate
+D2,D,EF42,mechanism,No
+D2,D,EF42,importance,N/A — I did not judge it valid
+D2,D,EF42,method_req,Yes
+D2,D,EF39,validity,Valid
+D2,D,EF39,confidence,Moderate
+D2,D,EF39,mechanism,Partly
+D2,D,EF39,importance,Should address
+D2,D,EF39,method_req,No
+D2,D,EF45,validity,Valid
+D2,D,EF45,confidence,Moderate
+D2,D,EF45,mechanism,Partly
+D2,D,EF45,importance,Should address
+D2,D,EF45,method_req,No
+D2,D,EF36,validity,Not supported
+D2,D,EF36,confidence,Low
+D2,D,EF36,mechanism,No
+D2,D,EF36,importance,Minor
+D2,D,EF36,method_req,Unsure
+D2,D,EF43,validity,Valid
+D2,D,EF43,confidence,Moderate
+D2,D,EF43,mechanism,Yes
+D2,D,EF43,importance,Should address
+D2,D,EF43,method_req,Yes
+D2,D,EF30,validity,Valid
+D2,D,EF30,confidence,Low
+D2,D,EF30,mechanism,Partly
+D2,D,EF30,importance,Minor
+D2,D,EF30,method_req,Unsure
+D2,D,EF41,validity,Valid
+D2,D,EF41,confidence,Low
+D2,D,EF41,mechanism,Partly
+D2,D,EF41,importance,Should address
+D2,D,EF41,method_req,No
+D2,D,EF40,validity,Valid
+D2,D,EF40,confidence,Moderate
+D2,D,EF40,mechanism,Yes
+D2,D,EF40,importance,Should address
+D2,D,EF40,method_req,Unsure
+D2,D,EF37,validity,Valid
+D2,D,EF37,confidence,Moderate
+D2,D,EF37,mechanism,Yes
+D2,D,EF37,importance,Should address
+D2,D,EF37,method_req,No
+D3,D,EF35,validity,Valid
+D3,D,EF35,confidence,Moderate
+D3,D,EF35,mechanism,Yes
+D3,D,EF35,importance,Minor
+D3,D,EF35,method_req,No
+D3,D,EF44,validity,Valid
+D3,D,EF44,confidence,Moderate
+D3,D,EF44,mechanism,Yes
+D3,D,EF44,importance,Should address
+D3,D,EF44,method_req,Yes
+D3,D,EF38,validity,Outside scope
+D3,D,EF38,confidence,Low
+D3,D,EF38,mechanism,No
+D3,D,EF38,importance,Not worth addressing
+D3,D,EF38,method_req,No
+D3,D,EF42,validity,Valid
+D3,D,EF42,confidence,High
+D3,D,EF42,mechanism,Partly
+D3,D,EF42,importance,Should address
+D3,D,EF42,method_req,No
+D3,D,EF39,validity,Can't judge
+D3,D,EF39,confidence,Moderate
+D3,D,EF39,mechanism,Can't judge
+D3,D,EF39,importance,N/A — I did not judge it valid
+D3,D,EF39,method_req,No
+D3,D,EF45,validity,Valid
+D3,D,EF45,confidence,High
+D3,D,EF45,mechanism,Yes
+D3,D,EF45,importance,Should address
+D3,D,EF45,method_req,Yes
+D3,D,EF36,validity,Valid
+D3,D,EF36,confidence,High
+D3,D,EF36,mechanism,Yes
+D3,D,EF36,importance,Should address
+D3,D,EF36,method_req,Yes
+D3,D,EF43,validity,Valid
+D3,D,EF43,confidence,High
+D3,D,EF43,mechanism,Yes
+D3,D,EF43,importance,Should address
+D3,D,EF43,method_req,Yes
+D3,D,EF30,validity,Valid
+D3,D,EF30,confidence,Moderate
+D3,D,EF30,mechanism,Partly
+D3,D,EF30,importance,Minor
+D3,D,EF30,method_req,No
+D3,D,EF41,validity,Valid
+D3,D,EF41,confidence,High
+D3,D,EF41,mechanism,Yes
+D3,D,EF41,importance,Should address
+D3,D,EF41,method_req,Yes
+D3,D,EF40,validity,Valid
+D3,D,EF40,confidence,High
+D3,D,EF40,mechanism,Yes
+D3,D,EF40,importance,Should address
+D3,D,EF40,method_req,Yes
+D3,D,EF37,validity,Valid
+D3,D,EF37,confidence,High
+D3,D,EF37,mechanism,Yes
+D3,D,EF37,importance,Should address
+D3,D,EF37,method_req,Yes
+D4,D,EF35,validity,Valid
+D4,D,EF35,confidence,Moderate
+D4,D,EF35,mechanism,Partly
+D4,D,EF35,importance,Minor
+D4,D,EF35,method_req,Yes
+D4,D,EF44,validity,Valid
+D4,D,EF44,confidence,Moderate
+D4,D,EF44,mechanism,Partly
+D4,D,EF44,importance,Should address
+D4,D,EF44,method_req,Yes
+D4,D,EF38,validity,Valid
+D4,D,EF38,confidence,High
+D4,D,EF38,mechanism,Yes
+D4,D,EF38,importance,Minor
+D4,D,EF38,method_req,Yes
+D4,D,EF42,validity,Valid
+D4,D,EF42,confidence,Moderate
+D4,D,EF42,mechanism,Partly
+D4,D,EF42,importance,Minor
+D4,D,EF42,method_req,Yes
+D4,D,EF39,validity,Valid
+D4,D,EF39,confidence,High
+D4,D,EF39,mechanism,Yes
+D4,D,EF39,importance,Should address
+D4,D,EF39,method_req,Yes
+D4,D,EF45,validity,Valid
+D4,D,EF45,confidence,Moderate
+D4,D,EF45,mechanism,Partly
+D4,D,EF45,importance,Should address
+D4,D,EF45,method_req,Yes
+D4,D,EF36,validity,Valid
+D4,D,EF36,confidence,Moderate
+D4,D,EF36,mechanism,Yes
+D4,D,EF36,importance,Minor
+D4,D,EF36,method_req,Yes
+D4,D,EF43,validity,Valid
+D4,D,EF43,confidence,Low
+D4,D,EF43,mechanism,Partly
+D4,D,EF43,importance,Minor
+D4,D,EF43,method_req,Yes
+D4,D,EF30,validity,Valid
+D4,D,EF30,confidence,High
+D4,D,EF30,mechanism,Yes
+D4,D,EF30,importance,Minor
+D4,D,EF30,method_req,Yes
+D4,D,EF41,validity,Valid
+D4,D,EF41,confidence,Moderate
+D4,D,EF41,mechanism,Partly
+D4,D,EF41,importance,Minor
+D4,D,EF41,method_req,Yes
+D4,D,EF40,validity,Valid
+D4,D,EF40,confidence,High
+D4,D,EF40,mechanism,Yes
+D4,D,EF40,importance,Minor
+D4,D,EF40,method_req,Yes
+D4,D,EF37,validity,Valid
+D4,D,EF37,confidence,Moderate
+D4,D,EF37,mechanism,Partly
+D4,D,EF37,importance,Minor
+D4,D,EF37,method_req,Yes
+D5,D,EF35,validity,Valid
+D5,D,EF35,confidence,Low
+D5,D,EF35,mechanism,Partly
+D5,D,EF35,importance,Should address
+D5,D,EF35,method_req,Yes
+D5,D,EF44,validity,Outside scope
+D5,D,EF44,confidence,Moderate
+D5,D,EF44,mechanism,Yes
+D5,D,EF44,importance,Should address
+D5,D,EF44,method_req,Yes
+D5,D,EF38,validity,Valid
+D5,D,EF38,confidence,Moderate
+D5,D,EF38,mechanism,Partly
+D5,D,EF38,importance,Should address
+D5,D,EF38,method_req,No
+D5,D,EF42,validity,Valid
+D5,D,EF42,confidence,Moderate
+D5,D,EF42,mechanism,Yes
+D5,D,EF42,importance,Should address
+D5,D,EF42,method_req,Yes
+D5,D,EF39,validity,Valid
+D5,D,EF39,confidence,Moderate
+D5,D,EF39,mechanism,Partly
+D5,D,EF39,importance,Minor
+D5,D,EF39,method_req,No
+D5,D,EF45,validity,Valid
+D5,D,EF45,confidence,High
+D5,D,EF45,mechanism,Yes
+D5,D,EF45,importance,Should address
+D5,D,EF45,method_req,Yes
+D5,D,EF36,validity,Valid
+D5,D,EF36,confidence,Moderate
+D5,D,EF36,mechanism,Partly
+D5,D,EF36,importance,Should address
+D5,D,EF36,method_req,Yes
+D5,D,EF43,validity,Valid
+D5,D,EF43,confidence,Moderate
+D5,D,EF43,mechanism,Yes
+D5,D,EF43,importance,Should address
+D5,D,EF43,method_req,Yes
+D5,D,EF30,validity,Valid
+D5,D,EF30,confidence,Moderate
+D5,D,EF30,mechanism,Partly
+D5,D,EF30,importance,Should address
+D5,D,EF30,method_req,Yes
+D5,D,EF41,validity,Valid
+D5,D,EF41,confidence,Moderate
+D5,D,EF41,mechanism,Partly
+D5,D,EF41,importance,Minor
+D5,D,EF41,method_req,Yes
+D5,D,EF40,validity,Valid
+D5,D,EF40,confidence,High
+D5,D,EF40,mechanism,Yes
+D5,D,EF40,importance,Should address
+D5,D,EF40,method_req,No
+D5,D,EF37,validity,Valid
+D5,D,EF37,confidence,Moderate
+D5,D,EF37,mechanism,Yes
+D5,D,EF37,importance,Minor
+D5,D,EF37,method_req,Yes
+E1,E,EF56,validity,Can't judge
+E1,E,EF56,confidence,Low
+E1,E,EF56,mechanism,Can't judge
+E1,E,EF56,importance,N/A — I did not judge it valid
+E1,E,EF56,method_req,Unsure
+E1,E,EF46,validity,Valid
+E1,E,EF46,confidence,High
+E1,E,EF46,mechanism,No
+E1,E,EF46,importance,N/A — I did not judge it valid
+E1,E,EF46,method_req,Yes
+E1,E,EF47,validity,Valid
+E1,E,EF47,confidence,Moderate
+E1,E,EF47,mechanism,Partly
+E1,E,EF47,importance,Should address
+E1,E,EF47,method_req,Yes
+E1,E,EF54,validity,Can't judge
+E1,E,EF54,confidence,Low
+E1,E,EF54,mechanism,Can't judge
+E1,E,EF54,importance,N/A — I did not judge it valid
+E1,E,EF54,method_req,Unsure
+E1,E,EF55,validity,Can't judge
+E1,E,EF55,confidence,Low
+E1,E,EF55,mechanism,Can't judge
+E1,E,EF55,importance,N/A — I did not judge it valid
+E1,E,EF55,method_req,Unsure
+E1,E,EF52,validity,Can't judge
+E1,E,EF52,confidence,Low
+E1,E,EF52,mechanism,Can't judge
+E1,E,EF52,importance,N/A — I did not judge it valid
+E1,E,EF52,method_req,Unsure
+E1,E,EF51,validity,Valid
+E1,E,EF51,confidence,Moderate
+E1,E,EF51,mechanism,Partly
+E1,E,EF51,importance,Should address
+E1,E,EF51,method_req,Yes
+E1,E,EF53,validity,Can't judge
+E1,E,EF53,confidence,Low
+E1,E,EF53,mechanism,Can't judge
+E1,E,EF53,importance,N/A — I did not judge it valid
+E1,E,EF53,method_req,Unsure
+E1,E,EF48,validity,Not supported
+E1,E,EF48,confidence,High
+E1,E,EF48,mechanism,Can't judge
+E1,E,EF48,importance,Should address
+E1,E,EF48,method_req,Yes
+E1,E,EF50,validity,Valid
+E1,E,EF50,confidence,Moderate
+E1,E,EF50,mechanism,Partly
+E1,E,EF50,importance,Should address
+E1,E,EF50,method_req,Yes
+E1,E,EF49,validity,Valid
+E1,E,EF49,confidence,Moderate
+E1,E,EF49,mechanism,Partly
+E1,E,EF49,importance,Should address
+E1,E,EF49,method_req,Yes
+E1,E,EF38,validity,Valid
+E1,E,EF38,confidence,Moderate
+E1,E,EF38,mechanism,Can't judge
+E1,E,EF38,importance,Should address
+E1,E,EF38,method_req,Yes
+E2,E,EF56,validity,Valid
+E2,E,EF56,confidence,Moderate
+E2,E,EF56,mechanism,Partly
+E2,E,EF56,importance,Should address
+E2,E,EF56,method_req,Yes
+E2,E,EF46,validity,Valid
+E2,E,EF46,confidence,High
+E2,E,EF46,mechanism,Yes
+E2,E,EF46,importance,Should address
+E2,E,EF46,method_req,Yes
+E2,E,EF47,validity,Valid
+E2,E,EF47,confidence,Moderate
+E2,E,EF47,mechanism,Yes
+E2,E,EF47,importance,Should address
+E2,E,EF47,method_req,Unsure
+E2,E,EF54,validity,Valid
+E2,E,EF54,confidence,High
+E2,E,EF54,mechanism,Yes
+E2,E,EF54,importance,Should address
+E2,E,EF54,method_req,Yes
+E2,E,EF55,validity,Valid
+E2,E,EF55,confidence,Moderate
+E2,E,EF55,mechanism,Partly
+E2,E,EF55,importance,Should address
+E2,E,EF55,method_req,Unsure
+E2,E,EF52,validity,Valid
+E2,E,EF52,confidence,High
+E2,E,EF52,mechanism,Yes
+E2,E,EF52,importance,Should address
+E2,E,EF52,method_req,Unsure
+E2,E,EF51,validity,Valid
+E2,E,EF51,confidence,Moderate
+E2,E,EF51,mechanism,Yes
+E2,E,EF51,importance,Should address
+E2,E,EF51,method_req,Yes
+E2,E,EF53,validity,Valid
+E2,E,EF53,confidence,Moderate
+E2,E,EF53,mechanism,Partly
+E2,E,EF53,importance,Should address
+E2,E,EF53,method_req,Yes
+E2,E,EF48,validity,Valid
+E2,E,EF48,confidence,High
+E2,E,EF48,mechanism,Yes
+E2,E,EF48,importance,Should address
+E2,E,EF48,method_req,Yes
+E2,E,EF50,validity,Valid
+E2,E,EF50,confidence,Moderate
+E2,E,EF50,mechanism,Partly
+E2,E,EF50,importance,Should address
+E2,E,EF50,method_req,Yes
+E2,E,EF49,validity,Valid
+E2,E,EF49,confidence,Moderate
+E2,E,EF49,mechanism,Partly
+E2,E,EF49,importance,Should address
+E2,E,EF49,method_req,Yes
+E2,E,EF38,validity,Outside scope
+E2,E,EF38,confidence,Low
+E2,E,EF38,mechanism,Can't judge
+E2,E,EF38,importance,N/A — I did not judge it valid
+E2,E,EF38,method_req,Unsure
+E3,E,EF56,validity,Valid
+E3,E,EF56,confidence,Moderate
+E3,E,EF56,mechanism,Can't judge
+E3,E,EF56,importance,Should address
+E3,E,EF56,method_req,Unsure
+E3,E,EF46,validity,Valid
+E3,E,EF46,confidence,High
+E3,E,EF46,mechanism,No
+E3,E,EF46,importance,Minor
+E3,E,EF46,method_req,Yes
+E3,E,EF47,validity,Valid
+E3,E,EF47,confidence,High
+E3,E,EF47,mechanism,No
+E3,E,EF47,importance,Should address
+E3,E,EF47,method_req,Yes
+E3,E,EF54,validity,Outside scope
+E3,E,EF54,confidence,Moderate
+E3,E,EF54,mechanism,No
+E3,E,EF54,importance,Not worth addressing
+E3,E,EF54,method_req,No
+E3,E,EF55,validity,Outside scope
+E3,E,EF55,confidence,Moderate
+E3,E,EF55,mechanism,Can't judge
+E3,E,EF55,importance,N/A — I did not judge it valid
+E3,E,EF55,method_req,No
+E3,E,EF52,validity,Valid
+E3,E,EF52,confidence,High
+E3,E,EF52,mechanism,Can't judge
+E3,E,EF52,importance,Should address
+E3,E,EF52,method_req,Yes
+E3,E,EF51,validity,Valid
+E3,E,EF51,confidence,High
+E3,E,EF51,mechanism,No
+E3,E,EF51,importance,Should address
+E3,E,EF51,method_req,Yes
+E3,E,EF53,validity,Valid
+E3,E,EF53,confidence,Moderate
+E3,E,EF53,mechanism,Can't judge
+E3,E,EF53,importance,Should address
+E3,E,EF53,method_req,Yes
+E3,E,EF48,validity,Valid
+E3,E,EF48,confidence,Moderate
+E3,E,EF48,mechanism,No
+E3,E,EF48,importance,Should address
+E3,E,EF48,method_req,Yes
+E3,E,EF50,validity,Valid
+E3,E,EF50,confidence,High
+E3,E,EF50,mechanism,No
+E3,E,EF50,importance,Should address
+E3,E,EF50,method_req,Yes
+E3,E,EF49,validity,Valid
+E3,E,EF49,confidence,Moderate
+E3,E,EF49,mechanism,Can't judge
+E3,E,EF49,importance,Should address
+E3,E,EF49,method_req,Yes
+E3,E,EF38,validity,Not supported
+E3,E,EF38,confidence,High
+E3,E,EF38,mechanism,Can't judge
+E3,E,EF38,importance,N/A — I did not judge it valid
+E3,E,EF38,method_req,No
+E4,E,EF56,validity,Valid
+E4,E,EF56,confidence,Moderate
+E4,E,EF56,mechanism,Yes
+E4,E,EF56,importance,Should address
+E4,E,EF56,method_req,Yes
+E4,E,EF46,validity,Valid
+E4,E,EF46,confidence,High
+E4,E,EF46,mechanism,Yes
+E4,E,EF46,importance,Should address
+E4,E,EF46,method_req,Yes
+E4,E,EF47,validity,Valid
+E4,E,EF47,confidence,High
+E4,E,EF47,mechanism,Yes
+E4,E,EF47,importance,Should address
+E4,E,EF47,method_req,Yes
+E4,E,EF54,validity,Outside scope
+E4,E,EF54,confidence,Moderate
+E4,E,EF54,mechanism,No
+E4,E,EF54,importance,N/A — I did not judge it valid
+E4,E,EF54,method_req,No
+E4,E,EF55,validity,Outside scope
+E4,E,EF55,confidence,Low
+E4,E,EF55,mechanism,No
+E4,E,EF55,importance,Not worth addressing
+E4,E,EF55,method_req,No
+E4,E,EF52,validity,Valid
+E4,E,EF52,confidence,High
+E4,E,EF52,mechanism,Yes
+E4,E,EF52,importance,Should address
+E4,E,EF52,method_req,Yes
+E4,E,EF51,validity,Not supported
+E4,E,EF51,confidence,High
+E4,E,EF51,mechanism,No
+E4,E,EF51,importance,Not worth addressing
+E4,E,EF51,method_req,No
+E4,E,EF53,validity,Valid
+E4,E,EF53,confidence,High
+E4,E,EF53,mechanism,Yes
+E4,E,EF53,importance,Should address
+E4,E,EF53,method_req,Yes
+E4,E,EF48,validity,Valid
+E4,E,EF48,confidence,High
+E4,E,EF48,mechanism,Yes
+E4,E,EF48,importance,Should address
+E4,E,EF48,method_req,Yes
+E4,E,EF50,validity,Valid
+E4,E,EF50,confidence,Moderate
+E4,E,EF50,mechanism,Partly
+E4,E,EF50,importance,Minor
+E4,E,EF50,method_req,Yes
+E4,E,EF49,validity,Valid
+E4,E,EF49,confidence,Moderate
+E4,E,EF49,mechanism,Yes
+E4,E,EF49,importance,Minor
+E4,E,EF49,method_req,Yes
+E4,E,EF38,validity,Outside scope
+E4,E,EF38,confidence,Low
+E4,E,EF38,mechanism,Partly
+E4,E,EF38,importance,Not worth addressing
+E4,E,EF38,method_req,No

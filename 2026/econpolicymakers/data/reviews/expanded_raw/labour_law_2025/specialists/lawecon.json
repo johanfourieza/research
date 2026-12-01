@@ -1,0 +1,54 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Clause 42, insertion of section 209A in Act 66 of 1995 (LRA), pp. 106-107, and Memorandum 2.40: \"No person exercising a power or performing a function under an employment law that gives effect to this Act, is liable for any damage or loss caused by the exercise or performance of, or failure to exercise or perform, that power or function, unless such exercise or failure is unlawful, grossly negligent or in bad faith.\"",
+      "provision": "Any person or entity appointed to exercise a power or perform a function under employment legislation, including the dispute-resolution body, its commissioners, labour inspectors and sheriffs enforcing awards, cannot be held liable for loss caused by their acts or omissions unless the conduct was unlawful, grossly negligent or in bad faith.",
+      "method": "incentives",
+      "claim": "Raising the liability threshold to gross negligence or bad faith weakens the deterrent effect of ordinary negligence liability and reduces the care that enforcement officials and statutory bodies exercise when their errors impose losses on employers or workers.",
+      "mechanism": "Liability rules operate as a price on carelessness; when the price is set only for gross negligence, the expected cost of ordinary negligent errors falls to near zero for the actor causing them. Officials internalise fewer of the losses their mistakes produce, so the level of care chosen falls below the level that would minimise the sum of care costs and expected harm. Because the parties bearing the residual loss (employers whose assets are wrongly seized, workers whose claims are mishandled) cannot easily contract around a statutory immunity, the externality is not corrected by bargaining.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1987). Economic Analysis of Accident Law. Harvard University Press.",
+          "supports": "Establishes that the standard of care embedded in a liability rule determines the injurer's level of precaution, and that immunities or elevated thresholds reduce precaution below the efficient level."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and administrative-law economists would argue that officials facing full negligence liability become excessively cautious, delay decisions and demand indemnities, and that limited immunity is a standard and defensible device to prevent over-deterrence of public functions. The competing view is that judgement-proof or risk-averse officials underprovide enforcement effort without immunity, so the net effect on care is ambiguous and may favour the immunity.",
+      "direction": "Does too much in the direction of shielding enforcement actors from liability: it eliminates ordinary-negligence exposure entirely rather than calibrating the threshold to the actors most prone to over-caution."
+    },
+    {
+      "provision_anchor": "Clause 5, insertion of section 50A in Act 75 of 1997 (BCEA), pp. 41-42; Clause 43(a) and Schedule 11 items 1-2 of the LRA Bill, pp. 82-85. Section 50A(2): \"an individual is an employee ... unless the employer demonstrates that the following factors are satisfied ...\"",
+      "provision": "An individual who performs work or services for another is legally presumed to be an employee, and the recipient of the work bears the burden of proving that the worker is not under its control, is not part of its organisation, and does not serve the recipient's clients on terms the recipient sets, before the worker can be treated as an independent contractor.",
+      "method": "strategic",
+      "claim": "Placing the burden of disproving employee status on the firm, with a conjunctive three-part test, raises the litigation and reclassification risk of engaging independent contractors and shifts the margin of hiring toward fewer engagements or contractual restructuring rather than more protected jobs.",
+      "mechanism": "A rebuttable presumption reallocates the burden of proof, which is decisive where facts are genuinely mixed; the firm must satisfy all three conjunctive conditions or lose. Rational firms respond to the increased expected cost of misclassification liability by reducing use of contractors, redesigning relationships to sever the indicia of control, or contracting through intermediaries, rather than by converting contractors into protected employees. The provision therefore changes the composition of engagements as much as it changes the protection of any given worker.",
+      "evidence": [
+        {
+          "citation": "Garin, A., Jackson, E., & Koustas, D. (2023). \"New Gig Work or Changes in Reporting? Understanding Self-Employment Trends in Tax Data.\" NBER Working Paper.",
+          "supports": "Documents that classification rules and reporting incentives shift the observed boundary between employee and self-employed status rather than simply expanding protected employment."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Labour economists focused on worker vulnerability would argue that the prior default under-protected genuinely dependent workers and that the presumption corrects a bargaining-power imbalance the market will not fix, so any reduction in contractor engagements is a small price for extending protection. The disagreement is empirical: whether the dominant response is reclassification into protected jobs or contraction and restructuring of engagements.",
+      "direction": "Does too much in shifting the evidentiary burden onto firms through a conjunctive test, increasing enforcement and litigation exposure for a broad range of arm's-length contracting relationships rather than targeting the sham-contracting cases the reform is aimed at."
+    },
+    {
+      "provision_anchor": "Clause 9, amendment of section 69(5) of Act 75 of 1997, p. 42; Memorandum Clause 9(b). New s69(5)(b): \"the employer must provide security to the satisfaction of the CCMA equivalent to the amount that the employer is required to pay in terms of the compliance order.\"",
+      "provision": "An employer who challenges a labour inspector's compliance order does not suspend that order's operation unless the employer provides security to the dispute-resolution body equal to the full amount the order requires it to pay.",
+      "method": "mechanism",
+      "claim": "Requiring full pre-adjudication security equal to the disputed amount before an employer can suspend a compliance order raises the cost of exercising the right to contest an erroneous order and can deter meritorious challenges by liquidity-constrained firms.",
+      "mechanism": "Litigation and appeal mechanisms function efficiently only when the cost of access reflects the merits, not the defendant's cash position. A full-security requirement conditions the right to contest on the ability to post the disputed sum, so a firm with a strong defence but tight liquidity may comply or settle rather than litigate, while a well-capitalised firm with a weak defence faces no such barrier. This filters challenges by wealth rather than by merit and can under-correct erroneous compliance orders.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1997). \"The Fundamental Divergence Between the Private and the Social Motive to Use the Legal System.\" Journal of Legal Studies, 26(2).",
+          "supports": "Analyses how procedural costs and security requirements distort the private incentive to litigate away from the social value of correcting erroneous decisions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Enforcement-oriented economists would counter that without security, employers gain a cheap option to delay payment of wages genuinely owed, and that the security requirement is the efficient response to a large population of frivolous, delay-motivated challenges. The competing view is that the deterrence of frivolous challenges outweighs the chilling of meritorious ones, especially where underpaid low-wage workers bear the cost of delay.",
+      "direction": "Does too much by setting security at the full disputed amount with no graduated or means-sensitive alternative, so the barrier to contesting an order tracks liquidity rather than the probability the order is wrong."
+    }
+  ]
+}

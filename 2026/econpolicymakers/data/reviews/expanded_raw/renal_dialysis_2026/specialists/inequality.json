@@ -1,0 +1,60 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14, p.10-11: \"Where public health establishments with renal dialysis facilities are limited and prioritisation is practised, preference should be given to patients with 'a better prognosis in accordance with national clinical guidelines or approved clinical protocols by the Director-General.\"",
+      "provision": "Where public dialysis facilities cannot serve all who need treatment, patients with a better clinical prognosis are to be given preference for access to the limited dialysis slots.",
+      "method": "incidence",
+      "claim": "A prognosis-based rationing rule for a scarce, life-sustaining service systematically concentrates access among healthier patients and away from those with comorbidities that correlate with poverty, producing a regressive distribution of a service whose absence is fatal.",
+      "mechanism": "When capacity is fixed and rationing is by expected clinical outcome, the marginal patient excluded is disproportionately one with diabetes, hypertension, HIV, or late presentation, all of which are more prevalent among poorer South Africans and correlate with worse prognosis. Because dialysis is life-sustaining, the incidence of exclusion falls not on convenience or waiting time but on survival itself, so the distributional consequence is a mortality gradient by socioeconomic status. The rule optimises aggregate clinical yield per slot rather than equalising access, which trades distributional equity against allocative efficiency in health outcomes.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Documents South African public-sector dialysis rationing and shows that prognosis and comorbidity-based selection criteria exclude large numbers of patients, with exclusion correlated with social and clinical disadvantage."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Clinical ethicists and health economists focused on cost-effectiveness would argue that under a hard capacity constraint some rationing rule is unavoidable, and that prognosis-weighting maximises life-years gained per unit of scarce capacity, which is itself a defensible distributional objective. The competing view holds that ignoring prognosis would waste capacity on patients who die regardless, reducing total welfare; the disagreement is over whether the maximand should be aggregate life-years or equality of access to survival.",
+      "direction": "The provision does too little to constrain how prognosis criteria interact with poverty-correlated comorbidity, leaving open a rationing rule whose incidence falls hardest on the poorest and sickest."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)-(2) and 4(10), p.3-4: licence required to conduct dialysis; \"the facilities housed in state health establishments\" exempted from licensing; \"The application must be accompanied by a fee determined by the Provincial Department's office responsible for licensing of facilities.\"",
+      "provision": "Any private dialysis facility must hold a provincial licence and pay a licensing fee, while facilities inside state health establishments are exempt from licensing and only register, and separate licences and fees apply to each premises even under common ownership.",
+      "method": "genequilibrium",
+      "claim": "Per-facility licensing costs and fees fall as fixed costs and are recovered in price or drive exit, reducing dialysis supply and access most sharply in low-income and rural areas where facilities are already thin and volumes low.",
+      "mechanism": "Licensing fees, per-premises duplication, and compliance requirements are largely fixed costs that are spread over patient volume; low-volume facilities serving sparse or poor populations have the highest cost per patient and the thinnest margins. In general equilibrium the burden is passed forward as higher fees to funders or patients, or shows up as facility closure and non-entry in underserved areas, so the second-order effect is a reduction in the geographic availability of dialysis where alternatives are scarcest. The asymmetric exemption of state facilities does not offset this because public capacity is itself rationed under Regulation 14.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Health-system regulators and quality-focused economists would argue that licensing internalises safety externalities such as infection control and water quality, and that any facilities driven out were substandard, so the distributional loss is small relative to avoided harm. Industrial-organisation economists might counter that fixed regulatory costs raise concentration and reduce access at the margin; the disagreement turns on the size of the quality externality versus the access loss for marginal populations.",
+      "direction": "The provision does too little to scale fees or compliance burden to facility size or catchment poverty, so it does too much to load fixed costs onto low-volume providers serving underserved populations."
+    },
+    {
+      "provision_anchor": "Regulation 10(1)-(5) and 12(1), p.8-9: nephrologist must be assigned; nephrology nurse specialist in charge of nursing; nurse-to-patient ratio 1:5 for haemodialysis; at least one clinical technologist per facility; access to a vascular surgeon required.",
+      "provision": "Every dialysis facility must have an assigned nephrologist or credentialed specialist physician, a nephrology nurse specialist in charge of nursing, a fixed nurse-to-patient ratio, at least one clinical technologist, and access to a vascular surgeon.",
+      "method": "opportunity",
+      "claim": "Mandating scarce specialist staff at every facility diverts a fixed national pool of nephrologists and specialist nurses toward meeting a per-facility minimum rather than toward maximising patients treated, which can reduce total access in the underserved areas where these professionals are already absent.",
+      "mechanism": "Nephrologists and nephrology nurse specialists are severely supply-constrained in South Africa and concentrated in urban and private settings. A uniform per-facility staffing floor means the binding constraint becomes the specialist headcount, so requiring one at each facility either blocks facility establishment where no specialist will locate or draws specialists from higher-volume settings, raising the opportunity cost measured in patients not served. The distributional consequence is that rural and poor areas, which cannot attract the mandated staff, get no compliant facility at all rather than a lower-intensity but functioning one.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical quality specialists and labour economists in health would argue that minimum staffing ratios protect patient safety and prevent a race to the bottom that would harm the same poor patients, and that dialysis without adequate supervision produces avoidable deaths. The competing view is that the safety floor is the binding welfare consideration; the disagreement is whether a rigid uniform floor or a graduated, telemedicine-and-supervision-based standard better serves access for underserved populations.",
+      "direction": "The provision does too much in imposing a uniform specialist-intensity floor without a lower-intensity supervised pathway, concentrating scarce staff and doing too little to enable compliant provision in underserved areas."
+    },
+    {
+      "provision_anchor": "Regulation 15(4)(a) and 14, p.10-11: Assessment Committee must ensure decisions follow \"the criteria set out by the Director-General\"; prognosis-based preference under Regulation 14.",
+      "provision": "Decisions to admit patients to a chronic dialysis programme, or to exclude them, must follow national prioritisation criteria set centrally, with the criteria themselves not specified in the rules and left to central determination.",
+      "method": "mechanism",
+      "claim": "Delegating the substantive rationing criteria entirely to a centrally issued protocol, without publishing the criteria or a distributional constraint, leaves the incidence of exclusion undetermined and unaccountable at the point where the most consequential distributional choice is made.",
+      "mechanism": "The welfare incidence of a rationing scheme is determined by the content of the criteria, not by the committee that applies them; when the criteria are unspecified and set by administrative discretion, the distribution of who lives and who is referred to palliative care cannot be evaluated or contested ex ante. Without a published rule or an explicit equity constraint, the mechanism admits criteria that embed age, employment, social support, or catchment-based factors that correlate with income, producing systematically regressive incidence that is invisible in the regulation itself. Good mechanism design for a fatal-scarcity allocation requires that the allocation rule be transparent and its distributional properties assessable.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Shows that dialysis selection criteria in South African public facilities embed social factors such as employment and family support that correlate with socioeconomic status, demonstrating how unspecified criteria translate into regressive exclusion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law and clinical governance perspectives would defend delegation to a Director-General protocol as necessary flexibility that can be updated as clinical evidence and capacity change, and would note that the appeal process and required minuting provide accountability. The competing view is that procedural safeguards do not substitute for a transparent, equity-constrained allocation rule; the disagreement is whether process legitimacy or published substantive criteria is the more important guarantee against regressive incidence.",
+      "direction": "The provision does too little to specify or constrain the distributional content of the rationing criteria, leaving the incidence of a life-and-death allocation to unpublished administrative discretion."
+    }
+  ]
+}

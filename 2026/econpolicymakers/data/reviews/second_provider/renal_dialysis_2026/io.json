@@ -1,0 +1,75 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 3(1), page 3; Regulation 3, paragraph printed “(8)”, page 3; Regulation 4(2)(k), page 4; and Regulation 10(1)–(5), pages 8–9. A facility may be licensed only if a nephrologist, or an experienced specialist physician where no nephrologist is available, assumes responsibility; prescribed specialist staff and an emergency-care arrangement with practitioners within five kilometres are also required.",
+      "provision": "A dialysis facility may operate only if specified specialists assume responsibility for its patients, and it must employ or obtain access to prescribed nursing and clinical-technology personnel. If the responsible specialist is off-site, the applicant must also document an emergency-care arrangement with medical practitioners operating within five kilometres.",
+      "method": "strategic",
+      "claim": "Making scarce specialists and nearby practitioners essential gatekeepers for licensing can restrict entry and increase the local market power of incumbent facilities and input suppliers.",
+      "mechanism": "When nephrologists, nephrology nurses, clinical technologists or nearby medical practitioners are scarce, an entrant cannot respond by using a different safe staffing configuration or a more distant emergency provider. Incumbent facilities can contract for limited personnel, while a practitioner whose agreement is indispensable within the fixed radius can demand a scarcity rent or decline to contract. The resulting entry barrier can increase local concentration and weaken price, quality and capacity competition.",
+      "evidence": [
+        {
+          "citation": "Kleiner, Morris M., and Robert T. Kudrle. 2000. “Does Regulation Affect Economic Outcomes? The Case of Dentistry.” Journal of Law and Economics 43(2): 547–582.",
+          "supports": "The study finds that more restrictive professional licensing was associated with higher prices without evidence of improved measured dental outcomes, supporting the possibility that restrictions on scarce professional inputs can create rents."
+        },
+        {
+          "citation": "Gaynor, Martin, Rodrigo Moreno-Serra, and Carol Propper. 2013. “Death by Market Power: Reform, Competition, and Patient Outcomes in the National Health Service.” American Economic Journal: Economic Policy 5(4): 134–166.",
+          "supports": "The study finds improved hospital outcomes following a reform that strengthened competition, indicating that barriers which reduce healthcare competition can have consequences beyond prices."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists and clinicians may argue that dialysis presents sufficiently severe safety risks to justify uniform specialist responsibility, minimum staffing and short emergency-response distances. They may also contend that the requirements create quality assurance rather than market foreclosure, although the cited evidence does not establish the net effect of these particular staffing rules.",
+      "direction": "The provisions impose too much inflexible reliance on scarce, facility-specific personnel and a fixed five-kilometre contracting radius without differentiating requirements by local input availability or equivalent safe service configurations."
+    },
+    {
+      "provision_anchor": "Regulation 3(3), page 3, and Regulation 4(8)–(10), page 5. “Separate licenses are required for facilities not operating on the same premises,” and an expansion requires an addendum filed with the provincial Head of Department “for approval of the expansion.”",
+      "provision": "An operator must obtain a separate licence for every dialysis facility located on different premises, even when the facilities have common ownership. An existing facility may expand its services only after filing an addendum with the provincial health authority and receiving approval.",
+      "method": "mechanism",
+      "claim": "Site-specific licensing and discretionary approval of expansions can slow competitive capacity responses and protect existing local suppliers from entry or expansion by rivals.",
+      "mechanism": "Each additional site carries a separate administrative cost and approval risk, raising the fixed cost of hub-and-spoke networks or small satellite facilities. Requiring approval before expansion also limits how quickly capacity can respond to demand, particularly because the provision supplies no substantive decision criteria or consequence for a delayed decision. Where dialysis markets are geographically local, constrained capacity responses can preserve incumbent market power and local scarcity rents.",
+      "evidence": [
+        {
+          "citation": "Djankov, Simeon, Rafael La Porta, Florencio Lopez-de-Silanes, and Andrei Shleifer. 2002. “The Regulation of Entry.” Quarterly Journal of Economics 117(1): 1–37.",
+          "supports": "The cross-country evidence shows that heavier official entry procedures are associated with higher entry costs and do not generally correspond to better public-interest outcomes, supporting concern about administrative barriers to market entry."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Economists concerned with healthcare quality may view separate site review as necessary because infection control, water quality and emergency readiness are location-specific. They may also argue that expansion approval prevents unsafe growth; the competing industrial-organisation concern depends on whether decisions are confined to verifiable safety criteria and made predictably.",
+      "direction": "The provisions impose too much ex ante control over the location and expansion of capacity while specifying too little about objective approval criteria, treatment of delays and the limits of administrative discretion."
+    },
+    {
+      "provision_anchor": "Regulation 3(2), page 3; Regulation 4(10), page 5; and Regulation 5(2), page 5. State facilities are exempt from licensing and need only register, while other facilities require licences and must pay application and renewal fees determined provincially.",
+      "provision": "Privately operated dialysis facilities must obtain and periodically renew provincial licences and pay provincially determined fees. Dialysis facilities housed in state health establishments are exempt from licensing and are required only to register with the provincial authority.",
+      "method": "incidence",
+      "claim": "Unequal licensing obligations can distort competition in mixed public-private dialysis markets by placing approval risk and administrative costs only on private capacity.",
+      "mechanism": "Private providers bear application fees, renewal costs and the risk of refusal or delay, while state facilities avoid those entry and continuation conditions. Even if the direct fees are small, asymmetric approval risk can affect investment where public and private facilities compete for patients, specialists or contracted service volumes. The exemption also makes observed differences in entry and capacity partly a consequence of institutional status rather than relative cost or service quality.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-finance economists may argue that licensing a facility already controlled by the state would duplicate public oversight and that state facilities face budget controls that are more restrictive than licence fees. The competitive concern is weaker where public and private facilities serve separate patient groups and stronger where they compete for the same scarce staff, referrals or purchasing contracts.",
+      "direction": "The provisions impose too much asymmetry between state and private facilities by attaching licensing, renewal and fee burdens to private capacity alone despite applying common operating standards to both sectors."
+    },
+    {
+      "provision_anchor": "Regulation 3(5), page 3, and Regulation 8(1), (3)–(4), pages 6–7. A licence is “not transferable”; following an ownership change, the new owner must apply for a new licence within 90 days, and failure to acquire it results in closure.",
+      "provision": "A dialysis-facility licence cannot be transferred when the operator ceases trading. Following any change in ownership, the new owner must obtain a new licence within 90 calendar days or the provincial health authority must close the facility.",
+      "method": "strategic",
+      "claim": "Treating every ownership change as a new licensing event can obstruct efficient exit, rescue and entry through acquisition, thereby entrenching inefficient owners or causing avoidable capacity loss.",
+      "mechanism": "A prospective buyer cannot rely on continuity of the operating licence and therefore bears the risk that an acquired facility will be closed after the transaction. That uncertainty can reduce bids for distressed facilities, deter new operators and weaken the market for transferring productive assets from inefficient to more efficient owners. If a sale fails or approval is delayed, dialysis capacity can exit even though the physical facility and workforce remain capable of operating.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Competition and health economists may argue that non-transferability prevents unsuitable buyers from acquiring regulatory approval automatically and permits scrutiny of acquisitions that could increase concentration or reduce quality. The net effect depends on whether new-owner review is predictable and proportionate and whether operational continuity is possible during review.",
+      "direction": "The provisions create too much discontinuity and closure risk for ownership changes by applying a new-licence requirement without distinguishing changes in control, distressed-facility rescues and transactions that leave operating conditions unchanged."
+    },
+    {
+      "provision_anchor": "Regulation 17(3), page 12, and Regulation 18(1)–(2), page 13. Facilities must record patient volumes, refusals, transplants, morbidity and mortality, and must provide identifiable patient data and questionnaires to the National Department of Health “or a juristic person assigned by the department.”",
+      "provision": "Every facility performing chronic dialysis or kidney transplantation must submit identifiable patient data and a complete questionnaire to the national health authority, or to a juristic person appointed by that authority, annually, within another specified period, and whenever a treatment regime changes.",
+      "method": "strategic",
+      "claim": "Requiring detailed data transfers without specifying competitive ring-fencing creates a risk that commercially sensitive information could reduce strategic uncertainty among providers or advantage a market participant.",
+      "mechanism": "Repeated patient-level submissions can reveal facility volumes, referral patterns, treatment mix and changes in capacity or clinical strategy even when prices are not reported. If an appointed juristic person supplies dialysis services, is affiliated with a provider or releases insufficiently aggregated outputs, access to those data could improve its ability to target rivals' patients or monitor market conduct. Lower strategic uncertainty can support parallel conduct in concentrated local markets, while asymmetric access can confer a competitive advantage on the data recipient.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Health economists may emphasise that identifiable registry data are valuable for surveillance, epidemiology, quality measurement and service planning. They may also note that the provision does not direct publication or rival access; the competition concern therefore depends on data governance, the identity of the appointed juristic person and whether other legislation effectively restricts use and disclosure.",
+      "direction": "The provisions require too much commercially revealing detail without stating sufficient safeguards on recipient conflicts of interest, purpose limitation, access controls, aggregation and disclosure to competing providers."
+    }
+  ]
+}

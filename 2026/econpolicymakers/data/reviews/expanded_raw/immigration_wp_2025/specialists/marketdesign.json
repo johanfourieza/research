@@ -1,0 +1,54 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3.3.3 Work visa policy reforms, pp. 34-35: 'The skilled worker visa would allow South African employers across industries to sponsor foreign workers for the duration of their employment contract... Allowing workers to self-sponsor removes the dependence on employer sponsorship for permanent residence, reducing the potential for employers to hold undue power over workers.'",
+      "provision": "Employers may sponsor foreign workers for the duration of an employment contract, with renewal tied to continuous employment; after a successful renewal a worker may apply for permanent residence without employer involvement. Workers who do not renew must leave the country at contract end.",
+      "method": "incentives",
+      "claim": "Tying visa validity and renewal to continuous employment with a sponsoring employer during the initial period creates a bilateral monopoly in which the employer holds the worker's legal status hostage, depressing the worker's outside option before the self-sponsorship stage is reached.",
+      "mechanism": "When a worker's right to remain is contingent on remaining employed by a specific sponsor, the worker's threat point in wage and conditions bargaining collapses, because quitting means deportation. This is a standard hold-up problem: the party that controls the exit option can extract surplus. The self-sponsorship option at the permanent-residence stage mitigates this only after the worker has already spent one or more contract periods locked to a sponsor, so the distortion binds precisely during the most vulnerable early period.",
+      "evidence": [
+        {
+          "citation": "Naidu, Nyarko, and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy, 124(6)",
+          "supports": "Shows that employer-tied visa regimes suppress migrant wages and that relaxing the tie raises wages, evidencing monopsony/hold-up arising from status-dependence on a sponsor."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A labour economist might argue that employer sponsorship is necessary to verify genuine labour demand and prevent fraudulent entry, and that the self-sponsorship exit at the PR stage substantially reduces the lock-in relative to pure tied-visa systems. The competing view holds that the design already internalises the concern; the market-design objection is that the timing leaves an unprotected window.",
+      "direction": "The provision does too little to decouple legal status from a single named employer during the initial and renewal periods, leaving worker bargaining power too low until the self-sponsorship stage."
+    },
+    {
+      "provision_anchor": "Section 3.3.3.3 and 3.3.4.2, pp. 35, 37; Section 3.3.4.1: 'The success of a points system would depend on the ability to make adjustments over time, without the need for Parliament to pass legislation for each modification'; 'countries regularly adjust the number of points awarded... add new criteria... and adjust the threshold of points needed to obtain a visa.'",
+      "provision": "Applicants for skilled-worker visas and permanent residence will be selected through a points-based system whose scoring criteria and pass thresholds may be adjusted administratively over time without new legislation. A quota and periodic application window will also cap approvals.",
+      "method": "mechanism",
+      "claim": "A points-based selection mechanism with frequently and discretionarily adjustable weights and thresholds, combined with fixed quotas and windows, is vulnerable to gaming and to mismatch between the score and true productivity unless the scoring rule is calibrated to observable outcomes.",
+      "mechanism": "Points systems are scoring auctions in which applicants invest in whatever attributes are rewarded; if points are assigned to credentials that proxy poorly for economic contribution, applicants will over-invest in cheap-to-acquire signals (nominal qualifications, formal job offers arranged for points) rather than genuine productivity, a classic signalling distortion. Frequent administrative adjustment improves responsiveness but also reduces predictability, raising option value of waiting and thinning the applicant pool for a given window. The combination of a hard quota and a periodic window converts selection into a threshold contest where marginal applicants cluster just above the cut score, amplifying manipulation incentives.",
+      "evidence": [
+        {
+          "citation": "Papademetriou and Hooper (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute",
+          "supports": "Documents that pure points systems can select immigrants with credentials that do not translate into labour-market success, motivating the shift toward job-offer and in-country experience components; cited in the policy itself."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Other economists note that leading points systems (Canada, Australia) achieve good outcomes precisely by combining points with employer job offers and by periodic recalibration, so administrative flexibility is a feature, not a flaw. The disagreement is about whether discretion without a published calibration rule produces manipulability that outweighs responsiveness gains.",
+      "direction": "The provision does too little to specify how points weights will be tied to measured labour-market outcomes and to constrain the discretion with which thresholds can be moved, risking selection on manipulable signals."
+    },
+    {
+      "provision_anchor": "Section 1.1.1 and 3.4.4, pp. 11, 50: First Safe Country Principle; 'the success of this proposal depends on South Africa having entered bilateral agreements on refugee matters with the countries in which the asylum seeker would have sojourned. This proposal may be implemented through returns agreements with transit countries.'",
+      "provision": "Asylum applications may be rejected where the applicant transited through a designated safe country, with implementation depending on the government first concluding bilateral return agreements with those transit and third countries.",
+      "method": "strategic",
+      "claim": "Making rejection of asylum claims contingent on bilateral return agreements with transit countries creates a strategic bargaining dependency in which counterpart states have no unilateral incentive to accept returnees, so the mechanism may bind on applicants while lacking the counterparty cooperation required to function.",
+      "mechanism": "A return agreement is a two-sided arrangement: the receiving-back country incurs costs and gains little, so absent side-payments or linked concessions it will decline to sign or will delay. If domestic law empowers rejection before agreements exist, applicants are excluded while there is nowhere to return them to, producing legal limbo rather than transfer. This is a participation-constraint failure in mechanism-design terms: the design assumes counterparties will participate on terms that are not individually rational for them.",
+      "evidence": [
+        {
+          "citation": "European Commission (2021), 'The Dublin Regulation and its impact on asylum applications', Brussels",
+          "supports": "The EU experience shows that first-safe-country allocation depends on functioning inter-state transfer mechanisms and that transfers frequently fail in practice absent cooperation, leaving claimants in limbo."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in international law or refugee policy may argue that the principle can be applied selectively only where agreements are in force, so the concern is a sequencing matter rather than a design flaw. The competing view is that the text explicitly conditions success on agreements, acknowledging the dependency, and that phased implementation resolves it.",
+      "direction": "The provision does too much by authorising exclusion whose feasibility rests on counterparty cooperation that the design gives those counterparties no incentive to provide."
+    }
+  ]
+}

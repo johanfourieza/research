@@ -1,0 +1,177 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "policy_summary": "The regulations establish national procedures for public-school admissions, allocate authority among provincial education departments, school governing bodies and principals, and set rules for documentation, immunisation, disability support, age placement, feeder zones and appeals. They allocate scarce places in oversubscribed schools, determine the information and documentation parents must supply, and place implementation and support duties on provincial departments and schools. The main economic questions concern matching learners to capacity, spatial and income incidence, administrative access, and the resources required to make inclusion obligations effective.",
+  "panel": [
+    {"subfield": "education", "reason": "Admissions determine access to schooling, peer groups, progression and the use of limited school capacity."},
+    {"subfield": "marketdesign", "reason": "Feeder-zone preferences and referral rules form a matching mechanism for learners and oversubscribed schools."},
+    {"subfield": "urban", "reason": "Residence-based priority links school access to location choice, commuting and housing markets."},
+    {"subfield": "inequality", "reason": "Documentation, information, disability support and zoning rules can impose different burdens across households."},
+    {"subfield": "fiscalfed", "reason": "Provincial departments receive placement and support duties whose resource requirements may differ sharply by area."},
+    {"subfield": "health", "reason": "The immunisation condition trades off infection externalities against timely access to education."},
+    {"subfield": "regulation", "reason": "Broad administrative discretion and incomplete deadlines affect consistency, reviewability and implementation."}
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Admission Regulations regulation 21(6)(a), Gazette PDF p. 17.",
+      "provision": "Where feeder zones exist, admission preference must be given to learners whose parents live closest to the school within the zone, who already have a sibling at the school, or whose parent's workplace is in the feeder area.",
+      "subfields": ["urban", "inequality", "education"],
+      "method": "genequilibrium",
+      "claim": "Residence-based priority can capitalise access to sought-after schools into housing costs and preserve spatial differences in educational opportunity.",
+      "mechanism": "When admission probability rises with residential proximity, households with greater resources can pay more to locate near preferred schools. The resulting housing-price response transfers part of the value of school access to property owners and makes the priority harder for low-income renters to use. Sibling and workplace preferences soften a pure residence rule but can also preserve access for families already connected to the school.",
+      "evidence": [
+        {
+          "citation": "Fack, Gabrielle, and Julien Grenet. 2010. 'When Do Better Schools Raise Housing Prices? Evidence from Paris Public and Private Schools.' Journal of Public Economics 94(1-2): 59-77. DOI: 10.1016/j.jpubeco.2009.10.009.",
+          "supports": "The study finds that public-school performance is capitalised into housing prices under residence-based assignment, while outside schooling options reduce that effect."
+        },
+        {
+          "citation": "Black, Sandra E. 1999. 'Do Better Schools Matter? Parental Valuation of Elementary Education.' Quarterly Journal of Economics 114(2): 577-599. DOI: 10.1162/003355399556070.",
+          "supports": "The boundary design finds a housing-price premium associated with access to higher-performing public schools."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An urban economist may prefer priorities less closely tied to residence, while an education economist may value short travel distances, neighbourhood access and continuity for siblings even if these preserve some spatial sorting.",
+      "direction": "The priority rule may give too much weight to existing residential location when allocating scarce school places."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 21(6), Gazette PDF pp. 17-18.",
+      "provision": "Feeder-zone rules list three categories that receive preference, permit applications from outside the zone, and require referral from an oversubscribed school to another school. They do not state how the three preferences are ordered, how ties are resolved, or how simultaneous applications across schools are coordinated.",
+      "subfields": ["marketdesign", "education", "regulation"],
+      "method": "mechanism",
+      "claim": "The absence of a complete priority and tie-breaking rule can produce inconsistent placements, strategic applications and avoidable appeals when schools are oversubscribed.",
+      "mechanism": "A list of preferred categories is not a complete assignment mechanism when several learners qualify and capacity is limited. Schools or officials must create an unstated ordering, and families may submit applications or address evidence strategically in anticipation of local practice. Separate referral decisions can also conflict when several oversubscribed schools direct learners to an identical set of remaining places.",
+      "evidence": [
+        {
+          "citation": "Abdulkadiroglu, Atila, and Tayfun Sonmez. 2003. 'School Choice: A Mechanism Design Approach.' American Economic Review 93(3): 729-747. DOI: 10.1257/000282803322157061.",
+          "supports": "The paper shows that incomplete or poorly designed school-assignment mechanisms can generate strategic behaviour, dissatisfaction and appeals, and sets out explicit alternatives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A market-design economist may require a province-wide ordering and tie-breaker, while a regulation specialist may prefer local discretion because school circumstances and provincial systems differ.",
+      "direction": "The regulations specify too little of the actual allocation algorithm for oversubscribed schools."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 21(6)(c), Gazette PDF pp. 17-18.",
+      "provision": "A learner in an oversubscribed school's feeder zone must be referred first to a neighbouring school and then to another school within a reasonable distance. If no such placement can be found, the original oversubscribed school must admit the learner.",
+      "subfields": ["education", "fiscalfed", "marketdesign"],
+      "method": "fiscal",
+      "claim": "The final mandatory-placement rule creates an uncapped capacity obligation without specifying the staff, classrooms or transport resources needed to preserve education quality.",
+      "mechanism": "The fallback guarantees a place, but a legal place is not equivalent to an adequately resourced place. If additional staffing and classroom capacity do not follow the learner, the cost is borne through larger classes, pressure on existing facilities or provincial emergency spending. The rule may also weaken incentives to resolve projected shortages before admissions if the final adjustment is imposed on an individual school.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An education economist may regard the unconditional fallback as necessary to secure universal access, while a fiscal-federalism economist may require a linked funding and capacity protocol so that access does not reduce service quality for existing learners.",
+      "direction": "The rule imposes too much placement responsibility without a corresponding resource and capacity adjustment mechanism."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 5(3), Gazette PDF p. 6.",
+      "provision": "A public school's admission policy must be supplied to parents and the provincial department when they request it, but the school is not required to publish the policy proactively before or during the application period.",
+      "subfields": ["education", "inequality", "regulation"],
+      "method": "incentives",
+      "claim": "An on-request disclosure rule can leave less-informed parents unaware of admission criteria when they choose schools and prepare applications.",
+      "mechanism": "A parent must know that the policy exists and incur the cost of requesting it before using the information. Better-connected households are more likely to obtain and act on detailed criteria, while others may learn the rules only after a refusal. Proactive publication in a standard location would lower this information cost and make application behaviour more consistent with the stated allocation rules.",
+      "evidence": [
+        {
+          "citation": "Hastings, Justine S., and Jeffrey M. Weinstein. 2008. 'Information, School Choice, and Academic Achievement: Evidence from Two Experiments.' Quarterly Journal of Economics 123(4): 1373-1414. DOI: 10.1162/qjec.2008.123.4.1373.",
+          "supports": "The experiments find that direct provision of school information changed choices among lower-income families and improved outcomes when good alternatives were available."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A regulation specialist may consider supply on request adequate and less burdensome for schools, while an inequality economist may regard proactive disclosure as necessary because information-acquisition costs are not evenly distributed.",
+      "direction": "The rule requires too little proactive disclosure of the criteria that determine access to scarce school places."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 14(5)-(7), Gazette PDF p. 12.",
+      "provision": "A provincial education head may take up to thirty working days after receiving a complete application to decide an immunisation exemption. A learner without proof of immunisation or an approved exemption is immediately excluded from school premises and must be refused admission if proof is not supplied within thirty days.",
+      "subfields": ["health", "education", "regulation", "inequality"],
+      "method": "mechanism",
+      "claim": "The exemption and exclusion clocks are not aligned, so a learner with a complete and potentially valid exemption application can lose access to education while the state is still deciding it.",
+      "mechanism": "Thirty working days is longer than thirty calendar days in ordinary circumstances, and the decision period begins only once an application is complete. A family can therefore comply with the exemption process yet be unable to provide an approval before the admission deadline. Immediate exclusion protects other learners from infection risk, but the procedural mismatch imposes education loss without distinguishing pending applications from refusals.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A health economist may support exclusion until immunity or exemption is established because infection risk is external to the family, while an education economist may support temporary placement or an expedited decision for complete applications.",
+      "direction": "The procedure allows too much decision time relative to the deadline that triggers exclusion and refusal."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 18(1)-(6), Gazette PDF pp. 15-16.",
+      "provision": "Ordinary public schools and provincial departments must accommodate learners with special education needs where reasonably practicable, arrange assessment and consultation when support cannot be provided, and complete an alternative placement urgently with parental agreement.",
+      "subfields": ["education", "fiscalfed", "inequality"],
+      "method": "fiscal",
+      "claim": "The inclusion duty lacks a service standard, funding rule and decision deadline, which can make access depend on provincial capacity and local interpretations of reasonable practicability.",
+      "mechanism": "Assessment, assistive infrastructure, specialist staff and suitable alternative placements require resources that vary across schools and provinces. Without a minimum standard or linked funding mechanism, the phrase reasonably practicable permits the available budget to determine the effective right. The instruction to act urgently does not create a measurable deadline, so delays can persist without a clear compliance trigger.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A fiscal-federalism economist may defend flexibility because needs and costs are heterogeneous, while an inequality economist may argue that flexibility without minimum standards reproduces geographic differences in access.",
+      "direction": "The rule specifies too little about minimum support, funding responsibility and the time allowed for placement."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 20(3), Gazette PDF p. 17.",
+      "provision": "A learner aged sixteen or older who has never attended school, seeks admission for the first time, or has not progressed sufficiently with peers must be advised to enrol at an Adult Education and Training centre.",
+      "subfields": ["education", "inequality"],
+      "method": "incidence",
+      "claim": "The broad referral category may divert vulnerable learners from ordinary schools without first testing whether an accessible adult centre offers a suitable and equivalent route to completion.",
+      "mechanism": "Age and prior non-progression are imperfect measures of the setting in which a learner can recover missed education. Adult centres differ in location, schedules, curriculum and support, and the learner may face work, care or transport constraints that make the advised option unavailable. The burden of an unsuitable referral falls most heavily on learners whose late entry or slow progression already reflects disadvantage.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An education economist may favour age-appropriate adult provision that can accelerate learning, while an inequality economist may require an individual suitability and availability assessment before ordinary-school access is displaced in practice.",
+      "direction": "The rule directs too broad a group toward adult education without specifying an individual suitability and access test."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 23(2)-(3), Gazette PDF pp. 18-19.",
+      "provision": "When an admission appeal is lodged, the provincial executive must give the school or education head no more than five days to submit representations. The regulations do not set a deadline by which the provincial executive must decide the appeal.",
+      "subfields": ["regulation", "education", "marketdesign"],
+      "method": "mechanism",
+      "claim": "The appeal procedure imposes a rapid response deadline on other parties but leaves the decision time open, allowing placement uncertainty to persist for the learner and schools.",
+      "mechanism": "An unresolved appeal can occupy a disputed place, delay an alternative application and complicate schools' staffing and class allocation. The five-day representation period accelerates inputs but does not constrain the stage that determines the learner's outcome. The official deciding the appeal therefore faces weaker time discipline than the parties supplying information.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulation specialist may resist a fixed decision deadline for complex cases, while an education economist may prefer a short presumptive deadline with a reasoned extension because the cost of delay rises during the school year.",
+      "direction": "The procedure imposes too little time discipline on the final appeal decision."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulations 5(1)(g) and 6(4)(i), Gazette PDF pp. 6-7.",
+      "provision": "School governing bodies and provincial education heads must consider several listed factors when setting admission policy or deciding placement, but may also rely on any other relevant factor or consideration that supports fair and inclusive admission.",
+      "subfields": ["regulation", "marketdesign", "inequality"],
+      "method": "strategic",
+      "claim": "Open-ended residual criteria can make otherwise similar admission decisions inconsistent and allow unstated local priorities to affect access.",
+      "mechanism": "Broad discretion helps officials respond to circumstances that a national list cannot anticipate. It also makes the effective priority rule difficult for parents to predict and for reviewers to compare across cases. Schools and officials can introduce considerations after applications are submitted, which increases the return to influence, information and legal capacity.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulation economist may value bounded criteria for consistency and audit, while an education economist may defend a residual clause because learner needs and local capacity cannot be exhaustively specified in advance.",
+      "direction": "The rules allow too much unstructured discretion without requiring publication of residual criteria and their weights."
+    },
+    {
+      "provision_anchor": "Admission Regulations regulation 13(6)-(8), Gazette PDF p. 10.",
+      "provision": "Parents relying on residential or workplace proximity must provide specified address evidence, and a school may seek additional verification. False or misleading information in an admission application may lead to rejection or cancellation of an existing admission.",
+      "subfields": ["inequality", "regulation", "urban"],
+      "method": "incentives",
+      "claim": "A cancellation power without an explicit materiality or correction test may deter applications and impose disproportionate risk for families with informal or changing address arrangements.",
+      "mechanism": "Address priority creates an incentive to misreport, so verification and sanctions can protect the allocation rule. The text does not distinguish deliberate material deception from an error, outdated document or complex living arrangement. Families in informal housing or employment are more likely to rely on affidavits and supplementary documents, increasing their exposure to discretionary verification and cancellation.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A market-design specialist may favour a strong sanction to deter manipulation of scarce places, while an inequality economist may require notice and correction for non-material or good-faith discrepancies.",
+      "direction": "The sanction is too broad because it does not condition rejection or cancellation on deliberate and material misrepresentation."
+    }
+  ],
+  "disagreements": [
+    {
+      "provision": "Feeder-zone admission gives preference according to residential proximity, an existing sibling at the school, or a parent's workplace within the feeder area.",
+      "positions": [
+        {"subfield": "urban", "position": "Residence-based priority can capitalise school access into housing and preserve spatial inequality."},
+        {"subfield": "education", "position": "Proximity and sibling continuity can reduce travel costs, support attendance and preserve family-school relationships."}
+      ]
+    },
+    {
+      "provision": "If no neighbouring or reasonably close alternative can accept a learner from an oversubscribed feeder zone, the original oversubscribed school must admit that learner.",
+      "positions": [
+        {"subfield": "education", "position": "An unconditional final placement duty is necessary to prevent capacity administration from defeating the right to basic education."},
+        {"subfield": "fiscalfed", "position": "The duty should be paired with an automatic resource response because unfunded admission can reduce education quality for all learners."}
+      ]
+    },
+    {
+      "provision": "A learner without proof of immunisation or an approved exemption is excluded immediately, while the provincial education head may take thirty working days to decide a complete exemption application.",
+      "positions": [
+        {"subfield": "health", "position": "Exclusion protects other learners from an infection externality until immunisation or exemption is established."},
+        {"subfield": "education", "position": "A pending complete application needs an expedited decision or temporary arrangement to prevent avoidable loss of schooling."}
+      ]
+    }
+  ]
+}

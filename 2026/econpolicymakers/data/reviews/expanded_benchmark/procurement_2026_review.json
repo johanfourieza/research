@@ -1,0 +1,272 @@
+{
+  "policy_id": "procurement_2026",
+  "policy_summary": "The Draft General Public Procurement Regulations, 2026 operationalise South Africa's Public Procurement Act, 2024, setting the rules by which all organs of state buy goods, services, infrastructure and capital assets and dispose of/let assets. It defines procurement methods (RFQ, RFB, RFP, competitive dialogue, negotiation, framework agreements, direct procurement), bid evaluation and weighting (100-point matrix with 70% minimum thresholds on capability, functionality and preference), a self-registration supplier database, security vetting, contract-management and variation limits, and infrastructure gateway reviews. It also directs a large reallocation of public spending toward transformation objectives via mandatory set-asides (annexure targets up to 30% of annual procurement budgets), pre-qualification and subcontracting conditions tied to black ownership, gender, disability, youth, geographic and small-enterprise categories, plus local-content, sustainability and job-creation measures. It builds integrity machinery (codes of conduct, debarment, declarations of interest, anti-extortion measures, complaints and interventions) and sets transparency/publication and ICT-platform requirements. In effect it governs how a very large share of state expenditure is allocated and to whom.",
+  "panel": [
+    {
+      "subfield": "procurement",
+      "reason": "Core subfield: auction/tender design, incomplete-contract and hold-up risk in framework agreements, direct procurement, variation thresholds, and the buyer-side incentives the entire instrument creates."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Evaluation matrices, weightings, two-envelope/two-stage and competitive-dialogue mechanisms, self-registration and disclosure raise mechanism-design, signalling and gaming concerns distinct from procurement's contracting lens."
+    },
+    {
+      "subfield": "io",
+      "reason": "Set-asides, pre-qualification, subcontracting and 'strategic partnership' provisions shape entry, exit and market power; flags collusion/bid-rigging risk and effects on supplier concentration."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Assesses compliance cost, rules-versus-discretion (e.g. 'good grounds' overrides, accounting-officer waivers), regulatory capture and the administrative burden of gateway reviews and vetting."
+    },
+    {
+      "subfield": "development",
+      "reason": "Convened for the transformation targets: evaluates targeting, state capacity, informality and whether ownership/set-aside instruments credibly deliver empowerment outcomes; likely to diverge from micro on the growth/efficiency trade-off."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Convened to represent the efficiency/value-for-money viewpoint likely to diverge from development: allocative cost, deadweight loss and opportunity cost of set-asides, local-content mandates and price-secondary evaluation."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Interest-group capture, rent creation through categorised preferences, credibility of anti-corruption commitments, and the political economy of implementation and enforcement discretion."
+    },
+    {
+      "subfield": "crime",
+      "reason": "Substantial anti-corruption, extortion, debarment, vetting and whistleblower architecture; assesses deterrence, enforcement capacity and behavioural response to sanctions."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Regulation 25(3), p. 28: '70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c)' (capability/capacity, functionality/technical, and preference); read with Annexure 1 items 2.1, 2.3, 2.5 imposing 70% minimums, and 'None' on cost-effectiveness (2.2).",
+      "provision": "In evaluating bids, a procuring institution must score each of capability, functionality and preference against a minimum pass threshold of 70 percent, while price and cost-effectiveness carry no minimum threshold, and a bidder failing any one of the three non-price thresholds is disqualified regardless of the price offered.",
+      "subfields": [
+        "development",
+        "io",
+        "marketdesign",
+        "micro",
+        "polecon",
+        "procurement",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Imposing separate high pass thresholds on non-price criteria while placing no floor on price converts continuous price-quality trade-offs into disqualifying filters, narrows the eligible bidder pool, excludes low-cost responsive bidders and mechanically raises the price the state pays, contradicting the stated goal of not limiting new entrants.",
+      "mechanism": "When non-price criteria act as disqualifying gates rather than weighted trade-offs, a marginal price saving cannot compensate for a marginal shortfall on a gated criterion, so the mechanism no longer selects the bidder that minimises cost for a given output. Multiple conjunctive thresholds filter bidders multiplicatively, and capability and track-record criteria by construction favour established incumbents over inexperienced but low-cost entrants, who are eliminated before price is considered. This raises effective barriers to entry, thins the pool of price-competing bidders, entrenches incumbents and creates a discontinuous cliff where a bidder just below a cutoff is excluded even if its price advantage far exceeds its quality shortfall. Bidders respond by investing in threshold-clearing documentation and credentials rather than in the lowest-cost technical solution.",
+      "evidence": [
+        {
+          "citation": "Bulow, J. and Klemperer, P. (1996), 'Auctions Versus Negotiations', American Economic Review.",
+          "supports": "Shows one additional serious bidder can outweigh optimal mechanism tuning, so evaluation rules that reduce bidder counts are costly."
+        },
+        {
+          "citation": "Che, Y.-K. (1993), 'Design Competition through Multidimensional Auctions', RAND Journal of Economics.",
+          "supports": "Shows optimal scoring auctions weight quality and price continuously; rigid pass-fail thresholds are generally not optimal for value-for-money procurement."
+        },
+        {
+          "citation": "Asker, J. and Cantillon, E. (2008), 'Properties of Scoring Auctions', RAND Journal of Economics.",
+          "supports": "Analyses how the form of the scoring rule shapes bidder incentives, participation and equilibrium prices."
+        },
+        {
+          "citation": "Bajari, P., McMillan, R. and Tadelis, S. (2009), 'Auctions versus Negotiations in Procurement: An Empirical Analysis', Journal of Law, Economics, and Organization.",
+          "supports": "Shows qualification and evaluation design affect the pool of participating bidders and thereby procurement cost and competitiveness."
+        },
+        {
+          "citation": "Bandiera, O., Prat, A. and Valletti, T. (2009), 'Active and Passive Waste in Government Spending', American Economic Review 99(4).",
+          "supports": "Documents that procurement design choices over-specifying non-price requirements drive large price wedges paid by the state."
+        },
+        {
+          "citation": "Estache, A. and Iimi, A. (2011), 'The Economics of Public Infrastructure Procurement in Developing Countries', World Bank / CEPR.",
+          "supports": "Finds the number of bidders is a strong determinant of procurement prices, so restrictive qualification raises costs."
+        },
+        {
+          "citation": "Decarolis, F. (2014), 'Awarding Price, Contract Performance, and Bids Screening', American Economic Journal: Applied Economics 6(1).",
+          "supports": "Shows scoring and screening rules materially change which bidders win and the resulting price and performance outcomes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance, quality-assurance and transformation-oriented specialists argue that capability and functionality gates prevent failed delivery and the fiscal waste of awarding to firms that cannot perform, that value-for-money properly includes lifecycle quality rather than price alone, and that the anti-exclusion caveat in Regulation 24(2) provides a safety valve; where quality is hard to enforce ex post through contracts, screening thresholds can be second-best efficient. The competing view is that the excluded bidders are merely lower-cost rather than genuinely unqualified, that a weighted continuous design dominates hard gates by preserving marginal substitution, and that the anti-exclusion clause is discretionary rather than binding.",
+      "direction": "Does too much gatekeeping via multiple rigid per-criterion pass marks and too little to preserve price competition and accommodate the entrants the policy elsewhere says it wants to protect."
+    },
+    {
+      "provision_anchor": "Regulation 29(3)-(4), p. 31: scope variations capped at 15% (infrastructure), 10% (consultancy), 20% (other), but 29(4): an accounting officer or authority may approve variations 'in excess of the thresholds ... if there are good grounds'; read with Regulation 29(6) publication.",
+      "provision": "Changes to the scope of an awarded contract are capped at fixed percentages of the original contract value, but the accounting officer who manages the contract may approve variations above those caps whenever they judge there to be good grounds, with no numerical ceiling on the override and subject only to publishing the amendment and reasons.",
+      "subfields": [
+        "crime",
+        "micro",
+        "polecon",
+        "procurement",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "An open-ended discretionary override on scope-variation caps invites strategic low-balling at the bid stage followed by post-award renegotiation, recreating the hold-up problem, undermining the price signal on which the award was made and rewarding suppliers with the strongest post-award relationships rather than the most efficient.",
+      "mechanism": "When variations can be approved above the cap at the discretion of the same official who awarded and manages the contract, the effective ceiling is not binding, so a bidder can rationally underprice to win and then negotiate expansions once locked in as incumbent. Procurement contracts are inherently incomplete and, once the supplier has mobilised, the state's outside option collapses because re-tendering is slow and costly, shifting bargaining power to the incumbent. The low initial bid becomes an option to win rather than a commitment to a price, transferring the competitive contest from the observable tender to the unobservable renegotiation stage where no rival bidders discipline the outcome. The fixed caps are the credible commitment device that limits this, and the unbounded 'good grounds' exception restores the incentive the caps were designed to remove while concentrating the decision in a party the supplier can lobby.",
+      "evidence": [
+        {
+          "citation": "Bajari, P., Houghton, S. and Tadelis, S. (2014), 'Bidding for Incomplete Contracts: An Empirical Analysis of Adaptation Costs', American Economic Review 104(4).",
+          "supports": "Shows bidders anticipate and price adaptation and change orders, and that renegotiation is a systematic channel through which final costs diverge from bid prices."
+        },
+        {
+          "citation": "Guasch, J.L. (2004), 'Granting and Renegotiating Infrastructure Concessions', World Bank.",
+          "supports": "Documents that a large share of infrastructure concessions are renegotiated shortly after award, often opportunistically, undermining the competitive tender."
+        },
+        {
+          "citation": "Williamson, O.E. (1985), 'The Economic Institutions of Capitalism', Free Press.",
+          "supports": "Foundational treatment of hold-up under relationship-specific investment and incomplete contracts, motivating credible constraints on ex-post renegotiation."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Contract-theory and infrastructure or engineering-economics specialists argue that all real contracts are incomplete, that complex and long-horizon projects genuinely require flexibility because unforeseen ground conditions arise, that rigid caps force inefficient re-tendering or project abandonment, and that a discretionary override with published reasons is the efficient response to incompleteness. The disagreement is empirical: what share of over-cap variations reflect genuine unforeseen contingencies versus strategic underbidding, and whether the publication requirement supplies adequate ex post deterrence.",
+      "direction": "Does too little to constrain the override: it sets caps but hands the exception, with no numerical ceiling and no external approval, to the same official who awarded and manages the contract, weakening the ex ante price signal and encouraging strategic underbidding."
+    },
+    {
+      "provision_anchor": "Regulation 57(1)-(4), pp. 58-59, read with Annexure 2, pp. 90-91: set-aside enterprises 'must be 100% owned by members of the relevant identified category of persons'; 'Bids not meeting these ownership and eligibility requirements must be disqualified'; Annexure 2 lists set-aside targets summing well above the aggregate procurement budget; Regulation 56(2)(a) R20 million ceiling.",
+      "provision": "Enterprises competing for contracts reserved for a designated group must be wholly (100 percent) owned by members of that group, any non-compliant bid must be rejected, and public bodies must reserve stated minimum percentages of their annual procurement budget for a long list of overlapping categories, with individual reserved contracts capped at R20 million.",
+      "subfields": [
+        "development",
+        "io"
+      ],
+      "method": "incentives",
+      "claim": "A strict 100 percent ownership rule combined with narrow category targets creates strong incentives for fronting and shell arrangements rather than genuine participation, undermining the transformation objective, and simultaneously narrows the eligible bidder pool on reserved contracts, reducing the number of competing suppliers and weakening price competition.",
+      "mechanism": "When eligibility depends on a bright-line ownership threshold that confers large rents, firms falling just short rationally construct nominal ownership arrangements that satisfy the letter of the rule while real control and profits remain elsewhere; the harder the line and larger the prize, the greater the payoff to misrepresentation, and limited state capacity to verify beneficial ownership across thousands of small contracts means observed compliance overstates genuine participation. At the same time, restricting eligibility to firms meeting a strict binary ownership test removes otherwise-capable firms from contention, lowering effective bidder counts per lot so residual eligible firms face weaker competitive pressure and can bid closer to the reservation price, an effect amplified where category-specific quotas and the R20 million ceiling concentrate demand into segments with thin qualifying supply.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009), 'Conceptualising Informality: Regulation and Enforcement', Indian Journal of Labour Economics; and Baldwin & Robert-Nicoud on rent-seeking.",
+          "supports": "Establishes that eligibility thresholds attached to rents generate evasion and misclassification when enforcement capacity is weak."
+        },
+        {
+          "citation": "Bajari, P., McMillan, R. and Tadelis, S. (2009), 'Auctions versus Negotiations in Procurement', Journal of Law, Economics, and Organization.",
+          "supports": "Documents that competitive tension and the number of participating bidders materially affect procurement prices and outcomes."
+        },
+        {
+          "citation": "Krasnokutskaya, E. and Seim, K. (2011), 'Bid Preference Programs and Participation in Highway Procurement Auctions', American Economic Review 101(6).",
+          "supports": "Shows preference programmes alter participation and bidding, with measurable effects on the number of bidders and the cost to the procuring authority."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Industrial-policy and transformation specialists argue that fronting is an enforcement problem to be solved by beneficial-ownership verification, not a reason to weaken ownership thresholds, that a lower threshold dilutes the transfer to intended beneficiaries, and that reserved demand crowds in new entrants so thin markets are transitional and short-run price increases are offset by long-run supplier-base broadening. The disagreement is empirical: whether verification capacity can rise fast enough to make the strict rule bind on real ownership, and whether a binary test that excludes partially-qualifying firms who could otherwise discipline prices is justified by the transformation goal.",
+      "direction": "Does too much precision on an easily manipulable ownership proxy relative to verification capacity, and imposes an all-or-nothing 100 percent gate with stacked quotas that narrows the competitive field more than graduated or weighted preferences would."
+    },
+    {
+      "provision_anchor": "Regulation 56(2)(a),(b), 59(2)(b), 62(1)(b), pp. 57-62: set-asides, pre-qualification and subcontracting require only 'at least three potential qualifying suppliers'; Regulation 7(1) RFQ requires quotations 'from at least three bidders'; Annexure 2 cumulative set-aside targets summing above 100% of the annual budget.",
+      "provision": "For low-value quotations and for set-aside, pre-qualification and subcontracting decisions, the sufficiency of competition is treated as satisfied once three qualifying suppliers exist, while prescribed set-aside targets summing to more than the whole budget push a large share of spend into these thin fields.",
+      "subfields": [
+        "marketdesign",
+        "micro",
+        "procurement"
+      ],
+      "method": "genequilibrium",
+      "claim": "A fixed three-supplier threshold is too thin to guarantee competitive pricing and is highly vulnerable to tacit collusion and bid rotation, so reserving a large fraction of spend to such thin fields predictably raises expected prices, with second-order effects on the overall procurement cost of the state.",
+      "mechanism": "Expected competitive prices improve sharply with the number of serious bidders and the marginal gain is largest in the move from very few to several, so certifying procurement to proceed with only three qualifying suppliers operates precisely in the region where prices are most sensitive to entry and where a single non-participation or a two-way understanding removes effective competition. Because eligibility restrictions under the set-aside and subcontracting rules deliberately narrow the pool, the three-supplier floor is reached precisely where markets are already concentrated, and repeated procurement across periods enables rotation strategies that sustain supra-competitive prices without explicit agreement. As binding, overlapping budget-share targets push much spend into these thin-field auctions rather than open competition, the general-equilibrium consequence is a higher average unit price across the procurement portfolio financed from the same fiscal envelope, with no mechanism to verify the independence or willingness to bid of the three suppliers.",
+      "evidence": [
+        {
+          "citation": "Bulow, J. and Klemperer, P. (1996), 'Auctions Versus Negotiations', American Economic Review 86(1).",
+          "supports": "Establishes that the marginal value of an additional bidder is large when the pool is small, so competitive outcomes are fragile at three bidders."
+        },
+        {
+          "citation": "Porter, R.H. and Zona, J.D. (1993), 'Detection of Bid Rigging in Procurement Auctions', Journal of Political Economy 101(3).",
+          "supports": "Demonstrates that procurement auctions with few bidders are susceptible to detectable bid-rigging patterns and that thin fields facilitate collusive pricing."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and transformation economists argue the three-supplier floor is a deliberate and defensible instrument to build supplier capacity and broaden participation, that the price premium is an intended investment in market development rather than a design flaw, and that dynamic entry effects eventually thicken markets. A market-design economist may separately accept three quotes as a pragmatic administrative minimum given the transaction cost of soliciting more and note the rule is a floor rather than a ceiling. The disagreement turns on weighting static allocative efficiency against dynamic supplier-base development, and on whether the floor becomes the norm precisely in the concentrated markets created elsewhere in the regulations.",
+      "direction": "Does too little to ensure genuine competition where thin-market thresholds are used and does too much reservation relative to available competition: a fixed three-supplier threshold invariant to concentration, combined with budget-share targets summing above 100%, maximises exposure to thin-field pricing."
+    },
+    {
+      "provision_anchor": "Regulation 14 read with 21(2)(d), 13(1)(c), pp. 19-20, 25: direct procurement and competitive negotiation on emergency, national security, sole-supplier grounds and 'to extend or renew existing contracts if changing suppliers is impractical or costly'; approval by accounting officer who records reasons and publishes within 7 days.",
+      "provision": "A public body may bypass competitive bidding and buy directly from a single supplier on grounds such as emergency, national security, sole-supplier conditions, or where changing suppliers is impractical or costly, with the only safeguard being that the accounting officer approves, records reasons and publishes the award within seven days.",
+      "subfields": [
+        "polecon",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "Broadly worded, self-certified exceptions to competition create low-scrutiny discretionary channels that officials and connected suppliers can invoke strategically to avoid open tendering, because the decisive constraint is a reason recorded ex post by the same official who benefits from expedience or is subject to pressure.",
+      "mechanism": "When the gate to non-competitive award is a discretionary reason recorded ex post rather than an externally verified condition, the marginal cost of steering a contract to a favoured supplier falls sharply. Because the qualifying terms 'impractical', 'costly' and 'emergency' are broadly worded and self-assessed, interest groups and captured officials rationally concentrate effort on reclassifying high-value procurements into the discretionary channel wherever rents are highest, so the exception migrates from the margin to routine use and predictable substitution away from competitive methods results.",
+      "evidence": [
+        {
+          "citation": "Bandiera, O., Prat, A. and Valletti, T. (2009), 'Active and Passive Waste in Government Spending', American Economic Review 99(4).",
+          "supports": "Documents that a large share of excess procurement cost arises through discretionary and non-competitive channels rather than corruption alone."
+        },
+        {
+          "citation": "Coviello, D., Guglielmo, A. and Spagnolo, G. (2018), 'The Effect of Discretion on Procurement Performance', Management Science 64(2).",
+          "supports": "Finds that expanding discretionary thresholds increased awards to incumbents and connected firms without measurable quality gains."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Market-design and transaction-cost economists argue that competitive tendering is genuinely wasteful for urgent or relationship-specific needs, that discretion in the hands of accountable officials improves value for money, and that ex-post publication plus audit is a proportionate safeguard. On this view the concern overstates capture risk and understates the cost of forcing complex or urgent purchases through slow open tenders.",
+      "direction": "Does too little to constrain entry into non-competitive channels: it relies on self-certification and ex-post disclosure rather than prior independent authorisation or quantitative caps on the share of spend awarded non-competitively."
+    },
+    {
+      "provision_anchor": "Regulation 5(2)-(4), pp. 11-12: 'A prospective supplier must self-register on the prospective supplier database ... before it can submit a bid'; 5(3) requires identity, industry, bank, accreditation and beneficial-ownership information; Regulation 20(2)-(3) pre-qualification; 27(2) mandatory vetting; 65(1)(b) subcontractors must be listed.",
+      "provision": "No firm may submit any bid, and no firm may be used as a subcontractor under an empowerment condition, unless it has first self-registered on a central supplier database with identity, banking, accreditation and beneficial-ownership details, which the institution must verify for each bid, and public bodies may additionally restrict a tender to a shortlist of pre-qualified suppliers of their own selection.",
+      "subfields": [
+        "development",
+        "polecon",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Mandatory pre-registration with substantial documentary requirements, per-bid verification and discretionary institution-led shortlisting imposes fixed compliance costs that fall disproportionately on informal, micro and new suppliers and concentrates gatekeeping power over market entry in administrative bodies, working against the policy's own set-aside and subcontracting objectives and creating a point at which incumbents can lobby to raise entry barriers.",
+      "mechanism": "Registration, documentation and verification impose costs that are largely fixed per bidder and per bid rather than proportional to contract size, so they represent a larger share of expected margin for small and low-value bidders, causing marginal informal and micro-suppliers to decline to bid and shrinking the effective supplier base precisely among the group the redistributive instruments target. Because access to bidding also runs through shortlists the institution constructs itself, the control points determining who can compete are administrative rather than market-based, and incumbents have a concentrated interest in shaping registration requirements and shortlist criteria to exclude diffuse, poorly organised entrants, the classic asymmetry that produces capture as the value of influencing the gatekeeper rises with contract size.",
+      "evidence": [
+        {
+          "citation": "De Soto, H. (1989), 'The Other Path'; and Bruhn, M. and McKenzie, D. (2014), 'Entry Regulation and the Formalization of Microenterprises in Developing Countries', World Bank Research Observer.",
+          "supports": "Documents that fixed registration and formalisation costs suppress participation by informal microenterprises and that take-up is low when compliance costs are non-trivial."
+        },
+        {
+          "citation": "Stigler, G.J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes that incumbents seek to use licensing and entry controls administered by the state to restrict competitive entry to their own benefit."
+        },
+        {
+          "citation": "OECD (2018), 'SMEs in Public Procurement: Practices and Strategies for Shared Benefits', OECD Public Governance Reviews.",
+          "supports": "Documents that administrative burden, registration and qualification requirements are a leading barrier to SME participation and depress the number of SME bids."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Anti-corruption and financial-integrity specialists argue that centralised registration with beneficial-ownership disclosure is indispensable for excluding debarred, conflicted and shell suppliers, that the fixed cost is justified by fraud reduction, and that a central registry can widen access by making supplier information transparent, so standardisation may reduce rather than raise capture risk. The competing view is that inclusion weighs more heavily and that lighter, tiered verification scaled to contract value would sacrifice little screening.",
+      "direction": "Does too little to lower the fixed compliance cost of participation and to constrain administrative gatekeeping: it imposes uniform registration and per-bid verification regardless of contract value and grants entry-control and shortlisting authority without independently reviewable, objective criteria."
+    },
+    {
+      "provision_anchor": "Regulation 4(4)(a) and 4(6), pp. 9-11: strategic category sourcing 'may include ... long term collaborative partnerships'; Regulation 14(2)(b), p. 20: direct procurement 'to extend or renew existing contracts if changing suppliers is impractical or costly'; 4(6)(b): partnerships must 'not prevent open competitive procurement from new and emerging suppliers'.",
+      "provision": "For high-value strategic categories with a limited supplier base, a public body may enter long-term collaborative partnerships with existing suppliers and may use direct procurement to extend or renew existing contracts where switching suppliers is impractical or costly, subject only to a self-administered duty to review the supplier base and not foreclose new entrants.",
+      "subfields": [
+        "io",
+        "micro"
+      ],
+      "method": "strategic",
+      "claim": "Authorising long-term sole or narrow-supplier partnerships and renewal-based direct awards in exactly the markets that are already concentrated entrenches incumbents, raises switching costs and forecloses entry over successive contract cycles, raising long-run prices despite the stated safeguard.",
+      "mechanism": "In concentrated markets a long-term exclusive relationship removes the recurring threat of losing the contract, which is the main force disciplining an incumbent's price and effort, and allows incumbents to accumulate contract-specific advantages in information, sunk client-specific investment and reference track records that later bidders cannot match, so the 'impractical or costly to switch' condition becomes self-fulfilling. Each renewal justified by prior lock-in raises the measured cost of switching, producing a ratchet that structurally excludes entrants, while the state's relationship investment becomes a switching cost that gives the incumbent bargaining power translating into higher call-off prices. The safeguard duty to review and not foreclose entry is a qualitative, self-administered obligation without a binding periodic competitive re-tender trigger, so it is unlikely to reverse the dynamic.",
+      "evidence": [
+        {
+          "citation": "Klemperer, P. (1995), 'Competition when Consumers have Switching Costs', Review of Economic Studies 62(4).",
+          "supports": "Establishes that switching costs soften competition and entrench incumbents, directly relevant to renewal-based awards where switching is deemed impractical or costly."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Transaction-cost and relational-contracting economists defend long-term partnerships where relationship-specific investment and continuity of supply are genuinely valuable, arguing repeated re-tendering can destroy value and raise transaction costs in complex or critical categories and can lower total cost. The concern is that the drafting permits lock-in precisely in the categories with fewest suppliers, where foreclosure risk is greatest, and that in a thin market the absence of a scheduled recompetition lets the incumbent appropriate savings as rents rather than passing them to the buyer.",
+      "direction": "Does too little to guard against foreclosure and preserve competitive pressure: it permits open-ended renewal and long-term partnering without a mandatory recompetition interval or a hard cap on cumulative direct-award duration in low-competition markets."
+    },
+    {
+      "provision_anchor": "Regulation 15(1)(a)(i) and 16(4)(a), pp. 20-22: framework agreements and transversal term contracts permitting call-offs 'without secondary competition between suppliers' under stipulated call-off criteria; Regulation 16 transversal term contracts to achieve economies of scale; Regulation 14(2)(b) direct renewal.",
+      "provision": "A public body may place repeat orders against a framework or transversal term contract without any further competition between the appointed suppliers, relying solely on the call-off criteria fixed when the framework was established, and may extend or renew an existing contract directly where changing suppliers would be impractical or costly.",
+      "subfields": [
+        "io",
+        "polecon",
+        "procurement"
+      ],
+      "method": "strategic",
+      "claim": "Awarding call-offs without secondary competition and renewing incumbents where switching is impractical suppresses the repeated price discipline that framework arrangements are designed to generate, converts a single upfront award into a durable revenue stream that raises the stakes of and incentive to capture the original selection, and can raise long-run market concentration.",
+      "mechanism": "The economic value of a framework panel comes from retaining a credible competitive threat at the call-off stage; removing secondary competition converts the panel into a set of pre-priced monopolies for the contract term, and suppliers anticipating no call-off competition inflate their framework prices because the framework price becomes the binding transaction price rather than a ceiling. Because the entire value of a multi-year purchasing stream is decided when the panel is composed, the stakes of the initial award and the resources rent-seekers devote to influencing it rise, while the panel ossifies the supplier base and forecloses entrants for the framework's duration. Aggregating demand into a few large centralised contracts also reduces the frequency of contests and can tip supply markets toward concentration as smaller firms fail to reach minimum efficient scale to bid, a general-equilibrium effect on market structure that outlasts any one contract.",
+      "evidence": [
+        {
+          "citation": "Albano, G.L. and Sparro, M. (2010), 'Flexible Strategies for Centralized Public Procurement', Review of Economics and Institutions 1(2).",
+          "supports": "Shows call-off/second-stage competition is central to realising framework savings; frameworks without mini-competition forgo much of the potential price discipline and reduce entry."
+        },
+        {
+          "citation": "OECD (2011), 'Centralised Purchasing Systems in the European Union', SIGMA Papers No. 47.",
+          "supports": "Discusses trade-offs of aggregated purchasing, including reduced supplier participation and risks to SME access and long-run competition against short-run scale savings."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance and transaction-cost economists emphasise the genuine scale economies, lower transaction costs and standardisation benefits of transversal contracting and direct call-offs, arguing aggregation is efficient for commoditised, standardised, recurrent needs and that mandatory secondary competition on every order is wasteful. The caution is category-specific: aggregation and no-secondary-competition call-offs are most harmful in markets with few suppliers or high fixed qualification costs, where they accelerate concentration and let incumbents appropriate savings.",
+      "direction": "Does too little to preserve ongoing competition over the life of a framework and against foreclosure: it permits repeat awards and renewals with no secondary competition and no requirement to assess or limit their effect on market concentration and supplier-pool viability."
+    }
+  ],
+  "disagreements": []
+}

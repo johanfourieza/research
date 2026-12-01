@@ -1,0 +1,60 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "energy",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED TO PROVIDE ENERGY MANAGEMENT PLAN AND ENERGY DATA' (p. 36): 'All legal entities that consume energy are required to develop an Energy Management Plan' cross-referenced with the sector threshold language under 'SCHEDULE OF SECTORS' ('where a facility exceeds the above-threshold contained in the Regulations').",
+      "provision": "Every legal entity that consumes energy must develop an Energy Management Plan, while detailed data submission is separately said to apply only to facilities that exceed a threshold; the numeric threshold itself is referenced but not stated in the document. Entities cannot determine from the text whether they are inside or outside the mandatory reporting population.",
+      "method": "mechanism",
+      "claim": "The absence of a stated numeric consumption threshold in the operative text creates ambiguity about who is captured, undermining the reliability and comparability of the energy-use dataset the regulation exists to produce.",
+      "mechanism": "A data-collection mechanism only yields usable supply-security and demand-side intelligence if the reporting population is defined unambiguously and consistently. When the qualifying threshold is referenced but not specified, marginal entities self-select in or out inconsistently, producing coverage gaps and non-comparable panels across years and sectors. For a regulator using this data to model grid demand and the industrial energy transition, systematic under-coverage of borderline facilities biases aggregate consumption estimates and weakens any downstream capacity or tariff planning built on them.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory-design specialist might argue the threshold is fixed in the referenced parent regulation (R 142 of 2012) and that operators already know it, so the ambiguity is cosmetic rather than substantive. The competing view is that cross-referenced but unstated thresholds are common and workable where the industry is small and well-identified, as with the named energy-intensive sub-sectors here.",
+      "direction": "Does too little: the operative text under-specifies the qualifying threshold and reporting boundary, leaving the captured population insufficiently defined for the dataset to support reliable energy-planning use."
+    },
+    {
+      "provision_anchor": "Annexure B, 'Types of data required' items 3–4 (p. 36) and each sector questionnaire's energy-carrier table plus 'Physical output' table (pp. 38–65), requiring 'Annual energy consumption per carrier' and 'Quantities of physical output', collected 'Annually'.",
+      "provision": "Energy-intensive facilities in mining, metals, cement, chemicals and paper must report, once per year for the prior financial year, their total annual consumption of each energy carrier alongside their physical output quantities. No sub-annual, real-time or metered load-profile data is requested.",
+      "method": "opportunity",
+      "claim": "Annual aggregate consumption and output data omit the temporal load-profile information most relevant to grid constraint management and supply security, so the collection burden buys limited planning value for those objectives.",
+      "mechanism": "Grid adequacy and constraint problems are driven by coincident peak demand and its timing, not by annual energy totals; two facilities with identical annual consumption can impose very different stresses on a constrained network depending on their load shape. Collecting only annual carrier totals yields energy-efficiency benchmarking data but cannot inform peak-demand forecasting, demand-response design, or where grid reinforcement is needed. Given the compliance cost imposed on firms, the design allocates reporting effort toward a dataset with weak marginal value for the supply-security and grid-constraint questions the energy system most needs answered.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An energy-efficiency specialist would counter that annual consumption-per-output data is exactly right for the stated efficiency-benchmarking and MEPS objectives, and that load-profile data is already held by the network operator through metering, so duplicating it here would be wasteful. The direction of the concern therefore depends on whether the regulation's purpose is read as efficiency measurement or as system planning.",
+      "direction": "Does too little of temporal granularity: the annual aggregate frequency omits load-shape information needed for grid-constraint and peak-demand analysis, though this may be intentional given the efficiency-benchmarking purpose."
+    },
+    {
+      "provision_anchor": "Annexure C, household appliance questionnaire (pp. 47–50), requiring for each appliance model 'Annual Sales' and 'MSRP — Manufacturer Suggested Retail Price', submitted per model number by manufacturers and importers.",
+      "provision": "Manufacturers and importers of listed household appliances must report, per model, their annual unit sales into the South African market and the manufacturer's suggested retail price. This model-level commercial data is submitted annually to a government portal.",
+      "method": "strategic",
+      "claim": "Compelling model-level sales-volume and price disclosure into a government-held dataset creates a channel through which commercially sensitive information could be exposed or inferred, potentially affecting competitive conduct in a concentrated appliance market.",
+      "mechanism": "Model-level annual sales and price data are the core competitive variables firms otherwise guard closely. When a regulator aggregates this across a small number of importers and manufacturers, even summary outputs can allow rivals to infer competitors' volumes and pricing, and mandatory collection creates a standing repository whose disclosure risk firms must price in. In a concentrated market, transparency of prices and quantities can facilitate tacit coordination or, conversely, deter aggressive entry pricing, so the mechanism can distort the very market outcomes the efficiency-standards programme relies on.",
+      "evidence": [
+        {
+          "citation": "Kühn, K.-U. and Vives, X. (1995), 'Information Exchanges Among Firms and their Impact on Competition', Office for Official Publications of the European Communities.",
+          "supports": "Analyses conditions under which exchange of firm-level price and quantity information facilitates collusion and softens competition, particularly in concentrated markets."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory-transparency or efficiency specialist would argue the state holds the data confidentially and only aggregates are published, so no competitor-facing disclosure occurs, and that sales-weighted data is essential to measure MEPS programme impact accurately. The competing view is that confidentiality safeguards, not the collection itself, are the appropriate remedy, so the concern is about data governance rather than the reporting requirement.",
+      "direction": "Does too much: it compels model-level commercial price and volume disclosure beyond what appliance-efficiency measurement strictly requires, when aggregate energy-class shipment shares would largely suffice."
+    },
+    {
+      "provision_anchor": "Annexure D activity table (p. 74), Categories A–H, requiring reporting of data on 'prices', 'costs', 'input costs', 'tariffs', 'reserves', 'production capacity, utilisation, availability', and for logistics/infrastructure 'transmission, distribution ... associated costs, optimisation and tariffs'.",
+      "provision": "Entities across the energy value chain must report data on prices, costs, reserves, capacity, utilisation, and transmission and distribution tariffs and their associated costs and optimisation, spanning primary commodities, transformation, and network infrastructure. The categories are described in broad terms rather than as defined data fields.",
+      "method": "incentives",
+      "claim": "Mandatory disclosure of cost, reserve and capacity-utilisation data invites strategic misreporting because these figures directly influence regulated tariff determinations and licensing, giving reporting entities an incentive to shade the numbers.",
+      "mechanism": "When the same cost, capacity and reserve figures that a firm reports for statistical purposes also feed, directly or by inference, into tariff reviews, licence conditions or investment approvals, the firm's dominant strategy is to report figures that improve its regulatory position rather than its true operating values. Regulated network entities in particular have a well-documented incentive to overstate costs and understate available capacity where allowed revenue depends on the reported base. Absent independent verification and a firewall between statistical collection and rate-setting use, the dataset inherits these strategic distortions, degrading its value for both supply-security assessment and the cost-of-transition estimates it would inform.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review, 52(5), 1052–1069.",
+          "supports": "Establishes that rate-of-return regulated firms have incentives to distort reported capital and cost figures relative to true efficient levels, the classic basis for strategic cost misreporting under regulation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A statistics-agency specialist could argue that mandatory reporting with legal penalties for false submission, combined with audit powers, generally yields reliable data and that the regulation is a pure collection instrument with no explicit link to tariff-setting. The competing view holds that the incentive to misreport only bites if firms perceive the data will be used against their commercial interest, which the text does not establish.",
+      "direction": "Does too little on verification and use-firewall: the broad cost, capacity and tariff categories are collected without stated safeguards separating statistical use from regulatory determination, leaving the data exposed to strategic misreporting."
+    }
+  ]
+}

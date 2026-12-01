@@ -1,0 +1,54 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Section 9.5.2.1, p.69-70: 'Ensure equitable wages for South African workers in the AI sector who work for foreign / multinational employers. This requires government to take an active role to protect the rights of virtual and digital workers across the AI value chain, ensuring fair compensation...'",
+      "provision": "The government will take an active role to ensure equitable and fair compensation for South African workers, including virtual and digital workers, who perform work in the artificial intelligence value chain for foreign or multinational employers.",
+      "method": "incentives",
+      "claim": "A government-set wage floor on cross-border digital and AI-value-chain work risks reducing the volume of such work routed to South African workers, because foreign platforms can reallocate remote tasks to lower-cost jurisdictions at near-zero switching cost.",
+      "mechanism": "Digital and platform work is unusually mobile: a foreign firm choosing where to source data-labelling, content moderation or annotation faces low relocation costs across countries. When a binding wage or compensation standard raises the cost of engaging South African workers above the marginal alternative, demand shifts to competing supplier countries rather than being absorbed domestically. The intended distributional gain for those who keep work is offset by a quantity reduction for those who lose access, and enforcement against non-resident, non-taxed employers is weak, so the standard may bind mainly on compliant domestic intermediaries.",
+      "evidence": [
+        {
+          "citation": "Graham, M., Hjorth, I., & Lehdonvirta, V. (2017). Digital labour and development: impacts of global digital labour platforms and the gig economy on worker livelihoods. Transfer: European Review of Labour and Research, 23(2), 135-162.",
+          "supports": "Documents the geographic mobility of online platform work and how oversupply and cross-country competition constrain wages and bargaining power for workers in lower-income countries."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Monopsony-oriented labour economists would argue that platform intermediaries hold wage-setting power over isolated remote workers, so a compensation floor could raise pay without large employment losses and might even increase labour supply. The competing view turns on whether the relevant labour market is competitive (elastic demand, employment loss) or monopsonistic (inelastic, wage gain without job loss); the answer is empirical and unsettled for cross-border digital work.",
+      "direction": "The provision does too much on the price margin (wage/compensation standards) relative to enforceable levers, and risks doing too little to protect the quantity of work available to South African workers who could be priced out."
+    },
+    {
+      "provision_anchor": "Section 9.1.1.1, p.42-43: 'Reskilling and Upskilling Programmes... aimed at alleviating job displacement. Conduct research to project AI's impact on jobs... the country must put in place an appropriate labour market transition strategy. Support unemployed individuals and adults... through internet resources, with micro-credentialing.'",
+      "provision": "The state will establish reskilling and upskilling programmes, including micro-credentialing and internet-based learning resources, to support unemployed people and workers in sectors expected to be disrupted by artificial intelligence, and will develop a labour market transition strategy.",
+      "method": "identification",
+      "claim": "The reskilling commitment presumes that displaced workers can be matched to new AI-era roles through short online credentials, but the evidence that such training raises employment or earnings for displaced adult workers is weak, so the intervention may not deliver the promised transition.",
+      "mechanism": "Job displacement from automation typically hits specific occupations and localities, while new AI-complementary roles demand different and often higher-level skills; the mismatch is not readily closed by micro-credentials. Evaluations of adult retraining and active labour market programmes find modest and heterogeneous effects on re-employment, with the largest failures precisely for older, lower-skilled displaced workers. Relying on self-directed internet resources for a population with low digital literacy (a barrier the policy itself identifies) compounds selection into the programmes by those already advantaged.",
+      "evidence": [
+        {
+          "citation": "Card, D., Kluve, J., & Weber, A. (2018). What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations. Journal of the European Economic Association, 16(3), 894-931.",
+          "supports": "Meta-analysis finding that training programmes have small or negligible short-run effects and only modest medium-run effects, with substantial variation by design and target group."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Human-capital optimists and development economists note that in a labour market with large skills gaps and youth unemployment, even modest returns to training may be worthwhile, and micro-credentialing lowers access costs. The disagreement is about counterfactual: whether marginal public spending on retraining outperforms alternatives such as wage subsidies, job-search assistance, or demand-side measures.",
+      "direction": "The provision commits too heavily to supply-side skills instruments relative to demand-side and matching instruments, and specifies too little about targeting displaced incumbents rather than already-employable entrants."
+    },
+    {
+      "provision_anchor": "Section 9.2.2.1, p.51: 'Create legal exemptions enabling government to procure solutions directly from social entrepreneurs, small and medium-sized enterprises, women, and youth-led startups.' Also Section 4.4.b, p.23: 'Create incentives such as tax breaks and subsidies for private-sector collaboration.'",
+      "provision": "Government will create legal exemptions and preferential procurement channels, together with tax breaks and subsidies, directed at small, women-led and youth-led artificial intelligence startups and at private-sector collaboration on AI adoption.",
+      "method": "opportunity",
+      "claim": "Subsidising and preferentially procuring AI adoption without an employment condition accelerates labour-substituting automation in sectors the policy itself flags as displacement-prone, shifting the cost of adjustment onto lower-skilled workers.",
+      "mechanism": "Capital subsidies and preferential procurement lower the relative price of AI capital against labour, encouraging firms to adopt automating technologies faster and at a larger scale than the undistorted price ratio would justify. Because AI automation in the identified sectors (finance, agriculture, mining, logistics) tends to displace routine and lower-skilled tasks, subsidising adoption raises the private return to substituting away from those workers. The allocative distortion is that public funds tilt the factor-price ratio toward capital precisely where the displacement externality is largest, so the fiscal instrument works against the policy's own job-creation objective.",
+      "evidence": [
+        {
+          "citation": "Acemoglu, D., & Restrepo, P. (2020). Robots and Jobs: Evidence from US Labor Markets. Journal of Political Economy, 128(6), 2188-2244.",
+          "supports": "Finds that automation adoption reduces local employment and wages, and discusses how subsidising capital relative to labour distorts the pace of automation beyond the socially efficient level."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Innovation and growth economists argue that AI adoption raises productivity and creates new tasks and firms, so subsidies to startups generate net job creation over the medium run, and that under-adoption is the greater risk for a lagging economy. The disagreement centres on the relative magnitude of the displacement effect versus the reinstatement and productivity effects, which differ sharply across sectors and time horizons.",
+      "direction": "The provision does too much to lower the price of automating capital and too little to condition support on complementary hiring or labour-augmenting (rather than labour-replacing) uses."
+    }
+  ]
+}

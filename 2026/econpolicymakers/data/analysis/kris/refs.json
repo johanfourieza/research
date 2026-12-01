@@ -1,0 +1,3878 @@
+{
+  "source": "submission\\data\\analysis\\kris_all.bib",
+  "n": 113,
+  "refs": [
+    {
+      "ref_id": "ref_0001",
+      "bib_key": "williamson1985",
+      "type": "book",
+      "raw": "@book{williamson1985,\n  author    = {Williamson, Oliver E.},\n  title     = {The Economic Institutions of Capitalism},\n  publisher = {Free Press},\n  address   = {New York},\n  year      = {1985}\n}",
+      "parse_error": false,
+      "title": "The Economic Institutions of Capitalism",
+      "authors": [
+        "Williamson, Oliver E."
+      ],
+      "author_lastnames": [
+        "Williamson"
+      ],
+      "year": 1985,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "Free Press",
+      "address": "New York",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Williamson, Oliver E.",
+        "title": "The Economic Institutions of Capitalism",
+        "publisher": "Free Press",
+        "address": "New York",
+        "year": "1985"
+      }
+    },
+    {
+      "ref_id": "ref_0002",
+      "bib_key": "hjort2021",
+      "type": "article",
+      "raw": "@article{hjort2021,\n  author  = {Hjort, Jonas and Moreira, Diana and Rao, Gautam and Santini, Juan Francisco},\n  title   = {How Research Affects Policy: Experimental Evidence from 2,150 {Brazilian} Municipalities},\n  journal = {American Economic Review},\n  year    = {2021},\n  volume  = {111},\n  number  = {5},\n  pages   = {1442--1480}\n}",
+      "parse_error": false,
+      "title": "How Research Affects Policy: Experimental Evidence from 2,150 Brazilian Municipalities",
+      "authors": [
+        "Hjort, Jonas",
+        "Moreira, Diana",
+        "Rao, Gautam",
+        "Santini, Juan Francisco"
+      ],
+      "author_lastnames": [
+        "Hjort",
+        "Moreira",
+        "Rao",
+        "Santini"
+      ],
+      "year": 2021,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "American Economic Review",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "111",
+      "issue": "5",
+      "pages": "1442--1480",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Hjort, Jonas and Moreira, Diana and Rao, Gautam and Santini, Juan Francisco",
+        "title": "How Research Affects Policy: Experimental Evidence from 2,150 {Brazilian} Municipalities",
+        "journal": "American Economic Review",
+        "year": "2021",
+        "volume": "111",
+        "number": "5",
+        "pages": "1442--1480"
+      }
+    },
+    {
+      "ref_id": "ref_0003",
+      "bib_key": "comin2010",
+      "type": "article",
+      "raw": "@article{comin2010,\n  author  = {Comin, Diego and Hobijn, Bart},\n  title   = {An Exploration of Technology Diffusion},\n  journal = {American Economic Review},\n  year    = {2010},\n  volume  = {100},\n  number  = {5},\n  pages   = {2031--2059}\n}",
+      "parse_error": false,
+      "title": "An Exploration of Technology Diffusion",
+      "authors": [
+        "Comin, Diego",
+        "Hobijn, Bart"
+      ],
+      "author_lastnames": [
+        "Comin",
+        "Hobijn"
+      ],
+      "year": 2010,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "American Economic Review",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "100",
+      "issue": "5",
+      "pages": "2031--2059",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Comin, Diego and Hobijn, Bart",
+        "title": "An Exploration of Technology Diffusion",
+        "journal": "American Economic Review",
+        "year": "2010",
+        "volume": "100",
+        "number": "5",
+        "pages": "2031--2059"
+      }
+    },
+    {
+      "ref_id": "ref_0004",
+      "bib_key": "bosio2022",
+      "type": "article",
+      "raw": "@article{bosio2022,\n  author  = {Bosio, Erica and Djankov, Simeon and Glaeser, Edward and Shleifer, Andrei},\n  title   = {Public Procurement in Law and Practice},\n  journal = {American Economic Review},\n  year    = {2022},\n  volume  = {112},\n  number  = {4},\n  pages   = {1091--1117}\n}",
+      "parse_error": false,
+      "title": "Public Procurement in Law and Practice",
+      "authors": [
+        "Bosio, Erica",
+        "Djankov, Simeon",
+        "Glaeser, Edward",
+        "Shleifer, Andrei"
+      ],
+      "author_lastnames": [
+        "Bosio",
+        "Djankov",
+        "Glaeser",
+        "Shleifer"
+      ],
+      "year": 2022,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "American Economic Review",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "112",
+      "issue": "4",
+      "pages": "1091--1117",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Bosio, Erica and Djankov, Simeon and Glaeser, Edward and Shleifer, Andrei",
+        "title": "Public Procurement in Law and Practice",
+        "journal": "American Economic Review",
+        "year": "2022",
+        "volume": "112",
+        "number": "4",
+        "pages": "1091--1117"
+      }
+    },
+    {
+      "ref_id": "ref_0005",
+      "bib_key": "besley1995",
+      "type": "article",
+      "raw": "@article{besley1995,\n  author  = {Besley, Timothy},\n  title   = {Property Rights and Investment Incentives: Theory and Evidence from {Ghana}},\n  journal = {Journal of Political Economy},\n  year    = {1995},\n  volume  = {103},\n  number  = {5},\n  pages   = {903--937}\n}",
+      "parse_error": false,
+      "title": "Property Rights and Investment Incentives: Theory and Evidence from Ghana",
+      "authors": [
+        "Besley, Timothy"
+      ],
+      "author_lastnames": [
+        "Besley"
+      ],
+      "year": 1995,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Political Economy",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "103",
+      "issue": "5",
+      "pages": "903--937",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Besley, Timothy",
+        "title": "Property Rights and Investment Incentives: Theory and Evidence from {Ghana}",
+        "journal": "Journal of Political Economy",
+        "year": "1995",
+        "volume": "103",
+        "number": "5",
+        "pages": "903--937"
+      }
+    },
+    {
+      "ref_id": "ref_0006",
+      "bib_key": "diamond2019",
+      "type": "article",
+      "raw": "@article{diamond2019,\n  author  = {Diamond, Rebecca and McQuade, Tim and Qian, Franklin},\n  title   = {The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from {San Francisco}},\n  journal = {American Economic Review},\n  year    = {2019},\n  volume  = {109},\n  number  = {9},\n  pages   = {3365--3394}\n}",
+      "parse_error": false,
+      "title": "The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco",
+      "authors": [
+        "Diamond, Rebecca",
+        "McQuade, Tim",
+        "Qian, Franklin"
+      ],
+      "author_lastnames": [
+        "Diamond",
+        "McQuade",
+        "Qian"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "American Economic Review",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "109",
+      "issue": "9",
+      "pages": "3365--3394",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Diamond, Rebecca and McQuade, Tim and Qian, Franklin",
+        "title": "The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from {San Francisco}",
+        "journal": "American Economic Review",
+        "year": "2019",
+        "volume": "109",
+        "number": "9",
+        "pages": "3365--3394"
+      }
+    },
+    {
+      "ref_id": "ref_0007",
+      "bib_key": "djankov2008",
+      "type": "article",
+      "raw": "@article{djankov2008,\n  author  = {Djankov, Simeon and Hart, Oliver and McLiesh, Caralee and Shleifer, Andrei},\n  title   = {Debt Enforcement around the World},\n  journal = {Journal of Political Economy},\n  year    = {2008},\n  volume  = {116},\n  number  = {6},\n  pages   = {1105--1150}\n}",
+      "parse_error": false,
+      "title": "Debt Enforcement around the World",
+      "authors": [
+        "Djankov, Simeon",
+        "Hart, Oliver",
+        "McLiesh, Caralee",
+        "Shleifer, Andrei"
+      ],
+      "author_lastnames": [
+        "Djankov",
+        "Hart",
+        "McLiesh",
+        "Shleifer"
+      ],
+      "year": 2008,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Political Economy",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "116",
+      "issue": "6",
+      "pages": "1105--1150",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Djankov, Simeon and Hart, Oliver and McLiesh, Caralee and Shleifer, Andrei",
+        "title": "Debt Enforcement around the World",
+        "journal": "Journal of Political Economy",
+        "year": "2008",
+        "volume": "116",
+        "number": "6",
+        "pages": "1105--1150"
+      }
+    },
+    {
+      "ref_id": "ref_0008",
+      "bib_key": "chalfin2017",
+      "type": "article",
+      "raw": "@article{chalfin2017,\n  author  = {Chalfin, Aaron and McCrary, Justin},\n  title   = {Criminal Deterrence: A Review of the Literature},\n  journal = {Journal of Economic Literature},\n  year    = {2017},\n  volume  = {55},\n  number  = {1},\n  pages   = {5--48}\n}",
+      "parse_error": false,
+      "title": "Criminal Deterrence: A Review of the Literature",
+      "authors": [
+        "Chalfin, Aaron",
+        "McCrary, Justin"
+      ],
+      "author_lastnames": [
+        "Chalfin",
+        "McCrary"
+      ],
+      "year": 2017,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Economic Literature",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "55",
+      "issue": "1",
+      "pages": "5--48",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Chalfin, Aaron and McCrary, Justin",
+        "title": "Criminal Deterrence: A Review of the Literature",
+        "journal": "Journal of Economic Literature",
+        "year": "2017",
+        "volume": "55",
+        "number": "1",
+        "pages": "5--48"
+      }
+    },
+    {
+      "ref_id": "ref_0009",
+      "bib_key": "acemoglu2019automation",
+      "type": "article",
+      "raw": "@article{acemoglu2019automation,\n  author  = {Acemoglu, Daron and Restrepo, Pascual},\n  title   = {Automation and New Tasks: How Technology Displaces and Reinstates Labor},\n  journal = {Journal of Economic Perspectives},\n  year    = {2019},\n  volume  = {33},\n  number  = {2},\n  pages   = {3--30}\n}",
+      "parse_error": false,
+      "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+      "authors": [
+        "Acemoglu, Daron",
+        "Restrepo, Pascual"
+      ],
+      "author_lastnames": [
+        "Acemoglu",
+        "Restrepo"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Economic Perspectives",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "33",
+      "issue": "2",
+      "pages": "3--30",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Acemoglu, Daron and Restrepo, Pascual",
+        "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+        "journal": "Journal of Economic Perspectives",
+        "year": "2019",
+        "volume": "33",
+        "number": "2",
+        "pages": "3--30"
+      }
+    },
+    {
+      "ref_id": "ref_0010",
+      "bib_key": "baicker2007",
+      "type": "article",
+      "raw": "@article{baicker2007,\n  author  = {Baicker, Katherine and Jacobson, Mireille},\n  title   = {Finders Keepers: Forfeiture Laws, Policing Incentives, and Local Budgets},\n  journal = {Journal of Public Economics},\n  year    = {2007},\n  volume  = {91},\n  number  = {11--12},\n  pages   = {2113--2136}\n}",
+      "parse_error": false,
+      "title": "Finders Keepers: Forfeiture Laws, Policing Incentives, and Local Budgets",
+      "authors": [
+        "Baicker, Katherine",
+        "Jacobson, Mireille"
+      ],
+      "author_lastnames": [
+        "Baicker",
+        "Jacobson"
+      ],
+      "year": 2007,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Public Economics",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "91",
+      "issue": "11--12",
+      "pages": "2113--2136",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Baicker, Katherine and Jacobson, Mireille",
+        "title": "Finders Keepers: Forfeiture Laws, Policing Incentives, and Local Budgets",
+        "journal": "Journal of Public Economics",
+        "year": "2007",
+        "volume": "91",
+        "number": "11--12",
+        "pages": "2113--2136"
+      }
+    },
+    {
+      "ref_id": "ref_0011",
+      "bib_key": "becker1968",
+      "type": "article",
+      "raw": "@article{becker1968,\n  author  = {Becker, Gary S.},\n  title   = {Crime and Punishment: An Economic Approach},\n  journal = {Journal of Political Economy},\n  year    = {1968},\n  volume  = {76},\n  number  = {2},\n  pages   = {169--217}\n}",
+      "parse_error": false,
+      "title": "Crime and Punishment: An Economic Approach",
+      "authors": [
+        "Becker, Gary S."
+      ],
+      "author_lastnames": [
+        "Becker"
+      ],
+      "year": 1968,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Political Economy",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "76",
+      "issue": "2",
+      "pages": "169--217",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Becker, Gary S.",
+        "title": "Crime and Punishment: An Economic Approach",
+        "journal": "Journal of Political Economy",
+        "year": "1968",
+        "volume": "76",
+        "number": "2",
+        "pages": "169--217"
+      }
+    },
+    {
+      "ref_id": "ref_0012",
+      "bib_key": "besley2011",
+      "type": "book",
+      "raw": "@book{besley2011,\n  author    = {Besley, Timothy and Persson, Torsten},\n  title     = {Pillars of Prosperity: The Political Economics of Development Clusters},\n  publisher = {Princeton University Press},\n  year      = {2011}\n}",
+      "parse_error": false,
+      "title": "Pillars of Prosperity: The Political Economics of Development Clusters",
+      "authors": [
+        "Besley, Timothy",
+        "Persson, Torsten"
+      ],
+      "author_lastnames": [
+        "Besley",
+        "Persson"
+      ],
+      "year": 2011,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "Princeton University Press",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Besley, Timothy and Persson, Torsten",
+        "title": "Pillars of Prosperity: The Political Economics of Development Clusters",
+        "publisher": "Princeton University Press",
+        "year": "2011"
+      }
+    },
+    {
+      "ref_id": "ref_0013",
+      "bib_key": "blume1984",
+      "type": "article",
+      "raw": "@article{blume1984,\n  author  = {Blume, Lawrence and Rubinfeld, Daniel L. and Shavell, Steven},\n  title   = {The Taking of Land: When Should Compensation Be Paid?},\n  journal = {Quarterly Journal of Economics},\n  year    = {1984},\n  volume  = {99},\n  number  = {1},\n  pages   = {71--92}\n}",
+      "parse_error": false,
+      "title": "The Taking of Land: When Should Compensation Be Paid?",
+      "authors": [
+        "Blume, Lawrence",
+        "Rubinfeld, Daniel L.",
+        "Shavell, Steven"
+      ],
+      "author_lastnames": [
+        "Blume",
+        "Rubinfeld",
+        "Shavell"
+      ],
+      "year": 1984,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Quarterly Journal of Economics",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "99",
+      "issue": "1",
+      "pages": "71--92",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Blume, Lawrence and Rubinfeld, Daniel L. and Shavell, Steven",
+        "title": "The Taking of Land: When Should Compensation Be Paid?",
+        "journal": "Quarterly Journal of Economics",
+        "year": "1984",
+        "volume": "99",
+        "number": "1",
+        "pages": "71--92"
+      }
+    },
+    {
+      "ref_id": "ref_0014",
+      "bib_key": "brueckner2000",
+      "type": "article",
+      "raw": "@article{brueckner2000,\n  author  = {Brueckner, Jan K.},\n  title   = {Urban Sprawl: Diagnosis and Remedies},\n  journal = {International Regional Science Review},\n  year    = {2000},\n  volume  = {23},\n  number  = {2},\n  pages   = {160--171}\n}",
+      "parse_error": false,
+      "title": "Urban Sprawl: Diagnosis and Remedies",
+      "authors": [
+        "Brueckner, Jan K."
+      ],
+      "author_lastnames": [
+        "Brueckner"
+      ],
+      "year": 2000,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "International Regional Science Review",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "23",
+      "issue": "2",
+      "pages": "160--171",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Brueckner, Jan K.",
+        "title": "Urban Sprawl: Diagnosis and Remedies",
+        "journal": "International Regional Science Review",
+        "year": "2000",
+        "volume": "23",
+        "number": "2",
+        "pages": "160--171"
+      }
+    },
+    {
+      "ref_id": "ref_0015",
+      "bib_key": "brynjolfsson2019",
+      "type": "article",
+      "raw": "@article{brynjolfsson2019,\n  author  = {Brynjolfsson, Erik and Collis, Avinash and Eggers, Felix},\n  title   = {Using Massive Online Choice Experiments to Measure Changes in Well-being},\n  journal = {Proceedings of the National Academy of Sciences},\n  year    = {2019},\n  volume  = {116},\n  number  = {15},\n  pages   = {7250--7255}\n}",
+      "parse_error": false,
+      "title": "Using Massive Online Choice Experiments to Measure Changes in Well-being",
+      "authors": [
+        "Brynjolfsson, Erik",
+        "Collis, Avinash",
+        "Eggers, Felix"
+      ],
+      "author_lastnames": [
+        "Brynjolfsson",
+        "Collis",
+        "Eggers"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "116",
+      "issue": "15",
+      "pages": "7250--7255",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Brynjolfsson, Erik and Collis, Avinash and Eggers, Felix",
+        "title": "Using Massive Online Choice Experiments to Measure Changes in Well-being",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "year": "2019",
+        "volume": "116",
+        "number": "15",
+        "pages": "7250--7255"
+      }
+    },
+    {
+      "ref_id": "ref_0016",
+      "bib_key": "buchanan1962",
+      "type": "book",
+      "raw": "@book{buchanan1962,\n  author    = {Buchanan, James M. and Tullock, Gordon},\n  title     = {The Calculus of Consent: Logical Foundations of Constitutional Democracy},\n  publisher = {University of Michigan Press},\n  year      = {1962}\n}",
+      "parse_error": false,
+      "title": "The Calculus of Consent: Logical Foundations of Constitutional Democracy",
+      "authors": [
+        "Buchanan, James M.",
+        "Tullock, Gordon"
+      ],
+      "author_lastnames": [
+        "Buchanan",
+        "Tullock"
+      ],
+      "year": 1962,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "University of Michigan Press",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Buchanan, James M. and Tullock, Gordon",
+        "title": "The Calculus of Consent: Logical Foundations of Constitutional Democracy",
+        "publisher": "University of Michigan Press",
+        "year": "1962"
+      }
+    },
+    {
+      "ref_id": "ref_0017",
+      "bib_key": "card2018",
+      "type": "article",
+      "raw": "@article{card2018,\n  author  = {Card, David and Kluve, Jochen and Weber, Andrea},\n  title   = {What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations},\n  journal = {Journal of the European Economic Association},\n  year    = {2018},\n  volume  = {16},\n  number  = {3},\n  pages   = {894--931}\n}",
+      "parse_error": false,
+      "title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
+      "authors": [
+        "Card, David",
+        "Kluve, Jochen",
+        "Weber, Andrea"
+      ],
+      "author_lastnames": [
+        "Card",
+        "Kluve",
+        "Weber"
+      ],
+      "year": 2018,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of the European Economic Association",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "16",
+      "issue": "3",
+      "pages": "894--931",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Card, David and Kluve, Jochen and Weber, Andrea",
+        "title": "What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations",
+        "journal": "Journal of the European Economic Association",
+        "year": "2018",
+        "volume": "16",
+        "number": "3",
+        "pages": "894--931"
+      }
+    },
+    {
+      "ref_id": "ref_0018",
+      "bib_key": "desmond2016",
+      "type": "book",
+      "raw": "@book{desmond2016,\n  author    = {Desmond, Matthew},\n  title     = {Evicted: Poverty and Profit in the American City},\n  publisher = {Crown},\n  year      = {2016}\n}",
+      "parse_error": false,
+      "title": "Evicted: Poverty and Profit in the American City",
+      "authors": [
+        "Desmond, Matthew"
+      ],
+      "author_lastnames": [
+        "Desmond"
+      ],
+      "year": 2016,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "Crown",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Desmond, Matthew",
+        "title": "Evicted: Poverty and Profit in the American City",
+        "publisher": "Crown",
+        "year": "2016"
+      }
+    },
+    {
+      "ref_id": "ref_0019",
+      "bib_key": "djankov2007",
+      "type": "article",
+      "raw": "@article{djankov2007,\n  author  = {Djankov, Simeon and McLiesh, Caralee and Shleifer, Andrei},\n  title   = {Private Credit in 129 Countries},\n  journal = {Journal of Financial Economics},\n  year    = {2007},\n  volume  = {84},\n  number  = {2},\n  pages   = {299--329}\n}",
+      "parse_error": false,
+      "title": "Private Credit in 129 Countries",
+      "authors": [
+        "Djankov, Simeon",
+        "McLiesh, Caralee",
+        "Shleifer, Andrei"
+      ],
+      "author_lastnames": [
+        "Djankov",
+        "McLiesh",
+        "Shleifer"
+      ],
+      "year": 2007,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Financial Economics",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "84",
+      "issue": "2",
+      "pages": "299--329",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Djankov, Simeon and McLiesh, Caralee and Shleifer, Andrei",
+        "title": "Private Credit in 129 Countries",
+        "journal": "Journal of Financial Economics",
+        "year": "2007",
+        "volume": "84",
+        "number": "2",
+        "pages": "299--329"
+      }
+    },
+    {
+      "ref_id": "ref_0020",
+      "bib_key": "duranton2004",
+      "type": "incollection",
+      "raw": "@incollection{duranton2004,\n  author    = {Duranton, Gilles and Puga, Diego},\n  title     = {Micro-foundations of Urban Agglomeration Economies},\n  booktitle = {Handbook of Regional and Urban Economics},\n  volume    = {4},\n  editor    = {Henderson, J. Vernon and Thisse, Jacques-Fran\\c{c}ois},\n  publisher = {Elsevier},\n  year      = {2004},\n  pages     = {2063--2117}\n}",
+      "parse_error": false,
+      "title": "Micro-foundations of Urban Agglomeration Economies",
+      "authors": [
+        "Duranton, Gilles",
+        "Puga, Diego"
+      ],
+      "author_lastnames": [
+        "Duranton",
+        "Puga"
+      ],
+      "year": 2004,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "Handbook of Regional and Urban Economics",
+      "publisher": "Elsevier",
+      "address": "",
+      "volume": "4",
+      "issue": "",
+      "pages": "2063--2117",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Duranton, Gilles and Puga, Diego",
+        "title": "Micro-foundations of Urban Agglomeration Economies",
+        "booktitle": "Handbook of Regional and Urban Economics",
+        "volume": "4",
+        "editor": "Henderson, J. Vernon and Thisse, Jacques-Fran\\c{c}ois",
+        "publisher": "Elsevier",
+        "year": "2004",
+        "pages": "2063--2117"
+      }
+    },
+    {
+      "ref_id": "ref_0021",
+      "bib_key": "finan2017",
+      "type": "incollection",
+      "raw": "@incollection{finan2017,\n  author    = {Finan, Frederico and Olken, Benjamin A. and Pande, Rohini},\n  title     = {The Personnel Economics of the Developing State},\n  booktitle = {Handbook of Economic Field Experiments},\n  volume    = {2},\n  publisher = {Elsevier},\n  year      = {2017},\n  pages     = {467--514}\n}",
+      "parse_error": false,
+      "title": "The Personnel Economics of the Developing State",
+      "authors": [
+        "Finan, Frederico",
+        "Olken, Benjamin A.",
+        "Pande, Rohini"
+      ],
+      "author_lastnames": [
+        "Finan",
+        "Olken",
+        "Pande"
+      ],
+      "year": 2017,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "Handbook of Economic Field Experiments",
+      "publisher": "Elsevier",
+      "address": "",
+      "volume": "2",
+      "issue": "",
+      "pages": "467--514",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Finan, Frederico and Olken, Benjamin A. and Pande, Rohini",
+        "title": "The Personnel Economics of the Developing State",
+        "booktitle": "Handbook of Economic Field Experiments",
+        "volume": "2",
+        "publisher": "Elsevier",
+        "year": "2017",
+        "pages": "467--514"
+      }
+    },
+    {
+      "ref_id": "ref_0022",
+      "bib_key": "glaeser2018",
+      "type": "article",
+      "raw": "@article{glaeser2018,\n  author  = {Glaeser, Edward and Gyourko, Joseph},\n  title   = {The Economic Implications of Housing Supply},\n  journal = {Journal of Economic Perspectives},\n  year    = {2018},\n  volume  = {32},\n  number  = {1},\n  pages   = {3--30}\n}",
+      "parse_error": false,
+      "title": "The Economic Implications of Housing Supply",
+      "authors": [
+        "Glaeser, Edward",
+        "Gyourko, Joseph"
+      ],
+      "author_lastnames": [
+        "Glaeser",
+        "Gyourko"
+      ],
+      "year": 2018,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Economic Perspectives",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "32",
+      "issue": "1",
+      "pages": "3--30",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Glaeser, Edward and Gyourko, Joseph",
+        "title": "The Economic Implications of Housing Supply",
+        "journal": "Journal of Economic Perspectives",
+        "year": "2018",
+        "volume": "32",
+        "number": "1",
+        "pages": "3--30"
+      }
+    },
+    {
+      "ref_id": "ref_0023",
+      "bib_key": "hayek1945",
+      "type": "article",
+      "raw": "@article{hayek1945,\n  author  = {Hayek, Friedrich A.},\n  title   = {The Use of Knowledge in Society},\n  journal = {American Economic Review},\n  year    = {1945},\n  volume  = {35},\n  number  = {4},\n  pages   = {519--530}\n}",
+      "parse_error": false,
+      "title": "The Use of Knowledge in Society",
+      "authors": [
+        "Hayek, Friedrich A."
+      ],
+      "author_lastnames": [
+        "Hayek"
+      ],
+      "year": 1945,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "American Economic Review",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "35",
+      "issue": "4",
+      "pages": "519--530",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Hayek, Friedrich A.",
+        "title": "The Use of Knowledge in Society",
+        "journal": "American Economic Review",
+        "year": "1945",
+        "volume": "35",
+        "number": "4",
+        "pages": "519--530"
+      }
+    },
+    {
+      "ref_id": "ref_0024",
+      "bib_key": "kain1968",
+      "type": "article",
+      "raw": "@article{kain1968,\n  author  = {Kain, John F.},\n  title   = {Housing Segregation, Negro Employment, and Metropolitan Decentralization},\n  journal = {Quarterly Journal of Economics},\n  year    = {1968},\n  volume  = {82},\n  number  = {2},\n  pages   = {175--197}\n}",
+      "parse_error": false,
+      "title": "Housing Segregation, Negro Employment, and Metropolitan Decentralization",
+      "authors": [
+        "Kain, John F."
+      ],
+      "author_lastnames": [
+        "Kain"
+      ],
+      "year": 1968,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Quarterly Journal of Economics",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "82",
+      "issue": "2",
+      "pages": "175--197",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kain, John F.",
+        "title": "Housing Segregation, Negro Employment, and Metropolitan Decentralization",
+        "journal": "Quarterly Journal of Economics",
+        "year": "1968",
+        "volume": "82",
+        "number": "2",
+        "pages": "175--197"
+      }
+    },
+    {
+      "ref_id": "ref_0025",
+      "bib_key": "laporta1998",
+      "type": "article",
+      "raw": "@article{laporta1998,\n  author  = {La Porta, Rafael and Lopez-de-Silanes, Florencio and Shleifer, Andrei and Vishny, Robert W.},\n  title   = {Law and Finance},\n  journal = {Journal of Political Economy},\n  year    = {1998},\n  volume  = {106},\n  number  = {6},\n  pages   = {1113--1155}\n}",
+      "parse_error": false,
+      "title": "Law and Finance",
+      "authors": [
+        "La Porta, Rafael",
+        "Lopez-de-Silanes, Florencio",
+        "Shleifer, Andrei",
+        "Vishny, Robert W."
+      ],
+      "author_lastnames": [
+        "La Porta",
+        "Lopez-de-Silanes",
+        "Shleifer",
+        "Vishny"
+      ],
+      "year": 1998,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Journal of Political Economy",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "106",
+      "issue": "6",
+      "pages": "1113--1155",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "La Porta, Rafael and Lopez-de-Silanes, Florencio and Shleifer, Andrei and Vishny, Robert W.",
+        "title": "Law and Finance",
+        "journal": "Journal of Political Economy",
+        "year": "1998",
+        "volume": "106",
+        "number": "6",
+        "pages": "1113--1155"
+      }
+    },
+    {
+      "ref_id": "ref_0026",
+      "bib_key": "nagin2013",
+      "type": "article",
+      "raw": "@article{nagin2013,\n  author  = {Nagin, Daniel S.},\n  title   = {Deterrence in the Twenty-First Century: A Review of the Evidence},\n  journal = {Crime and Justice},\n  year    = {2013},\n  volume  = {42},\n  number  = {1},\n  pages   = {199--263}\n}",
+      "parse_error": false,
+      "title": "Deterrence in the Twenty-First Century: A Review of the Evidence",
+      "authors": [
+        "Nagin, Daniel S."
+      ],
+      "author_lastnames": [
+        "Nagin"
+      ],
+      "year": 2013,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "Crime and Justice",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "42",
+      "issue": "1",
+      "pages": "199--263",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Nagin, Daniel S.",
+        "title": "Deterrence in the Twenty-First Century: A Review of the Evidence",
+        "journal": "Crime and Justice",
+        "year": "2013",
+        "volume": "42",
+        "number": "1",
+        "pages": "199--263"
+      }
+    },
+    {
+      "ref_id": "ref_0027",
+      "bib_key": "oates1972",
+      "type": "book",
+      "raw": "@book{oates1972,\n  author    = {Oates, Wallace E.},\n  title     = {Fiscal Federalism},\n  publisher = {Harcourt Brace Jovanovich},\n  year      = {1972}\n}",
+      "parse_error": false,
+      "title": "Fiscal Federalism",
+      "authors": [
+        "Oates, Wallace E."
+      ],
+      "author_lastnames": [
+        "Oates"
+      ],
+      "year": 1972,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "Harcourt Brace Jovanovich",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Oates, Wallace E.",
+        "title": "Fiscal Federalism",
+        "publisher": "Harcourt Brace Jovanovich",
+        "year": "1972"
+      }
+    },
+    {
+      "ref_id": "ref_0028",
+      "bib_key": "shavell1986",
+      "type": "article",
+      "raw": "@article{shavell1986,\n  author  = {Shavell, Steven},\n  title   = {The Judgment Proof Problem},\n  journal = {International Review of Law and Economics},\n  year    = {1986},\n  volume  = {6},\n  number  = {1},\n  pages   = {45--58}\n}",
+      "parse_error": false,
+      "title": "The Judgment Proof Problem",
+      "authors": [
+        "Shavell, Steven"
+      ],
+      "author_lastnames": [
+        "Shavell"
+      ],
+      "year": 1986,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "International Review of Law and Economics",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "6",
+      "issue": "1",
+      "pages": "45--58",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Shavell, Steven",
+        "title": "The Judgment Proof Problem",
+        "journal": "International Review of Law and Economics",
+        "year": "1986",
+        "volume": "6",
+        "number": "1",
+        "pages": "45--58"
+      }
+    },
+    {
+      "ref_id": "ref_0029",
+      "bib_key": "bluemoonlight2012",
+      "type": "misc",
+      "raw": "@misc{bluemoonlight2012,\n  author = {{Constitutional Court of South Africa}},\n  title  = {City of Johannesburg Metropolitan Municipality v Blue Moonlight Properties 39 (Pty) Ltd 2012 (2) SA 104 (CC)},\n  year   = {2012}\n}",
+      "parse_error": false,
+      "title": "City of Johannesburg Metropolitan Municipality v Blue Moonlight Properties 39 (Pty) Ltd 2012 (2) SA 104 (CC)",
+      "authors": [
+        "Constitutional Court of South Africa"
+      ],
+      "author_lastnames": [
+        "Africa"
+      ],
+      "year": 2012,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "{Constitutional Court of South Africa}",
+        "title": "City of Johannesburg Metropolitan Municipality v Blue Moonlight Properties 39 (Pty) Ltd 2012 (2) SA 104 (CC)",
+        "year": "2012"
+      }
+    },
+    {
+      "ref_id": "ref_0030",
+      "bib_key": "grootboom2001",
+      "type": "misc",
+      "raw": "@misc{grootboom2001,\n  author = {{Constitutional Court of South Africa}},\n  title  = {Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)},\n  year   = {2001}\n}",
+      "parse_error": false,
+      "title": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)",
+      "authors": [
+        "Constitutional Court of South Africa"
+      ],
+      "author_lastnames": [
+        "Africa"
+      ],
+      "year": 2001,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "{Constitutional Court of South Africa}",
+        "title": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)",
+        "year": "2001"
+      }
+    },
+    {
+      "ref_id": "ref_0031",
+      "bib_key": "fourie2026dismal",
+      "type": "unpublished",
+      "raw": "@unpublished{fourie2026dismal,\n  author = {Fourie, Johan},\n  title  = {The Dismal State of the Dismal Science in {South Africa}},\n  note   = {Working paper},\n  year   = {2026}\n}",
+      "parse_error": false,
+      "title": "The Dismal State of the Dismal Science in South Africa",
+      "authors": [
+        "Fourie, Johan"
+      ],
+      "author_lastnames": [
+        "Fourie"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Fourie, Johan",
+        "title": "The Dismal State of the Dismal Science in {South Africa}",
+        "note": "Working paper",
+        "year": "2026"
+      }
+    },
+    {
+      "ref_id": "ref_0032",
+      "bib_key": "dpme2015seias",
+      "type": "techreport",
+      "raw": "@techreport{dpme2015seias,\n  author      = {{Department of Planning, Monitoring and Evaluation}},\n  title       = {Socio-Economic Impact Assessment System (SEIAS): Guidelines},\n  institution = {Republic of South Africa},\n  year        = {2015}\n}",
+      "parse_error": false,
+      "title": "Socio-Economic Impact Assessment System (SEIAS): Guidelines",
+      "authors": [
+        "Department of Planning, Monitoring",
+        "Evaluation"
+      ],
+      "author_lastnames": [
+        "Department of Planning",
+        "Evaluation"
+      ],
+      "year": 2015,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "{Department of Planning, Monitoring and Evaluation}",
+        "title": "Socio-Economic Impact Assessment System (SEIAS): Guidelines",
+        "institution": "Republic of South Africa",
+        "year": "2015"
+      }
+    },
+    {
+      "ref_id": "ref_0033",
+      "bib_key": "flagcite001",
+      "type": "misc",
+      "raw": "@misc{flagcite001,\n  author = {Andrews, M., Pritchett, L. & Woolcock, M},\n  year = {2017},\n  title = {Andrews, M., Pritchett, L. & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Andrews, M., Pritchett, L. & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",
+      "authors": [
+        "Andrews, M., Pritchett, L. & Woolcock, M"
+      ],
+      "author_lastnames": [
+        "Andrews"
+      ],
+      "year": 2017,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Andrews, M., Pritchett, L. & Woolcock, M",
+        "year": "2017",
+        "title": "Andrews, M., Pritchett, L. & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0034",
+      "bib_key": "flagcite002",
+      "type": "misc",
+      "raw": "@misc{flagcite002,\n  author = {OECD},\n  year = {2021},\n  title = {OECD (2021), 'OECD Regulatory Policy Outlook 2021', OECD Publishing.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "OECD (2021), 'OECD Regulatory Policy Outlook 2021', OECD Publishing.",
+      "authors": [
+        "OECD"
+      ],
+      "author_lastnames": [
+        "OECD"
+      ],
+      "year": 2021,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "OECD",
+        "year": "2021",
+        "title": "OECD (2021), 'OECD Regulatory Policy Outlook 2021', OECD Publishing.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0035",
+      "bib_key": "flagcite003",
+      "type": "misc",
+      "raw": "@misc{flagcite003,\n  author = {Rodrik, D},\n  year = {2004},\n  title = {Rodrik, D. (2004). 'Industrial Policy for the Twenty-First Century.' Harvard Kennedy School Faculty Research Working Paper RWP04-047.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Rodrik, D. (2004). 'Industrial Policy for the Twenty-First Century.' Harvard Kennedy School Faculty Research Working Paper RWP04-047.",
+      "authors": [
+        "Rodrik, D"
+      ],
+      "author_lastnames": [
+        "Rodrik"
+      ],
+      "year": 2004,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Rodrik, D",
+        "year": "2004",
+        "title": "Rodrik, D. (2004). 'Industrial Policy for the Twenty-First Century.' Harvard Kennedy School Faculty Research Working Paper RWP04-047.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0036",
+      "bib_key": "flagcite004",
+      "type": "misc",
+      "raw": "@misc{flagcite004,\n  author = {Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J},\n  year = {2019},\n  title = {Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J. (2019). 'Some Causal Effects of an Industrial Policy.' American Economic Review, 109(1), 48-85.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J. (2019). 'Some Causal Effects of an Industrial Policy.' American Economic Review, 109(1), 48-85.",
+      "authors": [
+        "Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J"
+      ],
+      "author_lastnames": [
+        "Criscuolo"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J",
+        "year": "2019",
+        "title": "Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J. (2019). 'Some Causal Effects of an Industrial Policy.' American Economic Review, 109(1), 48-85.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0037",
+      "bib_key": "flagcite005",
+      "type": "misc",
+      "raw": "@misc{flagcite005,\n  author = {OECD},\n  year = {2020},\n  title = {OECD (2020), 'The Effects of R&D Tax Incentives and Their Role in the Innovation Policy Mix,' OECD Science, Technology and Industry Policy Papers No. 92.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "OECD (2020), 'The Effects of R&D Tax Incentives and Their Role in the Innovation Policy Mix,' OECD Science, Technology and Industry Policy Papers No. 92.",
+      "authors": [
+        "OECD"
+      ],
+      "author_lastnames": [
+        "OECD"
+      ],
+      "year": 2020,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "OECD",
+        "year": "2020",
+        "title": "OECD (2020), 'The Effects of R&D Tax Incentives and Their Role in the Innovation Policy Mix,' OECD Science, Technology and Industry Policy Papers No. 92.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0038",
+      "bib_key": "flagcite006",
+      "type": "misc",
+      "raw": "@misc{flagcite006,\n  author = {Bloom, N., Van Reenen, J., & Williams, H},\n  year = {2019},\n  title = {Bloom, N., Van Reenen, J., & Williams, H. (2019). 'A Toolkit of Policies to Promote Innovation.' Journal of Economic Perspectives, 33(3), 163-184.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Bloom, N., Van Reenen, J., & Williams, H. (2019). 'A Toolkit of Policies to Promote Innovation.' Journal of Economic Perspectives, 33(3), 163-184.",
+      "authors": [
+        "Bloom, N., Van Reenen, J., & Williams, H"
+      ],
+      "author_lastnames": [
+        "Bloom"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Bloom, N., Van Reenen, J., & Williams, H",
+        "year": "2019",
+        "title": "Bloom, N., Van Reenen, J., & Williams, H. (2019). 'A Toolkit of Policies to Promote Innovation.' Journal of Economic Perspectives, 33(3), 163-184.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0039",
+      "bib_key": "flagcite007",
+      "type": "misc",
+      "raw": "@misc{flagcite007,\n  author = {Cirera, X., & Maloney, W. F},\n  year = {2017},\n  title = {Cirera, X., & Maloney, W. F. (2017). The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up. World Bank.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Cirera, X., & Maloney, W. F. (2017). The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up. World Bank.",
+      "authors": [
+        "Cirera, X., & Maloney, W. F"
+      ],
+      "author_lastnames": [
+        "Cirera"
+      ],
+      "year": 2017,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Cirera, X., & Maloney, W. F",
+        "year": "2017",
+        "title": "Cirera, X., & Maloney, W. F. (2017). The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up. World Bank.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0040",
+      "bib_key": "flagcite008",
+      "type": "misc",
+      "raw": "@misc{flagcite008,\n  author = {International Energy Agency},\n  year = {2024},\n  title = {International Energy Agency (2024), 'Electricity 2024: Analysis and forecast to 2026', Chapter on data centres and AI electricity demand.},\n  note = {Citation attached to LLM review flag(s) ai_policy_2026:9. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "International Energy Agency (2024), 'Electricity 2024: Analysis and forecast to 2026', Chapter on data centres and AI electricity demand.",
+      "authors": [
+        "International Energy Agency"
+      ],
+      "author_lastnames": [
+        "Agency"
+      ],
+      "year": 2024,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "International Energy Agency",
+        "year": "2024",
+        "title": "International Energy Agency (2024), 'Electricity 2024: Analysis and forecast to 2026', Chapter on data centres and AI electricity demand.",
+        "note": "Citation attached to LLM review flag(s) ai_policy_2026:9. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0041",
+      "bib_key": "flagcite009",
+      "type": "misc",
+      "raw": "@misc{flagcite009,\n  author = {Black, S},\n  year = {1999},\n  title = {Black, S. (1999), 'Do Better Schools Matter? Parental Valuation of Elementary Education', Quarterly Journal of Economics 114(2):577–599.},\n  note = {Citation attached to LLM review flag(s) bela_admissions_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Black, S. (1999), 'Do Better Schools Matter? Parental Valuation of Elementary Education', Quarterly Journal of Economics 114(2):577–599.",
+      "authors": [
+        "Black, S"
+      ],
+      "author_lastnames": [
+        "Black"
+      ],
+      "year": 1999,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Black, S",
+        "year": "1999",
+        "title": "Black, S. (1999), 'Do Better Schools Matter? Parental Valuation of Elementary Education', Quarterly Journal of Economics 114(2):577–599.",
+        "note": "Citation attached to LLM review flag(s) bela_admissions_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0042",
+      "bib_key": "flagcite010",
+      "type": "misc",
+      "raw": "@misc{flagcite010,\n  author = {Burgess, Greaves, Vignoles & Wilson},\n  year = {2015},\n  title = {Burgess, Greaves, Vignoles & Wilson (2015), 'What Parents Want: School Preferences and School Choice', The Economic Journal 125(587):1262-1289},\n  note = {Citation attached to LLM review flag(s) bela_admissions_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Burgess, Greaves, Vignoles & Wilson (2015), 'What Parents Want: School Preferences and School Choice', The Economic Journal 125(587):1262-1289",
+      "authors": [
+        "Burgess, Greaves, Vignoles & Wilson"
+      ],
+      "author_lastnames": [
+        "Burgess"
+      ],
+      "year": 2015,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Burgess, Greaves, Vignoles & Wilson",
+        "year": "2015",
+        "title": "Burgess, Greaves, Vignoles & Wilson (2015), 'What Parents Want: School Preferences and School Choice', The Economic Journal 125(587):1262-1289",
+        "note": "Citation attached to LLM review flag(s) bela_admissions_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0043",
+      "bib_key": "flagcite011",
+      "type": "misc",
+      "raw": "@misc{flagcite011,\n  author = {Bayer, P., Ferreira, F., & McMillan, R},\n  year = {2007},\n  title = {Bayer, P., Ferreira, F., & McMillan, R. (2007), 'A Unified Framework for Measuring Preferences for Schools and Neighborhoods', Journal of Political Economy 115(4):588-638.},\n  note = {Citation attached to LLM review flag(s) bela_admissions_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Bayer, P., Ferreira, F., & McMillan, R. (2007), 'A Unified Framework for Measuring Preferences for Schools and Neighborhoods', Journal of Political Economy 115(4):588-638.",
+      "authors": [
+        "Bayer, P., Ferreira, F., & McMillan, R"
+      ],
+      "author_lastnames": [
+        "Bayer"
+      ],
+      "year": 2007,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Bayer, P., Ferreira, F., & McMillan, R",
+        "year": "2007",
+        "title": "Bayer, P., Ferreira, F., & McMillan, R. (2007), 'A Unified Framework for Measuring Preferences for Schools and Neighborhoods', Journal of Political Economy 115(4):588-638.",
+        "note": "Citation attached to LLM review flag(s) bela_admissions_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0044",
+      "bib_key": "flagcite012",
+      "type": "misc",
+      "raw": "@misc{flagcite012,\n  author = {Organisation for Economic Co-operation and Development},\n  year = {2013},\n  title = {Organisation for Economic Co-operation and Development (2013), 'The fiscal impact of immigration in OECD countries', International Migration Outlook 2013, Chapter 3.},\n  note = {Citation attached to LLM review flag(s) bela_admissions_2025:7. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Organisation for Economic Co-operation and Development (2013), 'The fiscal impact of immigration in OECD countries', International Migration Outlook 2013, Chapter 3.",
+      "authors": [
+        "Organisation for Economic Co-operation",
+        "Development"
+      ],
+      "author_lastnames": [
+        "Co-operation",
+        "Development"
+      ],
+      "year": 2013,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Organisation for Economic Co-operation and Development",
+        "year": "2013",
+        "title": "Organisation for Economic Co-operation and Development (2013), 'The fiscal impact of immigration in OECD countries', International Migration Outlook 2013, Chapter 3.",
+        "note": "Citation attached to LLM review flag(s) bela_admissions_2025:7. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0045",
+      "bib_key": "flagcite013",
+      "type": "misc",
+      "raw": "@misc{flagcite013,\n  author = {},\n  year = {},\n  title = {Western Cape Forum for Intellectual Disability v Government of the Republic of South Africa 2011 (5) SA 87 (WCC).},\n  note = {Citation attached to LLM review flag(s) bela_admissions_2025:10. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Western Cape Forum for Intellectual Disability v Government of the Republic of South Africa 2011 (5) SA 87 (WCC).",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "Western Cape Forum for Intellectual Disability v Government of the Republic of South Africa 2011 (5) SA 87 (WCC).",
+        "note": "Citation attached to LLM review flag(s) bela_admissions_2025:10. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0046",
+      "bib_key": "flagcite014",
+      "type": "misc",
+      "raw": "@misc{flagcite014,\n  author = {Stigler, G},\n  year = {1971},\n  title = {Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).},\n  note = {Citation attached to LLM review flag(s) business_licensing_2025:3; capital_flow_2026:8; small_vessel_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+      "authors": [
+        "Stigler, G"
+      ],
+      "author_lastnames": [
+        "Stigler"
+      ],
+      "year": 1971,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Stigler, G",
+        "year": "1971",
+        "title": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+        "note": "Citation attached to LLM review flag(s) business_licensing_2025:3; capital_flow_2026:8; small_vessel_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0047",
+      "bib_key": "flagcite015",
+      "type": "misc",
+      "raw": "@misc{flagcite015,\n  author = {Kleiner, M. and Krueger, A},\n  year = {2013},\n  title = {Kleiner, M. and Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).},\n  note = {Citation attached to LLM review flag(s) business_licensing_2025:3; small_vessel_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kleiner, M. and Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).",
+      "authors": [
+        "Kleiner, M.",
+        "Krueger, A"
+      ],
+      "author_lastnames": [
+        "Kleiner",
+        "Krueger"
+      ],
+      "year": 2013,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kleiner, M. and Krueger, A",
+        "year": "2013",
+        "title": "Kleiner, M. and Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).",
+        "note": "Citation attached to LLM review flag(s) business_licensing_2025:3; small_vessel_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0048",
+      "bib_key": "flagcite016",
+      "type": "misc",
+      "raw": "@misc{flagcite016,\n  author = {Djankov, La Porta, Lopez-de-Silanes and Shleifer},\n  year = {2002},\n  title = {Djankov, La Porta, Lopez-de-Silanes and Shleifer (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).},\n  note = {Citation attached to LLM review flag(s) business_licensing_2025:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Djankov, La Porta, Lopez-de-Silanes and Shleifer (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+      "authors": [
+        "Djankov, La Porta, Lopez-de-Silanes",
+        "Shleifer"
+      ],
+      "author_lastnames": [
+        "Djankov",
+        "Shleifer"
+      ],
+      "year": 2002,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Djankov, La Porta, Lopez-de-Silanes and Shleifer",
+        "year": "2002",
+        "title": "Djankov, La Porta, Lopez-de-Silanes and Shleifer (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+        "note": "Citation attached to LLM review flag(s) business_licensing_2025:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0049",
+      "bib_key": "flagcite017",
+      "type": "misc",
+      "raw": "@misc{flagcite017,\n  author = {Garicano, L., Lelarge, C. and Van Reenen, J},\n  year = {2016},\n  title = {Garicano, L., Lelarge, C. and Van Reenen, J. (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review 106(11).},\n  note = {Citation attached to LLM review flag(s) business_licensing_2025:4; labour_law_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Garicano, L., Lelarge, C. and Van Reenen, J. (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review 106(11).",
+      "authors": [
+        "Garicano, L., Lelarge, C.",
+        "Van Reenen, J"
+      ],
+      "author_lastnames": [
+        "Garicano",
+        "Van Reenen"
+      ],
+      "year": 2016,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Garicano, L., Lelarge, C. and Van Reenen, J",
+        "year": "2016",
+        "title": "Garicano, L., Lelarge, C. and Van Reenen, J. (2016), 'Firm Size Distortions and the Productivity Distribution: Evidence from France', American Economic Review 106(11).",
+        "note": "Citation attached to LLM review flag(s) business_licensing_2025:4; labour_law_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0050",
+      "bib_key": "flagcite018",
+      "type": "misc",
+      "raw": "@misc{flagcite018,\n  author = {Krueger, A},\n  year = {1974},\n  title = {Krueger, A. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3).},\n  note = {Citation attached to LLM review flag(s) business_licensing_2025:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Krueger, A. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3).",
+      "authors": [
+        "Krueger, A"
+      ],
+      "author_lastnames": [
+        "Krueger"
+      ],
+      "year": 1974,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Krueger, A",
+        "year": "1974",
+        "title": "Krueger, A. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3).",
+        "note": "Citation attached to LLM review flag(s) business_licensing_2025:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0051",
+      "bib_key": "flagcite019",
+      "type": "misc",
+      "raw": "@misc{flagcite019,\n  author = {Charman, A., Petersen, L. and Piper, L},\n  year = {2012},\n  title = {Charman, A., Petersen, L. and Piper, L. (2012), 'From local survivalism to foreign entrepreneurship: the transformation of the spaza sector in Delft, Cape Town', Transformation 78.},\n  note = {Citation attached to LLM review flag(s) business_licensing_2025:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Charman, A., Petersen, L. and Piper, L. (2012), 'From local survivalism to foreign entrepreneurship: the transformation of the spaza sector in Delft, Cape Town', Transformation 78.",
+      "authors": [
+        "Charman, A., Petersen, L.",
+        "Piper, L"
+      ],
+      "author_lastnames": [
+        "Charman",
+        "Piper"
+      ],
+      "year": 2012,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Charman, A., Petersen, L. and Piper, L",
+        "year": "2012",
+        "title": "Charman, A., Petersen, L. and Piper, L. (2012), 'From local survivalism to foreign entrepreneurship: the transformation of the spaza sector in Delft, Cape Town', Transformation 78.",
+        "note": "Citation attached to LLM review flag(s) business_licensing_2025:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0052",
+      "bib_key": "flagcite020",
+      "type": "misc",
+      "raw": "@misc{flagcite020,\n  author = {Klein, Michael W},\n  year = {2012},\n  title = {Klein, Michael W. (2012), 'Capital Controls: Gates versus Walls', Brookings Papers on Economic Activity, Fall 2012.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Klein, Michael W. (2012), 'Capital Controls: Gates versus Walls', Brookings Papers on Economic Activity, Fall 2012.",
+      "authors": [
+        "Klein, Michael W"
+      ],
+      "author_lastnames": [
+        "Klein"
+      ],
+      "year": 2012,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Klein, Michael W",
+        "year": "2012",
+        "title": "Klein, Michael W. (2012), 'Capital Controls: Gates versus Walls', Brookings Papers on Economic Activity, Fall 2012.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0053",
+      "bib_key": "flagcite021",
+      "type": "misc",
+      "raw": "@misc{flagcite021,\n  author = {Forbes, Kristin J. and Michael W. Klein},\n  year = {2015},\n  title = {Forbes, Kristin J. and Michael W. Klein (2015), 'Pick Your Poison: The Choices and Consequences of Policy Responses to Crises', IMF Economic Review 63(1).},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Forbes, Kristin J. and Michael W. Klein (2015), 'Pick Your Poison: The Choices and Consequences of Policy Responses to Crises', IMF Economic Review 63(1).",
+      "authors": [
+        "Forbes, Kristin J.",
+        "Michael W. Klein"
+      ],
+      "author_lastnames": [
+        "Forbes",
+        "Klein"
+      ],
+      "year": 2015,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Forbes, Kristin J. and Michael W. Klein",
+        "year": "2015",
+        "title": "Forbes, Kristin J. and Michael W. Klein (2015), 'Pick Your Poison: The Choices and Consequences of Policy Responses to Crises', IMF Economic Review 63(1).",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0054",
+      "bib_key": "flagcite022",
+      "type": "misc",
+      "raw": "@misc{flagcite022,\n  author = {Forbes, Fratzscher and Straub},\n  year = {2015},\n  title = {Forbes, Fratzscher and Straub (2015), 'Capital-flow management measures: What are they good for?', Journal of International Economics 96(S1):S76-S97.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Forbes, Fratzscher and Straub (2015), 'Capital-flow management measures: What are they good for?', Journal of International Economics 96(S1):S76-S97.",
+      "authors": [
+        "Forbes, Fratzscher",
+        "Straub"
+      ],
+      "author_lastnames": [
+        "Forbes",
+        "Straub"
+      ],
+      "year": 2015,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Forbes, Fratzscher and Straub",
+        "year": "2015",
+        "title": "Forbes, Fratzscher and Straub (2015), 'Capital-flow management measures: What are they good for?', Journal of International Economics 96(S1):S76-S97.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0055",
+      "bib_key": "flagcite023",
+      "type": "misc",
+      "raw": "@misc{flagcite023,\n  author = {Calvo},\n  year = {1998},\n  title = {Calvo (1998), 'Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops', Journal of Applied Economics 1(1):35-54.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Calvo (1998), 'Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops', Journal of Applied Economics 1(1):35-54.",
+      "authors": [
+        "Calvo"
+      ],
+      "author_lastnames": [
+        "Calvo"
+      ],
+      "year": 1998,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Calvo",
+        "year": "1998",
+        "title": "Calvo (1998), 'Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops', Journal of Applied Economics 1(1):35-54.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0056",
+      "bib_key": "flagcite024",
+      "type": "misc",
+      "raw": "@misc{flagcite024,\n  author = {Reinhart and Rogoff},\n  year = {2009},\n  title = {Reinhart and Rogoff (2009), 'This Time Is Different: Eight Centuries of Financial Folly', Princeton University Press, chapters on exchange controls and capital flight.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Reinhart and Rogoff (2009), 'This Time Is Different: Eight Centuries of Financial Folly', Princeton University Press, chapters on exchange controls and capital flight.",
+      "authors": [
+        "Reinhart",
+        "Rogoff"
+      ],
+      "author_lastnames": [
+        "Reinhart",
+        "Rogoff"
+      ],
+      "year": 2009,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Reinhart and Rogoff",
+        "year": "2009",
+        "title": "Reinhart and Rogoff (2009), 'This Time Is Different: Eight Centuries of Financial Folly', Princeton University Press, chapters on exchange controls and capital flight.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0057",
+      "bib_key": "flagcite025",
+      "type": "misc",
+      "raw": "@misc{flagcite025,\n  author = {Krueger, A. O},\n  year = {1974},\n  title = {Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291-303.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291-303.",
+      "authors": [
+        "Krueger, A. O"
+      ],
+      "author_lastnames": [
+        "Krueger"
+      ],
+      "year": 1974,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Krueger, A. O",
+        "year": "1974",
+        "title": "Krueger, A. O. (1974). The Political Economy of the Rent-Seeking Society. American Economic Review, 64(3), 291-303.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0058",
+      "bib_key": "flagcite026",
+      "type": "misc",
+      "raw": "@misc{flagcite026,\n  author = {Stigler, G. J},\n  year = {1971},\n  title = {Stigler, G. J. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Stigler, G. J. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",
+      "authors": [
+        "Stigler, G. J"
+      ],
+      "author_lastnames": [
+        "Stigler"
+      ],
+      "year": 1971,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Stigler, G. J",
+        "year": "1971",
+        "title": "Stigler, G. J. (1971). The Theory of Economic Regulation. Bell Journal of Economics and Management Science, 2(1), 3-21.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0059",
+      "bib_key": "flagcite027",
+      "type": "misc",
+      "raw": "@misc{flagcite027,\n  author = {Laffont, J.-J., & Tirole, J},\n  year = {1993},\n  title = {Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.",
+      "authors": [
+        "Laffont, J.-J., & Tirole, J"
+      ],
+      "author_lastnames": [
+        "Laffont"
+      ],
+      "year": 1993,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Laffont, J.-J., & Tirole, J",
+        "year": "1993",
+        "title": "Laffont, J.-J., & Tirole, J. (1993). A Theory of Incentives in Procurement and Regulation. MIT Press.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0060",
+      "bib_key": "flagcite028",
+      "type": "misc",
+      "raw": "@misc{flagcite028,\n  author = {Makowsky, M.D., Stratmann, T. and Tabarrok, A},\n  year = {2019},\n  title = {Makowsky, M.D., Stratmann, T. and Tabarrok, A. (2019), 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement', Journal of Legal Studies 48(1): 189-216.},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:8. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Makowsky, M.D., Stratmann, T. and Tabarrok, A. (2019), 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement', Journal of Legal Studies 48(1): 189-216.",
+      "authors": [
+        "Makowsky, M.D., Stratmann, T.",
+        "Tabarrok, A"
+      ],
+      "author_lastnames": [
+        "Makowsky",
+        "Tabarrok"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Makowsky, M.D., Stratmann, T. and Tabarrok, A",
+        "year": "2019",
+        "title": "Makowsky, M.D., Stratmann, T. and Tabarrok, A. (2019), 'To Serve and Collect: The Fiscal and Racial Determinants of Law Enforcement', Journal of Legal Studies 48(1): 189-216.",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:8. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0061",
+      "bib_key": "flagcite029",
+      "type": "misc",
+      "raw": "@misc{flagcite029,\n  author = {Laffont, J-J. and Tirole, J},\n  year = {1991},\n  title = {Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).},\n  note = {Citation attached to LLM review flag(s) capital_flow_2026:8. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+      "authors": [
+        "Laffont, J-J.",
+        "Tirole, J"
+      ],
+      "author_lastnames": [
+        "Laffont",
+        "Tirole"
+      ],
+      "year": 1991,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Laffont, J-J. and Tirole, J",
+        "year": "1991",
+        "title": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+        "note": "Citation attached to LLM review flag(s) capital_flow_2026:8. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0062",
+      "bib_key": "flagcite030",
+      "type": "misc",
+      "raw": "@misc{flagcite030,\n  author = {Weitzman, M. L},\n  year = {1974},\n  title = {Weitzman, M. L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Weitzman, M. L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).",
+      "authors": [
+        "Weitzman, M. L"
+      ],
+      "author_lastnames": [
+        "Weitzman"
+      ],
+      "year": 1974,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Weitzman, M. L",
+        "year": "1974",
+        "title": "Weitzman, M. L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0063",
+      "bib_key": "flagcite031",
+      "type": "misc",
+      "raw": "@misc{flagcite031,\n  author = {Krueger, A. O},\n  year = {1974},\n  title = {Krueger, A. O. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3): 291-303.},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Krueger, A. O. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3): 291-303.",
+      "authors": [
+        "Krueger, A. O"
+      ],
+      "author_lastnames": [
+        "Krueger"
+      ],
+      "year": 1974,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Krueger, A. O",
+        "year": "1974",
+        "title": "Krueger, A. O. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review 64(3): 291-303.",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0064",
+      "bib_key": "flagcite032",
+      "type": "misc",
+      "raw": "@misc{flagcite032,\n  author = {Kaplow, L},\n  year = {1992},\n  title = {Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3): 557-629.},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3): 557-629.",
+      "authors": [
+        "Kaplow, L"
+      ],
+      "author_lastnames": [
+        "Kaplow"
+      ],
+      "year": 1992,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kaplow, L",
+        "year": "1992",
+        "title": "Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3): 557-629.",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0065",
+      "bib_key": "flagcite033",
+      "type": "misc",
+      "raw": "@misc{flagcite033,\n  author = {Anderson & van Wincoop},\n  year = {2004},\n  title = {Anderson & van Wincoop (2004), 'Trade Costs', Journal of Economic Literature 42(3); and Djankov, Freund & Pham (2010), 'Trading on Time', Review of Economics and Statistics 92(1).},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Anderson & van Wincoop (2004), 'Trade Costs', Journal of Economic Literature 42(3); and Djankov, Freund & Pham (2010), 'Trading on Time', Review of Economics and Statistics 92(1).",
+      "authors": [
+        "Anderson & van Wincoop"
+      ],
+      "author_lastnames": [
+        "Wincoop"
+      ],
+      "year": 2004,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Anderson & van Wincoop",
+        "year": "2004",
+        "title": "Anderson & van Wincoop (2004), 'Trade Costs', Journal of Economic Literature 42(3); and Djankov, Freund & Pham (2010), 'Trading on Time', Review of Economics and Statistics 92(1).",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0066",
+      "bib_key": "flagcite034",
+      "type": "misc",
+      "raw": "@misc{flagcite034,\n  author = {Stigler, G. J},\n  year = {1971},\n  title = {Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+      "authors": [
+        "Stigler, G. J"
+      ],
+      "author_lastnames": [
+        "Stigler"
+      ],
+      "year": 1971,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Stigler, G. J",
+        "year": "1971",
+        "title": "Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0067",
+      "bib_key": "flagcite035",
+      "type": "misc",
+      "raw": "@misc{flagcite035,\n  author = {Olson, M},\n  year = {1965},\n  title = {Olson, M. (1965), The Logic of Collective Action, Harvard University Press.},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Olson, M. (1965), The Logic of Collective Action, Harvard University Press.",
+      "authors": [
+        "Olson, M"
+      ],
+      "author_lastnames": [
+        "Olson"
+      ],
+      "year": 1965,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Olson, M",
+        "year": "1965",
+        "title": "Olson, M. (1965), The Logic of Collective Action, Harvard University Press.",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0068",
+      "bib_key": "flagcite036",
+      "type": "misc",
+      "raw": "@misc{flagcite036,\n  author = {Kydland, F. E., & Prescott, E. C},\n  year = {1977},\n  title = {Kydland, F. E., & Prescott, E. C. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kydland, F. E., & Prescott, E. C. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+      "authors": [
+        "Kydland, F. E., & Prescott, E. C"
+      ],
+      "author_lastnames": [
+        "Kydland"
+      ],
+      "year": 1977,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kydland, F. E., & Prescott, E. C",
+        "year": "1977",
+        "title": "Kydland, F. E., & Prescott, E. C. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0069",
+      "bib_key": "flagcite037",
+      "type": "misc",
+      "raw": "@misc{flagcite037,\n  author = {Baldwin, R.E},\n  year = {1969},\n  title = {Baldwin, R.E. (1969), 'The Case Against Infant-Industry Tariff Protection', Journal of Political Economy 77(3).},\n  note = {Citation attached to LLM review flag(s) chrome_export_2025:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Baldwin, R.E. (1969), 'The Case Against Infant-Industry Tariff Protection', Journal of Political Economy 77(3).",
+      "authors": [
+        "Baldwin, R.E"
+      ],
+      "author_lastnames": [
+        "Baldwin"
+      ],
+      "year": 1969,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Baldwin, R.E",
+        "year": "1969",
+        "title": "Baldwin, R.E. (1969), 'The Case Against Infant-Industry Tariff Protection', Journal of Political Economy 77(3).",
+        "note": "Citation attached to LLM review flag(s) chrome_export_2025:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0070",
+      "bib_key": "flagcite038",
+      "type": "misc",
+      "raw": "@misc{flagcite038,\n  author = {Bettinger, Long, Oreopoulos and Sanbonmatsu},\n  year = {2012},\n  title = {Bettinger, Long, Oreopoulos and Sanbonmatsu (2012), 'The Role of Application Assistance and Information in College Decisions: Results from the H&R Block FAFSA Experiment', Quarterly Journal of Economics 127(3).},\n  note = {Citation attached to LLM review flag(s) energy_data_2026:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Bettinger, Long, Oreopoulos and Sanbonmatsu (2012), 'The Role of Application Assistance and Information in College Decisions: Results from the H&R Block FAFSA Experiment', Quarterly Journal of Economics 127(3).",
+      "authors": [
+        "Bettinger, Long, Oreopoulos",
+        "Sanbonmatsu"
+      ],
+      "author_lastnames": [
+        "Bettinger",
+        "Sanbonmatsu"
+      ],
+      "year": 2012,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Bettinger, Long, Oreopoulos and Sanbonmatsu",
+        "year": "2012",
+        "title": "Bettinger, Long, Oreopoulos and Sanbonmatsu (2012), 'The Role of Application Assistance and Information in College Decisions: Results from the H&R Block FAFSA Experiment', Quarterly Journal of Economics 127(3).",
+        "note": "Citation attached to LLM review flag(s) energy_data_2026:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0071",
+      "bib_key": "flagcite039",
+      "type": "misc",
+      "raw": "@misc{flagcite039,\n  author = {OECD},\n  year = {2012},\n  title = {OECD (2012), Recommendation of the Council on Regulatory Policy and Governance, OECD Publishing.},\n  note = {Citation attached to LLM review flag(s) energy_data_2026:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "OECD (2012), Recommendation of the Council on Regulatory Policy and Governance, OECD Publishing.",
+      "authors": [
+        "OECD"
+      ],
+      "author_lastnames": [
+        "OECD"
+      ],
+      "year": 2012,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "OECD",
+        "year": "2012",
+        "title": "OECD (2012), Recommendation of the Council on Regulatory Policy and Governance, OECD Publishing.",
+        "note": "Citation attached to LLM review flag(s) energy_data_2026:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0072",
+      "bib_key": "flagcite040",
+      "type": "misc",
+      "raw": "@misc{flagcite040,\n  author = {Madrian and Shea},\n  year = {2001},\n  title = {Madrian and Shea (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).},\n  note = {Citation attached to LLM review flag(s) energy_data_2026:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Madrian and Shea (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",
+      "authors": [
+        "Madrian",
+        "Shea"
+      ],
+      "author_lastnames": [
+        "Madrian",
+        "Shea"
+      ],
+      "year": 2001,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Madrian and Shea",
+        "year": "2001",
+        "title": "Madrian and Shea (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",
+        "note": "Citation attached to LLM review flag(s) energy_data_2026:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0073",
+      "bib_key": "flagcite041",
+      "type": "misc",
+      "raw": "@misc{flagcite041,\n  author = {Kleven, H. J},\n  year = {2016},\n  title = {Kleven, H. J. (2016), 'Bunching', Annual Review of Economics, 8, 435–464.},\n  note = {Citation attached to LLM review flag(s) energy_data_2026:8. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kleven, H. J. (2016), 'Bunching', Annual Review of Economics, 8, 435–464.",
+      "authors": [
+        "Kleven, H. J"
+      ],
+      "author_lastnames": [
+        "Kleven"
+      ],
+      "year": 2016,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kleven, H. J",
+        "year": "2016",
+        "title": "Kleven, H. J. (2016), 'Bunching', Annual Review of Economics, 8, 435–464.",
+        "note": "Citation attached to LLM review flag(s) energy_data_2026:8. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0074",
+      "bib_key": "flagcite042",
+      "type": "misc",
+      "raw": "@misc{flagcite042,\n  author = {Naidu, Nyarko and Wang},\n  year = {2016},\n  title = {Naidu, Nyarko and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy 124(6).},\n  note = {Citation attached to LLM review flag(s) immigration_wp_2025:2. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Naidu, Nyarko and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy 124(6).",
+      "authors": [
+        "Naidu, Nyarko",
+        "Wang"
+      ],
+      "author_lastnames": [
+        "Naidu",
+        "Wang"
+      ],
+      "year": 2016,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Naidu, Nyarko and Wang",
+        "year": "2016",
+        "title": "Naidu, Nyarko and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy 124(6).",
+        "note": "Citation attached to LLM review flag(s) immigration_wp_2025:2. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0075",
+      "bib_key": "flagcite043",
+      "type": "misc",
+      "raw": "@misc{flagcite043,\n  author = {Shavell, S},\n  year = {1995},\n  title = {Shavell, S. (1995). 'The Appeals Process as a Means of Error Correction.' Journal of Legal Studies 24(2): 379-426.},\n  note = {Citation attached to LLM review flag(s) immigration_wp_2025:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Shavell, S. (1995). 'The Appeals Process as a Means of Error Correction.' Journal of Legal Studies 24(2): 379-426.",
+      "authors": [
+        "Shavell, S"
+      ],
+      "author_lastnames": [
+        "Shavell"
+      ],
+      "year": 1995,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Shavell, S",
+        "year": "1995",
+        "title": "Shavell, S. (1995). 'The Appeals Process as a Means of Error Correction.' Journal of Legal Studies 24(2): 379-426.",
+        "note": "Citation attached to LLM review flag(s) immigration_wp_2025:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0076",
+      "bib_key": "flagcite044",
+      "type": "misc",
+      "raw": "@misc{flagcite044,\n  author = {Papademetriou, D.G. and Hooper, K},\n  year = {2019},\n  title = {Papademetriou, D.G. and Hooper, K. (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute.},\n  note = {Citation attached to LLM review flag(s) immigration_wp_2025:9. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Papademetriou, D.G. and Hooper, K. (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute.",
+      "authors": [
+        "Papademetriou, D.G.",
+        "Hooper, K"
+      ],
+      "author_lastnames": [
+        "Papademetriou",
+        "Hooper"
+      ],
+      "year": 2019,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Papademetriou, D.G. and Hooper, K",
+        "year": "2019",
+        "title": "Papademetriou, D.G. and Hooper, K. (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute.",
+        "note": "Citation attached to LLM review flag(s) immigration_wp_2025:9. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0077",
+      "bib_key": "flagcite045",
+      "type": "misc",
+      "raw": "@misc{flagcite045,\n  author = {Bourreau, M., Cambini, C., & Hoernig, S},\n  year = {2018},\n  title = {Bourreau, M., Cambini, C., & Hoernig, S. (2018). 'Cooperative investment, access, and uncertainty.' International Journal of Industrial Organization, 56, 78-106.},\n  note = {Citation attached to LLM review flag(s) imt_roadmap_2025:7. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Bourreau, M., Cambini, C., & Hoernig, S. (2018). 'Cooperative investment, access, and uncertainty.' International Journal of Industrial Organization, 56, 78-106.",
+      "authors": [
+        "Bourreau, M., Cambini, C., & Hoernig, S"
+      ],
+      "author_lastnames": [
+        "Bourreau"
+      ],
+      "year": 2018,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Bourreau, M., Cambini, C., & Hoernig, S",
+        "year": "2018",
+        "title": "Bourreau, M., Cambini, C., & Hoernig, S. (2018). 'Cooperative investment, access, and uncertainty.' International Journal of Industrial Organization, 56, 78-106.",
+        "note": "Citation attached to LLM review flag(s) imt_roadmap_2025:7. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0078",
+      "bib_key": "flagcite046",
+      "type": "misc",
+      "raw": "@misc{flagcite046,\n  author = {Grzybowski, L},\n  year = {2005},\n  title = {Grzybowski, L. (2005). 'Regulation of mobile telecommunications markets in Europe: Framework and empirical evidence.' Communications & Strategies, and related work on MVNO entry effects on prices.},\n  note = {Citation attached to LLM review flag(s) imt_roadmap_2025:7. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Grzybowski, L. (2005). 'Regulation of mobile telecommunications markets in Europe: Framework and empirical evidence.' Communications & Strategies, and related work on MVNO entry effects on prices.",
+      "authors": [
+        "Grzybowski, L"
+      ],
+      "author_lastnames": [
+        "Grzybowski"
+      ],
+      "year": 2005,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Grzybowski, L",
+        "year": "2005",
+        "title": "Grzybowski, L. (2005). 'Regulation of mobile telecommunications markets in Europe: Framework and empirical evidence.' Communications & Strategies, and related work on MVNO entry effects on prices.",
+        "note": "Citation attached to LLM review flag(s) imt_roadmap_2025:7. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0079",
+      "bib_key": "flagcite047",
+      "type": "misc",
+      "raw": "@misc{flagcite047,\n  author = {Cramton, P},\n  year = {2002},\n  title = {Cramton, P. (2002). 'Spectrum Auctions,' in Handbook of Telecommunications Economics, Vol. 1, eds. Cave, Majumdar and Vogelsang, Elsevier.},\n  note = {Citation attached to LLM review flag(s) imt_roadmap_2025:19. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Cramton, P. (2002). 'Spectrum Auctions,' in Handbook of Telecommunications Economics, Vol. 1, eds. Cave, Majumdar and Vogelsang, Elsevier.",
+      "authors": [
+        "Cramton, P"
+      ],
+      "author_lastnames": [
+        "Cramton"
+      ],
+      "year": 2002,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Cramton, P",
+        "year": "2002",
+        "title": "Cramton, P. (2002). 'Spectrum Auctions,' in Handbook of Telecommunications Economics, Vol. 1, eds. Cave, Majumdar and Vogelsang, Elsevier.",
+        "note": "Citation attached to LLM review flag(s) imt_roadmap_2025:19. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0080",
+      "bib_key": "flagcite048",
+      "type": "misc",
+      "raw": "@misc{flagcite048,\n  author = {Coase, R.H},\n  year = {1959},\n  title = {Coase, R.H. (1959), 'The Federal Communications Commission', Journal of Law and Economics, 2, 1-40.},\n  note = {Citation attached to LLM review flag(s) imt_roadmap_2025:23. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Coase, R.H. (1959), 'The Federal Communications Commission', Journal of Law and Economics, 2, 1-40.",
+      "authors": [
+        "Coase, R.H"
+      ],
+      "author_lastnames": [
+        "Coase"
+      ],
+      "year": 1959,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Coase, R.H",
+        "year": "1959",
+        "title": "Coase, R.H. (1959), 'The Federal Communications Commission', Journal of Law and Economics, 2, 1-40.",
+        "note": "Citation attached to LLM review flag(s) imt_roadmap_2025:23. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0081",
+      "bib_key": "flagcite049",
+      "type": "misc",
+      "raw": "@misc{flagcite049,\n  author = {},\n  year = {},\n  title = {Memorandum of Objects, clause 3(e) (p. 37): the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial implications of such an amendment.'},\n  note = {Citation attached to LLM review flag(s) labour_law_2025:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Memorandum of Objects, clause 3(e) (p. 37): the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial implications of such an amendment.'",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "Memorandum of Objects, clause 3(e) (p. 37): the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial implications of such an amendment.'",
+        "note": "Citation attached to LLM review flag(s) labour_law_2025:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0082",
+      "bib_key": "flagcite050",
+      "type": "misc",
+      "raw": "@misc{flagcite050,\n  author = {Shavell, S},\n  year = {1987},\n  title = {Shavell, S. (1987), Economic Analysis of Accident Law, Harvard University Press.},\n  note = {Citation attached to LLM review flag(s) labour_law_2025:6. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Shavell, S. (1987), Economic Analysis of Accident Law, Harvard University Press.",
+      "authors": [
+        "Shavell, S"
+      ],
+      "author_lastnames": [
+        "Shavell"
+      ],
+      "year": 1987,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Shavell, S",
+        "year": "1987",
+        "title": "Shavell, S. (1987), Economic Analysis of Accident Law, Harvard University Press.",
+        "note": "Citation attached to LLM review flag(s) labour_law_2025:6. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0083",
+      "bib_key": "flagcite051",
+      "type": "misc",
+      "raw": "@misc{flagcite051,\n  author = {Field, E},\n  year = {2005},\n  title = {Field, E. (2005), 'Property Rights and Investment in Urban Slums', Journal of the European Economic Association 3(2-3): 279-290.},\n  note = {Citation attached to LLM review flag(s) ndc_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Field, E. (2005), 'Property Rights and Investment in Urban Slums', Journal of the European Economic Association 3(2-3): 279-290.",
+      "authors": [
+        "Field, E"
+      ],
+      "author_lastnames": [
+        "Field"
+      ],
+      "year": 2005,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Field, E",
+        "year": "2005",
+        "title": "Field, E. (2005), 'Property Rights and Investment in Urban Slums', Journal of the European Economic Association 3(2-3): 279-290.",
+        "note": "Citation attached to LLM review flag(s) ndc_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0084",
+      "bib_key": "flagcite052",
+      "type": "misc",
+      "raw": "@misc{flagcite052,\n  author = {},\n  year = {},\n  title = {World Bank (annual), 'State and Trends of Carbon Pricing'},\n  note = {Citation attached to LLM review flag(s) ndc_2025:9. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "World Bank (annual), 'State and Trends of Carbon Pricing'",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "World Bank (annual), 'State and Trends of Carbon Pricing'",
+        "note": "Citation attached to LLM review flag(s) ndc_2025:9. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0085",
+      "bib_key": "flagcite053",
+      "type": "misc",
+      "raw": "@misc{flagcite053,\n  author = {},\n  year = {},\n  title = {Financial and Fiscal Commission (South Africa), Submissions on the Division of Revenue (annual, e.g. 2019/20 and 2021/22), on unfunded and underfunded mandates at local government level.},\n  note = {Citation attached to LLM review flag(s) ndc_2025:11. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Financial and Fiscal Commission (South Africa), Submissions on the Division of Revenue (annual, e.g. 2019/20 and 2021/22), on unfunded and underfunded mandates at local government level.",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "Financial and Fiscal Commission (South Africa), Submissions on the Division of Revenue (annual, e.g. 2019/20 and 2021/22), on unfunded and underfunded mandates at local government level.",
+        "note": "Citation attached to LLM review flag(s) ndc_2025:11. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0086",
+      "bib_key": "flagcite054",
+      "type": "misc",
+      "raw": "@misc{flagcite054,\n  author = {Oates, W.E},\n  year = {1999},\n  title = {Oates, W.E. (1999), 'An Essay on Fiscal Federalism', Journal of Economic Literature 37(3): 1120-1149.},\n  note = {Citation attached to LLM review flag(s) ndc_2025:11. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Oates, W.E. (1999), 'An Essay on Fiscal Federalism', Journal of Economic Literature 37(3): 1120-1149.",
+      "authors": [
+        "Oates, W.E"
+      ],
+      "author_lastnames": [
+        "Oates"
+      ],
+      "year": 1999,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Oates, W.E",
+        "year": "1999",
+        "title": "Oates, W.E. (1999), 'An Essay on Fiscal Federalism', Journal of Economic Literature 37(3): 1120-1149.",
+        "note": "Citation attached to LLM review flag(s) ndc_2025:11. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0087",
+      "bib_key": "flagcite055",
+      "type": "misc",
+      "raw": "@misc{flagcite055,\n  author = {Chalkidou, K., Glassman, A., et al},\n  year = {2016},\n  title = {Chalkidou, K., Glassman, A., et al. (2016), 'Priority-setting for achieving universal health coverage', Bulletin of the World Health Organization 94(6).},\n  note = {Citation attached to LLM review flag(s) nhi_governance_2025:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Chalkidou, K., Glassman, A., et al. (2016), 'Priority-setting for achieving universal health coverage', Bulletin of the World Health Organization 94(6).",
+      "authors": [
+        "Chalkidou, K., Glassman, A., et al"
+      ],
+      "author_lastnames": [
+        "Chalkidou"
+      ],
+      "year": 2016,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Chalkidou, K., Glassman, A., et al",
+        "year": "2016",
+        "title": "Chalkidou, K., Glassman, A., et al. (2016), 'Priority-setting for achieving universal health coverage', Bulletin of the World Health Organization 94(6).",
+        "note": "Citation attached to LLM review flag(s) nhi_governance_2025:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0088",
+      "bib_key": "flagcite056",
+      "type": "misc",
+      "raw": "@misc{flagcite056,\n  author = {Cullis, J.G., Jones, P.R. and Propper, C},\n  year = {2000},\n  title = {Cullis, J.G., Jones, P.R. and Propper, C. (2000), 'Waiting Lists and Medical Treatment: Analysis and Policies', in Culyer and Newhouse (eds.), Handbook of Health Economics, Vol. 1B, Elsevier, ch. 23.},\n  note = {Citation attached to LLM review flag(s) nhi_governance_2025:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Cullis, J.G., Jones, P.R. and Propper, C. (2000), 'Waiting Lists and Medical Treatment: Analysis and Policies', in Culyer and Newhouse (eds.), Handbook of Health Economics, Vol. 1B, Elsevier, ch. 23.",
+      "authors": [
+        "Cullis, J.G., Jones, P.R.",
+        "Propper, C"
+      ],
+      "author_lastnames": [
+        "Cullis",
+        "Propper"
+      ],
+      "year": 2000,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Cullis, J.G., Jones, P.R. and Propper, C",
+        "year": "2000",
+        "title": "Cullis, J.G., Jones, P.R. and Propper, C. (2000), 'Waiting Lists and Medical Treatment: Analysis and Policies', in Culyer and Newhouse (eds.), Handbook of Health Economics, Vol. 1B, Elsevier, ch. 23.",
+        "note": "Citation attached to LLM review flag(s) nhi_governance_2025:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0089",
+      "bib_key": "flagcite057",
+      "type": "misc",
+      "raw": "@misc{flagcite057,\n  author = {Ronconi, L},\n  year = {2010},\n  title = {Ronconi, L. (2010), 'Enforcement and Compliance with Labor Regulations in Argentina', Industrial and Labor Relations Review, 63(4).},\n  note = {Citation attached to LLM review flag(s) performers_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Ronconi, L. (2010), 'Enforcement and Compliance with Labor Regulations in Argentina', Industrial and Labor Relations Review, 63(4).",
+      "authors": [
+        "Ronconi, L"
+      ],
+      "author_lastnames": [
+        "Ronconi"
+      ],
+      "year": 2010,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Ronconi, L",
+        "year": "2010",
+        "title": "Ronconi, L. (2010), 'Enforcement and Compliance with Labor Regulations in Argentina', Industrial and Labor Relations Review, 63(4).",
+        "note": "Citation attached to LLM review flag(s) performers_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0090",
+      "bib_key": "flagcite058",
+      "type": "misc",
+      "raw": "@misc{flagcite058,\n  author = {Kleven, H., & Waseem, M},\n  year = {2013},\n  title = {Kleven, H., & Waseem, M. (2013). 'Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan.' Quarterly Journal of Economics, 128(2).},\n  note = {Citation attached to LLM review flag(s) performers_2026:8. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kleven, H., & Waseem, M. (2013). 'Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan.' Quarterly Journal of Economics, 128(2).",
+      "authors": [
+        "Kleven, H., & Waseem, M"
+      ],
+      "author_lastnames": [
+        "Kleven"
+      ],
+      "year": 2013,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kleven, H., & Waseem, M",
+        "year": "2013",
+        "title": "Kleven, H., & Waseem, M. (2013). 'Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan.' Quarterly Journal of Economics, 128(2).",
+        "note": "Citation attached to LLM review flag(s) performers_2026:8. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0091",
+      "bib_key": "flagcite059",
+      "type": "misc",
+      "raw": "@misc{flagcite059,\n  author = {Autor, D},\n  year = {2003},\n  title = {Autor, D. (2003), 'Outsourcing at Will: The Contribution of Unjust Dismissal Doctrine to the Growth of Employment Outsourcing', Journal of Labor Economics 21(1).},\n  note = {Citation attached to LLM review flag(s) performers_2026:8. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Autor, D. (2003), 'Outsourcing at Will: The Contribution of Unjust Dismissal Doctrine to the Growth of Employment Outsourcing', Journal of Labor Economics 21(1).",
+      "authors": [
+        "Autor, D"
+      ],
+      "author_lastnames": [
+        "Autor"
+      ],
+      "year": 2003,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Autor, D",
+        "year": "2003",
+        "title": "Autor, D. (2003), 'Outsourcing at Will: The Contribution of Unjust Dismissal Doctrine to the Growth of Employment Outsourcing', Journal of Labor Economics 21(1).",
+        "note": "Citation attached to LLM review flag(s) performers_2026:8. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0092",
+      "bib_key": "flagcite060",
+      "type": "misc",
+      "raw": "@misc{flagcite060,\n  author = {Madrian, B., & Shea, D},\n  year = {2001},\n  title = {Madrian, B., & Shea, D. (2001). 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.' Quarterly Journal of Economics, 116(4).},\n  note = {Citation attached to LLM review flag(s) performers_2026:11. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Madrian, B., & Shea, D. (2001). 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.' Quarterly Journal of Economics, 116(4).",
+      "authors": [
+        "Madrian, B., & Shea, D"
+      ],
+      "author_lastnames": [
+        "Madrian"
+      ],
+      "year": 2001,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Madrian, B., & Shea, D",
+        "year": "2001",
+        "title": "Madrian, B., & Shea, D. (2001). 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.' Quarterly Journal of Economics, 116(4).",
+        "note": "Citation attached to LLM review flag(s) performers_2026:11. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0093",
+      "bib_key": "flagcite061",
+      "type": "misc",
+      "raw": "@misc{flagcite061,\n  author = {Brueckner, J.K. and Selod, H},\n  year = {2009},\n  title = {Brueckner, J.K. and Selod, H. (2009), \"A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries,\" American Economic Journal: Economic Policy 1(1):28-51.},\n  note = {Citation attached to LLM review flag(s) pie_2026:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Brueckner, J.K. and Selod, H. (2009), \"A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries,\" American Economic Journal: Economic Policy 1(1):28-51.",
+      "authors": [
+        "Brueckner, J.K.",
+        "Selod, H"
+      ],
+      "author_lastnames": [
+        "Brueckner",
+        "Selod"
+      ],
+      "year": 2009,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Brueckner, J.K. and Selod, H",
+        "year": "2009",
+        "title": "Brueckner, J.K. and Selod, H. (2009), \"A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries,\" American Economic Journal: Economic Policy 1(1):28-51.",
+        "note": "Citation attached to LLM review flag(s) pie_2026:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0094",
+      "bib_key": "flagcite062",
+      "type": "misc",
+      "raw": "@misc{flagcite062,\n  author = {},\n  year = {},\n  title = {Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)},\n  note = {Citation attached to LLM review flag(s) pie_2026:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)",
+        "note": "Citation attached to LLM review flag(s) pie_2026:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0095",
+      "bib_key": "flagcite063",
+      "type": "misc",
+      "raw": "@misc{flagcite063,\n  author = {Djankov, S., McLiesh, C., & Shleifer, A},\n  year = {2007},\n  title = {Djankov, S., McLiesh, C., & Shleifer, A. (2007), 'Private credit in 129 countries', Journal of Financial Economics 84(2), 299-329.},\n  note = {Citation attached to LLM review flag(s) pie_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Djankov, S., McLiesh, C., & Shleifer, A. (2007), 'Private credit in 129 countries', Journal of Financial Economics 84(2), 299-329.",
+      "authors": [
+        "Djankov, S., McLiesh, C., & Shleifer, A"
+      ],
+      "author_lastnames": [
+        "Djankov"
+      ],
+      "year": 2007,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Djankov, S., McLiesh, C., & Shleifer, A",
+        "year": "2007",
+        "title": "Djankov, S., McLiesh, C., & Shleifer, A. (2007), 'Private credit in 129 countries', Journal of Financial Economics 84(2), 299-329.",
+        "note": "Citation attached to LLM review flag(s) pie_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0096",
+      "bib_key": "flagcite064",
+      "type": "misc",
+      "raw": "@misc{flagcite064,\n  author = {Vig, V},\n  year = {2013},\n  title = {Vig, V. (2013), 'Access to Collateral and Corporate Debt Structure: Evidence from a Natural Experiment', Journal of Finance 68(3), 881-928.},\n  note = {Citation attached to LLM review flag(s) pie_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Vig, V. (2013), 'Access to Collateral and Corporate Debt Structure: Evidence from a Natural Experiment', Journal of Finance 68(3), 881-928.",
+      "authors": [
+        "Vig, V"
+      ],
+      "author_lastnames": [
+        "Vig"
+      ],
+      "year": 2013,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Vig, V",
+        "year": "2013",
+        "title": "Vig, V. (2013), 'Access to Collateral and Corporate Debt Structure: Evidence from a Natural Experiment', Journal of Finance 68(3), 881-928.",
+        "note": "Citation attached to LLM review flag(s) pie_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0097",
+      "bib_key": "flagcite065",
+      "type": "misc",
+      "raw": "@misc{flagcite065,\n  author = {},\n  year = {},\n  title = {World Bank Doing Business methodology on 'Getting Credit' and 'Enforcing Contracts'},\n  note = {Citation attached to LLM review flag(s) pie_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "World Bank Doing Business methodology on 'Getting Credit' and 'Enforcing Contracts'",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "World Bank Doing Business methodology on 'Getting Credit' and 'Enforcing Contracts'",
+        "note": "Citation attached to LLM review flag(s) pie_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0098",
+      "bib_key": "flagcite066",
+      "type": "misc",
+      "raw": "@misc{flagcite066,\n  author = {Averch, H. and Johnson, L},\n  year = {1962},\n  title = {Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5): 1052-1069.},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5): 1052-1069.",
+      "authors": [
+        "Averch, H.",
+        "Johnson, L"
+      ],
+      "author_lastnames": [
+        "Averch",
+        "Johnson"
+      ],
+      "year": 1962,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Averch, H. and Johnson, L",
+        "year": "1962",
+        "title": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5): 1052-1069.",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0099",
+      "bib_key": "flagcite067",
+      "type": "misc",
+      "raw": "@misc{flagcite067,\n  author = {Joskow, P},\n  year = {2014},\n  title = {Joskow, P. (2014), 'Incentive Regulation in Theory and Practice', in Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press / NBER.},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Joskow, P. (2014), 'Incentive Regulation in Theory and Practice', in Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press / NBER.",
+      "authors": [
+        "Joskow, P"
+      ],
+      "author_lastnames": [
+        "Joskow"
+      ],
+      "year": 2014,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Joskow, P",
+        "year": "2014",
+        "title": "Joskow, P. (2014), 'Incentive Regulation in Theory and Practice', in Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press / NBER.",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0100",
+      "bib_key": "flagcite068",
+      "type": "misc",
+      "raw": "@misc{flagcite068,\n  author = {Laffont, J.-J. and Tirole, J},\n  year = {1993},\n  title = {Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+      "authors": [
+        "Laffont, J.-J.",
+        "Tirole, J"
+      ],
+      "author_lastnames": [
+        "Laffont",
+        "Tirole"
+      ],
+      "year": 1993,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Laffont, J.-J. and Tirole, J",
+        "year": "1993",
+        "title": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0101",
+      "bib_key": "flagcite069",
+      "type": "misc",
+      "raw": "@misc{flagcite069,\n  author = {},\n  year = {},\n  title = {World Bank and IHS Markit, Container Port Performance Index (annual, 2021 onwards).},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "World Bank and IHS Markit, Container Port Performance Index (annual, 2021 onwards).",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "World Bank and IHS Markit, Container Port Performance Index (annual, 2021 onwards).",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:1. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0102",
+      "bib_key": "flagcite070",
+      "type": "misc",
+      "raw": "@misc{flagcite070,\n  author = {Sharpe},\n  year = {1964},\n  title = {Sharpe (1964), 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', Journal of Finance 19(3); Hamada (1972), 'The Effect of the Firm's Capital Structure on the Systematic Risk of Common Stocks', Journal of Finance 27(2).},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Sharpe (1964), 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', Journal of Finance 19(3); Hamada (1972), 'The Effect of the Firm's Capital Structure on the Systematic Risk of Common Stocks', Journal of Finance 27(2).",
+      "authors": [
+        "Sharpe"
+      ],
+      "author_lastnames": [
+        "Sharpe"
+      ],
+      "year": 1964,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Sharpe",
+        "year": "1964",
+        "title": "Sharpe (1964), 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', Journal of Finance 19(3); Hamada (1972), 'The Effect of the Firm's Capital Structure on the Systematic Risk of Common Stocks', Journal of Finance 27(2).",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0103",
+      "bib_key": "flagcite071",
+      "type": "misc",
+      "raw": "@misc{flagcite071,\n  author = {Ports Regulator of South Africa},\n  year = {2025},\n  title = {Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, Section 5.5.4, p. 35, and Section 3.1, p. 6.},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, Section 5.5.4, p. 35, and Section 3.1, p. 6.",
+      "authors": [
+        "Ports Regulator of South Africa"
+      ],
+      "author_lastnames": [
+        "Africa"
+      ],
+      "year": 2025,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Ports Regulator of South Africa",
+        "year": "2025",
+        "title": "Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, Section 5.5.4, p. 35, and Section 3.1, p. 6.",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0104",
+      "bib_key": "flagcite072",
+      "type": "misc",
+      "raw": "@misc{flagcite072,\n  author = {Laffont, J.-J. and Tirole, J},\n  year = {1993},\n  title = {Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press, chapters on cost allocation and regulated firms in conglomerates.},\n  note = {Citation attached to LLM review flag(s) port_tariff_2025:7. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press, chapters on cost allocation and regulated firms in conglomerates.",
+      "authors": [
+        "Laffont, J.-J.",
+        "Tirole, J"
+      ],
+      "author_lastnames": [
+        "Laffont",
+        "Tirole"
+      ],
+      "year": 1993,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Laffont, J.-J. and Tirole, J",
+        "year": "1993",
+        "title": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press, chapters on cost allocation and regulated firms in conglomerates.",
+        "note": "Citation attached to LLM review flag(s) port_tariff_2025:7. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0105",
+      "bib_key": "flagcite073",
+      "type": "misc",
+      "raw": "@misc{flagcite073,\n  author = {Roth, A. E., Sonmez, T., and Unver, M. U},\n  year = {2004},\n  title = {Roth, A. E., Sonmez, T., and Unver, M. U. (2004), 'Kidney Exchange', Quarterly Journal of Economics 119(2):457-488.},\n  note = {Citation attached to LLM review flag(s) renal_dialysis_2026:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Roth, A. E., Sonmez, T., and Unver, M. U. (2004), 'Kidney Exchange', Quarterly Journal of Economics 119(2):457-488.",
+      "authors": [
+        "Roth, A. E., Sonmez, T.,",
+        "Unver, M. U"
+      ],
+      "author_lastnames": [
+        "Roth",
+        "Unver"
+      ],
+      "year": 2004,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Roth, A. E., Sonmez, T., and Unver, M. U",
+        "year": "2004",
+        "title": "Roth, A. E., Sonmez, T., and Unver, M. U. (2004), 'Kidney Exchange', Quarterly Journal of Economics 119(2):457-488.",
+        "note": "Citation attached to LLM review flag(s) renal_dialysis_2026:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0106",
+      "bib_key": "flagcite074",
+      "type": "misc",
+      "raw": "@misc{flagcite074,\n  author = {Rey, P. and Tirole, J},\n  year = {2007},\n  title = {Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Handbook of Industrial Organization vol. 3, Elsevier.},\n  note = {Citation attached to LLM review flag(s) renal_dialysis_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Handbook of Industrial Organization vol. 3, Elsevier.",
+      "authors": [
+        "Rey, P.",
+        "Tirole, J"
+      ],
+      "author_lastnames": [
+        "Rey",
+        "Tirole"
+      ],
+      "year": 2007,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Rey, P. and Tirole, J",
+        "year": "2007",
+        "title": "Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Handbook of Industrial Organization vol. 3, Elsevier.",
+        "note": "Citation attached to LLM review flag(s) renal_dialysis_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0107",
+      "bib_key": "flagcite075",
+      "type": "misc",
+      "raw": "@misc{flagcite075,\n  author = {Kleiner, M.M., Marier, A., Park, K.W., Wing, C},\n  year = {2016},\n  title = {Kleiner, M.M., Marier, A., Park, K.W., Wing, C. (2016), 'Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service', Journal of Law and Economics 59(2).},\n  note = {Citation attached to LLM review flag(s) renal_dialysis_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kleiner, M.M., Marier, A., Park, K.W., Wing, C. (2016), 'Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service', Journal of Law and Economics 59(2).",
+      "authors": [
+        "Kleiner, M.M., Marier, A., Park, K.W., Wing, C"
+      ],
+      "author_lastnames": [
+        "Kleiner"
+      ],
+      "year": 2016,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kleiner, M.M., Marier, A., Park, K.W., Wing, C",
+        "year": "2016",
+        "title": "Kleiner, M.M., Marier, A., Park, K.W., Wing, C. (2016), 'Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service', Journal of Law and Economics 59(2).",
+        "note": "Citation attached to LLM review flag(s) renal_dialysis_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0108",
+      "bib_key": "flagcite076",
+      "type": "misc",
+      "raw": "@misc{flagcite076,\n  author = {Kleiner, M. M. and Krueger, A. B},\n  year = {2013},\n  title = {Kleiner, M. M. and Krueger, A. B. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2).},\n  note = {Citation attached to LLM review flag(s) renal_dialysis_2026:5. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kleiner, M. M. and Krueger, A. B. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2).",
+      "authors": [
+        "Kleiner, M. M.",
+        "Krueger, A. B"
+      ],
+      "author_lastnames": [
+        "Kleiner",
+        "Krueger"
+      ],
+      "year": 2013,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kleiner, M. M. and Krueger, A. B",
+        "year": "2013",
+        "title": "Kleiner, M. M. and Krueger, A. B. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2).",
+        "note": "Citation attached to LLM review flag(s) renal_dialysis_2026:5. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0109",
+      "bib_key": "flagcite077",
+      "type": "misc",
+      "raw": "@misc{flagcite077,\n  author = {Moosa MR, Kidd M},\n  year = {2006},\n  title = {Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.},\n  note = {Citation attached to LLM review flag(s) renal_dialysis_2026:9. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+      "authors": [
+        "Moosa MR, Kidd M"
+      ],
+      "author_lastnames": [
+        "Moosa MR"
+      ],
+      "year": 2006,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Moosa MR, Kidd M",
+        "year": "2006",
+        "title": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+        "note": "Citation attached to LLM review flag(s) renal_dialysis_2026:9. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0110",
+      "bib_key": "flagcite078",
+      "type": "misc",
+      "raw": "@misc{flagcite078,\n  author = {},\n  year = {},\n  title = {Olson, Mancur, 1965, The Logic of Collective Action, Harvard University Press.},\n  note = {Citation attached to LLM review flag(s) small_vessel_2025:3. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Olson, Mancur, 1965, The Logic of Collective Action, Harvard University Press.",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "Olson, Mancur, 1965, The Logic of Collective Action, Harvard University Press.",
+        "note": "Citation attached to LLM review flag(s) small_vessel_2025:3. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0111",
+      "bib_key": "flagcite079",
+      "type": "misc",
+      "raw": "@misc{flagcite079,\n  author = {Kaplow, L},\n  year = {1992},\n  title = {Kaplow, L. (1992). 'Rules versus Standards: An Economic Analysis.' Duke Law Journal, 42(3), 557-629.},\n  note = {Citation attached to LLM review flag(s) small_vessel_2025:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kaplow, L. (1992). 'Rules versus Standards: An Economic Analysis.' Duke Law Journal, 42(3), 557-629.",
+      "authors": [
+        "Kaplow, L"
+      ],
+      "author_lastnames": [
+        "Kaplow"
+      ],
+      "year": 1992,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kaplow, L",
+        "year": "1992",
+        "title": "Kaplow, L. (1992). 'Rules versus Standards: An Economic Analysis.' Duke Law Journal, 42(3), 557-629.",
+        "note": "Citation attached to LLM review flag(s) small_vessel_2025:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0112",
+      "bib_key": "flagcite080",
+      "type": "misc",
+      "raw": "@misc{flagcite080,\n  author = {},\n  year = {},\n  title = {Kydland, Finn E. and Edward C. Prescott, 1977, 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.},\n  note = {Citation attached to LLM review flag(s) small_vessel_2025:4. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kydland, Finn E. and Edward C. Prescott, 1977, 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+      "authors": [],
+      "author_lastnames": [],
+      "year": null,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "",
+        "year": "",
+        "title": "Kydland, Finn E. and Edward C. Prescott, 1977, 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+        "note": "Citation attached to LLM review flag(s) small_vessel_2025:4. The title field holds the full citation string as emitted by the model."
+      }
+    },
+    {
+      "ref_id": "ref_0113",
+      "bib_key": "flagcite081",
+      "type": "misc",
+      "raw": "@misc{flagcite081,\n  author = {Kanbur, R},\n  year = {2009},\n  title = {Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).},\n  note = {Citation attached to LLM review flag(s) small_vessel_2025:7. The title field holds the full citation string as emitted by the model.}\n}",
+      "parse_error": false,
+      "title": "Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",
+      "authors": [
+        "Kanbur, R"
+      ],
+      "author_lastnames": [
+        "Kanbur"
+      ],
+      "year": 2009,
+      "doi": "",
+      "arxiv_id": "",
+      "journal": "",
+      "booktitle": "",
+      "publisher": "",
+      "address": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "url": "",
+      "isbn": "",
+      "edition": "",
+      "raw_fields": {
+        "author": "Kanbur, R",
+        "year": "2009",
+        "title": "Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",
+        "note": "Citation attached to LLM review flag(s) small_vessel_2025:7. The title field holds the full citation string as emitted by the model."
+      }
+    }
+  ]
+}

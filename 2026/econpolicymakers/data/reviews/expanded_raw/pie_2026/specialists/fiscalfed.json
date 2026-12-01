@@ -1,0 +1,60 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "fiscalfed",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3, proposed section 4(13) and 4(14), pp. 13-14: court 'may make an order... that sets as a condition to the order for eviction that such alternative accommodation or land must be made available to the unlawful occupier' by 'such municipality, other organ of state or another landowner'; and 4(14) court 'may choose to grant an eviction order without requiring the municipality or any organ of state to provide alternative accommodation'.",
+      "provision": "A court may order that a municipality or other organ of state provide alternative accommodation or land as a condition of an eviction order, and may in other cases grant an eviction without requiring any such provision. The obligation to fund and supply the accommodation is placed on the municipality or organ of state by court order rather than by an appropriation or a defined transfer.",
+      "method": "fiscal",
+      "claim": "Placing a court-triggered accommodation obligation on municipalities without an attached funding stream creates an unfunded mandate whose cost is determined by litigation volume rather than by budget.",
+      "mechanism": "When a service-delivery duty is assigned to a sphere of government by judicial order but the revenue to discharge it is not simultaneously assigned, the affected sphere bears an open-ended contingent liability that it cannot control or forecast. Municipal own-revenue and equitable-share allocations are fixed in advance of the budget year, so obligations crystallising through eviction litigation must be met by reallocating funds from other functions or by non-compliance. The stated implementation cost of R1,3 billion is a single aggregate figure with no allocation across spheres, so the fiscal incidence of the mandate is undefined at the point of assignment.",
+      "evidence": [
+        {
+          "citation": "Republic of South Africa, Constitution, section 227 (equitable share) and Financial and Fiscal Commission submissions on unfunded mandates (annual Division of Revenue submissions, e.g. 2019/20).",
+          "supports": "Establishes the constitutional principle that functions assigned to a sphere should be matched by revenue, and documents the FFC's recurring identification of unfunded and underfunded mandates imposed on municipalities."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A housing-rights or constitutional-law specialist would argue the accommodation duty already exists under section 26 of the Constitution and prior jurisprudence, so the provision merely codifies an existing obligation rather than creating a new fiscal burden. A public-finance economist would respond that codifying a court-triggered duty without an earmarked transfer converts a diffuse constitutional principle into a hard, litigable claim on municipal budgets, which changes the fiscal exposure even if the underlying right is not new.",
+      "direction": "Does too little to specify the funding source and inter-sphere cost allocation for the accommodation obligation it assigns, leaving an open-ended liability on municipalities and provinces."
+    },
+    {
+      "provision_anchor": "Clause 5, proposed section 7(2), p. 17: where a municipality is the owner or person in charge, the MEC 'must, on the conditions that he or she may determine, appoint one or more persons with expertise in dispute resolution to facilitate meetings... and to attempt to mediate'.",
+      "provision": "Where a municipality owns or controls the land in an eviction dispute, a provincial executive official must appoint one or more dispute-resolution experts to mediate the matter, changing an existing discretionary power into a compulsory duty. The cost of appointing and running these mediations falls on the provincial sphere.",
+      "method": "incentives",
+      "claim": "Converting mediation from discretionary to mandatory in every municipality-owned-land case assigns a recurring, volume-driven cost to provinces without a matching transfer and dulls the incentive to economise on mediator appointments.",
+      "mechanism": "A 'must appoint' rule removes the province's ability to screen cases for whether mediation is cost-justified, so expenditure scales mechanically with the number of eviction matters involving municipal land rather than with the expected settlement value. Because the appointing official also sets the conditions of appointment but does not bear the budget consequence at the point of decision, there is weak incentive to contain per-case mediator costs. The Bill's aggregate R1,3 billion cost estimate does not disaggregate this recurring provincial mediation cost, so provinces face an obligation whose scale they cannot decline.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A dispute-resolution or access-to-justice specialist would argue mandatory mediation lowers total system cost by diverting matters from protracted litigation, so the provincial mediation spend is offset by savings elsewhere. A fiscal-federalism economist would counter that the savings accrue to the courts and litigants while the mediation cost is assigned specifically to the provincial fiscus, so even a net social saving can produce a fiscal transfer of cost onto the sphere least able to decline it.",
+      "direction": "Does too much by making mediation mandatory in all qualifying cases rather than permitting cost-based screening, shifting an uncapped recurring cost onto provinces."
+    },
+    {
+      "provision_anchor": "Clause 3, proposed sections 4(2) and 4(2A), pp. 11-12: notice must be served on 'the relevant provincial department of human settlements' and 'the relevant municipality', and any such organ of state 'must join or be joined as a party in such proceedings'. Mirror provision at clause 4, section 5(2) and 5(2A), p. 14-15.",
+      "provision": "In every eviction case the party seeking eviction must notify the provincial housing department and the relevant municipality, and those organs of state must be joined as parties to the proceedings. Joinder is compulsory rather than at the discretion of the state body or the court.",
+      "method": "opportunity",
+      "claim": "Compulsory joinder of provincial and municipal organs of state in every eviction matter imposes a litigation-participation cost across all cases regardless of whether the state has a material interest, diverting scarce legal-services capacity.",
+      "mechanism": "Mandatory joinder requires the affected sphere to allocate legal and administrative staff to each matter irrespective of the probability that state resources or duties are actually engaged. The opportunity cost is the alternative use of that legal capacity, and because the duty attaches to every case rather than to cases where a state interest is plausible, resources are drawn toward low-value participation. Assigning this participation duty concurrently to both a provincial department and a municipality in the same matter also duplicates the state's legal effort across two spheres.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A civil-procedure specialist would argue joinder is efficient because it ensures the entity that must ultimately supply accommodation is bound by the order and cannot re-litigate, avoiding fragmented proceedings. A fiscal-federalism economist would accept this for cases where the state genuinely faces an accommodation duty but note that a blanket 'must join' rule extends the cost to private-owner disputes with no state accommodation exposure, where the participation cost is pure deadweight.",
+      "direction": "Does too much by requiring joinder in all cases rather than only where a state accommodation duty or interest is plausibly engaged, over-allocating legal capacity across two spheres."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed section 3(3)(b) and 3(4)(b), pp. 9-10: forfeited money 'must be paid... into the National Revenue Fund or, in the case where the land is administered or controlled by a municipality, into the relevant municipal operating account'. Memorandum para 3.4, p. 22.",
+      "provision": "When a court orders forfeiture of money or assets obtained from unlawful-occupation schemes and the original payers cannot be identified, the funds are paid into the National Revenue Fund, except where the land is municipally controlled, in which case the funds go to that municipality's operating account. The destination of the forfeited funds depends on which sphere administers the land.",
+      "method": "strategic",
+      "claim": "Routing forfeited proceeds to a municipality's own operating account when it controls the land creates a revenue interest that can distort the municipality's incentives as a litigant and enforcement participant.",
+      "mechanism": "When the sphere that participates in or facilitates enforcement stands to receive the forfeited proceeds directly into its own operating budget, it acquires a financial stake in the outcome of prosecutions concerning land it controls. This differs from the neutral National Revenue Fund route and can bias case selection and enforcement effort toward higher-value forfeitures rather than toward the deterrence objective. Because the municipality is frequently also the owner-litigant under other provisions of the Bill, combining the roles of interested party and fiscal beneficiary weakens the separation between enforcement and revenue.",
+      "evidence": [
+        {
+          "citation": "Makowsky, G., Stratmann, T. (2009), 'Political Economy at Any Speed: What Determines Traffic Citations?', American Economic Review 99(1): 509-527.",
+          "supports": "Demonstrates empirically that when the enforcing jurisdiction retains fine revenue, enforcement intensity responds to the fiscal benefit, evidencing revenue-motivated enforcement distortion."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A local-government finance specialist would argue that directing proceeds to the municipality that bore the costs of the occupation and enforcement is a sound benefit-principle alignment, since the sphere incurring the cost recovers the funds. A public-choice economist would counter that co-locating the fiscal benefit with the enforcement discretion invites over-enforcement or selective enforcement driven by revenue rather than by the statutory deterrence aim.",
+      "direction": "Does too much by granting the controlling municipality a direct revenue claim on forfeited proceeds, coupling enforcement discretion with a fiscal interest rather than keeping proceeds fiscally neutral."
+    }
+  ]
+}

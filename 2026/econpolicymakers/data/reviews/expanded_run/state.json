@@ -1,0 +1,130 @@
+{
+  "model": "claude-opus-4-8",
+  "api_version": "2023-06-01",
+  "budget_usd": 30,
+  "pricing": {
+    "batch_input_per_mtok": 2.5,
+    "batch_output_per_mtok": 12.5
+  },
+  "configuration": {
+    "batch": true,
+    "adaptive_thinking": false,
+    "temperature": "omitted",
+    "tools": "none"
+  },
+  "stages": {
+    "scope": {
+      "batch_id": "msgbatch_01WYWa9jLRFpPpx2mQAxHvjF",
+      "status": "ended",
+      "submitted_at": "2026-08-05T03:22:43.588275+00:00",
+      "request_count": 16,
+      "worst_case_reservation_usd": 3.444845,
+      "estimated_input_tokens": 1177938,
+      "max_output_tokens": 40000,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 16,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 1302217,
+        "output_tokens": 23112,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 3.544442,
+      "billed": true,
+      "processing_error": "port_tariff_2025: panel must contain 4-8 specialists"
+    },
+    "scope_retry": {
+      "batch_id": "msgbatch_011JrvijifzNf1SU1DqVxpTV",
+      "status": "ended",
+      "submitted_at": "2026-08-05T03:28:07.488239+00:00",
+      "request_count": 16,
+      "worst_case_reservation_usd": 3.447085,
+      "estimated_input_tokens": 1178834,
+      "max_output_tokens": 40000,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 16,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 1302873,
+        "output_tokens": 16265,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 3.460495,
+      "billed": true,
+      "processed": true,
+      "processing_error": null
+    },
+    "specialists": {
+      "batch_id": "msgbatch_01Q4hU44oWTuer6ke9nf9wQo",
+      "status": "ended",
+      "submitted_at": "2026-08-05T03:34:33.209255+00:00",
+      "request_count": 128,
+      "worst_case_reservation_usd": 17.875553,
+      "estimated_input_tokens": 4910221,
+      "max_output_tokens": 448000,
+      "per_request_max_tokens": 3500,
+      "reserved_future_aggregate_usd": 4.27,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 128,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 5352410,
+        "output_tokens": 425441,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 18.699037,
+      "billed": true,
+      "processing_error": null,
+      "processed": true
+    },
+    "aggregate": {
+      "batch_id": "msgbatch_01HginmBC4PgRkTxxuuoNYLj",
+      "status": "ended",
+      "submitted_at": "2026-08-05T03:43:27.762712+00:00",
+      "request_count": 16,
+      "worst_case_reservation_usd": 3.507915,
+      "estimated_input_tokens": 443166,
+      "max_output_tokens": 192000,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 16,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 408013,
+        "output_tokens": 192000,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 3.420033,
+      "billed": true,
+      "processing_error": null,
+      "processed": true
+    }
+  },
+  "completed_cost_usd": 29.124008,
+  "usage": {
+    "input_tokens": 8365513,
+    "output_tokens": 656818,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "active_scope_stage": "scope_retry"
+}

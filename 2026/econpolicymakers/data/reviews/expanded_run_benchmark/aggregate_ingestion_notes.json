@@ -1,0 +1,9 @@
+[
+  {
+    "custom_id": "agg--procurement_2026",
+    "stop_reason": "max_tokens",
+    "action": "salvaged_complete_merged_flags_and_discarded_incomplete_tail",
+    "recovered_flags": 8,
+    "limitation": "Top-level disagreements were unavailable because they followed the truncated flags array; per-flag disagreement fields are preserved."
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Section on DISCUSSION, page 2: \"the Commission will establish a permit processing system for chrome ore ... prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit. Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.\"",
+      "provision": "Any firm wishing to export chrome ore must first obtain a permit from a government commission, which will issue the permit once the application is properly completed and any other requirements have been met. The nature, number, and content of those \"other requirements\" are not specified.",
+      "method": "mechanism",
+      "claim": "The permit criteria are undefined, so the design converts a licensing system into a discretionary gatekeeping regime whose economic effect cannot be predicted from the text.",
+      "mechanism": "A permit system's economic consequences depend entirely on whether it is a rule (transparent, published, non-discretionary criteria that grant permits automatically once met) or a discretionary allocation (officials decide who exports and how much). The phrase \"any other requirements have been duly met\" leaves the binding conditions unstated, which shifts allocative power to the administrator and creates uncertainty about whether the system is a formality or a binding quantity restriction. Investment, contracting, and pricing decisions along the value chain cannot be made rationally when the operative constraint is unspecified.",
+      "evidence": [
+        {
+          "citation": "Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3): 557-629.",
+          "supports": "Formal treatment of how the choice between ex ante rules and ex post discretion allocates decision costs and predictability, relevant to the undefined 'other requirements'."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Trade and industrial-policy economists may argue that deliberate discretion is appropriate for a 'strategic' mineral because it lets the administrator respond to changing beneficiation and market conditions; a rules-versus-discretion specialist counters that unbounded discretion raises compliance uncertainty and rent-seeking risk relative to a published, criteria-based licence.",
+      "direction": "Does too little: the drafting under-specifies the permit criteria, leaving too much administrative discretion where a rule-based standard with published, verifiable conditions would constrain arbitrary allocation."
+    },
+    {
+      "provision_anchor": "DISCUSSION, page 2: permit issued by \"the Commission\" (International Trade Administration Commission), pursuant to a Cabinet decision to revive an industry whose decline is attributed in part to \"the unregulated export of raw chrome ore\" (BACKGROUND, page 1).",
+      "provision": "Export permits for chrome ore are allocated by a government commission acting on a decision explicitly intended to support domestic smelters and processors over exporters of unprocessed ore. Downstream processing firms are the intended beneficiaries of the restriction on ore exports.",
+      "method": "strategic",
+      "claim": "Where a regulator allocates permits under a mandate to favour one segment of a value chain over another, the design is exposed to regulatory capture by the beneficiary segment.",
+      "mechanism": "The stated objective creates a concentrated group of beneficiaries (domestic ferrochrome smelters) whose gains from restricted ore exports are large and who therefore have strong incentives to influence permit decisions, while the costs fall on a more dispersed set of miners and foreign buyers. When the permitting body has discretion and a mandate aligned with one interest, capture theory predicts permit criteria and volumes will tend to be set to transfer rents toward the favoured group rather than to maximise total value-chain welfare. The absence of published allocation rules amplifies this exposure.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+          "supports": "Establishes that regulation tends to be captured by and operated for the benefit of the concentrated group with the largest per-capita stake, which here is the domestic processing segment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Industrial-policy economists may contend that deliberately tilting rents toward downstream beneficiation is the legitimate policy goal and that 'capture' merely describes intended distributional design; a regulation specialist responds that the concern is procedural — absent transparent criteria, allocation drifts toward whoever lobbies hardest rather than toward the industrialisation objective itself.",
+      "direction": "Does too little to insulate the permit-allocation process: no conflict-of-interest safeguards, published allocation formula, or appeal mechanism are specified to limit capture by the beneficiary segment."
+    },
+    {
+      "provision_anchor": "DISCUSSION, page 2: \"exporters will be required to apply to the Commission for an export permit\" for goods under tariff subheading 2610.00, per case-by-case permit issuance.",
+      "provision": "Every consignment of chrome ore intended for export requires an individual permit application to a government commission before shipment can proceed. This adds an administrative approval step to each export transaction.",
+      "method": "opportunity",
+      "claim": "A case-by-case export permitting requirement imposes recurring compliance and administrative costs and processing delays that reduce the realised value of chrome exports independently of any quantity effect.",
+      "mechanism": "Permit application, documentation, and waiting time are direct compliance costs borne by exporters and administrative costs borne by the state, and they represent resources diverted from production. Where processing is slow or timing is uncertain, exporters face inventory carrying costs, missed shipping windows, and weaker contracting terms, all of which lower the net price received for ore even for exports that are ultimately approved. These deadweight losses are separate from, and additional to, any intended reduction in export volumes.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., Freund, C., and Pham, C.S. (2010), 'Trading on Time', Review of Economics and Statistics 92(1): 166-173.",
+          "supports": "Empirically links administrative delay at borders to reduced trade volumes, quantifying the cost of time-based procedural friction on exports."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists would note that if the policy intent is precisely to reduce ore exports, compliance friction that discourages exports is a feature rather than a defect; the regulation specialist's point is that friction imposes deadweight loss even on transactions the policy does not intend to block, and that a general or automatic permit design would achieve monitoring at lower cost.",
+      "direction": "Does too much procedural burden per transaction: a per-consignment permit is more costly than lighter-touch alternatives such as periodic registration or automatic permits with reporting, given that monitoring rather than case-by-case gatekeeping may be the underlying need."
+    },
+    {
+      "provision_anchor": "COMMENTS, page 2: \"Comments should be submitted within four (04) weeks of the date of this notice.\" PURPOSE/DISCUSSION reference a prior Cabinet decision (25 June 2025) already endorsing the control.",
+      "provision": "Affected parties are given four weeks to submit written comment on the export-control measure, which follows a Cabinet decision that has already endorsed placing chrome ore under export control. The consultation therefore occurs after the substantive decision has been taken.",
+      "method": "identification",
+      "claim": "A four-week comment window following an already-endorsed Cabinet decision limits the evidentiary basis for calibrating the measure, raising the risk that permit design proceeds without adequate assessment of costs and effects.",
+      "mechanism": "Sound regulatory design depends on gathering evidence about the magnitude of compliance costs, the elasticity of downstream investment to ore availability, and the counterfactual causes of the industry's decline before parameters are fixed. A short consultation window, positioned after the decision to control is already made, constrains the collection of firm-level data and reduces the chance that the causal claim — that unregulated ore exports drove the decline rather than electricity costs or global prices — is tested against alternatives. The result is a higher probability that permit criteria are set on weak causal identification of the underlying problem.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Administrative-process economists may argue that the enabling statute contemplates ministerial discretion and that consultation on implementation detail after an in-principle decision is standard and efficient; the regulation specialist's concern is that the background diagnosis attributes decline to multiple causes without evidence apportioning among them, and a compressed window is unlikely to resolve which cause the instrument actually addresses.",
+      "direction": "Does too little evidence-gathering and diagnosis: the consultation is too short and too late in the sequence to test the causal premise or calibrate permit parameters before the instrument is applied."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "trade",
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 1-2: \"the Commission will establish a permit processing system for chrome ore. Based on this system, prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit.\" Read with the stated purpose in Section 1 of \"value addition of raw minerals close to source of mining extraction.\"",
+      "provision": "Anyone wishing to export chrome ore must first obtain an export permit from a national commission, and the stated aim is to divert ore toward domestic processing (ferrochrome smelting) rather than raw export. This effectively restricts the volume of ore that can leave the country in raw form.",
+      "method": "opportunity",
+      "claim": "Restricting raw ore exports to force domestic beneficiation risks allocating chrome ore to a downstream activity in which South Africa may no longer hold a comparative advantage, sacrificing the value realisable from ore exports.",
+      "mechanism": "Comparative advantage is revealed by relative costs: if domestic ferrochrome smelting is uncompetitive because of high and rising electricity costs (a constraint the notice itself identifies), then compelling ore to be processed locally rather than exported at world prices destroys value at the margin. The opportunity cost of a tonne of ore processed by an uncompetitive smelter is the world price forgone plus the higher energy and capital cost absorbed. Forcing beneficiation does not create competitiveness; it reallocates a scarce input toward its lower-return use where the binding constraint (energy cost) is untouched by the export control itself.",
+      "evidence": [
+        {
+          "citation": "World Bank (2017), 'The Growing Role of Minerals and Metals for a Low Carbon Future'; and general resource-economics literature on beneficiation mandates, e.g. Fessehaie & Rustomjee (2018), 'Resource-based industrialisation in Southern Africa', Development Southern Africa.",
+          "supports": "Documents that forced downstream beneficiation frequently fails where the binding constraint is factor cost (energy) rather than access to raw material, and that competitiveness is not conferred by input restriction."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Industrial-policy economists argue that infant downstream industries can face coordination failures and learning externalities that justify temporary support, and that captive cheap ore lowers smelter input costs enough to offset energy disadvantages. They would contend that comparative advantage is dynamic and can be built. The counter-view is that the notice targets the export margin, not the electricity cost it names as the binding constraint, so the intervention may not shift the relevant relative cost.",
+      "direction": "The provision does too much to redirect ore toward domestic processing without addressing the energy-cost constraint that determines whether that processing is competitive, risking value destruction rather than value addition."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: export permit condition imposed under section 6(1)(d) of the ITA Act. Purpose (Section 1) references addressing \"the unregulated export of raw chrome ore.\"",
+      "provision": "A binding permit requirement on raw chrome ore exports reduces the quantity of ore that domestic miners can sell abroad, functioning as a quantitative export restriction on a commodity in which the country is a major world supplier.",
+      "method": "strategic",
+      "claim": "Because South Africa is a dominant supplier of chrome ore to world markets, a quantitative export restriction depresses the domestic price paid to miners while inviting importing countries to develop alternative supply and to retaliate.",
+      "mechanism": "An export restriction on a large-share exporter is an implicit export tax: it wedges the domestic price below the world price, transferring rent from ore miners toward domestic smelters. In the short run the country may move the world price up (a terms-of-trade motive), but this creates a strong incentive for major buyers to substitute toward other sources, recycle, or invest in alternative supply, eroding the exporter's market position over time. Buyers may also pursue WTO dispute action, since GATT Article XI restricts quantitative export prohibitions.",
+      "evidence": [
+        {
+          "citation": "OECD (2014 onward), 'Export Restrictions in Raw Materials Trade' inventory and analysis; and the WTO Panel/Appellate Body ruling in China — Raw Materials (DS394/395/398, 2012).",
+          "supports": "Documents that export restrictions on raw materials by large suppliers depress domestic prices, invite buyer substitution and were found inconsistent with GATT Article XI in the China raw materials dispute."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Strategic-trade theorists note that a genuinely dominant supplier can extract terms-of-trade gains and that an optimal export tax may raise national welfare. Others emphasise that the beneficiation objective is domestic, not terms-of-trade extraction. The competing view is that if South Africa's market share is high enough and substitution slow, short-run rent capture is real; the dynamic concern is whether it survives buyer adjustment.",
+      "direction": "The provision does too much to restrict a commodity where the country holds market power, understating the dynamic risk that buyers diversify away and that trading partners challenge the measure."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: \"prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit. Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.\"",
+      "provision": "Export of the ore is conditional on discretionary permit issuance by a commission, with the granting standard left to unspecified \"other requirements have been duly met\" rather than a published objective rule.",
+      "method": "mechanism",
+      "claim": "The absence of a published, rules-based issuance criterion creates administrative discretion that raises compliance cost, rent-seeking risk and uncertainty for exporters, independent of the export-control objective.",
+      "mechanism": "When permit issuance turns on unspecified \"other requirements\" and discretionary approval rather than a transparent quantitative rule, exporters cannot form reliable expectations, and the value of a permit becomes contestable rent. This invites lobbying and discretionary allocation, and raises the fixed cost of exporting, which disproportionately burdens smaller miners lacking administrative capacity. Poorly specified permit mechanisms also generate delay that itself acts as a variable trade cost.",
+      "evidence": [
+        {
+          "citation": "Anderson & van Wincoop (2004), 'Trade Costs', Journal of Economic Literature 42(3); and Djankov, Freund & Pham (2010), 'Trading on Time', Review of Economics and Statistics.",
+          "supports": "Establishes that administrative delay and non-tariff procedural costs materially reduce trade flows and act as significant trade costs, and that time-to-export is a quantifiable trade barrier."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists favour discretion because it allows the authority to respond flexibly to market conditions and downstream demand, whereas a rigid rule may misallocate under changing conditions. The competing view accepts discretion as the price of adaptive management; the concern here is that unspecified criteria maximise uncertainty and rent-seeking without a stated offsetting benefit.",
+      "direction": "The provision does too little to specify objective issuance criteria and processing timelines, leaving excessive administrative discretion and predictable trade-cost uncertainty."
+    },
+    {
+      "provision_anchor": "Section 1, page 1: intervention \"designed to improve the long-term viability and competitiveness of the Chrome value chain\" via export control; Section 3 references the beneficiation strategy along the value chain.",
+      "provision": "The measure treats the chrome value chain as a single national interest to be strengthened by shifting ore from raw export toward domestic ferrochrome production, redistributing value between upstream miners and downstream smelters.",
+      "method": "incidence",
+      "claim": "The measure shifts income from ore-mining firms and their workers toward domestic smelters, and the incidence may fall on upstream employment and mining-region output even as it supports smelting.",
+      "mechanism": "An export restriction lowers the domestic ore price, reducing mining margins, output and mining employment, while subsidising smelters through cheaper input access. The net employment and income effect depends on the relative labour intensity and viability of the two segments; if smelting cannot expand competitively because of the unaddressed energy constraint, upstream contraction is not offset downstream. Distributional incidence therefore may be regressive across the value chain rather than a simple gain to \"the industry.\"",
+      "evidence": [
+        {
+          "citation": "OECD (2014), 'Export Restrictions in Raw Materials Trade: Facts, fallacies and better practices'.",
+          "supports": "Finds that export restrictions transfer rents from upstream extractors to downstream processors and that anticipated downstream gains frequently fail to materialise, with net welfare and employment losses in several documented cases."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development economists focused on job creation may weight downstream manufacturing employment more heavily and view upstream rent loss as an acceptable transfer if beneficiation succeeds. The competing view is that if the downstream segment is viable, the redistribution is justified; the concern is that the incidence is asserted rather than demonstrated and that upstream losses are certain while downstream gains are contingent.",
+      "direction": "The provision does too little to identify who bears the cost, treating the value chain as an undifferentiated whole while imposing a certain transfer away from upstream miners toward uncertain downstream gains."
+    }
+  ]
+}

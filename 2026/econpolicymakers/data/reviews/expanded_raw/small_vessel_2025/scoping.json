@@ -1,0 +1,38 @@
+{
+  "policy_id": "small_vessel_2025",
+  "policy_summary": "The draft regulations replace the 2007 small vessel safety regime under the Merchant Shipping Act, imposing a comprehensive licensing, certification, survey, crewing, training, and equipment regime on commercial and pleasure vessels under 25/100 gross tonnage (including fishing boats, dive boats, passenger ferries, off-port-limit supply launches, jet-skis and inland-water craft). It mandates annual surveys, hull-thickness testing, safety and fitness certificates, prescribed construction standards (per Annexure 1), extensive safety appliances and radio/GMDSS equipment (Annexure 2), certificates of competence and manning matrices, statutory rest-hour limits for seafarers, drug/alcohol rules, and creates offences carrying fines or imprisonment. Economically, it reallocates resources toward compliance capital (equipment retrofits, surveys, training) and administrative capacity in SAMSA, delegates certifying/enforcement functions to authorised agencies and external surveyors/examiners, and shifts risk and cost onto vessel owners, small operators, informal fishers, and recreational users, with two-year phase-ins for equipment and manning.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Core lens: the policy is a prescriptive safety-standards regime with survey/certification cycles, compliance costs, and heavy reliance on 'to the satisfaction of the Authority' discretion versus bright-line rules."
+    },
+    {
+      "subfield": "development",
+      "reason": "Many affected operators are small-scale and informal fishers with low state-capacity reach; targeting, informality, and whether costly compliance drives activity underground are central, and this diverges from the pure safety-standard framing."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Assesses liability rules, the strict-liability offences with due-diligence defences, enforcement-officer powers, and how litigation and sanction design shape owner/skipper compliance incentives."
+    },
+    {
+      "subfield": "io",
+      "reason": "Fixed compliance costs (two-engine rules, GMDSS radio, annual dry-dock surveys) act as entry barriers and scale economies that can consolidate the small-vessel and charter market, reducing competition."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "Delegation of certifying and enforcement functions to governing bodies, clubs, and external appointed surveyors raises capture, self-dealing, and rent-extraction risks in implementation; convened to probe who benefits from the delegated regime."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Part IV crewing and Regulation 31 rest-hour limits directly regulate seafarer/fisher working conditions, manning levels, and fatigue, with employment and wage-cost consequences—likely to diverge from IO on where the burden falls."
+    },
+    {
+      "subfield": "environ",
+      "reason": "Sewage (Annex IV), garbage (Annex V), and harmful-substance discharge provisions price and constrain marine pollution externalities; evaluates whether the abatement requirements match the harm."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Provides the baseline cost-benefit and opportunity-cost framing—whether prescribed standards are proportionate to accident-risk reduction and where deadweight loss from over-specification arises."
+    }
+  ]
+}

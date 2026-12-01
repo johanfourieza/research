@@ -1,0 +1,105 @@
+{
+  "model": "claude-opus-4-8",
+  "api_version": "2023-06-01",
+  "budget_usd": 5,
+  "pricing": {
+    "batch_input_per_mtok": 2.5,
+    "batch_output_per_mtok": 12.5
+  },
+  "configuration": {
+    "batch": true,
+    "adaptive_thinking": false,
+    "temperature": "omitted",
+    "tools": "none"
+  },
+  "stages": {
+    "scope": {
+      "batch_id": "msgbatch_01AjceKeFRNjy6EpvoxY3yRW",
+      "status": "ended",
+      "submitted_at": "2026-09-02T02:18:06.718037+00:00",
+      "request_count": 1,
+      "worst_case_reservation_usd": 0.191195,
+      "estimated_input_tokens": 63978,
+      "max_output_tokens": 2500,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 1,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 62829,
+        "output_tokens": 1098,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 0.170797,
+      "billed": true,
+      "processed": true,
+      "processing_error": null
+    },
+    "specialists": {
+      "batch_id": "msgbatch_01UmfJzr5WnVhhL1HCLcyyKi",
+      "status": "ended",
+      "submitted_at": "2026-09-02T02:28:40.079148+00:00",
+      "request_count": 8,
+      "worst_case_reservation_usd": 1.877698,
+      "estimated_input_tokens": 511079,
+      "max_output_tokens": 48000,
+      "per_request_max_tokens": 6000,
+      "reserved_future_aggregate_usd": 1.02,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 8,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 499910,
+        "output_tokens": 39752,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 1.746675,
+      "billed": true,
+      "processed": true,
+      "processing_error": null
+    },
+    "aggregate": {
+      "batch_id": "msgbatch_01UHdNrzv7G8VMv8c3872VQQ",
+      "status": "ended",
+      "submitted_at": "2026-09-02T02:39:50.033146+00:00",
+      "request_count": 1,
+      "worst_case_reservation_usd": 0.256725,
+      "estimated_input_tokens": 42690,
+      "max_output_tokens": 12000,
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 1,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      },
+      "usage": {
+        "input_tokens": 40135,
+        "output_tokens": 12000,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "actual_cost_usd": 0.250337,
+      "billed": true,
+      "processed": true,
+      "processing_error": null
+    }
+  },
+  "completed_cost_usd": 2.16781,
+  "usage": {
+    "input_tokens": 602874,
+    "output_tokens": 52850,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "active_scope_stage": "scope"
+}

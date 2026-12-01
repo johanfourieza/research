@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "instructions": "Copy this file to econ_01.json (econ_02.json, ...), delete this _meta block, and replace the example flags with your own 4-8 flags about the PIE eviction Bill. The file name's number is an anonymous id, not your name. See README.md. The two flags below are FORMAT EXAMPLES ONLY — do not keep them.",
+    "method_options": ["incentives", "opportunity", "genequilibrium", "incidence", "identification", "strategic", "fiscal", "mechanism"],
+    "loader_ignores": "generate_survey.py ignores any file whose flags contain a _meta block, so this template is never ingested."
+  },
+  "economist_id": "EXAMPLE",
+  "policy": "pie",
+  "flags": [
+    {
+      "provision": "The clause or feature of the Bill this concern is about (one line).",
+      "claim": "The economic concern, in a single sentence.",
+      "mechanism": "Why it follows, in two or three sentences: how affected parties respond, what is given up, who bears the cost, or where the reasoning breaks.",
+      "method": "one of the eight options in method_options",
+      "evidence_admin_only": "Optional. A citation if you have one; it is /kris-checked but never shown to raters."
+    },
+    {
+      "provision": "A second example provision.",
+      "claim": "A second one-sentence concern.",
+      "mechanism": "Its two-to-three-sentence mechanism.",
+      "method": "incidence"
+    }
+  ]
+}

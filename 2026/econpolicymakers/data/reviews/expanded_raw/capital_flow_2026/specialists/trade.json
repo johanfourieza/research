@@ -1,0 +1,60 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "trade",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 9(1), p.14: 'No person may, except with permission granted by the Treasury ... consign any goods to any destination other than that specified in the Declaration in regard to Foreign Exchange Proceeds of Exports ... unless the other destination is in the same monetary area, or give or accept instructions after the despatch of the goods for the diversion thereof to any other destination unless such other destination is in the same monetary area.'",
+      "provision": "An exporter who has declared a destination country for its goods may not redirect or reconsign those goods to a different country after dispatch without government permission, unless the new destination lies within the same shared-currency area.",
+      "method": "incentives",
+      "claim": "Requiring administrative permission to redirect goods in transit raises the transaction cost of responding to shifting foreign demand and price signals, discouraging exporters from reallocating cargo to its highest-value market.",
+      "mechanism": "Export destinations are often changed mid-voyage when a buyer defaults, a higher-priced market opens, or a port becomes congested; the ability to divert cargo is a standard risk-management tool in commodity and container trade. Conditioning diversion on prior official permission inserts a delay and an approval risk into a time-sensitive decision, so exporters will either forgo profitable reallocations or price the regulatory risk into contracts. The result is a misallocation of exported output relative to where comparative advantage and demand would send it, and a bias toward destinations inside the monetary area that are exempt.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A monetary or balance-of-payments economist would argue the provision is a proportionate anti-leakage measure: destination-switching is a classic channel for under-invoicing and capital flight, so the friction is the intended cost of enforcing repatriation rules. The disagreement is about whether the allocative loss on legitimate trade exceeds the leakage prevented, which depends on the share of diversions that are evasive.",
+      "direction": "Does too much: it constrains a routine commercial logistics decision for all exporters in order to catch the subset of diversions used to evade proceeds repatriation."
+    },
+    {
+      "provision_anchor": "Regulation 12(4), p.15-16: a person may not without permission 'export from the Republic during any period of twelve months a total quantity of goods with an aggregate value in excess of the determined threshold, if— (i) no payment for the goods has been or is to be received in the Republic ...; (ii) the goods are exported at a price which is less than the value of the goods; or (iii) the period within which payment ... exceeds six months from the date of shipment'.",
+      "provision": "An exporter must obtain official permission before shipping goods above a set annual value where payment will not be received domestically, where the export price is below the goods' assessed value, or where the buyer is given more than six months to pay.",
+      "method": "incentives",
+      "claim": "The six-month payment ceiling and the below-value trigger restrict the extension of trade credit and participation in intra-firm and cross-border supply chains, where deferred payment and internal transfer pricing are normal.",
+      "mechanism": "Global value chains rely on suppliers extending payment terms and on affiliated firms transferring goods at prices set by internal accounting rather than arm's-length market value. Capital equipment, project exports, and consignment sales routinely settle beyond six months. By making any such arrangement above the threshold contingent on discretionary permission, the provision raises the fixed cost of the trade-credit and intra-group transactions that let South African firms integrate into longer production networks, favouring spot cash sales over relationship-based supply.",
+      "evidence": [
+        {
+          "citation": "Antràs, P. and Foley, C.F. (2015), 'Poultry in Motion: A Study of International Trade Finance Practices', Journal of Political Economy 123(4).",
+          "supports": "Documents that a substantial share of international trade uses deferred-payment terms and that trade-finance frictions shift the composition and timing of exports."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An open-economy macroeconomist would defend the payment-timing limit as a guard against disguised capital export through delayed or foregone repatriation, and would note the threshold and permission route exempt small transactions. Trade specialists would counter that longer payment horizons are inherent to capital-goods and value-chain trade, so the friction falls disproportionately on higher-value manufacturing exports rather than on evasion.",
+      "direction": "Does too much: it applies a uniform six-month and below-value permission trigger to legitimate trade credit and intra-firm transfers, discouraging the deferred-payment structures characteristic of value-chain integration."
+    },
+    {
+      "provision_anchor": "Regulation 4(1)(f) and (g), p.7-8: a person may not without permission 'provide financial assistance to any person resident in the Republic on the security, guarantee or undertaking furnished, directly or indirectly, by any person ... who is resident outside of the Republic, or ... who is an affected person' or 'provide any financial assistance to any person in the Republic, who ... is not resident in the Republic; or ... is an affected person'; with 'affected person' defined at Reg 1(1), p.1 as an entity 75% or more foreign-owned or foreign-controlled.",
+      "provision": "Lending, guarantees, suretyships and similar financial support cannot be extended without permission where the collateral or guarantee comes from a non-resident or a 75%-foreign-owned entity, or where the recipient is a non-resident or such a foreign-owned entity.",
+      "method": "incentives",
+      "claim": "Treating firms 75% or more foreign-owned as restricted counterparties for domestic financing raises the cost of capital for foreign-invested affiliates and dampens the inward investment that carries technology and value-chain linkages.",
+      "mechanism": "Foreign-owned affiliates operating in the Republic routinely finance local operations using parent guarantees or offshore collateral, which is the least-cost financing channel for a multinational. Requiring permission for every such arrangement raises the effective cost and uncertainty of operating a foreign-invested plant domestically. Because inward foreign direct investment is a principal conduit through which economies join global production networks and absorb technology, the added friction discourages the affiliate structures that generate those spillovers, and biases financing toward wholly domestic firms.",
+      "evidence": [
+        {
+          "citation": "Javorcik, B.S. (2004), 'Does Foreign Direct Investment Increase the Productivity of Domestic Firms? In Search of Spillovers Through Backward Linkages', American Economic Review 94(3).",
+          "supports": "Shows that foreign-invested affiliates generate productivity spillovers to domestic suppliers, so measures that raise the cost of operating such affiliates carry a value-chain cost."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A macro-prudential or monetary economist would argue that parent-guaranteed lending and non-resident financial assistance are exactly the cross-border exposures that need oversight for balance-of-payments and financial-stability reasons, and that the permission regime is not a prohibition. Trade specialists would respond that the 75% ownership threshold sweeps in ordinary affiliate financing whose benefit to domestic supply chains outweighs the systemic risk of routine transactions.",
+      "direction": "Does too much: the ownership-based definition subjects normal intra-group financing of foreign-invested firms to a permission requirement, raising the cost of the inward investment that builds value-chain and technology linkages."
+    },
+    {
+      "provision_anchor": "Regulation 11(1)-(3), p.14-15: 'The National Treasury may from time to time prescribe by notice in the Gazette, the currencies or the manner in which payment may be made in connection with imports or exports ...' and may issue notices relating to 'the import or export of any commodity ... to or from any country so specified'.",
+      "provision": "The authority may specify, by published notice, which currencies and payment methods may be used for imports and exports, and may target these currency rules at trade with particular named countries or particular commodities.",
+      "method": "strategic",
+      "claim": "Allowing payment-currency rules to be set on a country-specific and commodity-specific basis creates a mechanism that can redirect trade toward or away from particular partners for reasons unrelated to cost, producing trade diversion.",
+      "mechanism": "If settlement in a given currency is permitted for one partner country but requires permission for another, importers and exporters will steer transactions toward the partners whose settlement is administratively cheapest, independent of who offers the lowest delivered price. This is the classic trade-diversion mechanism: an administrative wedge shifts sourcing from the lowest-cost supplier to a favoured one, lowering the gains from trade even if bilateral volumes rise. Because the rule can be varied by commodity and by named country, its use accumulates a web of partner-specific frictions that are opaque to traders planning long-term sourcing.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A monetary economist would note that currency-of-settlement management can be a legitimate reserve-management and sanctions-compliance tool and need not distort real trade if applied uniformly. The trade concern bites specifically where the notices are partner- or commodity-selective, so economists would disagree over how often selective use, rather than uniform use, actually occurs.",
+      "direction": "Does too much on the discretionary margin: it enables partner-specific and commodity-specific payment restrictions whose effect can be to divert sourcing away from lowest-cost suppliers rather than merely to manage settlement risk."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 5(3)(d) and 21(3), pp. 8, 21: due diligence 'verifying their references, qualifications, financial interests' and Annexure 2.1 Part 3, pp. 36-37: fitness-and-probity self-declarations ('Have you ever been ... YES / NO'); Annexure 4, pp. 49-50: sworn disclosure of financial interests.",
+      "provision": "Candidates for the governing board, board committees and advisory committees of a national health-funding body must self-declare their financial interests, disciplinary history and probity on standardised forms, and officials must verify references, qualifications and background before shortlisting. Verification of the self-declared financial and probity information rests on candidate-supplied answers checked by departmental staff.",
+      "method": "mechanism",
+      "claim": "The screening design relies heavily on candidate self-reported binary declarations of interests and probity, which under asymmetric information invites strategic non-disclosure by exactly the candidates whose undisclosed interests matter most.",
+      "mechanism": "Individuals hold private information about their financial ties to health providers, insurers and suppliers that the screener cannot observe directly. A self-declaration mechanism with weak independent verification creates an adverse-selection problem: a candidate with a concealable conflict faces low expected penalty for a 'NO' answer, so the separating condition that distinguishes conflicted from unconflicted candidates fails. Because the body sets benefits and prices as a single purchaser, the rents from an undisclosed conflict are large, sharpening the incentive to misreport unless verification is independent and penalties are credible.",
+      "evidence": [
+        {
+          "citation": "Akerlof, G. (1970). 'The Market for Lemons: Quality Uncertainty and the Market Mechanism.' Quarterly Journal of Economics 84(3).",
+          "supports": "Establishes that self-reported quality signals without independent verification produce adverse selection when the informed party gains from misreporting."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-administration specialists would argue that sworn affidavits before a commissioner of oaths (Annexure 4) plus criminal liability for perjury and the Companies Act cross-checks are standard and adequate, and that most conflicts are detectable through registries. The competing view is that the marginal gain from more elaborate independent verification is small relative to its administrative cost and chilling effect on the candidate pool.",
+      "direction": "Does too little independent verification: the mechanism leans on candidate self-report where the stakes of an undisclosed conflict (benefit and pricing decisions) are highest, so it under-invests in the screening precisely where information rents are largest."
+    },
+    {
+      "provision_anchor": "Regulation 5(2)(d)(i) and 3(1)(c), pp. 8, 5: nomination committee recommends 'a maximum of four shortlisted candidates for each skill set'; ad hoc panel recommends candidates, then Regulation 7(1)-(2), p. 8: Minister submits to Cabinet, which may decline; Regulation 3(1)(d), p. 6: if Cabinet does not approve, panel recommends 'other candidates from the lists'.",
+      "provision": "Appointments to the governing board pass through a fixed multi-stage funnel: a maximum of four shortlisted candidates per skill category, then a panel recommendation, then Cabinet approval, and if Cabinet declines the panel must return to the same lists for alternatives. There is no open-ended re-solicitation of new candidates unless the existing lists are exhausted.",
+      "method": "mechanism",
+      "claim": "A hard cap of four shortlisted candidates per skill set combined with repeated draws from a single closed list can leave the appointing authority with no acceptable match if early-round rejections deplete the pool, producing appointment failure or delay.",
+      "mechanism": "This is a matching problem where the acceptable set on the appointer's side is unknown to the nominators ex ante. Capping the shortlist at four per skill set truncates the candidate pool before the Minister and Cabinet reveal their acceptability threshold, so a sequence of rejections can exhaust the feasible matches without a mechanism to re-open nominations quickly. The result is either prolonged vacancy or pressure to accept a marginal candidate, both of which degrade the quality of the resulting board relative to a design that re-solicits when the acceptable set is not met.",
+      "evidence": [
+        {
+          "citation": "Roth, A. and Sotomayor, M. (1990). Two-Sided Matching: A Study in Game-Theoretic Modeling and Analysis. Cambridge University Press.",
+          "supports": "Formalises how restricting the choice set in two-sided matching can prevent stable matches from being reached and produce inefficient or failed assignments."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A governance specialist would counter that a small, curated shortlist is deliberate: it forces due diligence quality up and prevents Cabinet capture of an open list, and the temporary-member provision (Regulation 7) bridges vacancies. The competing view holds that appointment quality rises with a tightly screened list even if occasional re-runs are needed.",
+      "direction": "Does too much truncation: the fixed cap of four and reliance on re-drawing from the same closed list under-provides pool replenishment, raising the risk of unfilled or low-quality matches when the appointer's acceptability threshold is high."
+    },
+    {
+      "provision_anchor": "Annexure 2.1 Part 3 note, p. 36: 'This information will be in the public domain for all shortlisted candidates only'; General Information B.5, p. 27: fitness-and-probity information becomes public for shortlisted candidates and is used in public interviews; Regulation 3(1)(b), p. 5: 'publicly interview the shortlisted nominees'.",
+      "provision": "For candidates who reach the shortlist, sensitive fitness-and-probity information becomes public and interviews are conducted in public, while for candidates who are not shortlisted this information remains confidential. Being shortlisted therefore triggers public disclosure of one's disciplinary, financial and probity history.",
+      "method": "incentives",
+      "claim": "Making public disclosure of sensitive personal probity information contingent on reaching the shortlist imposes a reputational cost on advancing that can deter high-quality candidates with private opportunity cost from being nominated at all.",
+      "mechanism": "The disclosure rule creates a signalling cost that is asymmetric across candidate types. A highly qualified individual currently holding senior private-sector or clinical positions faces reputational and privacy costs from public scrutiny that a candidate with fewer outside options does not, so the participation constraint binds differentially. This selection effect can skew the applicant pool away from the highest-opportunity-cost candidates precisely those the diversity-of-skills provisions are trying to attract shrinking the effective talent pool without improving average quality.",
+      "evidence": [
+        {
+          "citation": "Spence, M. (1973). 'Job Market Signaling.' Quarterly Journal of Economics 87(3).",
+          "supports": "Shows that costly disclosure requirements sort candidate types and can screen out those for whom the signalling cost is high relative to their valuation of the position."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Transparency and anti-corruption specialists would argue public scrutiny of shortlisted candidates is essential legitimacy infrastructure and that any candidate deterred by public probity disclosure is one the public should scrutinise. The competing view is that the accountability gains dominate any narrowing of the pool.",
+      "direction": "Does too much conditional exposure at the shortlist stage: by tying public disclosure to advancement rather than to final appointment, it raises the participation cost for high-opportunity-cost candidates more than necessary to secure accountability."
+    }
+  ]
+}

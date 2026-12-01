@@ -1,0 +1,53 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "public",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 20(1), p.20: 'The composition of each Advisory Committee is no fewer than 16 members, no more than 24 members'; read with Reg 21(3)(b) requiring background checks on 'financial interests' and Annexure 2.1 note that 's16(1)' bars conflicting paid employment; Board eligibility Reg 4(5)(a) excludes legislators but not sector-financially-interested persons.",
+      "provision": "Two standing committees, one advising on the health benefits package and one on the pricing of health care goods and services, are each staffed by 16 to 24 members drawn from professional and academic bodies, with financial interests disclosed but not disqualifying. These committees decide what services are covered and at what prices, and their approved decisions are entered directly into the fund's benefit and pricing databases.",
+      "method": "incentives",
+      "claim": "Placing benefit-definition and price-setting authority in large committees populated by sector nominees whose financial interests are disclosed but not disqualifying creates a standing channel for regulatory capture that raises the fiscal cost of the single-purchaser fund.",
+      "mechanism": "The committees determine coverage and reimbursement prices for a monopsony purchaser, so their decisions move large rents toward providers, manufacturers, and professional groups. Because nominees are identified by professional councils, actuarial associations, and health faculties, and financial interests are merely disclosed rather than a bar to membership, members retain a private stake in setting broader benefits and higher prices. Disclosure without recusal or a structural firewall weakens the incentive alignment between committee output and fund solvency, so equilibrium prices and package breadth tend upward relative to a body insulated from beneficiary interests.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes that regulated industries tend to capture the bodies that set their prices and terms, the general mechanism applied here to price and benefit committees staffed by sector nominees."
+        },
+        {
+          "citation": "Dal Bó, E. (2006), 'Regulatory Capture: A Review', Oxford Review of Economic Policy 22(2).",
+          "supports": "Reviews conditions under which advisory and rate-setting bodies are captured, including reliance on industry-nominated experts and weak conflict-of-interest firewalls."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-administration or health-systems specialist would argue that technical price and benefit design requires exactly the sector expertise these bodies concentrate, and that excluding all financially interested experts would leave the committees without competent members. The competing view is that disclosure plus published reasons and performance reporting provides sufficient discipline, and that expertise gains outweigh capture risk in a low-capacity setting.",
+      "direction": "Does too little to neutralise conflicts of interest: the regulation requires disclosure but sets no recusal rule, no cap on sector representation, and no independent-majority requirement on the pricing and benefits committees."
+    },
+    {
+      "provision_anchor": "Reg 25(7), p.26: 'A decision of an Advisory Committee approved by the Minister must be incorporated into the Benefit or Pricing data bases of the Fund'; Reg 13(1)(a)-(c), p.14 (single purchaser, single payer, sustainability of funding).",
+      "provision": "Decisions of the pricing and benefits committees, once approved by the Minister, are incorporated into the fund's databases and take effect on a date the fund determines. No provision requires a fiscal or affordability assessment, a budget envelope, or National Treasury concurrence before a benefit or price change becomes binding.",
+      "method": "fiscal",
+      "claim": "Allowing benefit-package and price changes to become binding on a monopsony fund without a mandated affordability constraint or Treasury sign-off exposes the fiscus to an open-ended contingent liability.",
+      "mechanism": "In a single-payer system, each addition to the covered benefit package and each upward price adjustment is a recurring claim on the fund financed from taxation. If committees can expand coverage or raise prices without a binding budget envelope or a required cost-of-changes estimate, expenditure commitments can outrun revenue, producing arrears or emergency tax adjustments. Optimal public finance requires that the marginal service added be weighed against its financing cost and deadweight loss; the mechanism here decides benefits and prices on a separate track from the revenue decision.",
+      "evidence": [
+        {
+          "citation": "Chalkidou, K., Glassman, A., et al. (2016), 'Priority-setting for achieving universal health coverage', Bulletin of the World Health Organization 94(6).",
+          "supports": "Argues that benefit-package and pricing decisions in UHC systems must be tied to explicit budget constraints and cost-effectiveness assessment to remain fiscally sustainable."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A health-policy specialist may note that the enabling Act and PFMA impose budget discipline elsewhere, and that governance regulations are not the natural place for fiscal-envelope rules, so the omission is not substantive. The competing view is that the appropriations process and the CEO's accounting-authority duties already bind expenditure regardless of committee decisions.",
+      "direction": "Does too little to bind benefit and pricing decisions to the revenue side: the regulation lacks any required affordability test, budget envelope, or Treasury concurrence before a costly change becomes effective."
+    },
+    {
+      "provision_anchor": "Reg 10(3)(c), p.12: Board 'determine, in consultation with the Minister of Finance, the remuneration and allowances of the members of those committees'; Reg 12 performance scoring; Reg 24 (Minister sets Advisory Committee performance policy).",
+      "provision": "The board sets the remuneration and allowances of its committee members in consultation with the finance minister and designs the scoring tools by which the fund, its board, and its committees are evaluated, while the minister separately sets the performance policy for the advisory committees whose decisions the minister also approves.",
+      "method": "mechanism",
+      "claim": "Letting the body being evaluated design its own performance-measurement tools, and having the same principal set both the reward scheme and approve the output it purports to measure, undermines the incentive value of the performance regime.",
+      "mechanism": "Effective performance-based governance requires that the metric be set independently of the agent whose output it scores; when the board writes its own scoring tools and the minister both sets advisory-committee performance policy and approves the committees' substantive decisions, the measurement instrument can be tuned to guarantee favourable scores. This collapses the informational content of the evaluation and weakens the accountability the regime is meant to create. The self-evaluation annexures compound this by relying on members' own yes/no assessments of collegiality and process rather than externally verifiable output.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A corporate-governance specialist would note that self-designed board evaluation is standard King IV practice and that publication for public comment supplies external discipline. The competing view is that transparency and public response requirements substitute adequately for measurement independence.",
+      "direction": "Does too little to separate the measurer from the measured: the regulation assigns metric design and reward-setting to the same actors whose performance the metrics assess, rather than to an independent body."
+    }
+  ]
+}

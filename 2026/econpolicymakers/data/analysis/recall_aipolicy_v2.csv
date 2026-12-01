@@ -1,0 +1,11 @@
+benchmark_issue_id,surfaced,matched_flag,note
+ai_01,no,,"The panel did not raise the knowledge-problem argument (that committing ex ante to certification, impact assessments and licensing presumes information the state cannot have). The nearest flag (growth specialist: causal link from inputs to productivity asserted rather than identified) concerns the evidence for the support measures, not the regulatory commitments."
+ai_02,yes,"merged flag 5 (growth/digital); raw growth[3], digital[2]",Fixed compliance costs fall on small adopters and entrants; pushes adoption to informality or abroad.
+ai_03,partial,merged flag 1 (regulation); raw regulation[4],Institutions-as-actors surfaced as a promoter-regulator conflict of objectives and capture risk; the budget- and career-driven expansion mechanism of the critique was not stated.
+ai_04,partial,merged flag 3 (development/regulation); raw regulation[1],"Undefined jurisdictional boundaries and accountability gaps surfaced; the specific absence of meta-rules (appointment, removal, budget caps, sunset, appeals) was not."
+ai_05,no,,Sequencing / no-prioritisation concern not surfaced.
+ai_06,partial,"merged flag 3; raw development[2], regulation[1]",Capacity assumption behind six-plus new bodies surfaced with an opportunity-cost mechanism. The 'withdrawal itself is evidence of the capacity gap' sub-argument cannot be surfaced by a reviewer of the draft text (same scope limit as the v1 coding).
+ai_07,no,,Consumer-surplus incidence argument not surfaced in the v2 run (it was surfaced in the v1 single-pass pilot).
+ai_08,partial,"merged flags 9, 10; raw energy[1], digital[3], growth[1]",Electricity and cross-border data frictions surfaced as opportunity costs; the argument that these frictions are addressable by existing departments and need no new regulator was not.
+ai_09,yes,"merged flag 10 (digital); raw digital[3], digital[4]",Data-localisation and sovereignty raise compute costs and slow diffusion; unenforceable against cross-border platforms.
+ai_10,yes,"merged flag 2 (development/public/regulation); raw development[1], public[1], regulation[3]","Compensation fund modelled on the RAF: open-ended contingent liability, moral hazard, documented insolvency of the template."

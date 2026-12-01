@@ -1,0 +1,60 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED TO PROVIDE ENERGY MANAGEMENT PLAN AND ENERGY DATA', page 36: 'All legal entities that consume energy are required to develop an Energy Management Plan' and 'All legal entities that are requested by the Department ... to provide data'.",
+      "provision": "Every legal entity that consumes energy must develop an Energy Management Plan, and any legal entity may be required to submit energy data whenever the administering department requests it. A separate list of covered sub-sectors and a facility-size threshold also appear, so the population actually bound by the obligation is described in more than one inconsistent way.",
+      "method": "mechanism",
+      "claim": "The scope of who is obligated is defined by overlapping and inconsistent criteria—universal ('all entities that consume energy'), discretionary ('all entities requested'), and threshold-based ('facility exceeds the threshold')—so the regulated population is indeterminate at the point of compliance.",
+      "mechanism": "A well-functioning reporting mandate requires a bright-line definition of the regulated population so that entities can self-identify and the regulator can enforce evenly. When one clause says all energy consumers, another says whoever is asked, and a third references an unspecified threshold 'contained in the Regulations', firms cannot determine ex ante whether they are in scope. This raises compliance cost through legal interpretation and creates enforcement discretion that invites both selective application and disputes over coverage.",
+      "evidence": [
+        {
+          "citation": "OECD (2012), Recommendation of the Council on Regulatory Policy and Governance, OECD Publishing.",
+          "supports": "Sets out that regulations should clearly identify who is subject to them and be accessible and predictable to reduce compliance and enforcement costs; the overlapping scope definitions cut against this principle."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An administrative-law or public-finance economist might argue that a broad universal duty paired with a discretionary information-request power is deliberate and efficient, letting the regulator target data collection where it is most valuable without re-gazetting each time. The counter-view from regulatory design is that unbounded discretion over who must report degrades predictability and raises capture and selective-enforcement risk more than it saves.",
+      "direction": "Does too little to define the regulated population precisely; the scope is over-broad and simultaneously under-specified, leaving the binding boundary to discretion."
+    },
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED...', page 36, cross-reference to 'REGULATIONS ON THE MANDATORY PROVISION OF ENERGY DATA - No. R 142 of February 24, 2012' and 'SCHEDULE OF SECTORS...' referring to 'the above-threshold contained in the Regulations'.",
+      "provision": "The reporting obligation is triggered where a facility 'exceeds the threshold contained in the Regulations', but the numerical threshold value is not stated in the text setting the duty, and the duty is anchored to a separately dated instrument rather than reproduced.",
+      "method": "incentives",
+      "claim": "Because the quantitative reporting threshold is referenced but not stated, regulated firms face uncertainty about the trigger and gain an incentive to interpret it in the direction of non-reporting.",
+      "mechanism": "Compliance decisions respond to the expected cost of reporting versus the expected penalty for not reporting, both weighted by the clarity of the trigger. A threshold that is invoked but not visible in the operative text lowers the perceived probability of being found in breach and gives firms a defensible basis for excluding marginal facilities. This under-reports precisely the boundary facilities the data collection is meant to capture and undermines the completeness of the resulting dataset.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A specialist who reads the instrument as one part of an integrated regulatory package would argue the threshold is fully specified in the parent regulation and that cross-referencing is standard drafting practice, not a substantive gap. The regulatory-design concern is that a self-executing reporting duty should carry its own trigger on its face to minimise interpretive cost and gaming at the margin.",
+      "direction": "Does too little to make the compliance trigger self-contained and observable, shifting interpretive discretion toward the regulated party."
+    },
+    {
+      "provision_anchor": "Annexure C, page 47-50, household appliance questionnaire requiring 'MSRP - Manufacturer Suggested Retail Price', 'Annual Sales - Units introduced into SA market', and model-level attributes for each appliance manufactured or imported.",
+      "provision": "Manufacturers and importers of listed household appliances must report, at model level, annual sales volumes, suggested retail prices, and detailed technical attributes for every model placed on the market. The data is submitted annually to the administering department.",
+      "method": "strategic",
+      "claim": "Requiring model-level sales volumes and prices from all manufacturers and importers concentrates commercially sensitive, competitively strategic information in a single repository, creating both a confidentiality hazard and a potential facilitating device for coordination.",
+      "mechanism": "Sales quantities and prices at model granularity are the primary strategic variables over which appliance firms compete. When a public body collects and holds this information from all market participants, the risk of leakage, subject-access, or aggregated publication can reduce the uncertainty firms have about rivals' pricing and volumes. Reduced uncertainty about competitors' strategic variables is the mechanism through which information exchange can soften competition, independent of any intent by the regulator.",
+      "evidence": [
+        {
+          "citation": "Kühn, K.-U. and Vives, X. (1995), Information Exchanges Among Firms and their Impact on Competition, Office for Official Publications of the European Communities.",
+          "supports": "Analyses how exchange of disaggregated, firm-specific price and quantity information can facilitate collusion and soften competition, distinguishing it from aggregated or historical data."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An industrial-organisation economist focused on the energy-efficiency objective, or the drafting department, would argue that model-level price and volume data are necessary to weight energy-savings estimates by market share and that confidentiality can be handled through data governance rather than by not collecting the data. The regulatory-design concern is that the instrument specifies collection without specifying the confidentiality, aggregation, or access safeguards that would neutralise the strategic hazard.",
+      "direction": "Does too much data collection at the strategic-variable level relative to the stated energy-savings purpose, and too little to specify confidentiality and aggregation safeguards."
+    },
+    {
+      "provision_anchor": "Annexure B, 'DATA SUBMISSION MECHANISM', page 36: 'Data should be submitted through the Energy Efficiency Monitoring System web portal at http://www.eems.gov.za/ which will come live when the regulations come into effect' and 'DEADLINE ... within 90 days of the coming into operation of these Regulations'.",
+      "provision": "Regulated entities must submit data through a specified online portal within 90 days of the regulations taking effect, where the portal is stated to become operational only when the regulations come into effect. No alternative submission channel is provided.",
+      "method": "mechanism",
+      "claim": "The compliance clock and the exclusive submission channel are made to start simultaneously, so the effective window for compliance depends on the portal's readiness rather than the stated 90 days, with no fallback mechanism if the portal is delayed or unavailable.",
+      "mechanism": "A mandate that permits only one channel of compliance transfers all operational risk of that channel onto the regulated party while the statutory deadline continues to run. If the portal goes live late, is unavailable, or lacks capacity at the annual deadline, entities can be placed in technical breach through no fault of their own. Without a documented alternative channel or a deadline that keys off portal availability, the design creates avoidable compliance failure and enforcement disputes.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-administration specialist may argue that single-channel electronic submission is standard, lowers processing cost, and that portal readiness is an implementation detail the department will manage before commencement. The regulatory-design concern is that binding deadlines should not be contingent on infrastructure whose availability is asserted rather than guaranteed, and that a fallback channel is a low-cost hedge against foreseeable failure.",
+      "direction": "Does too little to insulate compliance from single-channel operational risk; the deadline structure is too rigid given the acknowledged uncertainty about portal availability."
+    }
+  ]
+}

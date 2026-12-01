@@ -1,0 +1,283 @@
+{
+  "policy_id": "performers_2026",
+  "policy_summary": "The policy is a notice of intention under section 83(2) of the Basic Conditions of Employment Act to deem all performers in advertising, artistic and cultural activities as 'employees', thereby extending to them the protections of the BCEA (working time, leave, notice, severance), the National Minimum Wage Act, COIDA occupational-injury compensation, and LRA fixed-term-contract limits. It reallocates the cost of labour protections and compliance from workers to producers/hirers in the creative economy, converting a class of nominally independent contractors into covered employees, with consequences for wages, hiring, contracting form, informality, and enforcement in a sector characterised by short, project-based engagements.",
+  "panel": [
+    {
+      "subfield": "labour",
+      "reason": "Core viewpoint: how reclassification affects hiring, wages, project-based engagement, and the elasticity of demand for performers under minimum-wage and working-time rules."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Assesses regulatory design, compliance cost for producers, enforceability of employee status in irregular project work, and rules-versus-discretion in classifying 'performers'."
+    },
+    {
+      "subfield": "development",
+      "reason": "Brings informality and targeting tools; convened to diverge from labour by asking whether formalisation actually reaches vulnerable workers or pushes engagements underground given weak state capacity."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Analyses distributional incidence—who gains protection versus who is priced out—and whether the measure redistributes toward the intended vulnerable performers."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Examines liability, enforcement incentives, litigation over classification, and the interaction of the deeming provision with existing contract law."
+    },
+    {
+      "subfield": "io",
+      "reason": "Assesses market structure of the creative/advertising sector, entry and exit of small producers, and how mandated employee costs shift market power between large and small hirers."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Convened to represent likely divergence on compliance: how producers and performers actually respond to defaults and reclassification versus how the rule assumes they will restructure contracts."
+    },
+    {
+      "subfield": "public",
+      "reason": "Analyses the fiscal and incidence effects of extending COIDA and payroll-linked obligations, and the externality/optimal-policy trade-offs of mandated benefits."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Preamble and items 1-4, pp.1-2: intention to deem all performers in advertising, artistic and cultural activities as employees for BCEA sections 7, 9-25, 29, 31-41, the National Minimum Wage Act, COIDA and LRA s198B(10)(a).",
+      "provision": "All performers engaged in advertising, artistic and cultural work are classified as employees and thereby covered by minimum wage, working-time limits, paid leave, severance, notice and record-keeping obligations, regardless of the contractual form under which they are currently engaged and regardless of engagement duration or scale.",
+      "subfields": [
+        "development",
+        "io",
+        "labour",
+        "lawecon",
+        "regulation"
+      ],
+      "method": "incentives",
+      "claim": "Attaching the full bundle of employment obligations to every engagement raises the fixed and per-hire cost of contracting performers, incentivising engagers to reduce the number and shorten the length of engagements, substitute toward established names, capital, foreign or automated production, or move activity off the books.",
+      "mechanism": "Reclassification converts a variable transactional cost into a bundle of fixed statutory liabilities per relationship, attaching minimum wage, overtime, leave accrual, severance, notice and record-keeping duties to each engagement. When the cost of labour rises relative to its productivity, engagers reduce quantity demanded and reorganise production to avoid the trigger. Because much creative-sector work is genuinely episodic and unpredictable, the fixed obligations of an employment relationship are poorly matched to intermittent output, and the burden falls heaviest on marginal and lower-value productions. In a sector already dominated by informal, gig-based relationships, the marginal engagement is highly price-sensitive, so a reclassification that raises per-engagement cost can lower formal employment and expand an unregulated informal segment rather than convert informal work into protected work.",
+      "evidence": [
+        {
+          "citation": "Kugler, A. and Kugler, M. (2009), 'Labor Market Effects of Payroll Taxes in Developing Countries: Evidence from Colombia', Economic Development and Cultural Change, 57(2).",
+          "supports": "Finds that raising the non-wage cost of formal employment in a developing economy reduces formal employment and can push workers into informality."
+        },
+        {
+          "citation": "La Porta, R. and Shleifer, A. (2014), 'Informality and Development', Journal of Economic Perspectives, 28(3).",
+          "supports": "Documents that raising the regulatory cost of formal firms in developing economies is associated with persistence and expansion of informal activity rather than formalisation."
+        },
+        {
+          "citation": "Katz, L. and Krueger, A. (2019), 'The Rise and Nature of Alternative Work Arrangements in the United States, 1995-2015', ILR Review 72(2).",
+          "supports": "Documents the scale and growth of contingent and project-based work and firms' use of contractor classification to manage labour cost and flexibility, indicating margins along which firms respond to reclassification."
+        },
+        {
+          "citation": "Neumark, D. and Wascher, W. (2008), Minimum Wages, MIT Press.",
+          "supports": "Survey of evidence that binding wage floors reduce employment among low-wage and marginal workers, the mechanism most relevant to imposing a minimum wage floor on previously uncovered performers."
+        },
+        {
+          "citation": "OECD (2019), 'The Future of Work: OECD Employment Outlook 2019', Chapter 4 on non-standard work and the employee/contractor boundary.",
+          "supports": "Documents that reclassification thresholds change firms' choices about how they organise and contract labour, generating avoidance and substitution at the classification margin."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Monopsony-oriented labour economists argue that where engaging entities already exercise wage-setting power over atomised performers, mandated floors and protections can raise pay and hours without proportionate employment loss and may even expand participation, so the disemployment channel may be small. Law-and-economics and development specialists focused on protection add that the current contractor classification is itself a distortion permitting evasion, so raising the cost of engagement corrects rather than introduces a distortion. The disagreement turns on the degree of employer market power in these specific sectors, which is unmeasured, and on whether the incidence falls on the quantity of formal engagements or on protection quality.",
+      "direction": "The provision does too much by attaching the entire employment-obligation bundle uniformly to all engagements regardless of duration or scale, rather than scaling obligations to the nature of the engagement, raising the risk of displacement into informality and reduced formal engagement."
+    },
+    {
+      "provision_anchor": "Sections 1-4, pp.1-2: deeming performers as employees for BCEA working-time, leave, remuneration, minimum-wage, injury-compensation and fixed-term-contract provisions.",
+      "provision": "Parties who engage performers for advertising, artistic and cultural work bear the full statutory cost of employment, including minimum wage, paid leave, overtime, severance and record-keeping obligations, for engagements previously treated as independent contracting.",
+      "subfields": [
+        "public"
+      ],
+      "method": "incidence",
+      "claim": "The statutory costs of employee status are nominally imposed on engaging parties but their economic incidence will fall substantially on performers through lower negotiated fees, fewer engagements, or a shift to informal arrangements, so the realised benefit to performers may be smaller than the nominal transfer.",
+      "mechanism": "Mandated benefits raise the total cost of engaging a performer. Where the demand for performer services is more elastic than supply, or where fees are individually negotiated, engaging parties pass part of the mandated cost back to performers via reduced gross fees or reduced hiring. The nominal legal incidence on the employer therefore diverges from the economic incidence, and the intended beneficiaries may capture less of the transferred value than the statutory design implies.",
+      "evidence": [
+        {
+          "citation": "Summers, L. (1989), 'Some Simple Economics of Mandated Benefits', American Economic Review Papers and Proceedings 79(2).",
+          "supports": "Shows that the cost of a mandated benefit is shifted toward workers via lower wages to the extent workers value the benefit, and reduces employment where wage adjustment is constrained."
+        },
+        {
+          "citation": "Gruber, J. (1994), 'The Incidence of Mandated Maternity Benefits', American Economic Review 84(3).",
+          "supports": "Provides empirical evidence that the cost of a mandated benefit is largely shifted to the wages of the affected group."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A labour economist emphasising monopsony or bargaining-power asymmetries would argue that engaging entities capture rents from performers under current arrangements, so mandated protections may transfer value to performers with limited disemployment. The disagreement turns on the elasticity of performer supply and the degree of buyer market power in creative-sector labour markets.",
+      "direction": "The provision does too little to account for cost pass-through, so the realised distributional benefit to performers may be smaller than the nominal transfer, and part of the burden may land on the workers it targets."
+    },
+    {
+      "provision_anchor": "Preamble p.2 and operative text: deeming applies where performers 'operate under conditions characteristic of employment relationships, including fixed working hours, supervision, and payment for services rendered', but the operative text deems 'all performers' without a conditional or dependency test.",
+      "provision": "The classification applies to every performer in the covered sectors as a blanket deeming, rather than only to those whose actual working arrangements display supervision, fixed hours or economic dependence, so independent operators bearing their own commercial risk are treated identically to dependent workers.",
+      "subfields": [
+        "development",
+        "labour",
+        "lawecon",
+        "regulation"
+      ],
+      "method": "identification",
+      "claim": "The blanket deeming rests on a generalised finding that performers 'often' work under employment-like conditions rather than on a criterion identifying which engagements are genuinely dependent, so the rule is likely to be both over- and under-inclusive relative to its stated rationale and misclassifies genuinely independent operators who bear its costs.",
+      "mechanism": "Employment status is normally determined by a multi-factor test balancing control, integration and economic dependence. The recital relies on the word 'often', which describes a subset without quantifying it or distinguishing the covered population by degree of dependence, yet the measure applies to all performers regardless of the actual degree of control or economic dependence in a given engagement. A deeming rule applied to the whole class transfers the compliance burden onto engagements that do not exhibit the supervision-and-integration features the finding invokes, extending employee costs to autonomous businesses that own equipment, bear commercial risk and serve many clients, while potentially still missing dependent workers outside the named sectors. Without evidence on the distribution of dependence across the population, the rule cannot demonstrate that its uniform reach is matched to the problem it identifies.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Labour lawyers and institutional economists hold that bright-line deeming is deliberately preferable to case-by-case tests because it removes costly, asymmetric classification litigation that individual performers cannot fund and closes avoidance channels, accepting some over-inclusion as the price of administrability; they treat over-inclusion as a tolerable cost of correcting an information asymmetry in which dependent workers are papered as contractors. A development or targeting-focused economist counters that a blanket rule without a dependency criterion misallocates protection and cost relative to the stated vulnerability rationale. The disagreement is about the relative cost of false positives versus false negatives.",
+      "direction": "The provision does too much relative to the cited evidence, substituting a categorical sector label for a criterion identifying economically dependent performers, so protection and cost are not aligned with the vulnerability the measure invokes."
+    },
+    {
+      "provision_anchor": "Preamble p.1 and absence of definition: scope defined only by activity category, with no size, revenue or turnover threshold and no definition of 'performer' or 'engager'.",
+      "provision": "The employee classification applies uniformly to performers across advertising, artistic and cultural activities without distinguishing between large commercial producers and small or occasional engagers, and without a defined boundary for who counts as a performer, what constitutes a covered activity, or which contracting party bears the employer obligations.",
+      "subfields": [
+        "io",
+        "lawecon",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "Defining scope solely by an undefined activity category, with no size threshold and no clear definition of the covered parties, creates classification ambiguity, invites strategic recharacterisation of roles to fall outside the deemed class, and imposes asymmetric compliance capacity that favours large incumbents over small entrants.",
+      "mechanism": "Compliance with working-time, record-keeping, payroll and severance obligations carries substantial fixed administrative costs that are proportionally heavier for small and occasional engagers than for large production houses, so the absence of a de minimis threshold raises effective barriers to entry and tilts market structure toward incumbents that can amortise compliance. Because the categories 'advertising, artistic and cultural activities', 'performer' and 'engager' are undefined, parties will contest classification at the margin and relabel performers as crew, consultants or licensors of image rights to exit the deemed class. The enforcing agency must then litigate scope case by case, reintroducing the discretion and unpredictability the deeming rule was meant to eliminate, and the gap between nominal and effective coverage widens with the value of avoidance.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F. and Shleifer, A. (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+          "supports": "Shows that fixed regulatory compliance burdens raise entry barriers and correlate with more concentrated market structures and greater informality, with disproportionate impact on small entrants."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-enforcement and labour specialists argue that carve-outs and size thresholds are precisely the loopholes through which misclassification proliferates, so a uniform rule is a feature rather than a defect, and that leaving definition to adjudication allows adaptive, fact-sensitive application that anti-avoidance jurisprudence will eventually close. The competing regulatory and industrial-organisation view holds that the enforcement gains do not outweigh the entry-margin distortion and that avoidance is a structural rather than transitional cost.",
+      "direction": "The provision does too little definitional and threshold work: it specifies the legal consequence but not the class it applies to, the identity of the liable party, or any differentiation by engager size, under-supplying the structure needed to prevent disproportionate burden on small entrants and strategic avoidance."
+    },
+    {
+      "provision_anchor": "Item 3 (COIDA) and item 1 (BCEA ss.31-35 record-keeping, payslips, deductions; s.29 written particulars), pp.1-2.",
+      "provision": "Anyone engaging performers in these sectors must register and comply with occupational-injury compensation obligations and maintain formal payroll records, payslips, written particulars and deduction accounting for each performer treated as an employee, with the stated aim of protecting workers described as vulnerable.",
+      "subfields": [
+        "development",
+        "inequality"
+      ],
+      "method": "mechanism",
+      "claim": "The redistributive benefit depends entirely on enforcement reaching a dispersed, project-based, frequently informal workforce, yet without adequate inspection capacity the obligations bind only on already-compliant formal firms while the informal majority, where the most vulnerable performers concentrate, remains untouched.",
+      "mechanism": "Extending statutory protections creates obligations only to the extent that a labour inspectorate and compensation fund can identify engagers, verify who is a deemed employee, and enforce registration. Creative-sector engagements are numerous, short, one-off, cash-based and dispersed, which raises the per-case cost of detection far above that for a fixed workplace. Where inspection capacity is thin, the binding constraint is monitoring rather than the legal rule, so the rule differentially raises costs on visible formal producers while informal engagers escape. The mechanism tends to formalise relationships that were already near-formal while leaving the informal margin largely untouched, distorting competition and inverting the intended distributional gradient.",
+      "evidence": [
+        {
+          "citation": "Ronconi, L. (2010), 'Enforcement and Compliance with Labor Regulations in Argentina', Industrial and Labor Relations Review, 63(4).",
+          "supports": "Shows that labour-standard compliance in developing economies is driven by enforcement intensity, and that weak inspection capacity leaves formal rules non-binding for much of the workforce."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Some argue that a clear deeming rule reduces classification disputes and thereby lowers enforcement cost per case, that even partial enforcement raises the floor for the workers who do come into scope, and that creating the statutory basis is a precondition for any future targeting of informal engagements, making the coverage gap transitional. The competing development and inequality view is that selective enforcement against visible firms generates allocative distortion and does little for the informal majority the measure names as vulnerable, so the gap is structural.",
+      "direction": "The provision does too little on the implementation and state-capacity dimension: it creates obligations without specifying the monitoring, registration or inspection mechanism needed to make coverage effective for a dispersed workforce, so entitlements extended on paper may not reach the informal engagements where the most vulnerable performers cluster."
+    },
+    {
+      "provision_anchor": "Item 3, Compensation for Occupational Injuries and Diseases Act No. 130 of 1993, and item 1 BCEA ss.20-25 application to occupational accidents or diseases, pp.1-2.",
+      "provision": "Parties who engage performers become liable as employers under the occupational-injury and disease compensation regime, obliged to register and contribute to the state compensation fund and to bear liability for workplace injuries, for a large, intermittent and hard-to-verify performer population.",
+      "subfields": [
+        "lawecon",
+        "public"
+      ],
+      "method": "fiscal",
+      "claim": "Extending occupational injury-and-disease coverage to intermittent, high-physical-risk performer engagements creates contingent employer liabilities and compensation-fund exposure whose actuarial basis, funding and enforcement are not established in the notice.",
+      "mechanism": "The compensation fund is financed by employer levies calibrated to expected claim frequency and payroll. Deeming performers into coverage brings a population with irregular earnings, short engagements and elevated physical-risk activities such as stunts and live performance into the risk pool without a corresponding contribution history or actuarial pricing. If levies collected from engaging parties do not match realised claims, the shortfall becomes a fiscal exposure for the fund and ultimately the fiscus. Where many engagers are small, transient or informal, the practical result may be under-registration, leaving the fund to absorb uncovered claims or leaving performers nominally covered but practically unprotected.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Social-insurance and public-finance economists argue that pooling intermittent, high-risk workers who cannot self-insure and are risk-averse is precisely the market failure the fund exists to correct, that adverse selection is limited because coverage is mandatory rather than voluntary, and that the contingent liability internalises an externality rather than being a defect. The disagreement turns on whether levy design can be made contribution-adequate for irregular engagements and whether the compensation fund is the efficient risk-bearer.",
+      "direction": "The provision does too little to specify how compensation-regime levies and liabilities will be assessed, funded and enforced against typically transient engagers, leaving an unpriced contingent claim on the fund and the fiscus."
+    },
+    {
+      "provision_anchor": "Item 1, BCEA ss.37-39 (notice and termination) and s.41 (severance pay), p.1; item 4, LRA s198B(10)(a) treating fixed-term contracts exceeding 24 months as indefinite, p.2.",
+      "provision": "Performers gain entitlement to notice periods, termination procedures and severance pay, and fixed-term engagements exceeding twenty-four months are treated as indefinite employment, so repeated or long engagements could convert into indefinite relationships.",
+      "subfields": [
+        "io",
+        "labour"
+      ],
+      "method": "strategic",
+      "claim": "A hard 24-month threshold combined with firing costs gives engagers a strong incentive to keep every engagement short and to churn performers rather than retain them across the boundary, distorting contract length and reducing tenure and continuity.",
+      "mechanism": "When a legal consequence attaches at a fixed duration and severance and termination obligations raise the cost of ending or extending a relationship, the rational response of the party bearing the cost is to sequence engagements to stop short of the trigger, terminate and re-engage performers to avoid accrued entitlements, and avoid continuity that would create indefinite status. This produces bunching of contract durations below the threshold and elevated churn, discouraging the long-term relationships the rule intends to protect, reducing firm-specific investment in performers, and raising search and matching frictions in the sector.",
+      "evidence": [
+        {
+          "citation": "Centeno, M., Machado, C. and Novo, A. (2009), 'Excess Turnover and Employment Growth: Firm and Match Heterogeneity', and the broader European fixed-term contract literature (e.g. Boeri, 2011, Handbook of Labor Economics ch. on institutions and dual labour markets).",
+          "supports": "Evidence from dual labour markets that threshold-based conversion rules generate bunching at contract-duration limits and elevated churn among temporary workers."
+        },
+        {
+          "citation": "Autor, D. H., Kerr, W. R. and Kugler, A. D. (2007), 'Does Employment Protection Reduce Productivity? Evidence from US States', Economic Journal 117(521).",
+          "supports": "Evidence that stronger dismissal protections alter hiring and separation behaviour and can reduce employment flows and productivity, illustrating the strategic response to firing costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists note that pre-existing LRA thresholds already apply economy-wide, so extending them to performers introduces no novel distortion and merely closes an avoidance channel, making the marginal bunching effect small. Others hold that employment protection improves worker effort, firm-specific investment and job quality, and that in a highly informal sector the net effect on worker welfare is positive even if flows fall. The competing view holds that the general fixed-term threshold misfits an intrinsically episodic industry and concentrates churn just below the trigger, and the direction of the net effect depends on how binding the thresholds are relative to typical engagement length.",
+      "direction": "The provision does too little to accommodate the intrinsically project-based structure of creative work, applying a general fixed-term threshold and severance costs around which parties can restructure engagements, concentrating churn just below the trigger."
+    },
+    {
+      "provision_anchor": "Section 29 (written particulars) and Sections 31 to 35 (record-keeping, payment of remuneration, payslips, deductions), p.1: performers deemed employees for these provisions.",
+      "provision": "Businesses that engage performers for advertising, artistic and cultural work must issue written particulars of employment, keep employment records, produce payslips, and administer remuneration and deductions as they would for staff employees, even where many engagers are small production houses, individual clients or event organisers with no payroll infrastructure.",
+      "subfields": [
+        "behavioural",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Small and occasional engagers face high fixed compliance costs relative to a single short engagement and are likely to respond by informal non-compliance or by avoiding formal engagement altogether, undermining the coverage the rule intends to expand.",
+      "mechanism": "Compliance with record-keeping, written-particulars and payslip duties requires standing administrative capacity that occasional or micro-scale engagers do not possess, and these fixed costs are trivial when amortised over a long employment relationship but large relative to the value of a one-day commission. When the fixed cost of compliance is large relative to a single short engagement, agents default to the path of least resistance, either ignoring the requirement or restructuring the relationship to avoid it, including shifting work offshore, informal, or bundling performers through intermediaries. A rule that assumes frictionless adoption of employer obligations will therefore see actual behaviour diverge sharply from the behaviour it presumes.",
+      "evidence": [
+        {
+          "citation": "Kleven, H., & Waseem, M. (2013). 'Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan.' Quarterly Journal of Economics, 128(2).",
+          "supports": "Demonstrates that discrete regulatory and administrative thresholds produce bunching and avoidance behaviour, with responses concentrated among agents facing the largest relative compliance frictions."
+        },
+        {
+          "citation": "Autor, D. (2003), 'Outsourcing at Will: The Contribution of Unjust Dismissal Doctrine to the Growth of Employment Outsourcing', Journal of Labor Economics 21(1).",
+          "supports": "Documents that raising the cost or liability of direct employment induces measurable substitution toward outsourced and intermediated arrangements."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A labour or enforcement specialist may argue that administrative duties are exactly what create the paper trail needed to protect vulnerable workers, that behavioural non-compliance is a reason to strengthen enforcement rather than a defect of the rule, and that fixed compliance costs are modest relative to the welfare gains from extending injury cover and minimum-wage protection. The competing view holds that the presence of friction does not undermine the protective goal, only its speed of adoption, whereas the regulatory concern is that the compliance-cost structure is poorly matched to the transaction structure of the sector.",
+      "direction": "The provision does too little to accommodate the limited administrative capacity of small and occasional engagers or to provide a de minimis threshold or lighter regime scaled to engagement length, raising the risk that stated obligations are not translated into actual practice."
+    },
+    {
+      "provision_anchor": "Item 2, National Minimum Wage Act; item 1, BCEA ss.7, 9-19 (ordinary hours, overtime, rest periods, meal intervals, work on Sundays and public holidays), p.1.",
+      "provision": "Performers in advertising, artistic and cultural work become subject to the statutory minimum wage and to caps and premiums on ordinary and overtime hours, meal intervals, rest periods and premium pay for Sundays and public holidays, converting fee-for-project creative engagements into working-time-regulated relationships.",
+      "subfields": [
+        "behavioural",
+        "inequality",
+        "labour",
+        "public"
+      ],
+      "method": "incidence",
+      "claim": "Hours-based working-time rules and the wage floor are poorly matched to irregular, output-priced creative work, producing categorisation confusion about when hours and overtime accrue and shifting incidence toward emerging and part-time performers whose value or output pattern does not fit standardised hours, while incentivising restructuring away from formal engagement.",
+      "mechanism": "Creative output is frequently priced per project or per performance rather than per hour, and value is not linearly related to time worked, so rules that are cognitively simple in a standard setting become ambiguous when the underlying activity is irregular. Bounded rationality means engagers and performers apply heuristics and may systematically misjudge accrued entitlements, generating disputes and unpredictable liabilities. A binding minimum wage raises pay for those retained but reduces engagements for those whose productivity or negotiating position sits below the floor, so the gains and losses are distributed across different groups within the same sector: protections accrue mainly to established performers already close to compliance, while marginal entrants bear the disemployment cost. Imposing overtime, rest-period and hourly-minimum obligations also changes the relative cost of formal engagement and creates an incentive to restructure work to fall outside the deeming test, relocate production or shorten engagements below thresholds, which can shrink the formal creative labour market even as it raises protections for those who remain formally engaged.",
+      "evidence": [
+        {
+          "citation": "Neumark, D. and Wascher, W. (2008), Minimum Wages, MIT Press.",
+          "supports": "Synthesises evidence that minimum wage floors can reduce employment among the least-skilled workers, illustrating that mandated cost increases redistribute toward retained workers and away from the marginal excluded ones."
+        },
+        {
+          "citation": "Rani, U. et al. / ILO (2013), 'Minimum wage coverage and compliance in developing countries', International Labour Review 152(3-4).",
+          "supports": "Evidence that minimum wage compliance and effects vary sharply across worker groups and sectors in developing economies, supporting uneven distributional incidence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Monopsony-oriented and distribution-focused economists argue that where engagers hold bargaining power over precarious performers, mandated floors and protections can raise pay without meaningful employment loss, that raising the floor for vulnerable performers is precisely the intended and welfare-improving redistribution, and that measured disemployment at the margin is small relative to the wage gains for those covered. Others note that a section 83 deeming rule using substantive criteria is designed to defeat reclassification, limiting avoidance. The disagreement concerns how large the marginal group is, how elastic demand for their services is, and how effectively an administrative deeming test can be enforced against a mobile, heterogeneous production sector.",
+      "direction": "The provision does too little to adapt the salience and computability of working-time thresholds to irregular project-based work and too much by imposing hours-based regulation on output-priced work, shifting incidence toward marginal entrants and generating avoidance rather than the intended coverage."
+    },
+    {
+      "provision_anchor": "Preamble and item 2, p.1: intention to deem all performers as employees for the purposes of the National Minimum Wage Act, 2018.",
+      "provision": "All people performing advertising, artistic and cultural work are reclassified as employees and thereby brought within statutory minimum wage and leave protection, regardless of their earnings level or bargaining position.",
+      "subfields": [
+        "inequality"
+      ],
+      "method": "incidence",
+      "claim": "A blanket reclassification targets protections at a group defined by occupation rather than by economic vulnerability, so a substantial share of the benefit may accrue to high-earning performers who are not poor, diluting the poverty-reducing fraction of the intervention.",
+      "mechanism": "Distributional incidence analysis asks who actually captures the gains from a protection. The performer category spans subsistence buskers and session extras at one end and well-remunerated advertising talent and established artists at the other. Because eligibility is defined by activity rather than income or need, universal coverage delivers protections such as leave entitlements and minimum-wage floors across the whole earnings distribution, and the poverty-reducing fraction of the intervention is diluted relative to a means- or earnings-targeted design.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Labour economists and legal specialists argue that universality is deliberate: categorical coverage avoids the administrative cost, stigma and errors of income testing, and the binding protections are self-targeting because high earners are already above the floor and gain little, so the apparent leakage to non-poor performers is inframarginal and costless. On this view the targeting critique overstates the problem.",
+      "direction": "The provision does too little targeting: it defines eligibility by occupation rather than by earnings or vulnerability, so it extends coverage more broadly than a poverty-focused instrument would require."
+    },
+    {
+      "provision_anchor": "Preamble/main clause p.1: intention to deem all performers as employees; p.2 rationale citing performers frequently excluded from basic labour protections due to their classification as 'independent contractors'.",
+      "provision": "All performers engaged in advertising, artistic and cultural activities are treated as employees for a set of statutory protections by default, imposed regardless of how the parties themselves characterise the relationship, rather than chosen or opted into by the parties.",
+      "subfields": [
+        "behavioural"
+      ],
+      "method": "incentives",
+      "claim": "Making employee status the mandatory default changes the choice architecture facing engagers and may shift the margin on which they respond, favouring fewer, larger, or offshore engagements over frequent local ones and operating on the composition and location of work rather than only on wages.",
+      "mechanism": "Defaults are powerful because agents tend to accept whatever status requires no active decision, but when a default carries a cost, agents with the capacity to switch away from it will do so on other margins. Here the default of employee status raises the marginal cost of each local engagement, so engagers may consolidate work into fewer performers, substitute toward pre-recorded or foreign-produced content, or shorten engagements to stay below salient thresholds. The behavioural response operates on the composition and location of work, which a rule presuming stable demand for the same performers would not capture.",
+      "evidence": [
+        {
+          "citation": "Madrian, B., & Shea, D. (2001). 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.' Quarterly Journal of Economics, 116(4).",
+          "supports": "Establishes that default settings strongly shape realised outcomes because agents follow the path requiring no active choice, implying that a mandatory default alters behaviour differently from a rule agents opt into."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist may argue that a mandatory default is precisely appropriate where the previous default of independent-contractor status was itself a product of unequal bargaining power and misclassification, so removing choice corrects rather than distorts the market. The disagreement concerns whether the prior classification reflected genuine preferences or an exploited default.",
+      "direction": "The provision does too much by applying a uniform mandatory classification without a salient opt-in or graduated pathway, increasing the likelihood of avoidance responses on unregulated margins."
+    }
+  ],
+  "disagreements": []
+}

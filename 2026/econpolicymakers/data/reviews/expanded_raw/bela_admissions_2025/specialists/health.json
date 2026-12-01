@@ -1,0 +1,55 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "health",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14(6)-(7), pp. 12-13: 'the learner will not be permitted on school premises or admitted to the school while he or she has not been immunised or exempted' and 'the principal ... must, in the best interest of other learners at the school, not admit the learner to the school'.",
+      "provision": "A school must exclude from its premises, and ultimately refuse admission to, any child whose parent cannot within thirty days produce proof of immunisation against six named diseases or an approved medical or religious exemption. The child may only be readmitted once proof or an exemption is supplied.",
+      "method": "incentives",
+      "claim": "Conditioning school access on immunisation status raises measured vaccination coverage among enrolled children but may push the least-covered, hardest-to-reach children out of school entirely, worsening both their health access and their education.",
+      "mechanism": "School-entry vaccine mandates work by shifting the cost of non-compliance onto parents, who then vaccinate to retain the schooling benefit; this typically raises coverage. However, the children with the weakest documentation and lowest baseline coverage are disproportionately from households with the poorest access to clinics, so a hard exclusion rule rations the education good against exactly the group with the highest marginal health need, and a child kept off premises also loses the school as a contact point for catch-up immunisation and nutrition programmes. The health gain from herd immunity is thus partially offset by an access loss concentrated on the marginal, undocumented, or clinic-distant child.",
+      "evidence": [
+        {
+          "citation": "Bradford, W.D. and Mandich, A. (2015), 'Some state vaccination laws contribute to greater exemption rates and disease outbreaks in the United States', Health Affairs 34(8):1383-1390.",
+          "supports": "Shows that the design of school-entry vaccine mandates and exemption rules materially affects both coverage and outbreak risk, so the exclusion mechanism's health effect depends on implementation detail, not just the mandate's existence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-health economists emphasising externalities would argue the exclusion is justified because an unvaccinated child imposes contagion risk on classmates, and a firm access condition is the standard, evidence-backed lever for raising coverage. The competing view accepts some marginal exclusion as the price of herd immunity; the concern here is only that the thirty-day hard cutoff, absent an outreach guarantee, over-weights the deterrent and under-weights the retention of the highest-risk children.",
+      "direction": "The provision does too much rationing at the exclusion margin and too little to guarantee that excluded children are actively brought into the free primary health care programme rather than simply removed from school."
+    },
+    {
+      "provision_anchor": "Regulation 14(2)-(5), pp. 11-12: exemption requires a motivation from an HPCSA-registered practitioner (medical) or affidavit/religious-leader confirmation plus 'proof of past conduct'; HOD decides within 30 working days of a complete application.",
+      "provision": "A parent seeking exemption from immunisation must obtain either a written motivation from a registered health professional stating diagnosis and risks, or documentary proof of past religious or cultural practice, which an official then assesses over a multi-stage process lasting up to roughly seven weeks.",
+      "method": "mechanism",
+      "claim": "The exemption pathway imposes uneven documentation and cost burdens that make medical and religious exemptions easier to obtain for households with access to private practitioners and administrative capacity, distorting who ends up excluded versus exempted.",
+      "mechanism": "The exemption requires securing a scarce professional's signature or assembling historical records, both of which have real time and money costs that fall unequally across households. Because the same non-compliance triggers exclusion, a family that cannot navigate the exemption process faces the harsher outcome even where a genuine medical or belief-based reason exists, and the multi-week HOD adjudication window means a child may be off premises while the paperwork is processed. This is a market-design failure in which the administrative gateway, not clinical or educational need, determines the allocation of access.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Some would argue verification friction is a feature, not a bug: costly exemptions deter frivolous refusals and protect herd immunity, so a demanding process is efficient. The competing view holds that the deadweight and distributional cost of documentation is small relative to the contagion externality avoided. The concern stands only if the exemption burden falls hardest on households whose children are already least served.",
+      "direction": "The provision does too little to make the exemption channel equally navigable across income and documentation levels, so the deterrent effect is stronger than intended for low-capacity households."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)-(3), pp. 15-16: ordinary schools admit special-needs learners 'where this is reasonably practicable'; the HOD arranges facilities 'where reasonably practicable'; otherwise the learner is referred for placement at a 'suitable' school.",
+      "provision": "An ordinary public school must admit a learner with special education needs only where reasonably practicable, and where the required facilities and support cannot be provided the learner's application is referred upward for placement at a different suitable school in the province.",
+      "method": "incentives",
+      "claim": "A 'reasonably practicable' standard that lets a school refer costly special-needs learners elsewhere creates a provider incentive to under-invest in on-site support and to route high-cost learners out, concentrating them in fewer facilities.",
+      "mechanism": "Where a school can discharge its obligation by declaring accommodation not reasonably practicable and referring the learner, the marginal cost of building or maintaining inclusive support falls on the school while the exit option is free, producing an incentive to route rather than resource. This is analogous to risk selection in insurance markets, where providers facing capitated or fixed budgets shed the highest-cost cases; the aggregate result is that support capacity fails to develop at the ordinary-school level and high-need learners cluster in specialist settings with attendant travel and waiting costs.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Education and disability specialists may argue that concentration in specialist schools is appropriate because scale economies in therapy and equipment make dispersed provision wasteful, so referral is efficient allocation rather than avoidance. The competing view values inclusion and proximity; the concern is confined to the incentive that an unmonitored 'reasonably practicable' escape clause gives schools to avoid cost even when local accommodation would be feasible.",
+      "direction": "The provision does too little to bind schools to invest in on-site accommodation and gives providers too much discretion to shed high-cost learners via referral."
+    },
+    {
+      "provision_anchor": "Regulation 10, p. 8: a learner 'may not be suspended from classes, denied access to ... activities ... on the grounds that his or her parent is unable to pay school fees'; combined with Reg 14(6)(a) free primary health care immunisation route.",
+      "provision": "A learner must be given full access to the school programme regardless of the parent's ability to pay fees, and where immunisation is outstanding the school must direct the parent to obtain it free of charge through the public primary health care programme within thirty days.",
+      "method": "genequilibrium",
+      "claim": "Simultaneously mandating fee-independent access and channelling all newly-flagged unimmunised learners into the free primary health care system creates a demand surge on public clinics whose capacity is not addressed in the policy.",
+      "mechanism": "By making school enrolment a trigger that identifies and refers unimmunised children into the free public health programme, the policy converts the school system into a large-scale case-finding mechanism whose downstream load lands on primary health facilities. If clinic capacity, vaccine stock, and staffing do not expand to meet the concentrated seasonal referral spike at admission time, the thirty-day compliance window becomes binding not because parents refuse but because the supply side cannot serve them, converting a health-access intent into an education-exclusion outcome. This is a second-order effect crossing the education-health boundary that the drafting does not internalise.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Health-system economists may counter that routine childhood immunisation is already an established, funded EPI service with spare capacity in most districts, so the incremental referral load is trivial and the concern overstated. The competing view is that catch-up demand is small relative to standing clinic throughput; the concern holds only where district clinic capacity is already binding and admission-season referrals cluster in time.",
+      "direction": "The provision does too little to align the timing and volume of health-service referrals with primary care capacity, risking that the binding constraint becomes clinic supply rather than parental compliance."
+    }
+  ]
+}

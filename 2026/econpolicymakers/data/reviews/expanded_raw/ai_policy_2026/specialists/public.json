@@ -1,0 +1,54 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "public",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.6(e) and Section 9.3.1.1, p.28 and p.54: 'AI Insurance Superfund: Modelled after the Road Accident Fund, to compensate individuals or entities harmed by AI-driven outcomes. This fund would provide a safety net in cases where liability is difficult to determine, especially for systems operating in ambiguous decision-making spaces.'",
+      "provision": "A publicly backed fund modelled on the Road Accident Fund would be created to compensate individuals or entities harmed by AI-driven outcomes, particularly where legal liability cannot be assigned, providing a payer of last resort for damages caused by automated systems.",
+      "method": "fiscal",
+      "claim": "A state-backed fund that pays out when AI liability is undeterminable creates an open-ended contingent liability whose cost is unbounded and whose design invites moral hazard among developers and deployers.",
+      "mechanism": "When a public fund absorbs the cost of harms whose liability is 'difficult to determine,' developers and deployers internalise less of the expected cost of unsafe systems, weakening incentives to invest in safety and shifting the externality onto taxpayers. The chosen model, the Road Accident Fund, has accumulated large unfunded liabilities and persistent deficits, illustrating how compensation funds with weak actuarial discipline and open-ended claim definitions can become fiscally unsustainable. Because the trigger is defined by liability ambiguity rather than a capped, priced risk pool, claims volume is endogenous to how much unsafe AI is deployed.",
+      "evidence": [
+        {
+          "citation": "Auditor-General of South Africa, consolidated general reports on national and provincial audit outcomes (annual), and Road Accident Fund annual reports documenting the RAF's accumulated deficit and unfunded liability.",
+          "supports": "Documents that the Road Accident Fund, the explicit model for the proposed superfund, carries a large and growing unfunded liability, demonstrating the fiscal risk of open-ended compensation funds."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Insurance and law-and-economics scholars would argue that a compensation pool can be efficient where victims cannot identify a solvent defendant and where risk is genuinely diffuse, and that mandatory ex-ante levies on AI deployers (rather than general revenue) can price the externality while still guaranteeing compensation. The concern is strongest only if the fund is financed from general revenue without risk-rated contributions; if funded by a levy on high-risk deployers it becomes closer to a Pigouvian charge and the moral-hazard critique weakens.",
+      "direction": "The provision does too much of socialising AI harm costs and too little to specify a funding source, contribution structure, claim caps, or risk-rating that would prevent an unbounded contingent liability."
+    },
+    {
+      "provision_anchor": "Section 9.2.2 and 9.2.2.1, p.51-52: 'Non-private/non-regulated data must be treated as a public good to drive equitable development... Local personal data provides market intelligence and many other advantages - thus it must be treated as a public good. Compensate the public institutions appropriately for their contributions in the development of data ecosystems.'",
+      "provision": "Non-private and non-regulated data would be designated a public good and made available through open-data initiatives and data commons, while public institutions contributing data would be compensated for their role in building data ecosystems.",
+      "method": "opportunity",
+      "claim": "Labelling data a 'public good' misapplies the technical concept and risks either under-provision of costly data collection or inefficient pricing, because data is typically excludable and its value is rival in competitive uses.",
+      "mechanism": "A public good in the economic sense is non-excludable and non-rival; most valuable datasets are in fact excludable (access can be controlled) and partially rival in competitive markets, so treating them as public goods does not automatically follow from their positive spillovers. Mandating open access without a mechanism to fund the fixed cost of data curation can lead to under-investment in data collection and quality, since curators cannot recover costs. Conversely, promising to 'compensate public institutions appropriately' without a pricing rule creates allocative ambiguity about who pays and at what price, risking both over- and under-supply.",
+      "evidence": [
+        {
+          "citation": "Jones, C. I. and Tonetti, C. (2020). 'Nonrivalry and the Economics of Data.' American Economic Review, 110(9), 2819-2858.",
+          "supports": "Analyses data as nonrival but shows that optimal data allocation depends critically on who holds property and usage rights, and that different governance regimes produce large welfare differences rather than a simple 'treat as public good' prescription."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists (and open-data advocates) would argue that the strong nonrivalry of data means the marginal cost of sharing is near zero, so wide access is welfare-enhancing and the 'public good' framing, while loose, points in the efficient direction. Others in innovation economics counter that without appropriable returns, private and public curators will under-invest in the costly work of collecting, cleaning and maintaining data.",
+      "direction": "The provision does too much declaratory reclassification of data and too little to specify the pricing, access-cost recovery, and rights-allocation mechanism needed to avoid under-provision of data curation."
+    },
+    {
+      "provision_anchor": "Section 4.4(b) and Section 9.2.1/9.2.2.1, p.23, p.49-51: 'Create incentives such as tax breaks and subsidies for private-sector collaboration'; 'Offer tax breaks, funding mechanisms (AI Innovation Fund) and grants for AI adoption'; 'targeted subsidies, tax incentives, and procurement policies.'",
+      "provision": "Government would offer tax breaks, subsidies, grants and an innovation fund to encourage private-sector AI adoption, research and startup activity across priority sectors.",
+      "method": "incentives",
+      "claim": "Broad AI tax incentives and subsidies risk deadweight loss by rewarding investment that firms would have undertaken anyway, and can be captured by larger incumbents rather than the marginal, credit-constrained startups the policy targets.",
+      "mechanism": "A subsidy or tax break raises social welfare only to the extent it induces additional activity beyond what would occur without it; infra-marginal firms that would have adopted AI regardless simply capture a transfer, generating fiscal cost without behavioural change. Because larger firms have the administrative capacity to claim incentives and the profits to absorb tax credits, general R&D and adoption incentives frequently accrue disproportionately to incumbents, working against the stated goal of supporting MSMEs and youth- and women-owned startups. Absent an additionality test or targeting rule, the fiscal cost per unit of induced AI investment can be high.",
+      "evidence": [
+        {
+          "citation": "OECD (2020), 'The Effects of R&D Tax Incentives and Their Role in the Innovation Policy Mix,' OECD Science, Technology and Industry Policy Papers No. 92.",
+          "supports": "Reviews evidence that R&D tax incentive additionality varies widely and is often lower for large firms, and that design features determine whether public funds induce genuinely additional investment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Innovation economists would defend the incentives on the ground that AI investment generates knowledge spillovers and network externalities that justify subsidy, and that in a capital-constrained developing economy the additionality of support to young firms is high. The disagreement is about targeting and design, not the existence of a market failure: the market-failure case is strongest for early-stage, credit-constrained firms and weakest for broad adoption subsidies to established firms.",
+      "direction": "The provision does too little to condition incentives on additionality and targeting, risking too much untargeted fiscal transfer to firms that would have invested regardless."
+    }
+  ]
+}

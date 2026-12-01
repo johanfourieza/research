@@ -1,0 +1,14 @@
+{
+  "policy_id": "pie_2026",
+  "policy_summary": "The Bill amends the Prevention of Illegal Eviction from and Unlawful Occupation of Land Act (1998). It creates new criminal offences and asset forfeiture for inciting, organising, or profiting from unlawful occupation (P1-P2); widens the 'person in charge' definition and urgent-interdict standing to any party controlling land (P3-P4); defines temporary alternative accommodation and permits courts to order it against organs of state, or to grant eviction without it (P5-P6); imposes mandatory joinder of the responsible sphere of government and mandatory mediation on municipal land (P7-P8); empowers courts over demolition, retention, and compensation for structures and improvements (P9); and codifies the 'just and equitable' criteria (P10). In economic terms the Bill reallocates rights and obligations over occupied land, changes the expected cost of occupying and of organising occupation, and places a contingent obligation to supply alternative accommodation on municipalities, provinces, and national government. Although its subject is not labelled economic, it governs large flows of housing, land, and municipal expenditure, and its effects run through incentives, incidence, and general equilibrium.",
+  "panel": [
+    {"subfield": "lawecon", "reason": "The Bill's core is a change in property-rights enforcement and deterrence; law-and-economics is central and tends to read stronger enforcement favourably."},
+    {"subfield": "housing", "reason": "Eviction and alternative-accommodation provisions act directly on housing supply, informal settlement, and homelessness; convened to represent the view likely to diverge from law-and-economics on P1 and P5."},
+    {"subfield": "land", "reason": "Tenure security and the investment response to it are directly at issue for both owners and occupiers."},
+    {"subfield": "development", "reason": "The occupations the Bill targets arise from a housing backlog and informality; development economics reads the policy against its root cause and its unintended consequences."},
+    {"subfield": "fiscalfed", "reason": "The alternative-accommodation obligation and mandatory joinder fall on municipalities and provinces; fiscal federalism assesses the unfunded-mandate problem."},
+    {"subfield": "crime", "reason": "The new incitement and organising offences and forfeiture are deterrence instruments; the economics of crime assesses whether they will deter and at what enforcement cost."},
+    {"subfield": "urban", "reason": "Eviction relocates people in space; urban and spatial economics assesses where displaced occupiers go and the spillovers of that movement."},
+    {"subfield": "finance", "reason": "Tenure security and eviction certainty affect property as collateral, mortgage credit, and property values; convened to surface the credit-market channel."}
+  ]
+}

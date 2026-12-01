@@ -1,0 +1,66 @@
+{
+  "policy_id": "ai_policy_2026",
+  "subfield": "growth",
+  "flags": [
+    {
+      "provision_anchor": "Section 9.2.2.1, p.51: 'Non-private/non-regulated data must be treated as a public good... Compensate the public institutions appropriately for their contributions'; and Section 9.2.1.1, p.49: 'Enhance regulatory sandboxes' plus AI Innovation Fund, tax breaks, grants, compute credits.",
+      "provision": "Government would treat non-personal, non-regulated data as a public good subject to open-data and data-commons obligations, compensate public institutions for contributing data, and support startups through an innovation fund, tax breaks, grants, and compute credits. The stated aim is to raise local AI innovation and technology diffusion.",
+      "method": "identification",
+      "claim": "The policy asserts that open data, compute subsidies and startup grants will produce local AI innovation and diffusion, but the causal link from these inputs to measurable productivity gains is asserted rather than identified, and the binding constraint may lie elsewhere.",
+      "mechanism": "The returns-to-R&D and diffusion literature shows that subsidised inputs raise measured innovation only when the marginal constraint they relieve is the actual bottleneck; if the binding constraints are absorptive capacity, complementary skills, electricity reliability or firm-level management quality, input subsidies produce little measured productivity effect and can crowd out private funding of the same projects. Because the policy does not identify which constraint binds, it risks allocating scarce fiscal resources to instruments whose treatment effect on diffusion is unknown. Reliable evaluation would require a design (staggered rollout, eligibility thresholds) that the roadmap does not build in.",
+      "evidence": [
+        {
+          "citation": "Bloom, N., Van Reenen, J., & Williams, H. (2019). 'A Toolkit of Policies to Promote Innovation.' Journal of Economic Perspectives, 33(3), 163-184.",
+          "supports": "Reviews evidence on which innovation policy instruments have identified effects and notes that R&D subsidies and their effectiveness depend on relieving the actual binding constraint; effects vary substantially by context."
+        },
+        {
+          "citation": "Cirera, X., & Maloney, W. F. (2017). The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up. World Bank.",
+          "supports": "Documents that in developing economies weak firm capabilities and complementary factors, not lack of R&D funding, are often the binding constraint on innovation returns."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Innovation economists who emphasise knowledge spillovers and financing constraints for young firms would argue that compute credits and open data address genuine market failures (non-rival knowledge, thin venture capital) and that some deadweight is acceptable given large social returns. A public-finance specialist might further argue the fiscal cost is small relative to option value. The disagreement is empirical: whether the binding constraint in South Africa is input scarcity or absorptive capacity.",
+      "direction": "Does too little on identifying and relieving the actual binding constraint on diffusion, and risks doing too much subsidising of inputs whose marginal productivity effect is unmeasured."
+    },
+    {
+      "provision_anchor": "Section 9.2.2.1, p.51: 'All regulatory measures would take into account the innovative nature of technology-based startups' and 'legal exemptions enabling government to procure solutions directly from social entrepreneurs, small and medium-sized enterprises, women, and youth-led startups'; Section 8.1, p.37: 'incentives such as tax breaks, grants, and subsidies to encourage private-sector participation, particularly for startups and small businesses.'",
+      "provision": "Government may procure AI solutions directly from small, youth-owned and women-owned firms under legal exemptions from normal procurement rules, and directs tax breaks and subsidies preferentially toward startups and small businesses. The intent is to broaden participation in the AI economy.",
+      "method": "opportunity",
+      "claim": "Preferential procurement and subsidy targeted by firm size and ownership rather than by demonstrated capability can impede the reallocation of resources toward the most productive AI producers, lowering aggregate productivity growth.",
+      "mechanism": "Productivity growth in a diffusing general-purpose technology depends heavily on reallocation: resources flowing to high-productivity firms and away from low-productivity ones. Size- and ownership-based procurement preferences sever the link between firm productivity and market access, so government demand may accrue to firms selected on characteristics uncorrelated with the quality or scalability of their AI systems. This dampens the selection pressure that drives diffusion and can entrench small, sub-scale suppliers in a sector where returns to scale in compute and data are strong.",
+      "evidence": [
+        {
+          "citation": "Hsieh, C.-T., & Klenow, P. J. (2009). 'Misallocation and Manufacturing TFP in China and India.' Quarterly Journal of Economics, 124(4), 1403-1448.",
+          "supports": "Shows that policies severing the link between firm productivity and resource allocation produce large aggregate TFP losses through misallocation."
+        },
+        {
+          "citation": "Restuccia, D., & Rogerson, R. (2008). 'Policy Distortions and Aggregate Productivity with Heterogeneous Establishments.' Review of Economic Dynamics, 11(4), 707-720.",
+          "supports": "Demonstrates that firm-specific distortions favouring particular producers lower aggregate productivity by misallocating inputs across heterogeneous firms."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and distributional economists would argue that ownership-targeted procurement corrects for historical exclusion and thin capital access that themselves cause misallocation, so the measured 'distortion' may partly offset a prior one. There is genuine tension between static allocative efficiency and dynamic capability-building among previously excluded firms; the net effect on long-run productivity is contested.",
+      "direction": "Does too much targeting of demand and subsidy by firm characteristics unrelated to productivity, and too little conditioning of support on performance milestones that would preserve reallocation pressure."
+    },
+    {
+      "provision_anchor": "Section 5.1, p.29: ethics-first option requiring 'ethics checklists at every development stage'; Section 9.4.1.1, p.59-60: risk classification, mandatory 'gender and human rights impact assessments for all AI systems', 'independent certification of high-risk AI applications'; Section 9.6.2.1, p.76: optional 'licensing requirement... for the deployment of high-risk AI applications.'",
+      "provision": "Deployers of AI systems would face layered compliance obligations including staged ethics checklists, mandatory human-rights and gender impact assessments, independent certification of high-risk applications, and a possible licensing requirement before deployment. These apply across a broad and undefined set of use cases.",
+      "method": "incentives",
+      "claim": "A broad, cumulatively layered compliance regime raises the fixed cost of deploying AI, which slows technology diffusion disproportionately for smaller adopters and can push adoption toward informality or abroad.",
+      "mechanism": "Compliance obligations that are largely fixed costs act as a regressive tax on adoption: they fall more heavily per unit of output on small firms and low-margin use cases, deterring the marginal adopter and slowing the diffusion on which most GPT productivity gains depend. Because diffusion, not frontier invention, drives economy-wide productivity from general-purpose technologies, a regime that front-loads certification and licensing before deployment delays the accumulation of the complementary learning-by-doing that makes the technology productive. The open-ended scope compounds the effect by creating regulatory uncertainty that raises the option value of waiting.",
+      "evidence": [
+        {
+          "citation": "Brynjolfsson, E., Rock, D., & Syverson, C. (2021). 'The Productivity J-Curve: How Intangibles Complement General Purpose Technologies.' American Economic Journal: Macroeconomics, 13(1), 333-372.",
+          "supports": "Shows that GPT productivity gains depend on complementary intangible investment accumulated through deployment and learning, which front-loaded compliance can delay."
+        },
+        {
+          "citation": "Comin, D., & Hobijn, B. (2010). 'An Exploration of Technology Diffusion.' American Economic Review, 100(5), 2031-2059.",
+          "supports": "Documents that cross-country income differences are strongly linked to the speed of technology diffusion, so measures that slow adoption carry large growth costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in ethics, law and risk regulation would argue that ex ante assessment prevents costly harms and builds the trust needed for durable adoption, so a modest diffusion delay buys higher-quality long-run diffusion. A behavioural-market-design view might add that certification reduces adverse selection among AI vendors, itself aiding diffusion. The disagreement turns on whether the harms averted exceed the diffusion foregone, which the policy does not quantify.",
+      "direction": "Does too much ex ante compliance layering across an undefined scope, and too little to calibrate fixed compliance costs to firm size or to define narrowly which use cases trigger the heaviest obligations."
+    }
+  ]
+}

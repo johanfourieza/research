@@ -1,0 +1,38 @@
+{
+  "policy_id": "ndc_2025",
+  "policy_summary": "South Africa's Second Nationally Determined Contribution under the Paris Agreement sets economy-wide GHG emission targets (350-420 MtCO2eq by 2030; 320-380 by 2035) on a path to net-zero CO2 by 2050, alongside seven adaptation goals and a loss-and-damage agenda. It directs and reallocates substantial resources: a just energy transition away from coal/fossil fuels toward ~36 GW of new renewables by 2035, green industrialization and critical-minerals beneficiation, and adaptation investment in water, sanitation, agriculture, health, infrastructure and disaster management. It seeks to mobilize very large international climate finance (target USD 8bn/year by 2030, ~USD 344bn needed by 2030), establishes domestic funds (CCRF, JAR-IP), relies on an updated carbon tax and Integrated Resource Plan, and distributes implementation responsibilities across national, provincial and local government. Throughout it frames trade-offs against the 'triple challenge' of poverty, inequality and unemployment.",
+  "panel": [
+    {
+      "subfield": "environ",
+      "reason": "Core of the policy: emissions targets, abatement cost, carbon budgets, externality pricing and the design of mitigation/adaptation instruments."
+    },
+    {
+      "subfield": "energy",
+      "reason": "The just energy transition, coal phase-down, 36 GW renewables, grid constraints and energy security/affordability are central; convened partly to weigh transition costs against environ's abatement framing."
+    },
+    {
+      "subfield": "development",
+      "reason": "Poverty, informality, targeting of vulnerable households, state capacity and credible evidence for adaptation interventions in a developing-country context."
+    },
+    {
+      "subfield": "macrofiscal",
+      "reason": "Debt sustainability, the USD 344bn financing gap, cost of capital, and fiscal absorption of large climate-finance flows and transition spending."
+    },
+    {
+      "subfield": "indpolicy",
+      "reason": "Green industrialization, localization drives, critical-minerals beneficiation and green value chains raise rent-creation, learning-effect and external-subsidy-constraint questions; diverges from trade on the merits of protection/localization."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Just transition promises job creation, reskilling and social protection for displaced fossil-fuel workers; employment responses and structural transformation are explicit goals."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "Adaptation implementation is assigned to provincial and municipal spheres with mandatory duties; unfunded-mandate risk and intergovernmental transfer design are material."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Distributional incidence of both climate impacts and transition costs, spatially and by gender/vulnerability, plus targeting-versus-universality of adaptation and finance; convened to press equity claims that may diverge from macrofiscal/indpolicy cost framing."
+    }
+  ]
+}

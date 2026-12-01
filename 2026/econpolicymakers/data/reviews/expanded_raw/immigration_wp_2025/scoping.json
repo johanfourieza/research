@@ -1,0 +1,38 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "policy_summary": "The Draft Revised White Paper overhauls South Africa's citizenship, civil registration, immigration and refugee protection regimes. It reallocates the basis for granting residency and citizenship from time-in-country to a merit/points-based system (PBS) targeting skilled workers and investors; introduces new visa categories (skilled worker, start-up/investment, remote-work, sports/arts, sectoral) and PR quotas with window periods; creates an Intelligent Population Register and Digital ID with mandatory biometric birth/death registration for all residents including foreigners; enables the banking and taxation of all immigrants regardless of status (to exit the FATF grey list); enforces a First Safe Country Principle and route-based refugee approach with bilateral returns agreements while retaining the 1951 Convention; digitalises visa and asylum adjudication using machine learning; establishes new institutions (Citizenship Advisory Panel, Immigration Advisory Board, unified Review/Appeals Authority, specialised Immigration Courts); and introduces administrative overstay fines. It directs state administrative capacity, IT investment, fiscal revenue (taxes, fines, visa fees), and labour-market access, and reshapes who may enter, work, invest, and integrate into the economy.",
+  "panel": [
+    {
+      "subfield": "migration",
+      "reason": "Core subject: labour-market effects of migrant selection, remittances, the fiscal impact of migrants, and the design of points-based and skilled-worker visa channels."
+    },
+    {
+      "subfield": "labour",
+      "reason": "The skilled-worker visa, employer sponsorship, self-sponsorship for PR, spousal work rights, and low-skill sectoral visas directly shape hiring, wages, search frictions, and employer power over workers."
+    },
+    {
+      "subfield": "development",
+      "reason": "Informality, opportunistic asylum use, state capacity to run PBS/Digital ID, the 'scandal of invisibility,' and targeting of protection in a developing-country context with weak administrative reach."
+    },
+    {
+      "subfield": "public",
+      "reason": "Fiscal design of taxing all immigrants regardless of status, overstay fines as revenue, visa fees, and the public-goods/cost trade-offs of universal civil registration; convened to weigh revenue and incidence against enforcement."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "The PBS, quota-and-window-period allocation, Trusted Employer/Tour Operator schemes, and biometric Digital ID are mechanism-design and asymmetric-information problems (screening, signalling, gaming); likely to diverge from public/development on how well merit criteria can be gamed."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Asylum and visa provisions turn on how applicants actually respond to first-safe-country rules, need-based Section 22 visas, and overstay fines versus bans—behavioural response may diverge sharply from the assumed compliance in the design."
+    },
+    {
+      "subfield": "digital",
+      "reason": "The Intelligent Population Register, Digital ID, ETA, and ML-based adjudication raise data-as-input, interoperability, platform lock-in, and error/fraud-detection concerns distinct from other reviewers."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Litigation and enforcement incentives dominate the immigration-courts, appeals authority, overstay-fine, and constitutional-rights provisions; convened to assess enforcement design and the litigation loopholes the policy itself flags, a viewpoint likely to diverge from the efficiency framing."
+    }
+  ]
+}

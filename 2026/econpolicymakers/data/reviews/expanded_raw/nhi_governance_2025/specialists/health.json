@@ -1,0 +1,57 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "health",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 20(1), p.20: 'The composition of each Advisory Committee is no fewer than 16 members, no more than 24 members'; Regulation 25(7), p.26: 'A decision of an Advisory Committee approved by the Minister must be incorporated into the Benefit or Pricing data bases of the Fund'.",
+      "provision": "Two committees, each with between sixteen and twenty-four members, must decide the health benefits that a single national purchaser will cover and the prices it will pay providers, with their decisions taking effect once approved by the Minister and loaded into the Fund's benefit and pricing databases.",
+      "method": "mechanism",
+      "claim": "Vesting benefit definition and provider price-setting in large committees whose determinations become binding purchasing rules concentrates the rationing and provider-incentive functions of the entire system in bodies whose design offers weak protection against interest capture and slow adjustment.",
+      "mechanism": "In a single-purchaser system the benefit package and the fee schedule are the two levers that determine both access (what is rationed in or out) and provider behaviour (what services are financially rewarded). Large committees of sixteen to twenty-four members are prone to logrolling and slow revision, and where members are drawn from professional and provider constituencies the price and coverage decisions can drift toward provider surplus rather than allocative efficiency. Because the output becomes an enforceable database entry rather than a negotiated contract, errors in relative prices propagate directly into supply distortions across the whole system.",
+      "evidence": [
+        {
+          "citation": "Clemens, J. and Gottlieb, J.D. (2014), 'Do Physicians' Financial Incentives Affect Medical Treatment and Patient Health?', American Economic Review 104(4):1320-1349.",
+          "supports": "Demonstrates that administratively set relative prices in a single-payer-style fee schedule causally shift the volume and mix of services physicians provide, showing that price-setting committee decisions translate directly into provider behaviour."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "evidence_strength_note": "",
+      "disagreement": "Health-system economists who favour monopsony purchasing would argue that a single price-setter suppresses the fee inflation and supplier-induced demand seen in fragmented multi-payer markets, so a unified committee-set schedule improves efficiency rather than harming it. The competing view holds that the risk is not committee structure but the absence of an explicit updating rule and cost-effectiveness threshold, which is a matter for other regulations rather than this governance instrument.",
+      "direction": "The provision does too little to constrain how benefit and pricing determinations are made: it fixes committee size and the binding effect of decisions but specifies no cost-effectiveness criterion, no relative-price updating discipline, and no conflict-of-interest firewall between provider-linked members and the prices those members set."
+    },
+    {
+      "provision_anchor": "Regulation 11(3)(c)-(d), p.12-13 and Regulation 23(1)(b)-(c), p.24: disclosure of related-person financial interests and prohibition of gifts above a nominal value; Annexure 2.1 (p.34) and Annexure 4 (p.49): 'Do you have financial interests in the health sector? YES/NO' and declaration that disclosed interests 'demonstrate no conflict'.",
+      "provision": "Candidates and members of the governing board and of the benefit and pricing committees must disclose their own and related persons' financial interests in the health sector and self-declare that those interests show no conflict, but there is no bar on serving members holding ongoing financial interests in entities the body funds or prices.",
+      "method": "incentives",
+      "claim": "Reliance on disclosure and self-certified absence of conflict, without recusal or divestment requirements, leaves members who set coverage and provider prices financially exposed to the outcomes they decide, creating a channel for the purchasing decisions to be tilted toward member-linked providers.",
+      "mechanism": "Disclosure reveals a conflict but does not neutralise the incentive it creates; a member who holds interests in a hospital group, insurer, or pharmaceutical supplier still gains from coverage and pricing choices that favour that entity. Because the committees' determinations become binding purchasing rules for a monopsony fund, even small tilts in relative prices or benefit inclusion transfer large rents. Absent mandatory recusal or divestment, the equilibrium response is for conflicted members to shade decisions toward their interests while satisfying the letter of the disclosure rule.",
+      "evidence": [
+        {
+          "citation": "Grande, D. (2010), 'Limiting the Influence of Pharmaceutical Industry Gifts on Physicians: Self-Regulation or Government Intervention?', Journal of General Internal Medicine 25(1):79-83.",
+          "supports": "Reviews evidence that disclosure and voluntary gift limits are weak instruments for neutralising financial conflicts of interest relative to structural separation, supporting the concern that disclosure without recusal is insufficient."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "evidence_strength_note": "",
+      "disagreement": "Governance specialists may argue that mandatory divestment would exclude precisely the experienced clinicians, actuaries and financiers whose expertise the committees require, and that transparency plus a social-and-ethics committee is the proportionate response. The competing view is that the value at stake in national pricing decisions is large enough that the loss of some expertise is an acceptable price for removing the incentive channel.",
+      "direction": "The provision does too little: it requires disclosure and self-certification of no conflict but stops short of the recusal, divestment, or decision-specific exclusion needed to remove the financial incentive to distort binding coverage and pricing decisions."
+    },
+    {
+      "provision_anchor": "Regulation 13(1), p.13: Board must cooperate to achieve 'sustainable and affordable universal access to quality health care services' as 'single purchaser and single payer', with duties to ensure 'sustainability of funding' and 'equity and efficiency in ... strategic purchasing'; no provision defines a rationing rule, budget cap, or waiting-list mechanism.",
+      "provision": "The governing board is charged with securing universal access to quality care while acting as the single purchaser and payer and ensuring funding sustainability, but no accompanying rule specifies how demand is to be rationed when the promised benefit entitlement exceeds the budget available to the purchaser.",
+      "method": "opportunity",
+      "claim": "Combining an open-ended access mandate with a fixed-budget single purchaser and no explicit rationing mechanism creates a structural gap in which excess demand must be rationed by non-price means such as queues and administrative denial, with unpriced welfare costs.",
+      "mechanism": "When an entitlement to comprehensive care is promised but the purchaser operates under a binding budget, the difference between demand at zero price and affordable supply must be closed by some rationing device. If governance rules do not specify that device, rationing occurs implicitly through waiting times, referral gatekeeping, and discretionary denial, whose incidence falls unevenly and whose deadweight cost is invisible in the accounts. The opportunity cost of the unmanaged queue is real resource loss that a transparent priority-setting rule could reduce.",
+      "evidence": [
+        {
+          "citation": "Cullis, J.G., Jones, P.R. and Propper, C. (2000), 'Waiting Lists and Medical Treatment: Analysis and Policies', in Culyer and Newhouse (eds.), Handbook of Health Economics, Vol. 1B, Elsevier, ch. 23.",
+          "supports": "Analyses waiting lists as the non-price rationing equilibrium of a fixed-budget publicly funded system with a demand-side entitlement, establishing that absent explicit rationing rules queues emerge with welfare costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "evidence_strength_note": "",
+      "disagreement": "A public-finance economist might respond that specifying rationing rules is properly the task of the benefits and pricing committees and the annual budget process, not of a governance regulation, so the absence here is not a genuine gap. Others would argue the mandate language is aspirational and that non-price rationing, while imperfect, can be more equitable than price rationing for essential care.",
+      "direction": "The provision does too little to make the rationing mechanism explicit: it asserts both universal access and funding sustainability without a stated priority-setting or budget-reconciliation rule, leaving the inevitable gap to be closed by opaque non-price rationing."
+    }
+  ]
+}

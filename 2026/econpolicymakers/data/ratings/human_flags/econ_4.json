@@ -1,0 +1,30 @@
+﻿{
+    "economist_id":  "econ4",
+    "policy":  "pie",
+    "flags":  [
+                  {
+                      "provision":  "New criminal offences.",
+                      "claim":  "The law focuses on penalties, rather than prevention.",
+                      "mechanism":  "It would add value to improve measures ensuring legal and affordable occupation, such as a well-functioning local government office with credibility, accessibility and foresight. It should be structured to avoid principle-agent problems and favouritism.",
+                      "method":  "mechanism"
+                  },
+                  {
+                      "provision":  "Penalties.",
+                      "claim":  "The burden of penalties will be unfair, depending on the perpetrator’s access to funds.",
+                      "mechanism":  "A compulsory jail sentence would be a less discriminatory incidence of the cost.",
+                      "method":  "incidence"
+                  },
+                  {
+                      "provision":  "Alternative accommodation defined.",
+                      "claim":  "Owner is expected to provide alternative temporary accommodation, presumably at own cost.",
+                      "mechanism":  "Invasion of property rights is a negative externality. Government should bear the cost to the owner through a subsidy. This should include damages on account of occupation and temporary alternative accommodation. Should both parties have incurred cost, a negotiated settlement might be the solution (in terms of the Coase theorem), but this may take a long time to achieve.",
+                      "method":  "incidence"
+                  },
+                  {
+                      "provision":  "Court powers over structures and improvements.",
+                      "claim":  "Demolition may entail cost to the landowner as well.",
+                      "mechanism":  "The court ruling should include compensation.",
+                      "method":  "incidence"
+                  }
+              ]
+}

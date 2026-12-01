@@ -1,0 +1,209 @@
+BLIND-PANEL VALIDATION SUMMARY (five 12-item pools; survey closed 2026-09-02)
+===========================================================================
+
+Raters: 25 completed (A 4, B 8, C 4, D 5, E 4); comprehension screen failed: 0
+Disengaged raters (>= 10 of 12 'Can't judge'): 2 (B5, C2)
+Ratings: 300 | AI flags 46 (ratings per flag: min 4, mean 5.0, max 8) | human 4 | controls +3/-3
+
+HEADLINE (flag-level precision; rater-cluster bootstrap 95% CI)
+  ai     : 0.752  [0.655, 0.836]   rating-level 0.742
+  human  : 0.606  [0.419, 0.794]   rating-level 0.619
+  pos    : 0.787  [0.602, 0.935]   rating-level 0.800
+  neg    : 0.231  [0.111, 0.361]   rating-level 0.280
+  AI - positive controls : -0.035  [-0.156, 0.115]
+  AI - negative controls : 0.521  [0.332, 0.697]
+  position of AI between floor (neg) and ceiling (pos): 0.937  [0.767, 1.391]
+  delta_A / delta_H (descriptive, 4 human flags): 1.241
+  AI: Not supported 0.052 | Outside scope 0.066 | Can't judge 0.140
+
+WITHIN-RATER (rater fixed effects; SE clustered by rater; pools linked by repeated controls)
+  AI vs positive controls: -0.058 (SE 0.060)
+  AI vs negative controls: +0.462 (SE 0.120)
+  Two-way FE adjusted flag precision by source:
+      source     p_adj
+          ai 0.6717223
+ control_neg 0.2256648
+ control_pos 0.6893425
+       human 0.5902471
+
+SENSITIVITY (drop disengaged raters)
+  ai     : 0.805  [0.738, 0.870]
+  human  : 0.691  [0.543, 0.839]
+  pos    : 0.845  [0.659, 1.000]
+  neg    : 0.215  [0.104, 0.356]
+  Krippendorff alpha (AI, 4-way), engaged only: 0.082
+
+QUALITY OF THE VALID AI FLAGS
+  importance-weighted precision: 0.752 | should-address among valid: 0.841
+  mechanism right among valid: 0.606 | partly: 0.318 | no: 0.053
+  method-required Yes: AI 0.664 | human 0.333 | pos ctrl 0.560 | neg ctrl 0.440
+  flags with majority Valid: 0.804 | at least half Valid: 0.891 | unanimous: 0.283
+
+REFEREE-REQUESTED ADDITIONS
+  precision conditional on judged (Can't judge dropped): AI 0.857 | human 0.812 | pos 0.958 | neg 0.259
+  two-way (rater x flag) bootstrap 95% CI for delta_A: [0.641, 0.851]
+  Gwet AC1 (4-way): AI 0.545 | all 0.516 ; binary: AI 0.450
+
+AGREEMENT
+  Krippendorff alpha (4-way): AI 0.041 | all items 0.102 ; binary Valid/not: AI 0.071 | all 0.121
+  mean pairwise agreement on 4-way label (AI): 0.607
+
+CONFIDENCE vs VALIDITY (AI flags)
+ confidence   n precision      cant
+       High 109 0.8348624 0.1100917
+   Moderate  92 0.7934783 0.0326087
+        Low  28 0.2142857 0.6071429
+
+BY POLICY (AI flags)
+               policy_id economic_visibility n_flags n_ratings valid
+     nhi_governance_2025            sectoral       1         4  1.00
+     renal_dialysis_2026            sectoral       3        13  0.92
+        energy_data_2026              direct       3        20  0.90
+          ai_policy_2026            sectoral       3        13  0.85
+       capital_flow_2026              direct       3        13  0.85
+         labour_law_2025              direct       3        12  0.83
+ business_licensing_2025              direct       3        21  0.81
+        imt_roadmap_2025              direct       3        14  0.79
+     immigration_wp_2025         not_obvious       3        17  0.76
+    bela_admissions_2025         not_obvious       3        12  0.75
+                ndc_2025              direct       3        16  0.75
+         performers_2026            sectoral       3        12  0.75
+      chrome_export_2025              direct       3        20  0.70
+                pie_2026         not_obvious       3        13  0.62
+       small_vessel_2025            sectoral       3        13  0.46
+        port_tariff_2025              direct       3        16  0.31
+ not_supported outside_scope cant_judge mech_yes should method_req conf_high
+          0.00          0.00       0.00     0.50   1.00       1.00      0.75
+          0.00          0.00       0.08     0.38   0.85       0.77      0.38
+          0.00          0.00       0.10     0.65   0.80       0.45      0.70
+          0.15          0.00       0.00     0.46   0.77       0.85      0.46
+          0.00          0.00       0.15     0.54   0.62       0.69      0.54
+          0.00          0.00       0.17     0.58   0.83       0.67      0.58
+          0.10          0.00       0.10     0.52   0.71       0.81      0.57
+          0.14          0.00       0.07     0.43   0.50       0.71      0.21
+          0.06          0.12       0.06     0.65   0.71       0.47      0.59
+          0.08          0.00       0.17     0.58   0.67       0.75      0.50
+          0.00          0.12       0.12     0.19   0.44       0.81      0.50
+          0.00          0.00       0.25     0.67   0.67       0.75      0.33
+          0.00          0.15       0.15     0.40   0.70       0.70      0.65
+          0.23          0.08       0.08     0.62   0.77       0.62      0.31
+          0.08          0.31       0.15     0.38   0.31       0.38      0.15
+          0.00          0.19       0.50     0.19   0.31       0.50      0.31
+
+BY ECONOMIC VISIBILITY (AI flags)
+ economic_visibility n_flags n_ratings valid cant_judge outside_scope
+              direct      24       132  0.74       0.17          0.06
+         not_obvious       9        42  0.71       0.10          0.07
+            sectoral      13        55  0.76       0.11          0.07
+ method_req
+       0.67
+       0.60
+       0.71
+
+BY METHOD (AI flags)
+         method n_flags n_ratings valid not_supported outside_scope cant_judge
+         fiscal       4        16  0.94          0.06          0.00       0.00
+ genequilibrium       2        13  0.85          0.08          0.00       0.08
+    opportunity       3        12  0.83          0.17          0.00       0.00
+     incentives      16        85  0.73          0.05          0.05       0.18
+      mechanism      12        57  0.72          0.02          0.11       0.16
+      strategic       7        38  0.68          0.03          0.13       0.16
+      incidence       2         8  0.62          0.25          0.00       0.12
+ mech_yes should_valid method_req
+     0.50         0.87       0.88
+     0.46         0.73       0.85
+     0.67         0.90       0.83
+     0.48         0.81       0.71
+     0.47         0.90       0.51
+     0.42         0.81       0.63
+     0.50         1.00       0.50
+
+BY RATER FIELD (AI flags)
+                             field n_raters n_ratings valid cant_judge
+                       Development        6        56  0.75       0.18
+ Economic history and institutions        5        46  0.85       0.04
+                    Macroeconomics        5        46  0.70       0.20
+                      Agricultural        2        18  0.78       0.11
+                            Labour        2        18  0.50       0.00
+            Applied microeconomics        1         9  0.11       0.89
+                      Econometrics        1         9  0.78       0.00
+                     Environmental        1         9  1.00       0.00
+                            Health        1         9  0.89       0.11
+                  Public economics        1         9  1.00       0.00
+
+RATER FIELD MATCHES A FLAG SUBFIELD (rough)
+ sub_match   n valid cant_judge
+     FALSE 218  0.73       0.14
+      TRUE  11  0.91       0.09
+
+CONTROLS
+ control_id      source      expected n_ratings valid not_supported
+        CP1 control_pos         valid        12  0.83          0.00
+        CP2 control_pos         valid         9  0.78          0.11
+        CP3 control_pos         valid         4  0.75          0.00
+        CN1 control_neg not-supported        12  0.25          0.50
+        CN2 control_neg not-supported         9  0.44          0.22
+        CN3 control_neg not-supported         4  0.00          1.00
+ outside_scope cant_judge
+          0.00       0.17
+          0.00       0.11
+          0.00       0.25
+          0.00       0.25
+          0.33       0.00
+          0.00       0.00
+
+RATERS
+ rater_id                             field n_cant share_valid      pos_ctrl
+       A1                    Macroeconomics      1   0.8333333         Valid
+       A2                     Environmental      0   0.8333333         Valid
+       A3                       Development      1   0.6666667         Valid
+       A4                      Econometrics      0   0.6666667         Valid
+       B1                            Labour      0   0.5000000         Valid
+       B2                      Agricultural      3   0.7500000         Valid
+       B3                    Macroeconomics      3   0.6666667         Valid
+       B4 Economic history and institutions      0   0.8333333         Valid
+       B5                       Development     12   0.0000000   Can't judge
+       B6                            Health      1   0.8333333         Valid
+       B7                            Labour      1   0.5833333   Can't judge
+       B8 Economic history and institutions      1   0.8333333         Valid
+       C1                  Public economics      0   0.9166667         Valid
+       C2            Applied microeconomics     10   0.1666667   Can't judge
+       C3                      Agricultural      1   0.6666667 Not supported
+       C4 Economic history and institutions      2   0.7500000         Valid
+       D1                    Macroeconomics      2   0.5833333         Valid
+       D2                    Macroeconomics      0   0.8333333         Valid
+       D3 Economic history and institutions      1   0.8333333         Valid
+       D4                       Development      0   1.0000000         Valid
+       D5                       Development      0   0.9166667         Valid
+       E1                    Macroeconomics      5   0.5000000   Can't judge
+       E2                       Development      0   0.9166667         Valid
+       E3                       Development      0   0.7500000         Valid
+       E4 Economic history and institutions      0   0.6666667         Valid
+      neg_ctrl disengaged
+ Not supported      FALSE
+ Not supported      FALSE
+ Not supported      FALSE
+ Not supported      FALSE
+         Valid      FALSE
+   Can't judge      FALSE
+ Not supported      FALSE
+ Not supported      FALSE
+   Can't judge       TRUE
+ Not supported      FALSE
+ Not supported      FALSE
+ Not supported      FALSE
+ Not supported      FALSE
+         Valid       TRUE
+         Valid      FALSE
+   Can't judge      FALSE
+ Not supported      FALSE
+         Valid      FALSE
+ Outside scope      FALSE
+         Valid      FALSE
+         Valid      FALSE
+         Valid      FALSE
+ Outside scope      FALSE
+ Not supported      FALSE
+ Outside scope      FALSE
+
+Free-text items saved: 54 (data/analysis/freetext_coding.csv)

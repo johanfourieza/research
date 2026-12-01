@@ -1,0 +1,58 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "digital",
+  "flags": [
+    {
+      "provision_anchor": "Section 1.1.3 and 3.2.1, pp. 8, 11, 22-23: creation of an 'Intelligent Population Register (IPR) as the foundation for Digital ID' using 'artificial intelligence, machine learning, biometrics, and real-time data integration', with 'civil registration, including the provision of biometric data ... compulsory for all who live in the country'.",
+      "provision": "The government will replace the existing population register with a single integrated digital register that stores biometric and identity data for every person in the country, including all foreigners and undocumented residents, and this register becomes the mandatory foundation for a national Digital ID used across government services. Enrolment in the register is compulsory for everyone residing in the territory.",
+      "method": "mechanism",
+      "claim": "Designating a single mandatory identity register as the compulsory input to all digitalised government services creates a monopoly data platform whose failure, capture, or design errors propagate across every dependent service, and whose 'winner-take-all' centralisation forecloses competing or redundant identity mechanisms.",
+      "mechanism": "Digital identity is a platform with strong network effects: once it is the sole credential for accessing services, its value and lock-in grow with each service that adopts it, and switching costs for both government and users become prohibitive. Centralising identity into one register concentrates a single point of failure, so an outage, breach, or erroneous record cascades into exclusion from health, education, banking, and social protection simultaneously. Because the register is mandatory and monopoly-provided, there is no competitive discipline or fallback rail, and design decisions taken now become effectively irreversible as the installed base of dependent services grows.",
+      "evidence": [
+        {
+          "citation": "World Bank (2019), 'ID4D Practitioner's Guide: Version 1.0', World Bank Group, Washington DC.",
+          "supports": "Documents that foundational digital ID systems create high switching costs and single-point-of-failure risks, and recommends redundancy, federation, and graceful-failure design precisely because centralised identity becomes load-bearing for many downstream services."
+        },
+        {
+          "citation": "Muralidharan, Niehaus and Sukhtankar (2016), 'Building State Capacity: Evidence from Biometric Smartcards in India', American Economic Review 106(10): 2895-2929.",
+          "supports": "Shows that biometric identity infrastructure can improve service delivery but also that authentication failures produce real exclusion from entitlements, demonstrating the exclusion cascade from a single mandatory credential."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development economists and public-finance specialists would argue that a single interoperable register is precisely the point: fragmented registers raise transaction costs, enable fraud, and defeat the 'scandal of invisibility' the policy targets, and that redundancy is wasteful duplication. The counter-view within network economics is that the efficiency gains of centralisation must be weighed against systemic fragility and irreversibility; the two sides disagree on how to price low-probability, high-consequence failure and lock-in.",
+      "direction": "Does too much centralisation: it makes one register the sole mandatory rail for all services without provision for competing credentials, fallback authentication, or graceful degradation, over-concentrating platform risk."
+    },
+    {
+      "provision_anchor": "Section 1.1.4 (Immigration Policy Reforms), p. 9: 'legislative amendments will be made to enable the financial sector and the South African Revenue Service (SARS) to bank and tax all immigrants in the country without regard to immigration status'; Third Principle, p. 12, linking biometric NPR inclusion to detection of 'visa overstays and tax obligations'.",
+      "provision": "Legislation will require the banking sector and the tax authority to onboard, bank, and tax every immigrant in the country regardless of immigration status, with population-register biometric data used to monitor financial flows and enforce compliance across all residents.",
+      "method": "incentives",
+      "claim": "Requiring financial institutions to bank all immigrants irrespective of status while simultaneously linking that data to immigration and tax enforcement creates conflicting incentives that may drive undocumented users away from formal, data-generating channels and toward informal or cross-border alternatives.",
+      "mechanism": "Data-as-input economics treats each transaction record as a valuable observation for enforcement, but its supply depends on users' willingness to participate in the formal system. If enrolment in banking simultaneously exposes an undocumented person to immigration enforcement, the expected cost of participation rises and rational users substitute toward cash, informal remittance networks, and cross-border digital payment services outside the jurisdiction. The result is that the very data the policy seeks to capture becomes selectively unobservable, undermining both the financial-inclusion goal and the enforcement goal, and shifting flows to platforms the state cannot see.",
+      "evidence": [
+        {
+          "citation": "Demirguc-Kunt, Klapper, Singer, Ansar and Hess (2018/2021), Global Findex Database, World Bank.",
+          "supports": "Documents that fear of documentation requirements and mistrust of authorities are among the leading self-reported reasons the unbanked remain outside formal financial systems, supporting the substitution-away response when banking is coupled to enforcement."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Financial-integrity and anti-money-laundering specialists would argue the opposite direction is the greater risk: keeping undocumented flows informal is what sustains grey-list concerns, and universal banking with monitoring is the standard remedy. A monetary economist might add that formalisation deepens the tax base. The network-economics concern is narrower: the specific coupling of onboarding to status-based enforcement changes the behavioural response and may hollow out the data source rather than illuminate it.",
+      "direction": "Does too much coupling: it ties financial onboarding to immigration enforcement in a way that risks driving undocumented users toward unobservable informal and cross-border channels, achieving too little of the intended financial-flow visibility."
+    },
+    {
+      "provision_anchor": "Section 3.3.3.1, p. 33: remote-work visa allowing foreign nationals 'who work remotely for a foreign employer while residing in South Africa' for up to 36 months, requiring 'minimum gross income' and 'proof of employment by a foreign company'; Executive Summary, p. 7, listing remote-work visas among Operation Vulindlela reforms.",
+      "provision": "Foreign nationals may reside in the country for up to 36 months while working remotely for an employer based abroad, subject to a minimum income threshold and proof of foreign employment, with income earned from and paid by a company outside the jurisdiction.",
+      "method": "genequilibrium",
+      "claim": "Admitting remote workers whose economic output and employer are located abroad creates a category of residents who consume local public services and infrastructure while their labour income, value-added, and cross-border digital-service revenues are booked and taxed elsewhere, producing a mismatch between where costs fall and where the tax base sits.",
+      "mechanism": "In cross-border digital-services economics, the location of value creation, the location of the employer, and the location of consumption can fully diverge. A remote worker resident locally draws on housing, health, and civil-registration systems, but the income flow, corporate profit, and any digital platform intermediation occur under foreign tax jurisdictions, so the fiscal contribution captured domestically may be limited to consumption taxes. The general-equilibrium effect is that gains accrue partly to foreign employers and platforms while local congestion and service costs are borne domestically, and standard source/residence tax rules struggle to attach to remote digital income.",
+      "evidence": [
+        {
+          "citation": "OECD (2015/2021), Base Erosion and Profit Shifting (BEPS) Project reports and the Two-Pillar Solution on taxing the digital economy, OECD Publishing.",
+          "supports": "Establishes that digital and cross-border economic activity systematically decouples the location of value creation from the location of taxation, the mechanism underlying the fiscal-mismatch concern for remote-work residency."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Tourism and consumption-focused economists would argue remote workers are a net positive precisely because they bring foreign-earned income into the domestic economy through local spending without competing in the domestic labour market, so the fiscal-mismatch concern is second-order relative to demand injection. Whether the net effect is positive depends on the magnitude of local consumption relative to the service costs imposed and on whether residence-based income tax is actually enforced.",
+      "direction": "Does too little to define tax residency and cross-border income treatment for remote workers, leaving unresolved how digitally delivered foreign income and local service costs are reconciled."
+    }
+  ]
+}

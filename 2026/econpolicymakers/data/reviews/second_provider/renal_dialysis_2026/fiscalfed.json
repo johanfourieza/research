@@ -1,0 +1,60 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "fiscal_federalism",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 2, 9(1)-(2), 10(1)-(8), 11 and 12(1), pp. 3 and 7-9. The regulations apply to “all public and private health establishments” and prescribe facility infrastructure, clinical support services and specialist staffing.",
+      "provision": "Every public and private dialysis facility must meet detailed infrastructure, equipment, contingency-planning and clinical-support requirements. Each facility must also maintain specified specialist, nursing and clinical-technologist roles, with stated staffing ratios.",
+      "method": "fiscal",
+      "claim": "The nationally prescribed service package may create an unfunded or underfunded mandate for provincial public facilities if provincial health allocations and intergovernmental transfers are not adjusted for the resulting recurrent and capital costs.",
+      "mechanism": "Provincial health systems must finance compliance from budgets that also fund other health services, but the requirements are not accompanied by a costing, implementation schedule or specified transfer adjustment. Where nephrology personnel, compliant premises or support services are scarce, compliance can therefore displace other provincial health expenditure, reduce dialysis capacity or remain incomplete. The fiscal incidence will differ across provinces because the cost of reaching the prescribed floor depends on their existing infrastructure and workforce.",
+      "evidence": [
+        {
+          "citation": "Boadway, Robin and Anwar Shah. 2009. Fiscal Federalism: Principles and Practice of Multiorder Governance. Cambridge University Press.",
+          "supports": "The analysis explains why expenditure responsibilities assigned by one order of government require corresponding own-source revenues or transfers, and why mismatches can impair service delivery and accountability."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some public-finance economists would argue that national minimum standards should bind provincial budget choices and can be financed through existing equitable-share allocations without a dedicated transfer. They would also note that earmarked funding can weaken provincial flexibility and encourage strategic claims that ordinary compliance costs are unfunded mandates.",
+      "direction": "The provisions prescribe too much of the required input bundle without specifying enough about costing, transition periods, provincial fiscal capacity or corresponding intergovernmental financing."
+    },
+    {
+      "provision_anchor": "Regulations 3(1)-(2), 3(5), 6(1)-(3) and 7(1)-(3), pp. 3 and 6. Private facilities require provincial licences, state facilities need only register, the OHSC inspects and certifies all facilities, and provincial departments withdraw licences.",
+      "provision": "Private dialysis facilities must obtain provincial licences that may be revoked for non-compliance, while dialysis facilities in state health establishments need only register with the provincial health department. The Office of Health Standards Compliance inspects and certifies facilities, but provincial departments issue and withdraw licences.",
+      "method": "mechanism",
+      "claim": "The divided regulatory assignment leaves an enforcement and accountability gap for state facilities, which are exempt from the principal licence-based sanction applied to private providers.",
+      "mechanism": "Inspection and certification are assigned to a national statutory body, while licensing and its principal sanctions are assigned to provincial departments that also operate state facilities. Because state facilities hold no licence, withdrawal of a licence cannot discipline them in the same manner as private providers, and the regulations do not specify an equivalent operational or fiscal remedy. Split responsibility can also permit each institution to attribute delayed remediation to another institution's decision or budget.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A competing view is that separating inspection from licensing creates an independent check on provincial providers and that suspension of an OHSC compliance certificate, together with powers elsewhere in health legislation, supplies an adequate sanction. On that view, identical licensing treatment is unnecessary because public establishments are subject to direct administrative control.",
+      "direction": "The provisions assign too little explicit enforcement responsibility for state facilities and distribute inspection, certification, licensing and remediation functions across too many institutional principals without a stated coordination rule."
+    },
+    {
+      "provision_anchor": "Regulations 14, 15(1)-(4) and 16(1)-(3), pp. 10-12. Where public dialysis capacity is limited, preference should follow nationally approved prognosis criteria, with facility assessment committees and institution-level appeals.",
+      "provision": "When a public dialysis facility has insufficient capacity and must prioritise patients, it should prefer patients with a better prognosis under nationally approved clinical criteria. Each affected facility must use a specified assessment committee and provide an institution-level appeal process.",
+      "method": "incidence",
+      "claim": "A national prioritisation rule without a linked capacity-equalisation or interprovincial funding mechanism may preserve geographic differences in access for clinically comparable patients.",
+      "mechanism": "A prognosis rule determines who receives a scarce slot but does not determine how many slots each province can finance or staff. Patients meeting the same clinical criteria may therefore face different admission probabilities according to provincial infrastructure, fiscal capacity and existing caseloads. Without arrangements for capacity-sensitive transfers or funded cross-border referrals, the national criterion can standardise the form of rationing while leaving its territorial incidence unequal.",
+      "evidence": [
+        {
+          "citation": "Stuckler, David, Sanjay Basu and Martin McKee. 2011. “Health Care Capacity and Allocations among South Africa's Provinces: Infrastructure-Inequality Traps after the End of Apartheid.” American Journal of Public Health 101(1): 165-172.",
+          "supports": "The study documents persistent differences in health-care capacity and resource allocation among South African provinces, supporting the possibility that uniform national rules operate differently across unequal provincial systems."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Clinical and health economists may argue that prognosis criteria should remain nationally uniform regardless of provincial budgets, since altering the rule by fiscal capacity would institutionalise unequal clinical treatment. Fiscal-federalism specialists may also contend that the provincial equitable share already provides the appropriate equalisation instrument and that a dialysis-specific transfer would fragment budgeting.",
+      "direction": "The provisions do too little to connect nationally standardised rationing to equalisation of provincial dialysis capacity, funded interprovincial referral or adjustment of transfers for materially different caseloads."
+    },
+    {
+      "provision_anchor": "Regulations 4(10) and 5(2), p. 5. Initial and renewal applications must be accompanied by fees “determined by the Provincial Department's office responsible for licensing”.",
+      "provision": "An applicant for a dialysis-facility licence must pay a fee set by the relevant provincial licensing office. A private facility seeking renewal must likewise pay a provincially determined renewal fee.",
+      "method": "incentives",
+      "claim": "Unconstrained provincial fee-setting can produce uneven entry costs and allow licensing charges to function as locally determined barriers to dialysis capacity rather than as transparent cost-recovery instruments.",
+      "mechanism": "A province can use the fee to recover administrative costs, raise revenue or discourage applications, but the regulations provide no common cost base, cap or review principle. Divergent charges can alter where providers establish or expand facilities and can be passed through to funders or patients where competition is limited. The effect is likely to be strongest near provincial borders or where a proposed facility serves patients from more than one province.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Decentralisation economists may favour provincial discretion because licensing costs, administrative capacity and local market conditions differ, making a uniform national fee inefficient. They may also expect ordinary administrative-law review and competition among providers to constrain excessive charges, particularly because dialysis demand is predominantly local.",
+      "direction": "The provisions delegate too much fee-setting discretion without specifying enough about cost recovery, proportionality, transparency or treatment of facilities serving patients across provincial boundaries."
+    }
+  ]
+}

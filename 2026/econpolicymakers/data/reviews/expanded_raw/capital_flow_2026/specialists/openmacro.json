@@ -1,0 +1,58 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "openmacro",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 2(3)(c) and 3(3)(c), pp. 5-7: 'the National Treasury may, in its discretion, in writing prohibit all authorised dealers or any one or more authorised dealers ... from buying, selling, borrowing, lending, receiving or delivering, from any specified person, fund or foreign government any foreign currency or gold.' Also Reg 4(1), pp. 7-8.",
+      "provision": "The authorities may, at their discretion and by written notice, prohibit dealers from buying, selling or transferring foreign currency or gold for any specified person, fund or foreign government, and residents may not remove currency, gold or securities from the country without prior permission. The scope of restriction can be varied administratively at any time.",
+      "method": "strategic",
+      "claim": "A discretionary, administratively adjustable outflow-control regime creates uncertainty about future convertibility that can raise the probability and severity of a sudden stop in capital inflows.",
+      "mechanism": "Foreign portfolio and direct investors price the option value of being able to repatriate funds; when the exit door can be narrowed at official discretion without a fixed rule, expected repatriation risk rises and the required return on rand assets increases. Because the constraint binds precisely when authorities most want to use it (during stress), forward-looking investors reduce exposure in advance, thinning the domestic funding base and making a self-fulfilling reversal more likely. This is the classic dynamic-inconsistency problem in capital account management: the tool intended to stem outflows can accelerate them once its use becomes conceivable.",
+      "evidence": [
+        {
+          "citation": "Forbes, Fratzscher and Straub (2015), 'Capital-flow management measures: What are they good for?', Journal of International Economics 96(S1):S76-S97.",
+          "supports": "Finds capital-flow management measures often fail to reduce vulnerabilities and can be associated with adverse market reactions, particularly when discretionary and signalling of controls."
+        },
+        {
+          "citation": "Calvo (1998), 'Capital Flows and Capital-Market Crises: The Simple Economics of Sudden Stops', Journal of Applied Economics 1(1):35-54.",
+          "supports": "Establishes the sudden-stop mechanism whereby anticipated constraints on capital mobility trigger sharp, self-reinforcing reversals."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "IMF's 'institutional view' (Ostry et al., 2010) and proponents of macroprudential capital-flow management argue that under specific conditions, especially surges of volatile inflows or during crises, temporary controls can reduce vulnerability without triggering reversals. A macroprudential specialist would emphasise that the counterfactual absent controls may itself be a more destabilising boom-bust cycle, so the net effect on sudden-stop risk is ambiguous.",
+      "direction": "The provision does too much discretionary, open-ended restriction: it lacks pre-committed rules, sunset triggers or transparent state-contingent thresholds that would let investors price the regime, thereby maximising the uncertainty premium rather than the stabilisation benefit."
+    },
+    {
+      "provision_anchor": "Regulation 8(1)-(4) and 10(1)-(3), pp. 12-14: residents holding foreign currency, crypto or foreign assets above a threshold must declare and 'must sell the foreign currency or crypto assets ... at the price'; declared foreign assets 'may not be sold, transferred or otherwise disposed of without the permission' of the authorities.",
+      "provision": "Any resident who acquires foreign currency, crypto assets or foreign assets above a threshold must declare them within 30 days and may be required to surrender foreign currency and crypto to the authorities at an official-determined price, and declared foreign assets may not be disposed of without permission.",
+      "method": "incentives",
+      "claim": "Mandatory surrender and permission requirements for foreign-currency and offshore holdings create strong incentives for capital flight and under-declaration ahead of and after the rule's entry into force.",
+      "mechanism": "When residents anticipate that foreign-currency earnings must be surrendered at an administered price and that offshore assets become frozen pending permission, the expected return on holding assets within the reach of the authority falls relative to moving or concealing them beforehand. This front-loads outflows, encourages retention of export proceeds offshore, and shifts activity toward channels harder to monitor, including crypto rails the same regulations attempt to capture. The behavioural response tends to shrink the very foreign-exchange base the surrender rule seeks to mobilise.",
+      "evidence": [
+        {
+          "citation": "Reinhart and Rogoff (2009), 'This Time Is Different: Eight Centuries of Financial Folly', Princeton University Press, chapters on exchange controls and capital flight.",
+          "supports": "Documents that surrender requirements and convertibility restrictions historically coincide with intensified capital flight and evasion rather than durable retention of foreign exchange."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists who favour administered foreign-exchange regimes in balance-of-payments crises argue that surrender requirements can be essential to rebuild reserves when private markets have frozen, and that the flight response is bounded if the measure is credible and short-lived. The magnitude of evasion also depends on enforcement capacity, on which a public-finance or crime-economics specialist may reach different conclusions.",
+      "direction": "The provision does too much on the mandatory-surrender margin relative to the market-based alternative: pricing at an administratively determined rate rather than a transparent market rate strengthens the incentive to avoid the domestic system entirely."
+    },
+    {
+      "provision_anchor": "Regulation 6(2)-(4) 'Controlled accounts', pp. 11-12: a resident precluded from paying a non-resident may be directed to pay into a controlled account, and such payment 'constitutes a valid discharge of the debt to the creditor'; Reg 4(1)(d),(g), pp. 7-8.",
+      "provision": "Where restrictions prevent a resident from paying a non-resident creditor, the authorities may direct that the amount be paid into a state-controlled account, and this payment legally discharges the debt to the foreign creditor even though the creditor has not received the funds.",
+      "method": "strategic",
+      "claim": "Redirecting cross-border payments into controlled accounts as a valid discharge functions as a selective, partial suspension of external debt service that can impair sovereign and corporate access to international capital markets.",
+      "mechanism": "From a non-resident creditor's standpoint, funds trapped in a controlled account are economically equivalent to a payment moratorium regardless of the domestic legal discharge. Anticipation that contractual claims can be administratively intercepted raises the sovereign and corporate external borrowing spread and can trigger cross-default or rating actions. Over repeated interactions the reputational cost compounds, reducing the maturity and increasing the price of future foreign funding precisely when the balance of payments is stressed.",
+      "evidence": [
+        {
+          "citation": "Cruces and Trebesch (2013), 'Sovereign Defaults: The Price of Haircuts', American Economic Journal: Macroeconomics 5(3):85-117.",
+          "supports": "Shows that measures reducing what foreign creditors actually receive raise subsequent borrowing spreads and lengthen exclusion from capital markets, with effects scaling in the size of the effective loss."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Crisis-management economists argue that a temporary standstill mechanism can be welfare-improving by preventing disorderly runs and coordinating creditors, and that an orderly controlled-account channel is preferable to outright default. Whether the reputational cost dominates the stabilisation benefit depends on how the mechanism is used and whether it is perceived as temporary and rules-based.",
+      "direction": "The provision does too much by permitting open-ended interception with legal discharge but no defined maximum holding period, interest accrual to the creditor, or automatic release trigger, which pushes the mechanism from an orderly standstill toward an effective expropriation in creditors' expectations."
+    }
+  ]
+}

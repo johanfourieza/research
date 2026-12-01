@@ -1,0 +1,114 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 5(1)(d) and 36(1)(a)(iii); regulation 15(1)(b) and 16(4)(b) (secondary competition via RFQ); regulation 5(2) publishes a version of the supplier database excluding confidential information on a central online portal.",
+      "provision": "A public register of prospective suppliers, including industry classification and ownership, is published on a freely accessible portal, and recurring purchases under framework and transversal contracts are awarded through repeated small competitions among a fixed, published set of pre-selected suppliers.",
+      "method": "strategic",
+      "claim": "Publishing the full roster of eligible suppliers and then running repeated low-value call-off competitions among a fixed set of them creates conditions that facilitate tacit or explicit collusion, raising prices above the competitive level.",
+      "mechanism": "Auction theory shows that collusion is easiest to sustain when the set of bidders is small, stable and known to each other, and when interactions repeat so that deviations can be detected and punished. A published supplier database combined with repeated RFQ call-offs among the same pre-qualified suppliers supplies exactly these ingredients: identifiable rivals, frequent low-stakes rounds, and observable outcomes. The result is that framework and transversal arrangements intended to lower transaction costs can instead raise the effective price paid by government.",
+      "evidence": [
+        {
+          "citation": "Marshall and Marx (2012), The Economics of Collusion: Cartels and Bidding Rings, MIT Press",
+          "supports": "Formal treatment of how bidder identifiability, repeated interaction and information disclosure sustain bidding rings in procurement auctions."
+        },
+        {
+          "citation": "Kawai and Nakabayashi (2022), 'Detecting Large-Scale Collusion in Procurement Auctions', Journal of Political Economy",
+          "supports": "Empirical evidence that repeated public procurement auctions with stable bidder sets exhibit collusive bidding patterns and inflated prices."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Transparency economists and anti-corruption specialists would argue that publishing supplier and award information deters corruption and favouritism, which in many settings is a larger source of loss than collusion; the net effect on prices is an empirical question that depends on market structure. Where markets are thick and rotation of bidders is high, the collusion concern is weaker.",
+      "direction": "Does too much disclosure of bidder identities combined with too little variation in the competing set; the design should either randomise or broaden participation in call-offs or limit ex-ante publication of the full eligible roster."
+    },
+    {
+      "provision_anchor": "Regulation 25(3): 'A 70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c)' (capability/capacity, functionality/technical, and preference); Annexure 1 items 2.1, 2.3, 2.5 apply a 70% pass threshold; regulation 24(1)(a) mandates inclusion of multiple non-price criteria.",
+      "provision": "In every bid, capability, functionality and preference are each scored out of a share of 100 points, and a bidder that scores below 70 percent on any one of these three categories is disqualified regardless of its overall score or price.",
+      "method": "mechanism",
+      "claim": "Imposing separate 70 percent pass thresholds on three qualitative criteria before price is considered converts scoring auctions into a coarse pass-fail filter that discards low-cost, adequately-qualified bidders and weakens the price-competitive pressure of the mechanism.",
+      "mechanism": "Scoring-auction design theory holds that a well-designed award rule trades off quality and price continuously so that a marginal quality gain is bought only if worth its marginal cost. Multiple independent minimum thresholds instead create discontinuous cliffs where bidders just below a cutoff are eliminated even if their price advantage far exceeds the quality shortfall, distorting allocative efficiency. Bidders respond strategically by inflating documented capability and preference claims to clear thresholds rather than competing on genuine cost-quality trade-offs, and the value-for-money objective in the definitions is undercut.",
+      "evidence": [
+        {
+          "citation": "Che (1993), 'Design Competition through Multidimensional Auctions', RAND Journal of Economics",
+          "supports": "Shows optimal scoring auctions weight quality and price in a continuous rule; rigid pass-fail thresholds are generally not optimal for value-for-money procurement."
+        },
+        {
+          "citation": "Asker and Cantillon (2008), 'Properties of Scoring Auctions', RAND Journal of Economics",
+          "supports": "Analyses how scoring rules shape bidder incentives and efficiency, showing that the form of the scoring rule materially affects outcomes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-management and quality-assurance specialists would defend hard thresholds as protection against low-quality bidders who win on price and then fail to deliver, a serious risk in infrastructure. Where quality is hard to enforce ex post through contracts, screening thresholds can be second-best efficient; the disagreement turns on whether contract enforcement or ex-ante screening is the cheaper instrument.",
+      "direction": "Does too much ex-ante screening via multiple rigid cutoffs and too little continuous price-quality trade-off; the number and height of independent pass thresholds are set without regard to the marginal value of quality in each procurement category."
+    },
+    {
+      "provision_anchor": "Regulation 11 (two-stage bidding), 12 (competitive dialogue) and 13 (competitive negotiation); regulation 11(2)(c) allows the institution to 'refine the specifications'; regulation 12(4)(b)(iii) 'refines the specifications and, if necessary, the terms of the contract'; regulation 13(2)(c) 'engage in negotiations with shortlisted bidders to refine their proposals'.",
+      "provision": "For complex projects, the buyer may shortlist a small number of bidders and then engage in iterative dialogue or negotiation with them to refine specifications and contract terms before final bids are submitted.",
+      "method": "strategic",
+      "claim": "Iterative dialogue and negotiation after shortlisting create information rents and hold-up opportunities for shortlisted bidders, because the buyer's disclosed needs and the small negotiating set reduce competitive discipline in the final award.",
+      "mechanism": "Once bidders are shortlisted and the buyer reveals its needs and refined specifications through dialogue, the remaining bidders learn they face few rivals and can shade final bids upward, extracting rents. Mechanism-design analysis of negotiation versus auctions shows negotiation transfers surplus to the seller when the buyer's outside options and the number of competing sellers shrink. The provision guards against material changes to published requirements only in the negotiation route, but the dialogue route explicitly permits specification changes, opening scope for specifications to be steered toward a favoured bidder's capabilities.",
+      "evidence": [
+        {
+          "citation": "Bulow and Klemperer (1996), 'Auctions Versus Negotiations', American Economic Review",
+          "supports": "Shows that an open auction with one more bidder generally dominates negotiation with fewer bidders, indicating the surplus loss from shifting complex procurement into small-set negotiation."
+        },
+        {
+          "citation": "Bajari, McMillan and Tadelis (2009), 'Auctions Versus Negotiations in Procurement: An Empirical Analysis', Journal of Law, Economics, and Organization",
+          "supports": "Empirical finding that negotiation is preferable for complex projects but exposes buyers to renegotiation and rent extraction absent competitive discipline."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Contract-theory and construction-economics specialists would counter that for genuinely incomplete-contract settings, dialogue and negotiation reduce costly renegotiation and specification errors, and that rigid sealed-bid auctions perform poorly on complex projects. The competing view is that the rent cost is worth paying to avoid mis-specification and adversarial ex-post disputes.",
+      "direction": "Does too little to constrain buyer discretion over specification changes during dialogue and too little to preserve final-stage competition, relative to the rent and steering risks these procedures introduce."
+    },
+    {
+      "provision_anchor": "Regulation 28(2): notification to unsuccessful bidders 'must include the reasons why a bidder is not successful'; regulation 8(5) award to highest points; regulation 25(2) discloses the point allocation across criteria; Annexure 1 discloses the scoring matrix structure.",
+      "provision": "After each award, every unsuccessful bidder must be given the reasons it lost, in a system where the scoring criteria, their weights and the winning approach become known across repeated procurements.",
+      "method": "strategic",
+      "claim": "Mandatory disclosure of loss reasons in repeated procurements gives bidders precise feedback on rivals' scoring, which improves the ability of a bidding ring to allocate wins and to detect and punish deviation, reinforcing tacit coordination.",
+      "mechanism": "In repeated auctions, the enemy of a cartel is inability to verify whether an assigned winner actually won and by how much. Detailed post-award reasons close this information gap by revealing where each bidder stood, functioning as the monitoring device collusion theory identifies as necessary for sustaining coordination. The same disclosure that serves due-process and accountability goals thus lowers the informational cost of maintaining a ring across a sequence of contracts.",
+      "evidence": [
+        {
+          "citation": "Marshall and Marx (2009), 'The Vulnerability of Auctions to Bidder Collusion', Quarterly Journal of Economics",
+          "supports": "Demonstrates that information feedback about bids and outcomes increases the range of auction environments in which collusion can be sustained."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law and transparency specialists would argue that reasoned decisions are essential for legitimate review, error correction and deterrence of corruption, and that these benefits dominate a speculative collusion channel. The disagreement is about how granular the disclosed reasons need to be to serve accountability without functioning as cartel monitoring.",
+      "direction": "Does too much in mandating detailed comparative loss reasons in repeated-purchase settings; the level of detail disclosed is not calibrated to distinguish accountability needs from information useful only to coordinating bidders."
+    },
+    {
+      "provision_anchor": "Regulation 18 (unsolicited bids): 18(3)(a) publish an Expression of Interest to test the market; 18(3)(c) if no other suppliers, use competitive negotiation; 18(1) requires innovation and a feasibility study.",
+      "provision": "A proponent may submit an unsolicited proposal, and if the buyer's market test finds no other capable suppliers, the buyer proceeds by direct negotiation with that single proponent rather than through open competition.",
+      "method": "incentives",
+      "claim": "Rewarding unsolicited proposals with a negotiated route when no rival emerges gives the original proponent an incentive to design proposals whose specifications only it can meet, and gives it an informational advantage that suppresses the emergence of competing bidders.",
+      "mechanism": "The proponent controls the framing of the need and the specification and knows that the payoff to appearing unique is a non-competitive negotiation. This is a signalling and screening problem: the market test relies on other suppliers self-identifying against a specification the proponent shaped, so the absence of rivals is partly endogenous to the proponent's design choices rather than evidence of genuine uniqueness. The mechanism therefore selects for proposals engineered to look sole-source.",
+      "evidence": [
+        {
+          "citation": "Hoppe, Kusterer and Schmitz (2013), 'Public-private partnerships versus traditional procurement: An experimental investigation', Journal of Economic Behavior & Organization",
+          "supports": "Experimental evidence on how the party controlling design and information in procurement shapes bidding outcomes and can foreclose competition."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Innovation economists would argue that without a reward path, private parties will not surface genuinely novel solutions the state could not have specified itself, so some appropriation of the idea's value is necessary to elicit it. The competing view is that the informational and dynamic-efficiency gains from encouraging unsolicited innovation outweigh the sole-source pricing risk.",
+      "direction": "Does too little to neutralise the proponent's specification and information advantage before permitting a negotiated award; the market test is too easily satisfied by a specification the proponent authored."
+    },
+    {
+      "provision_anchor": "Regulation 56(2) set-aside condition: 'there are at least three potential qualifying suppliers'; regulation 59(2)(b) and 62(1)(b) repeat a three-supplier condition; regulation 7(1) RFQ requires quotations 'from at least three bidders'.",
+      "provision": "Set-aside, pre-qualification and subcontracting requirements may be applied whenever the buyer determines there are at least three potentially qualifying suppliers, and standard low-value purchasing proceeds on quotations from at least three bidders.",
+      "method": "mechanism",
+      "claim": "A fixed threshold of three suppliers is too thin to guarantee competitive pricing and is highly vulnerable to coordination, so reserving contracts to such thin markets predictably raises prices relative to open competition.",
+      "mechanism": "Auction theory and the empirical auctions literature show that expected competitive prices improve sharply with the number of serious bidders and that gains from adding bidders are largest in the move from very few to several; three is near the region where a single non-participation or a two-way understanding removes effective competition. Restricting a segment of spend to markets certified only to contain three qualifying suppliers therefore locks procurement into the part of the bidder-count curve where prices are most sensitive and collusion cheapest to sustain.",
+      "evidence": [
+        {
+          "citation": "Bulow and Klemperer (1996), 'Auctions Versus Negotiations', American Economic Review",
+          "supports": "Establishes that the marginal value of an additional bidder is large when the bidder pool is small, so competitive outcomes are fragile at three bidders."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and transformation economists would argue the three-supplier floor is a deliberate and defensible instrument to build supplier capacity and broaden participation, and that the price premium is an intended investment in market development rather than a design flaw. The disagreement is about weighting static allocative efficiency against dynamic supplier-base development, which is outside this subfield's remit to adjudicate.",
+      "direction": "Does too little to ensure genuine competition where thin-market thresholds are used; a floor of three qualifying suppliers is set without a mechanism to verify their independence or willingness to bid."
+    }
+  ]
+}

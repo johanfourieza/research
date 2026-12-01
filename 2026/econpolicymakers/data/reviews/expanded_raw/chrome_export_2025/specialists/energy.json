@@ -1,0 +1,65 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "energy",
+  "flags": [
+    {
+      "provision_anchor": "Section 2 (Background), p. 1: decline 'attributed to a combination of binding constraints, including rising electricity costs, global market pressures and the unregulated export of raw chrome ore.'",
+      "provision": "Export controls on raw chrome ore are introduced on the stated basis that the decline of the domestic chrome value chain is caused by a combination of rising electricity costs, global market pressures, and unregulated raw ore export.",
+      "method": "identification",
+      "claim": "The policy attributes the decline of ferrochrome smelting principally to raw ore export while naming electricity costs as a binding constraint, yet an export restriction addresses only the former and does nothing about the electricity constraint that energy economics identifies as the dominant driver.",
+      "mechanism": "Ferrochrome smelting is among the most electricity-intensive industrial processes, with power typically representing a large share of conversion cost, so a smelter's viability depends chiefly on the delivered electricity tariff relative to competitors. If the binding constraint is the electricity price rather than ore availability, restricting ore export lowers the domestic ore price but leaves the smelters' primary cost disadvantage untouched, so the intervention may not restore smelting competitiveness. Correct identification of the constraint is a precondition for the chosen instrument to work.",
+      "evidence": [
+        {
+          "citation": "Baker, L., Newell, P. & Phillips, J. (2014), 'The Political Economy of Energy Transitions: The Case of South Africa', New Political Economy 19(6).",
+          "supports": "Documents the electricity-intensity of South African energy-intensive minerals processing and the role of the historically low, now-rising, industrial electricity tariff in the sector's competitiveness."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Trade and industrial economists may argue that raising the domestic-to-export ore price differential is sufficient at the margin to tip several smelters back into profitability even without addressing electricity, and that the two constraints are additive rather than one being decisive. The competing view holds that a cheaper feedstock partially offsets the power cost disadvantage.",
+      "direction": "The policy does too little on the constraint it itself names as binding (electricity cost) and relies wholly on an instrument aimed at a secondary constraint (ore export)."
+    },
+    {
+      "provision_anchor": "Section 3 (Discussion), p. 2: 'the Commission will establish a permit processing system for chrome ore ... exporters will be required to apply to the Commission for an export permit.'",
+      "provision": "Before exporting any chrome ore, an exporter must apply to and obtain a permit from a government commission, which issues the permit once the application is complete and other requirements are met.",
+      "method": "incentives",
+      "claim": "Constraining raw ore export lowers the domestic ore price faced by miners and transfers rents toward smelters, which may reduce upstream mining output and export earnings even as it subsidises downstream processing.",
+      "mechanism": "An export permit requirement functions as a quantitative restriction that segments the domestic ore market from the world market, depressing the price miners receive at home relative to the export price. Miners respond to the lower domestic price by reducing extraction of marginal deposits, while smelters gain a cheaper input; the net effect is a transfer of rent from mining to smelting rather than an unambiguous expansion of the whole value chain. If the mining sector is a larger contributor to output and foreign exchange than the smelting sector it subsidises, the aggregate value at stake could be negative.",
+      "evidence": [
+        {
+          "citation": "OECD (2016), 'The Economic Impact of Export Restrictions on Raw Materials', OECD Publishing; and Korinek, J. & Kim, J. (2010), 'Export Restrictions on Strategic Raw Materials and Their Impact on Trade', OECD Trade Policy Working Paper No. 95.",
+          "supports": "Finds that raw-material export restrictions lower domestic prices, act as an implicit subsidy to downstream processors, and produce ambiguous or negative net welfare effects across the value chain."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Industrial-policy and development economists argue that an implicit input subsidy to domestic beneficiation can be justified where downstream processing generates learning externalities, employment or higher value-added retained locally. The competing view accepts the rent transfer as the intended mechanism and judges it against beneficiation objectives rather than aggregate static welfare.",
+      "direction": "The policy does too much to suppress the domestic ore price and thereby the incentive to mine, relative to the uncertain gain in downstream processing it is intended to induce."
+    },
+    {
+      "provision_anchor": "Section 1 (Purpose) and Section 3, pp. 1-2: 'reviving South Africa's Chrome industry' via 'more strategic management of this critical mineral resource'; export control as one of 'other interventions.'",
+      "provision": "The export-control measure is presented as one element of a coordinated set of interventions intended to restore the long-term viability and competitiveness of the domestic chrome value chain.",
+      "method": "strategic",
+      "claim": "South Africa is a dominant supplier of world chrome ore, so a unilateral export restriction may provoke buyer substitution, inventory drawdown, and stockpiling responses that erode the intended price and volume effects over time.",
+      "mechanism": "When a dominant exporter restricts supply, the short-run domestic price fall and world price rise create incentives for foreign buyers to accelerate substitution toward alternative sources, recycled stainless steel, or accumulated stockpiles, and for the largest single buyer to invest in supply diversification. These dynamic responses attenuate the market power the restriction is designed to exploit, and the adjustment can be faster than the time needed to rebuild domestic smelting capacity. A static analysis that assumes fixed foreign demand will overstate the durable benefit.",
+      "evidence": [
+        {
+          "citation": "Korinek, J. & Kim, J. (2010), 'Export Restrictions on Strategic Raw Materials and Their Impact on Trade', OECD Trade Policy Working Paper No. 95.",
+          "supports": "Analyses how importing countries respond to export restrictions through substitution and diversification, dampening the exporting country's ability to sustain terms-of-trade gains."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some resource economists hold that South Africa's share of chrome ore reserves is large enough that short-run substitution is limited and the country can sustain a durable terms-of-trade advantage. The competing view emphasises reserve concentration over demand elasticity and expects the market-power gain to persist.",
+      "direction": "The policy assumes too much durability in the market-power benefit and gives too little weight to dynamic buyer responses that erode it."
+    },
+    {
+      "provision_anchor": "Section 3, p. 2: 'Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.'",
+      "provision": "An export permit is to be granted once an application is properly completed and unspecified 'other requirements' have been met, without the notice defining those requirements, the processing timeframe, or the volume or eligibility criteria.",
+      "method": "mechanism",
+      "claim": "The permit system's criteria, quantitative limits, and processing times are left undefined, creating implementation risk that can impose delay costs, working-capital penalties, and discretionary uncertainty on exporters regardless of the policy's design intent.",
+      "mechanism": "The economic effect of a permit regime depends entirely on its design parameters: whether it is a binding quota or a monitoring formality, how quickly permits are processed, and what discretionary conditions attach. Undefined 'other requirements' and no stated timeframe leave exporters unable to price the regulatory cost, raise the risk premium on chrome-linked investment, and create scope for rent-seeking at the permit-granting stage. A poorly specified mechanism can generate large deadweight and compliance costs even where the underlying restriction is modest.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Administrative-law and public-economics reviewers may note that a Gazette notice inviting comment is not the implementing regulation and that criteria will be specified later, so the absence of detail here is expected rather than a defect. The competing view treats the missing parameters as a sequencing matter rather than a substantive design flaw.",
+      "direction": "The provision specifies too little about permit criteria and processing standards to allow exporters or investors to quantify the regulatory cost."
+    }
+  ]
+}

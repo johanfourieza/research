@@ -1,0 +1,79 @@
+PANEL-OF-SPECIALISTS RUN: DESCRIPTIVES
+=====================================
+Policies reviewed: 16 (15 in-window + 1 pre-window supplement)
+Specialist reviews: 128  | distinct subfields convened: 30
+Retained flags: 180  | raised by >1 subfield: 84 (47%)
+Evidence entries (citations): 308  | flags with no citation: 13
+Flags rated in the survey: 46  | citations attached to rated flags: 85
+Actual Batch API cost: US$29.12  | per policy: US$1.82
+Median document length: 12467 words
+
+Flags by method:
+         method  n
+     incentives 43
+      strategic 40
+      mechanism 38
+      incidence 18
+    opportunity 16
+         fiscal 11
+ identification  9
+ genequilibrium  5
+
+Flags by evidence strength:
+ evidence_strength   n
+          moderate 133
+        suggestive  24
+       theoretical  13
+            strong  10
+
+Subfields most often convened:
+     subfield  n
+   regulation 12
+  development 10
+           io 10
+      lawecon  8
+      polecon  8
+   inequality  7
+       labour  7
+ marketdesign  7
+       public  6
+    fiscalfed  5
+  behavioural  4
+      digital  4
+       energy  4
+      environ  4
+      finance  4
+        micro  4
+       health  3
+    indpolicy  3
+    migration  3
+        trade  3
+  procurement  2
+        urban  2
+        crime  1
+    education  1
+       growth  1
+      housing  1
+         land  1
+  macrofiscal  1
+     monetary  1
+    openmacro  1
+
+Per policy:
+               policy_id         vis kwords flags multi evidence
+                ndc_2025      Direct   11.2    26     0       34
+ business_licensing_2025      Direct   13.8     9     7       24
+      chrome_export_2025      Direct    0.6    10     6       16
+        port_tariff_2025      Direct   16.8     9     4       18
+        imt_roadmap_2025      Direct   30.9    25     0       25
+         labour_law_2025      Direct   25.7     8     6       18
+        energy_data_2026      Direct    5.6     8     6       15
+       capital_flow_2026      Direct   16.3     8     5       22
+     nhi_governance_2025    Sectoral    9.4     9     5       21
+       small_vessel_2025    Sectoral   32.2     9     7       15
+         performers_2026    Sectoral    0.5    11     8       16
+          ai_policy_2026    Sectoral   23.7    10     6       20
+     renal_dialysis_2026    Sectoral    3.2     9     6       13
+    bela_admissions_2025 Not obvious    6.3    10     5       16
+     immigration_wp_2025 Not obvious   22.7    10     5       19
+                pie_2026 Not obvious    8.0     9     8       16

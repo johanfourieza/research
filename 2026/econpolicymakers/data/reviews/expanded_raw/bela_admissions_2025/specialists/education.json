@@ -1,0 +1,70 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "education",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14(6)(b) and 14(7), pp. 12–13: 'the learner will not be permitted on school premises or admitted to the school while he or she has not been immunised or exempted' and 'must ... not admit the learner to the school' after 30 days.",
+      "provision": "A school must exclude from its premises, and after 30 days refuse to admit, any child whose parent cannot show proof of immunisation or an approved exemption, even where the child otherwise qualifies for enrolment.",
+      "method": "incentives",
+      "claim": "Conditioning school access on documentary proof of immunisation risks excluding exactly the children with the weakest administrative attachment to health and civil-registration systems, foregoing the high measured returns to their initial years of schooling.",
+      "mechanism": "The human-capital return to early schooling is large and front-loaded, and interruptions to entry-grade enrolment produce persistent learning deficits that compound over the schooling cycle. Because immunisation documentation correlates with household resources, migration status and proximity to health facilities, a documentary precondition falls hardest on children whose counterfactual out-of-school time is most costly. The provision links a public-health objective to the education-access margin rather than resolving it through the health system, so the marginal excluded child bears a schooling loss that need not have been incurred.",
+      "evidence": [
+        {
+          "citation": "Heckman, J. (2006), 'Skill Formation and the Economics of Investing in Disadvantaged Children', Science 312(5782):1900–1902.",
+          "supports": "Documents high and self-reinforcing returns to early human-capital investment and the disproportionate cost of interruptions for disadvantaged children."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-health economist would argue the externality from unvaccinated children in a shared classroom justifies excluding the individual to protect the cohort, and that the 30-day free-immunisation pathway internalises the cost at low burden. The disagreement turns on whether the marginal enrolment loss to excluded children exceeds the herd-immunity benefit to their peers, which depends on local coverage rates the regulation does not condition on.",
+      "direction": "Does too much: it makes a documentary and compliance step a hard barrier to enrolment rather than admitting the child and pursuing immunisation in parallel, as the birth-certificate provisions already do."
+    },
+    {
+      "provision_anchor": "Regulation 21(6)(a), p. 17: preference to a learner 'whose parent lives in the feeder zone of the school, closest to the school' and 21(6)(c) referral of oversubscribed feeder-zone learners to neighbouring schools; Regulation 13(6)–(7), pp. 10–11, proof of residential/work address.",
+      "provision": "Where feeder zones are set, admission preference must be given to children whose parents live or work closest to the school, verified by residential or work-address documents, with over-subscribed applicants referred to neighbouring schools.",
+      "method": "incidence",
+      "claim": "Residential-proximity admission priority ties access to higher-quality schools to the residential sorting that already reflects income and wealth, so the distribution of school quality tracks the distribution of housing wealth rather than learner potential.",
+      "mechanism": "When scarce places at higher-performing schools are allocated by catchment residence, households capitalise expected school quality into local property and rental prices, and only families able to afford proximity secure access. This converts an education-quality gap into a spatially transmitted, inheritable advantage, weakening the role of schooling as a channel for intergenerational mobility. The address-verification requirement reinforces the sorting by penalising households with informal or non-standard tenure, whose documentation is weakest.",
+      "evidence": [
+        {
+          "citation": "Black, S. (1999), 'Do Better Schools Matter? Parental Valuation of Elementary Education', Quarterly Journal of Economics 114(2):577–599.",
+          "supports": "Shows that school quality is capitalised into house prices at attendance-boundary discontinuities, so catchment-based admission rations quality by ability to pay for proximity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An urban or local-public-finance economist would note that feeder zones reduce commuting costs and congestion and that the regulation permits non-adjacent zones and 'geographical and spatial transformation' as a criterion, which can be used to break rather than reinforce residential sorting. The net distributional effect therefore depends on how HODs draw and revise zones, a discretionary parameter the regulation leaves open.",
+      "direction": "Does too much of proximity-based rationing relative to potential-based or lottery-based allocation, and provides too little binding structure ensuring that discretionary 'spatial transformation' zoning is actually used to widen access to high-quality schools."
+    },
+    {
+      "provision_anchor": "Regulation 20(2)–(3), pp. 16–17: over-age learners placed 'in a suitable lower grade' with an 'accelerated programme', and learners 16 or older who have never attended or not progressed 'must be advised to enrol at an Adult Education and Training centre'.",
+      "provision": "Over-age learners who cannot join their peer group must be placed in a lower grade with a catch-up programme, and learners aged 16 or older who have never attended school or have not progressed must be steered toward an adult-education centre rather than the mainstream school.",
+      "method": "opportunity",
+      "claim": "Diverting over-age and never-schooled adolescents into adult-education tracks, absent resourced accelerated-learning provision, risks foreclosing the mainstream skills path for a group whose measured returns to completing secondary schooling remain substantial.",
+      "mechanism": "The returns to schooling in South Africa are strongly convex, with the largest wage gains concentrated at secondary completion and matriculation, so a placement that lowers the probability of reaching those thresholds carries a high opportunity cost. An 'accelerated programme' is stated as a requirement but not funded or specified, and referral to an adult-education centre substitutes a thinner, differently-credentialed pathway. If the accelerated track is not actually resourced, the practical effect is early exit from the credential-bearing system for the learners with the most ground to make up.",
+      "evidence": [
+        {
+          "citation": "Branson, N., Leibbrandt, M., and Zuze, T. (2012), 'The demand for tertiary education in South Africa', and related SALDRU work on the convex returns to schooling in South Africa.",
+          "supports": "Documents that private returns to schooling in South Africa rise sharply at secondary completion and matric, so failure to reach those grades sacrifices most of the earnings gain."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist in the economics of grade repetition would argue that placing severely over-age learners with much younger peers depresses outcomes for both and that a differentiated adult pathway is the efficient allocation given fixed classroom resources. The disagreement is empirical: whether adult-education centres in practice deliver comparable credentialed outcomes to accelerated mainstream provision for this cohort.",
+      "direction": "Provides too little: it mandates accelerated catch-up and adult-education referral without specifying resourcing or credential-equivalence, so it under-supplies the mechanism needed to preserve the secondary-completion return for over-age learners."
+    },
+    {
+      "provision_anchor": "Regulation 5(1)(e) and 6(5)(a)–(c), pp. 6, 9: admission constrained by 'the school's capacity as determined in accordance with applicable capacity regulations and norms and standards' and the HOD may place a learner only if 'the school has space' and 'the necessary resources are available or can be provided'.",
+      "provision": "A school's admission decisions and the placement authority of the education head are both bounded by the school's assessed physical capacity and the availability of resources to meet the learner's needs.",
+      "method": "genequilibrium",
+      "claim": "Binding admission to fixed capacity without a resourcing rule that expands quality in high-demand schools tends to ration by exclusion, so aggregate access gains come at the cost of average learning quality in over-subscribed schools.",
+      "mechanism": "When mandatory-admission obligations and non-discrimination rules push enrolment toward fixed-capacity high-demand schools, the equilibrium response is either overcrowding, which lowers per-learner quality through class-size and congestion effects, or diversion to lower-quality schools. The regulation asserts capacity limits and resource-availability conditions but does not tie enrolment obligations to a funded expansion of teacher and facility inputs, so the quantity margin adjusts without the quality margin. The second-order effect is that the access guarantee is honoured on paper while measured quality per learner deteriorates where demand concentrates.",
+      "evidence": [
+        {
+          "citation": "Angrist, J. and Lavy, V. (1999), 'Using Maimonides' Rule to Estimate the Effect of Class Size on Scholastic Achievement', Quarterly Journal of Economics 114(2):533–575.",
+          "supports": "Provides causal evidence that larger class sizes reduce achievement, establishing the quality cost of accommodating additional learners without matching inputs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist would note that the capacity and norms-and-standards references are precisely the instrument through which resourcing is meant to follow enrolment, so the regulation may not be silent on inputs but delegating them; and some class-size research finds small effects, weakening the quality-loss claim. The force of the concern depends on whether the referenced norms and standards actually fund marginal capacity in over-subscribed schools.",
+      "direction": "Provides too little: it imposes access obligations against fixed capacity without an accompanying binding commitment to expand quality-preserving inputs where demand exceeds supply."
+    }
+  ]
+}

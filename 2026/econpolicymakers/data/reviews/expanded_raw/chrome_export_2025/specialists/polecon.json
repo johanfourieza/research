@@ -1,0 +1,69 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 2: 'the Commission will establish a permit processing system for chrome ore. Based on this system, prior to the exportation of any chrome ore, exporters will be required to apply to the Commission for an export permit.'",
+      "provision": "A government commission will run a system under which anyone wishing to export raw chrome ore must first apply for and obtain a discretionary permit, without published quantitative criteria, timelines, or a rule that governs when a permit is granted or refused.",
+      "method": "incentives",
+      "claim": "A discretionary permit gate with no stated allocation rule creates a scarcity rent over export rights and strong incentives for firms to expend real resources on securing permits rather than on production.",
+      "mechanism": "When the right to export becomes a scarce, administratively rationed asset, its value is a rent that accrues to whoever controls or receives the permit. Firms will invest in lobbying, relationship-building, and application effort to capture that rent, and officials with discretion face inducements to favour particular applicants. These directly-unproductive expenditures consume resources without adding output, and the absence of transparent quantitative criteria widens the scope for such behaviour.",
+      "evidence": [
+        {
+          "citation": "Krueger, A. O. (1974). 'The Political Economy of the Rent-Seeking Society.' American Economic Review, 64(3), 291-303.",
+          "supports": "Shows that quantitative trade restrictions and import/export licences generate rents whose pursuit absorbs real resources, using licensing regimes in India and Turkey as illustrations."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A trade or industrial economist might argue that if the policy's aim is to shift ore toward domestic smelters, the permit is a deliberate instrument and the resulting rent to downstream processors is the intended transfer, not a deadweight loss. The public choice concern is not about the goal but about the discretionary, criterion-free form of the instrument, which maximises rent-seeking relative to a rule-based quota or an auctioned right.",
+      "direction": "The provision does too little to constrain administrative discretion: it specifies a permit requirement but no published allocation rule, ceiling, or refusal criteria, leaving the widest possible scope for rent-seeking."
+    },
+    {
+      "provision_anchor": "Section 2, page 1: 'Cabinet has endorsed a coordinated intervention by government and industry stakeholders to stabilise and revitalise the Chrome value chain.' Section 3: reference to protecting the domestic 'Chrome value chain' and ferrochrome smelters.",
+      "provision": "The export control is introduced as a coordinated intervention between government and named industry stakeholders to protect a domestic processing value chain, restricting raw-ore exporters in order to channel supply to domestic smelters.",
+      "method": "strategic",
+      "claim": "A policy designed jointly with the incumbent downstream industry it protects is exposed to regulatory capture, whereby the instrument serves concentrated processor interests rather than the stated industrialisation objective.",
+      "mechanism": "Domestic ferrochrome smelters are a concentrated group with a large per-firm stake in cheaper captive ore supply, while ore exporters and foreign buyers are more dispersed and less able to organise. When policy is co-designed with the beneficiary industry, the instrument tends to be calibrated to transfer surplus to that group. The concentrated beneficiaries gain a durable interest in maintaining and tightening the control, which entrenches the intervention beyond any transitional rationale.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. J. (1971). 'The Theory of Economic Regulation.' Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Argues that regulation is frequently acquired by and operated for the benefit of the concentrated industry it affects, with entry and supply controls a common captured instrument."
+        },
+        {
+          "citation": "Olson, M. (1965). The Logic of Collective Action. Harvard University Press.",
+          "supports": "Explains why concentrated producer groups organise to obtain protective regulation while dispersed parties bearing the cost do not."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Proponents of coordinated industrial policy would argue that consultation with the affected industry improves information and design quality, and that the domestic-processing objective is legitimate regardless of who benefits. The disagreement turns on whether the observed alignment between instrument and incumbent interest reflects sound design or capture; both views can be consistent with the same text, which is why the concern is rated moderate.",
+      "direction": "The provision does too little to insulate the instrument from the beneficiary industry: it names industry co-design and value-chain protection but contains no arm's-length governance, review clause, or countervailing representation for the parties bearing the cost."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: 'The Minister may, by notice in the Gazette, prescribe that no goods ... may be exported ... except under the authority of ... a permit'; and the absence of any sunset, quantitative target, or review provision throughout the notice.",
+      "provision": "The export restriction is imposed by ministerial gazette notice under a broad enabling power, with no stated end date, no measurable performance target for the value chain, and no scheduled review of whether the control should continue.",
+      "method": "strategic",
+      "claim": "The absence of a commitment device such as a sunset clause or performance target means the control is likely to persist regardless of results, because reversing it would remove rents from an organised beneficiary group.",
+      "mechanism": "Trade restrictions create a constituency of protected firms whose continued profitability depends on the restriction remaining in place, giving them a strong incentive to resist removal. Without a pre-committed sunset or objective review trigger, the government retains full discretion to renew indefinitely, and the political cost of removing protection from an organised group typically exceeds the diffuse benefit of removal. This produces a ratchet in which temporary interventions become durable, even if the initial revival rationale is not achieved.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. E., & Prescott, E. C. (1977). 'Rules Rather than Discretion: The Inconsistency of Optimal Plans.' Journal of Political Economy, 85(3), 473-491.",
+          "supports": "Establishes that discretionary policy without commitment mechanisms produces time-inconsistent outcomes, motivating pre-committed rules such as sunset provisions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A policymaker might argue that flexibility to retain or lift the control as market conditions evolve is preferable to a rigid sunset that could expire during a downturn. The competing view is that credible, time-limited protection can itself improve outcomes by forcing adjustment, so the disagreement is about whether discretion or pre-commitment better serves even the policy's own stated revival aim.",
+      "direction": "The provision does too little to bind future discretion: it grants an open-ended power with no sunset, no quantitative success metric, and no review trigger, favouring indefinite continuation over disciplined reassessment."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: 'Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.'",
+      "provision": "The commission will issue an export permit once an application is properly completed and unspecified other requirements have been met, with no published turnaround time, fee schedule, appeal route, or definition of the additional requirements.",
+      "method": "mechanism",
+      "claim": "Undefined 'other requirements' and no service standard leave the administrative gate open-ended, creating uncertainty and delay costs that fall on applicants and can be used selectively.",
+      "mechanism": "A permit system whose granting condition includes unspecified 'other requirements' gives administrators latitude to add conditions case by case, so the effective cost of a permit is unknown ex ante. Absent a binding processing timeline or appeal mechanism, delay becomes a costless tool for the administrator and a costly uncertainty for the exporter, which raises transaction costs and can be applied unevenly across firms. Poor mechanism design of this kind converts a nominal permit into a discretionary chokepoint.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An administrative-law or implementation specialist might note that general commission procedures and statutory review under existing law fill these gaps, so the absence of detail in the notice is not itself a defect. The public choice reading is that the more the binding conditions live in unpublished administrative practice, the greater the discretion and the associated compliance and influence costs.",
+      "direction": "The provision does too little to specify the mechanism: it omits processing timelines, fees, the content of additional requirements, and appeal rights, leaving the administrative gate more open-ended than a rule-based permit would require."
+    }
+  ]
+}

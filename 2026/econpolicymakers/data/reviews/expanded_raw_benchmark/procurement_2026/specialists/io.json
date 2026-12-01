@@ -1,0 +1,94 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 57(1)-(3), pages 58-59: set-aside eligible persons 'must be 100% owned by members of the relevant identified category of persons'; Annexure 2, pages 90-91: minimum set-aside targets summing well above the aggregate procurement budget; Regulation 56(2)(a): set-aside ceiling of R20 million per contract.",
+      "provision": "For contracts reserved for designated categories, only firms that are entirely (100%) owned by members of the specified category may compete, and public bodies must reserve prescribed minimum percentages of their annual procurement budget for a long list of demographic categories, with individual reserved contracts capped at R20 million.",
+      "method": "incentives",
+      "claim": "Requiring 100% ownership by a designated category as an eligibility gate, combined with per-category budget quotas, sharply narrows the eligible bidder pool on reserved contracts and predictably reduces the number of competing suppliers per tender, weakening price competition.",
+      "mechanism": "Market power in procurement falls as the number of independent bidders rises; restricting eligibility to firms meeting a strict binary ownership test removes otherwise-capable firms from contention, lowering effective bidder counts on affected lots. With fewer rivals per reserved contract, the residual eligible firms face weaker competitive pressure and can bid closer to the reservation price. The R20 million ceiling and category-specific quotas concentrate demand into segments where qualifying suppliers may be thin, amplifying the effect.",
+      "evidence": [
+        {
+          "citation": "Bajari, P., McMillan, R., & Tadelis, S. (2009). Auctions versus Negotiations in Procurement: An Empirical Analysis. Journal of Law, Economics, and Organization, 25(2), 372-399.",
+          "supports": "Documents that competitive tension and the number of participating bidders materially affect procurement prices and outcomes, supporting the concern that eligibility restrictions reducing bidder counts raise prices."
+        },
+        {
+          "citation": "Krasnokutskaya, E., & Seim, K. (2011). Bid Preference Programs and Participation in Highway Procurement Auctions. American Economic Review, 101(6), 2653-2686.",
+          "supports": "Shows that preference programs in procurement alter participation and bidding, with measurable effects on the number of bidders and the cost to the procuring authority."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and distributional economists would argue the ownership threshold and quotas pursue transformation and entry-building goals that a pure bidder-count metric ignores, and that short-run price increases may be offset by long-run supplier-base broadening. The competing view holds that thin markets are transitional and that reserved demand crowds in new entrants; the IO counter is that a binary 100% test excludes partially-qualifying firms who could otherwise discipline prices.",
+      "direction": "Does too much restriction on eligibility: an all-or-nothing 100% ownership gate and multiple stacked quotas narrow the competitive field more than graduated or weighted preferences would, at the cost of fewer bidders per reserved tender."
+    },
+    {
+      "provision_anchor": "Regulation 4(4)(a) and 4(6), pages 9-11: strategic category sourcing 'may include ... long term collaborative partnerships'; Regulation 14(2)(b), page 20: direct procurement 'to extend or renew existing contracts if changing suppliers is impractical or costly'; Regulation 4(6)(b): partnerships must 'not prevent open competitive procurement from new and emerging suppliers'.",
+      "provision": "Public bodies may enter long-term collaborative partnerships with a limited supplier base for strategically important, low-competition categories, and may use direct (non-competitive) procurement to extend or renew existing contracts where switching suppliers is impractical or costly, subject to a general duty to review the supplier base and not foreclose new entrants.",
+      "method": "strategic",
+      "claim": "Authorising long-term sole or narrow-supplier partnerships and renewal-based direct awards for categories that already have limited supplier bases risks entrenching incumbents and raising switching costs, foreclosing entry over successive contract cycles.",
+      "mechanism": "In concentrated supply markets, long-term exclusive relationships and repeated renewals allow incumbents to accumulate contract-specific advantages (information, sunk client-specific investment, reference track records) that later bidders cannot match, so the 'impractical or costly to switch' condition becomes self-fulfilling. Each renewal justified by prior lock-in raises the measured cost of switching, producing a ratchet that structurally excludes entrants. The safeguard duty to 'review' and 'not prevent' entry is a soft obligation without a competitive re-tender trigger, so it is unlikely to reverse the dynamic.",
+      "evidence": [
+        {
+          "citation": "Klemperer, P. (1995). Competition when Consumers have Switching Costs. Review of Economic Studies, 62(4), 515-539.",
+          "supports": "Establishes that switching costs soften competition and entrench incumbents, directly relevant to renewal-based awards where switching is deemed impractical or costly."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Transaction-cost and contract economists would defend long-term partnerships where relationship-specific investment and continuity of supply are genuinely valuable, arguing repeated re-tendering can destroy value in complex or critical categories. The IO concern is that the drafting permits lock-in precisely in the categories with fewest suppliers, where the foreclosure risk is greatest, and provides no hard periodic recompetition requirement.",
+      "direction": "Does too little to guard against foreclosure: it permits open-ended renewal and long-term partnering without a mandatory recompetition interval or a hard cap on cumulative direct-award duration in low-competition markets."
+    },
+    {
+      "provision_anchor": "Regulation 16, pages 21-22: 'transversal term contract ... to achieve economies of scale ... manage high volume recurring demand'; Regulation 15, pages 20-21: framework agreement method with or 'without secondary competition between suppliers'.",
+      "provision": "Treasuries may conclude centralised transversal term contracts covering many public bodies to aggregate high-volume recurring demand, and public bodies may use framework agreements under which call-off orders are made without any secondary competition among the appointed suppliers.",
+      "method": "genequilibrium",
+      "mechanism": "Aggregating public demand into a small number of large centralised contracts raises the value of winning and reduces the frequency of contests, which can tip supply markets toward concentration as smaller firms exit or fail to reach minimum efficient scale to bid. Where call-offs occur without secondary competition, price discipline for the whole contract period rests on a single up-front award, removing the ongoing rivalry that would otherwise cap prices. Over successive cycles this can shrink the number of firms able to service national-scale contracts, a general-equilibrium effect on market structure that outlasts any one contract.",
+      "claim": "Demand aggregation through transversal and no-secondary-competition framework contracts can raise long-run market concentration and reduce the number of firms capable of competing for large public contracts, softening competition in later rounds.",
+      "evidence": [
+        {
+          "citation": "OECD (2011). Centralised Purchasing Systems in the European Union. SIGMA Papers No. 47, OECD Publishing.",
+          "supports": "Discusses trade-offs of centralised and aggregated purchasing, including reduced supplier participation and risks to SME access and long-run competition, against short-run scale savings."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Public finance and transaction-cost economists emphasise the genuine scale economies, lower transaction costs, and standardisation benefits of transversal contracting, and would argue aggregation is efficient for commoditised goods. The IO caution is category-specific: aggregation and no-secondary-competition call-offs are most harmful in markets with few suppliers or high fixed costs of qualification, where they accelerate concentration.",
+      "direction": "Does too much aggregation without competitive safeguards: it permits large centralised contracts and no-secondary-competition call-offs without a requirement to assess or limit their effect on market concentration and the viability of a competitive supplier pool."
+    },
+    {
+      "provision_anchor": "Regulation 48, pages 50-51, and Regulation 47(4)(e), page 49: measures to prevent 'corruption including bid rigging, collusion, coercion and extortion'; Annexure 5, page 98, item 5(d): bidders must 'not engage in ... any collusive practice'. No provision establishes bid-rigging screening, information-sharing controls between bidders, or structured detection using award data.",
+      "provision": "Public bodies must adopt targeted measures and fraud-prevention plans to prevent and detect collusion and bid rigging in infrastructure procurement, and bidders must sign a code undertaking not to engage in collusive practices, but detection relies principally on whistleblower channels and incident reporting rather than on structured statistical screening of bidding and award data.",
+      "method": "mechanism",
+      "claim": "The anti-collusion provisions rely on declarations and whistleblowing without mandating data-driven bid-rigging screens, leaving the most detectable forms of collusion (cover bidding, bid rotation, market division) unlikely to be caught given the transparency and predictability the rest of the regime creates.",
+      "mechanism": "Bid-rigging is most reliably detected through statistical screens applied to bid distributions, entry patterns, and win rotation across many tenders, not through self-declaration or ad hoc reports. Meanwhile extensive publication of awards, contracts, and prices (multiple regulations require website disclosure within days) improves market transparency, which economic theory links to easier tacit coordination among repeat bidders in concentrated markets. Without an offsetting screening mechanism that exploits the retained procurement data, the design leaves collusion facilitation and detection asymmetric.",
+      "evidence": [
+        {
+          "citation": "Porter, R. H., & Zona, J. D. (1993). Detection of Bid Rigging in Procurement Auctions. Journal of Political Economy, 101(3), 518-538.",
+          "supports": "Demonstrates that bid rigging is detectable through statistical analysis of bidding data, supporting the argument that declaration-based controls without data screens are insufficient."
+        },
+        {
+          "citation": "Kovacic, W. E., Marshall, R. C., Marx, L. M., & Raiff, M. E. (2006). Bidding Rings and the Design of Anti-Collusion Measures for Auctions and Procurement. In Handbook of Procurement (Cambridge University Press).",
+          "supports": "Analyses how transparency and disclosure in procurement can facilitate collusion and how mechanism design should incorporate detection and deterrence beyond self-reporting."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Transparency and anti-corruption scholars would argue that broad publication and whistleblower channels deter both corruption and collusion and that opacity is worse on net. The IO position is narrower: publication that aids public oversight of corruption can simultaneously aid coordination among a stable set of bidders, so the transparency choice should be paired with active statistical screening, which the drafting omits.",
+      "direction": "Does too little on detection design: it mandates declarations and reporting but not structured statistical bid-rigging screens, while simultaneously mandating disclosure that can facilitate tacit coordination in concentrated markets."
+    },
+    {
+      "provision_anchor": "Regulation 24(2), page 27: cost, capability and functionality criteria 'may not limit new entrants or emerging suppliers, unless the criteria are not feasible'; Regulation 25(3), page 28: 'A 70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c)' (capability/capacity, functionality/technical, and preference).",
+      "provision": "In evaluating bids, public bodies must apply a minimum qualifying threshold of 70% for each of the capability/capacity, functionality/technical, and preference criteria, while also being required not to set cost, capability or functionality criteria that limit new entrants or emerging suppliers unless infeasible.",
+      "method": "incentives",
+      "claim": "High per-criterion minimum thresholds on capability, technical and preference scores act as entry barriers that eliminate new or smaller firms before price is considered, reducing bidder counts and conflicting with the stated duty not to limit new entrants.",
+      "mechanism": "A 70% pass mark on each of capability/capacity and track-record-based functionality favours established firms with prior contract history, because experience and demonstrated capacity are precisely what entrants lack; firms scoring below threshold on any single criterion are excluded regardless of price competitiveness. This raises the effective minimum scale and track record needed to compete, thinning the pool of eligible bidders and increasing incumbents' market power. The internal tension with the anti-exclusion clause means the outcome depends on discretionary 'feasibility' judgements rather than on a competition-protective default.",
+      "evidence": [
+        {
+          "citation": "Bajari, P., McMillan, R., & Tadelis, S. (2009). Auctions versus Negotiations in Procurement: An Empirical Analysis. Journal of Law, Economics, and Organization, 25(2), 372-399.",
+          "supports": "Shows that qualification and evaluation design affect the pool of participating bidders and thereby procurement cost and competitiveness."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Procurement quality specialists would argue high functionality and capability thresholds protect against non-performance and lifecycle failure, and that admitting under-qualified entrants raises default and rework costs. The IO concern is that fixed, uniform 70% thresholds applied per criterion are a blunt instrument that excludes entrants even where capacity gaps could be managed contractually, and the offsetting anti-exclusion clause is discretionary rather than binding.",
+      "direction": "Does too much gatekeeping via rigid per-criterion pass marks: uniform 70% thresholds on experience-weighted criteria raise entry barriers more than necessary and rely on a discretionary override to protect entrants."
+    }
+  ]
+}

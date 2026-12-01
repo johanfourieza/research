@@ -1,0 +1,68 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 3(6)-(7), pages 3-4, and 10(1)-(2), page 8: a facility may be licensed only if a nephrologist, or where none is available a suitably experienced specialist physician, assumes responsibility; each patient must be assigned to an eligible doctor.",
+      "provision": "A dialysis facility may operate only when a nephrologist formally assumes responsibility, although a specialist physician credentialed in dialysis may take charge where no nephrologist is available. Every patient must also be assigned to an eligible nephrologist, physician or paediatrician with dialysis experience.",
+      "method": "genequilibrium",
+      "claim": "Conditioning facility operation on access to a narrowly defined clinical workforce may make specialist availability, rather than equipment or patient demand, the binding constraint on dialysis capacity.",
+      "mechanism": "The rule increases demand for nephrologists and credentialed substitutes without expanding their short-run supply, raising remuneration or non-wage bargaining power and allowing vacancies to idle other staff and equipment. Facilities in less attractive labour markets may be unable to satisfy the condition even when they could deliver care safely through alternative staffing arrangements. Additional private-sector demand may also draw eligible clinicians away from public facilities or underserved areas, creating general-equilibrium effects beyond the regulated facility.",
+      "evidence": [
+        {
+          "citation": "Kleiner, Morris M., and Alan B. Krueger. 2013. \"Analyzing the Extent and Influence of Occupational Licensing on the Labor Market.\" Journal of Labor Economics 31(S1): S173-S202.",
+          "supports": "The study finds that occupational licensing is associated with wage premiums, consistent with restricted occupational supply increasing the price of credentialed labour."
+        },
+        {
+          "citation": "Propper, Carol, and John Van Reenen. 2010. \"Can Pay Regulation Kill? Panel Data Evidence on the Effect of Labor Markets on Hospital Performance.\" Journal of Political Economy 118(2): 222-273.",
+          "supports": "The study shows that institutional constraints interacting with local labour-market conditions can produce hospital staffing shortages and affect performance, supporting concern about geographically uneven responses to scarce clinical labour."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists may argue that specialist responsibility prevents low-quality entry and that higher specialist remuneration reflects the value of clinical oversight rather than an economic rent. They may also contend that the physician substitute and group-responsibility options provide sufficient flexibility, while labour economists may differ over how elastic specialist supply becomes over a four-year licence cycle.",
+      "direction": "The provision imposes too strong a facility-level dependence on a narrowly defined workforce without specifying a broader, competency-based route for substitution when specialist labour is locally scarce."
+    },
+    {
+      "provision_anchor": "Regulation 10(3)-(7), pages 8-9: a nephrology nurse specialist must lead nursing; haemodialysis staffing \"should be one for every five patients\"; peritoneal dialysis nurses must be specially trained; and its \"patient-to-nurse ratio ... must not be less than 1:20 patients.\"",
+      "provision": "Each facility must place a nephrology nurse specialist in charge of nursing and have a registered nurse trained in nephrology available with trained assistants or enrolled nurses. The text describes one specialist per five haemodialysis patients as desirable, requires special training for peritoneal-dialysis nurses, and sets a mandatory peritoneal-dialysis ratio expressed as no less than one patient to twenty nurses.",
+      "method": "mechanism",
+      "claim": "The combination of mandatory credentials, a non-binding haemodialysis ratio and an ambiguously oriented peritoneal-dialysis ratio may produce inconsistent hiring obligations and vacancy-driven reductions in treatment capacity.",
+      "mechanism": "Employers cannot plan recruitment reliably when one ratio is expressed as guidance while another is mandatory but appears to reverse the conventional patient-to-nurse denominator. If enforcement interprets the rules as fixed minimum staffing requirements, facilities with scarce specialist nurses may reduce shifts or patient numbers rather than operate with vacancies. If enforcement varies across provinces or inspectors, otherwise similar employers may face different labour costs and incentives to train or retain staff.",
+      "evidence": [
+        {
+          "citation": "Cook, Andrew, Martin Gaynor, Melvin Stephens Jr., and Lowell Taylor. 2012. \"The Effect of a Hospital Nurse Staffing Mandate on Patient Health Outcomes: Evidence from California's Minimum Staffing Regulation.\" Journal of Health Economics 31(2): 340-348.",
+          "supports": "The study shows that a statutory staffing ratio changed hospitals' nursing inputs, especially where prior staffing was below the mandated level, demonstrating that ratio rules induce material employment adjustment."
+        },
+        {
+          "citation": "Propper, Carol, and John Van Reenen. 2010. \"Can Pay Regulation Kill? Panel Data Evidence on the Effect of Labor Markets on Hospital Performance.\" Journal of Political Economy 118(2): 222-273.",
+          "supports": "The results demonstrate that hospital staffing constraints can have different consequences across local labour markets when employers cannot readily adjust pay or labour supply."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Patient-safety specialists may argue that enforceable minimum staffing and specialist training correct employers' incentives to economise on quality that patients cannot readily observe. The empirical effect will depend on current South African staffing levels, whether the haemodialysis ratio is treated as binding, and how regulators interpret the peritoneal-dialysis ratio.",
+      "direction": "The provisions provide too little precision about the binding ratios and potentially require too rigid a combination of specialised nursing inputs when compliant nurses are unavailable."
+    },
+    {
+      "provision_anchor": "Regulation 10(5) and 10(8), page 9: \"at least one clinical technologist (in Nephrology)\" must be available for each facility, and every facility must designate a recipient transplant facilitator.",
+      "provision": "Every dialysis facility must have at least one clinical technologist in nephrology available and must designate a transplant facilitator, irrespective of the facility's patient volume, operating hours or proximity to another facility.",
+      "method": "opportunity",
+      "claim": "Requiring the same facility-level complement at every site may allocate scarce specialised labour inefficiently and disproportionately raise the cost of operating small or low-volume units.",
+      "mechanism": "A staffing obligation imposed per facility is a fixed labour cost rather than a cost that varies with patient volume or workload. Large facilities can spread that cost across many treatments, while small, rural or newly established units cannot, encouraging consolidation or non-entry even where limited local capacity would reduce patient travel. Preventing specialists from being shared across nearby facilities may also leave some workers underused while other sites have vacancies.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Clinical specialists may contend that continuous facility-level availability is essential because emergencies and technical failures are not proportional to average patient volume. The economic concern is weaker if \"available\" permits shared, remote or on-call coverage and if the transplant-facilitator function can be assigned to an existing employee at negligible additional cost.",
+      "direction": "The provision requires too much fixed specialised labour per facility and gives too little weight to workload, operating scale or safe sharing of personnel across sites."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(k), page 4: an off-site responsible specialist requires evidence of an arrangement with medical practitioners \"practising within five kilometres\" who will provide emergency care and resuscitation.",
+      "provision": "When the responsible nephrologist or specialist physician is off-site, a licence applicant must arrange for medical practitioners practising within five kilometres of the facility to provide emergency care and resuscitation.",
+      "method": "incidence",
+      "claim": "The fixed five-kilometre condition may confer bargaining power on nearby practitioners and make otherwise viable facilities hardest to establish in rural and low-density medical labour markets.",
+      "mechanism": "A narrow geographic requirement converts the small number of qualifying nearby practitioners into essential contracting partners, allowing them to demand higher compensation or withhold agreement. The constraint is likely to bind where medical-practitioner density is lowest, so its employment and access effects will be geographically concentrated rather than uniform. Distance is also an imperfect proxy for emergency response time, making the labour-market restriction potentially tighter than the underlying operational objective requires.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Emergency-care specialists may argue that physical proximity is indispensable and that a simple distance threshold is more enforceable than a response-time standard. The concern would be smaller if most prospective facilities are located within dense hospital networks or if provincial departments interpret group practices and rotating coverage broadly.",
+      "direction": "The provision imposes too much spatial rigidity on emergency staffing and too little allowance for actual response times, transport conditions or alternative on-call arrangements."
+    }
+  ]
+}

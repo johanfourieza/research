@@ -1,0 +1,89 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "monetary",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 4(1)(d), pages 7–8, prohibits, without permission, making a payment to or for a non-resident or crediting currency, crypto assets, gold or securities outside the Republic. Regulation 23(7), page 24, permits such actions only below a determined threshold or under an exemption, permission and applicable conditions.",
+      "provision": "A person may make a payment to or for a non-resident, or credit currency, crypto assets, gold or securities outside South Africa, only when the value is below a ministerially determined threshold or the fiscal authority has granted permission or an exemption and the person complies with its conditions.",
+      "method": "genequilibrium",
+      "claim": "Requiring prior fiscal-authority permission for most cross-border payments above an unspecified threshold could fragment foreign-exchange liquidity, increase risk premia and make the exchange-rate channel of monetary policy less reliable.",
+      "mechanism": "Prior authorisation places a regulatory wedge between domestic and offshore prices for otherwise comparable assets. Banks and investors may respond by widening spreads, retaining liquidity offshore, restructuring transactions below the threshold or using harder-to-monitor instruments, so the measured exchange rate and domestic yields no longer reflect market scarcity alone. Restrictions may postpone rather than eliminate adjustment, producing larger exchange-rate movements when permissions, exemptions or enforcement expectations change and increasing the variability of inflation pass-through.",
+      "evidence": [
+        {
+          "citation": "Klein, Michael W. (2012), “Capital Controls: Gates versus Walls,” Brookings Papers on Economic Activity, Fall 2012.",
+          "supports": "The cross-country analysis distinguishes episodic controls from persistent restrictions and finds that their effectiveness and financial-development consequences differ substantially, supporting concern about a broadly framed permission regime."
+        },
+        {
+          "citation": "Forbes, Kristin J., Marcel Fratzscher, Thomas Kostka and Roland Straub (2015), “Capital-Flow Management Measures: What Are They Good For?” Journal of International Economics 96(S1), S76–S97.",
+          "supports": "The study finds that capital-flow measures can affect selected financial vulnerabilities but have limited effects on several macroeconomic targets and can generate cross-border spillovers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Open-economy macroeconomists may argue that temporary capital-flow measures can preserve monetary autonomy, limit destabilising foreign-currency exposures and reduce exchange-rate overshooting. Under that competing view, a high threshold, predictable exemptions and narrow crisis use could strengthen rather than weaken monetary transmission; the concern depends materially on parameters and implementation that the draft leaves undetermined.",
+      "direction": "The provision does too much by presumptively placing a wide range of cross-border payments above an unspecified threshold under prior permission, while doing too little to distinguish volatile or systemically risky flows from routine trade, investment and hedging transactions."
+    },
+    {
+      "provision_anchor": "Regulation 23(1)–(3), page 23, permits the National Treasury or an authorised person to grant, condition or withdraw exemptions and permissions, including retrospectively. Regulation 31(1), page 35, allows the Minister of Finance to determine threshold amounts “from time to time” by Gazette notice.",
+      "provision": "The fiscal authority may grant, condition or withdraw transaction exemptions and permissions, including with retrospective effect, while the Minister of Finance may change the monetary thresholds governing regulated transactions from time to time.",
+      "method": "strategic",
+      "claim": "Open-ended fiscal discretion to change capital-flow thresholds and permissions could prompt anticipatory capital movements and create uncertainty about whether monetary conditions are determined by the central bank or by administrative restrictions.",
+      "mechanism": "Forward-looking firms and investors have an incentive to accelerate outflows, alter maturities or build foreign-currency positions when they expect a threshold reduction or exemption withdrawal. Resulting movements in the exchange rate and market interest rates can reflect anticipated regulatory action rather than the central bank’s policy signal, complicating inference about the stance and transmission of monetary policy. If discretion is used during inflation or currency pressure without an explicit coordination framework, markets may also perceive monetary policy as subordinated to short-term administrative objectives.",
+      "evidence": [
+        {
+          "citation": "Pástor, Ľuboš and Pietro Veronesi (2013), “Political Uncertainty and Risk Premia,” Journal of Financial Economics 110(3), 520–545.",
+          "supports": "The paper develops and tests a mechanism through which uncertainty about government policy raises risk premia and volatility, supporting the anticipatory-response component of the concern."
+        },
+        {
+          "citation": "Cukierman, Alex, Steven B. Webb and Bilin Neyapti (1992), “Measuring the Independence of Central Banks and Its Effect on Policy Outcomes,” World Bank Economic Review 6(3), 353–398.",
+          "supports": "The cross-country evidence links dimensions of central-bank independence with inflation outcomes, supporting the relevance of clear institutional responsibility to monetary credibility."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A competing view is that discretion is necessary because capital-flow shocks develop faster than formal rule changes, and that Gazette publication and written permissions provide sufficient transparency. Fiscal and macroprudential specialists may also regard capital-flow management as properly belonging to the fiscal authority, with monetary-policy coordination handled through institutional practice rather than specified in these regulations.",
+      "direction": "The provisions confer too much time-varying discretion over economically important thresholds and permissions, while specifying too little about activation criteria, advance notice, monetary-policy consultation, duration or reporting."
+    },
+    {
+      "provision_anchor": "Regulation 17(1)–(2), pages 19–20, defines an “issue of capital” to include raising capital in the Republic and certain loans, and prohibits issues or maturity extensions above a determined twelve-month aggregate threshold without an exemption or permission.",
+      "provision": "A person may not raise capital in South Africa above an aggregate twelve-month threshold, or renew or postpone the maturity of securities above that threshold, unless the fiscal authority grants an exemption or permission and the person complies with any imposed conditions.",
+      "method": "mechanism",
+      "claim": "Administrative approval of domestic capital issuance and refinancing could replace price-based financing adjustment with non-price rationing, weakening the credit and market-yield channels of monetary policy.",
+      "mechanism": "Monetary-policy changes ordinarily affect investment through funding rates, bond yields, credit availability and refinancing conditions. When issuance or maturity extension also depends on administrative permission, financing volumes and spreads incorporate approval risk that is separate from the policy rate and borrower fundamentals. Firms may shorten planning horizons, favour retained earnings or restructure financing, making aggregate credit conditions less responsive and less predictably related to the central bank’s stance.",
+      "evidence": [
+        {
+          "citation": "Bernanke, Ben S. and Mark Gertler (1995), “Inside the Black Box: The Credit Channel of Monetary Policy Transmission,” Journal of Economic Perspectives 9(4), 27–48.",
+          "supports": "The article explains how borrower balance sheets, external-finance premia and credit availability transmit monetary policy to spending, supporting the concern that non-price constraints on issuance can alter that transmission process."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Macroprudential and public-finance economists may contend that issuance approval can prevent excessive foreign-currency, maturity or municipal debt risks and thereby reinforce monetary stability. If the threshold is high, approvals are rapid and the power is confined in practice to cross-border or systemically risky financing, the interference with ordinary transmission could be small.",
+      "direction": "The provision reaches too far by covering capital raised within South Africa and maturity extensions generally, while doing too little to differentiate ordinary domestic refinancing from transactions that create identifiable capital-flow or systemic risk."
+    },
+    {
+      "provision_anchor": "Regulation 8(1)–(4), pages 12–13, requires declarations of foreign currency, crypto assets and foreign payment rights above a determined threshold and provides that the person “must sell” them when purchased by the National Treasury, an authorised dealer or an authorised crypto asset service provider. Regulation 8(5), page 13, restricts conduct that delays or frustrates receipt.",
+      "provision": "A person controlling foreign currency, crypto assets or qualifying foreign payment rights above a threshold must declare them, may be compelled to sell them for rand at no less than the specified market or fair value, and may not delay or frustrate receipt without permission.",
+      "method": "incentives",
+      "claim": "The possibility of compulsory conversion into rand could discourage repatriation and foreign-currency intermediation, ultimately increasing rather than reducing exchange-rate and inflation risk.",
+      "mechanism": "Even when conversion occurs at contemporaneous market value, the loss of portfolio and timing choice creates an expected regulatory cost for exporters, investors and intermediaries. They may respond by changing invoicing terms, reducing foreign-currency balances under South African control, delaying the creation of payment entitlements or locating financing and treasury functions offshore. Compulsory conversion can create immediate rand demand, but a weaker long-run supply of export proceeds or external finance can raise the currency risk premium and amplify imported-inflation pressure.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A competing view is that surrender powers can mobilise foreign-exchange liquidity during a balance-of-payments emergency, reduce disorderly depreciation and limit near-term inflation pass-through. The market-value floor also reduces the direct wealth loss; the size of the adverse incentive therefore depends on how often compulsory purchases occur and whether routine commercial balances are exempted.",
+      "direction": "The provision does too much by creating a broadly framed compulsory-sale power and restrictions on payment timing, while providing too little certainty about activation conditions, eligible asset classes, duration and limits on repeated use."
+    },
+    {
+      "provision_anchor": "Regulation 25(6), page 28, provides that expenditure incurred by “the responsible department of the South African Reserve Bank” for attachment, custody, enforcement, investigation, forfeiture and realisation may be recovered from forfeited money or asset proceeds.",
+      "provision": "A department of the central bank may incur the costs of investigating suspected non-compliance and attaching, preserving, enforcing against and realising assets, with recovery permitted from assets or proceeds only when the relevant property is ultimately forfeited.",
+      "method": "fiscal",
+      "claim": "Assigning uncapped enforcement expenditure and outcome-dependent cost recovery to the central bank could create a quasi-fiscal exposure and blur the institutional separation supporting monetary-policy credibility.",
+      "mechanism": "Investigation, custody and litigation costs arise before the value or legal availability of forfeited assets is known, leaving the central bank exposed when proceedings fail or recoveries are insufficient. Financing executive enforcement from forfeiture proceeds also links the bank’s resources and reputation to sanction outcomes rather than to its monetary and financial-stability functions. If material and persistent, unreimbursed costs can weaken financial autonomy or create an expectation of fiscal recapitalisation, while the visible enforcement role can complicate public interpretation of the bank’s institutional independence.",
+      "evidence": [
+        {
+          "citation": "Stella, Peter (2005), “Central Bank Financial Strength, Transparency, and Policy Credibility,” IMF Staff Papers 52(2), 335–365.",
+          "supports": "The analysis explains how weak or opaque central-bank financial arrangements can constrain operational autonomy and undermine policy credibility, while noting that accounting losses do not mechanically prevent effective monetary policy."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A competing view is that enforcement expenses will be small relative to the central bank’s balance sheet, recoveries will usually cover them and operational assistance to government does not alter statutory monetary independence. From a consolidated public-sector perspective, the formal location of the cost may also be economically immaterial if fiscal transfers reliably cover any shortfall.",
+      "direction": "The provision places too much uncapped and recovery-contingent enforcement-cost exposure on the central bank, while specifying too little about fiscal reimbursement, budget limits, loss allocation and separation from monetary-policy resources."
+    }
+  ]
+}

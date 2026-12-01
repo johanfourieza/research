@@ -1,0 +1,30 @@
+﻿{
+    "economist_id":  "econ1",
+    "policy":  "pie",
+    "flags":  [
+                  {
+                      "provision":  "P1, P2.",
+                      "claim":  "The weakness of the criminal justice system makes one worry about how effectively this can be implemented.",
+                      "mechanism":  "There are frequent reports of high case loads, missing dockets, many postponements etc. that can end up pulling the teeth of the provisions.",
+                      "method":  "mechanism"
+                  },
+                  {
+                      "provision":  "P5",
+                      "claim":  "I am not sure what the law currently specifies about alternative accommodation, but if this is new there can be numerous concerns. For example, P5 mentions owner, but P6 only local, provincial or national authority.",
+                      "mechanism":  "If a private owner must provide alternative accommodation, but the period is specified for government authorities the disjuncture can be an issue.",
+                      "method":  "incidence"
+                  },
+                  {
+                      "provision":  "P5",
+                      "claim":  "Providing alternative accommodation will have costs",
+                      "mechanism":  "This constitutes a contingent liability.",
+                      "method":  "fiscal"
+                  },
+                  {
+                      "provision":  "P5",
+                      "claim":  "The possibility of alternative accommodation can fuel more unlawful occupations",
+                      "mechanism":  "Unlawful occupation can become a way to force the hand of government to provide alternative accommodation.",
+                      "method":  "strategic"
+                  }
+              ]
+}

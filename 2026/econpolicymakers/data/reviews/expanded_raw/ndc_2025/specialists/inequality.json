@@ -1,0 +1,54 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Section 6, p.23: 'a. Significantly increasing access to adaptation finance (currently 12%)'; and p.37 (BTR1 figures): 'approximately 80% was provided in the form of loans, 6% as grant provided for mitigation, with a very small proportion (less than 1%) allocated exclusively to adaptation.'",
+      "provision": "The climate finance strategy commits to raising the share of funding directed to adaptation, which currently stands at roughly 12 percent of climate finance received, while the bulk of past support flowed to mitigation and less than one percent was allocated exclusively to adaptation. Adaptation spending is the channel most directly tied to reducing household-level climate vulnerability.",
+      "method": "incidence",
+      "claim": "Because the poorest and most climate-vulnerable households benefit primarily from adaptation rather than mitigation, a finance mix historically weighted heavily toward mitigation directs resources away from those bearing the greatest incidence of climate harm.",
+      "mechanism": "The document itself establishes that multidimensional climate vulnerability is concentrated among poor, rural and informal-settlement households whose exposure runs through water, sanitation, food and housing, all of which are adaptation domains. Mitigation finance, by contrast, accrues largely to energy and industrial capital and its welfare benefits are diffuse and long-dated. When the great majority of finance flows to mitigation, the distributional incidence of the funded portfolio falls least on those with the highest measured vulnerability, so a target merely to increase the adaptation share leaves the incidence mismatch only partially corrected.",
+      "evidence": [
+        {
+          "citation": "Climate Policy Initiative (Buchner et al.), Global Landscape of Climate Finance, 2023 editions",
+          "supports": "Documents the persistent global skew of tracked climate finance toward mitigation over adaptation, and the small adaptation share reaching developing countries."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A macro or environmental economist would argue that mitigation finance is not distributionally regressive if it lowers long-run warming that disproportionately harms the poor, so the mitigation-adaptation split is a false dichotomy. The counterview is that South Africa is a small emitter whose own mitigation spending has negligible effect on the global warming its poor households face, making the domestic incidence argument stronger for adaptation.",
+      "direction": "The finance plan does too little to reweight resources toward the adaptation spending that reaches the highest-vulnerability households; a target to raise the adaptation share from a low base does not guarantee incidence proportional to measured vulnerability."
+    },
+    {
+      "provision_anchor": "Section 2c, p.8-9: vulnerability concentrated in 'KwaZulu Natal, North West, Limpopo and the Eastern Cape' but 'inequalities of vulnerability within provinces and municipalities are high ... requiring a set of adaptation interventions that target the most vulnerable across the country.' Section 3e, p.18: adaptation needs specify 'a focus on secondary cities'.",
+      "provision": "Adaptation support is to be spatially targeted toward high-vulnerability provinces and toward informal settlements in secondary cities, while the text simultaneously notes that vulnerability inequality within provinces and municipalities is high and that the most vulnerable are dispersed across the country.",
+      "method": "mechanism",
+      "claim": "Spatial targeting at provincial or municipal level will produce large targeting errors because within-area vulnerability inequality is high, so geographic allocation alone will exclude many vulnerable households and include many non-vulnerable ones.",
+      "mechanism": "The policy reports Gini estimates of a multidimensional vulnerability index showing high inequality within local municipalities, which means area-based allocation is a weak proxy for household need. Where within-area dispersion is high, geographic targeting delivers substantial leakage to the non-poor and undercoverage of the poor, the classic tradeoff in targeting design. Absent a household-level identification mechanism, the stated intent to 'target the most vulnerable across the country' cannot be operationalised by spatial allocation, and resources will not reach the intended incidence.",
+      "evidence": [
+        {
+          "citation": "Elbers, Fujii, Lanjouw, Ozler and Yin, 'Poverty alleviation through geographic targeting: How much does disaggregation help?', Journal of Development Economics, 2007",
+          "supports": "Shows that gains from geographic targeting fall sharply when within-area inequality is high, so fine geographic units still leave large targeting errors."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An implementation economist could argue that spatial targeting is the only administratively feasible option given the document's own admission that disaggregated household data are unavailable, and that broad geographic allocation avoids the exclusion errors and administrative cost of individual means-testing. The competing view is that near-universal provision within high-vulnerability areas may dominate imperfect household targeting when data are poor.",
+      "direction": "The targeting design does too little to reach dispersed high-vulnerability households; reliance on provincial and municipal spatial units under-corrects for the within-area inequality the policy itself documents."
+    },
+    {
+      "provision_anchor": "Section 4e, p.19: Climate Change Response Fund and expectation of 'a fair share of international climate finance' for Loss & Damage. Section 6, p.21: access goal of 'USD 8 billion, R120 billion' annually by 2030. Section 8c, p.37-38: 'An estimated USD 344 billion will be required by 2030'.",
+      "provision": "Delivery of adaptation and loss-and-damage support to vulnerable communities is made contingent on mobilising very large volumes of international climate finance, including an annual access goal of USD 8 billion by 2030 and an estimated USD 344 billion in total needs, with domestically funded action described as a residual once national resources are 'exceeded'.",
+      "method": "fiscal",
+      "claim": "Conditioning protection of vulnerable households on uncertain external finance transfers the risk of a funding shortfall onto those households, who face a contingent liability with no domestic backstop if international finance does not materialise.",
+      "mechanism": "The stated access goal is roughly four times recently realised flows, and BTR1 reports that actual receipts (USD 414 million per year) are two orders of magnitude below the USD 344 billion need. When the welfare of vulnerable groups depends on closing a gap this large through voluntary external transfers, the distribution of downside risk falls on the intended beneficiaries rather than on the fiscus or donors. The absence of a specified domestic financing floor means a plausible finance shortfall translates directly into unmet adaptation and loss-and-damage needs for the poorest households.",
+      "evidence": [
+        {
+          "citation": "OECD, 'Climate Finance Provided and Mobilised by Developed Countries in 2013-2021', 2023",
+          "supports": "Documents persistent shortfalls between pledged and delivered climate finance and the small adaptation share, indicating the reliance on scaled-up external finance carries material realisation risk."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance economist may argue that stating ambitious external finance needs is standard and appropriate under the common-but-differentiated-responsibilities framing, and that committing domestic funds unconditionally could crowd out the international obligation the policy seeks to invoke. The competing view is that strategically leaving needs unfunded is the correct bargaining posture; the distributional objection is that the strategy's failure mode is borne by vulnerable households, not by the negotiators.",
+      "direction": "The financing approach does too little to specify a domestic protection floor for vulnerable groups, leaving too much of the shortfall risk on the households least able to absorb it."
+    }
+  ]
+}

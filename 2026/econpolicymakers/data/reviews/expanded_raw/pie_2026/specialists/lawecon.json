@@ -1,0 +1,54 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Clause 2, substituted section 3(1)(b) and 3(2), pp. 9: '(b) incite, arrange, organise or permit any person to occupy land without the consent of the owner... (2) Any person who contravenes... liable on conviction to a fine not exceeding R2 000 000.00 or to imprisonment not exceeding two years, or to both'.",
+      "provision": "A person who incites, arranges, organises or permits another person to occupy land without the owner's consent, even where no payment is received, commits a criminal offence punishable by a fine of up to R2 000 000 or up to two years' imprisonment, or both.",
+      "method": "incentives",
+      "claim": "Attaching heavy criminal liability to non-remunerated 'inciting', 'arranging' or 'permitting' of occupation over-deters lawful advocacy, tenant organising and charitable shelter provision because the conduct boundary is ambiguous and the penalty is severe.",
+      "mechanism": "When a broadly defined offence carries a large penalty, risk-averse actors avoid a zone of lawful conduct adjacent to the prohibited zone to avoid the cost of being wrongly charged, a chilling effect familiar from the economics of vague liability rules. Terms such as 'permit' and 'incite' extend to housing activists, NGOs and even landowners who tolerate occupation, so the marginal deterrence falls on parties whose activity society may value. Because enforcement is discretionary and conviction risk is uncertain, expected sanction rather than actual sanction drives behaviour, producing over-compliance and suppression of legitimate coordination.",
+      "evidence": [
+        {
+          "citation": "Becker, G. (1968). 'Crime and Punishment: An Economic Approach', Journal of Political Economy 76(2).",
+          "supports": "Establishes that expected sanction (probability times penalty) determines deterrence, and that high penalties combined with uncertain application over-deter conduct near an ambiguous legal boundary."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public economist focused on high-rise 'building hijacking' would argue the broad language is deliberate and efficient, because narrow drafting lets organisers restructure their conduct to evade liability, and the social cost of unlawful occupation networks justifies over-inclusion. The competing view is that under-deterrence of organised hijacking syndicates is the larger harm, and that prosecutorial discretion, not statutory narrowing, is the appropriate screen.",
+      "direction": "Does too much: the offence sweeps in non-remunerated conduct of uncertain scope with a severe maximum penalty, over-deterring lawful advocacy and shelter provision relative to the target of organised for-profit occupation schemes."
+    },
+    {
+      "provision_anchor": "Clause 3(g), inserted section 4(13) and 4(14), pp. 13-14: '(13)... may make an order... that sets as a condition to the order for eviction that such alternative accommodation or land must be made available... (14)... the court may choose to grant an eviction order without requiring the municipality or any organ of state to provide alternative accommodation'.",
+      "provision": "A court granting an eviction may impose, as a condition of the order, an obligation on a joined municipality, other organ of state, or another landowner to make alternative accommodation or land available to the evicted occupier, but it may also grant eviction without requiring any alternative accommodation to be provided.",
+      "method": "fiscal",
+      "claim": "Allowing courts to bind a joined municipality or organ of state to provide alternative accommodation as an eviction condition creates an open-ended, court-driven contingent liability on provincial and municipal budgets whose magnitude the fiscal authority does not control.",
+      "mechanism": "The obligation to fund accommodation is triggered case-by-case by judicial discretion rather than by an appropriation process, so the state's liability is determined by the volume and timing of eviction litigation rather than by a budget it can plan. The stated R1,3 billion implementation cost is a point estimate that does not bound this contingent exposure, since each order can add unbudgeted service and housing costs. Because the party bearing the cost (the municipality) is not the party choosing to litigate (private owners), the provision externalises private eviction costs onto public balance sheets and weakens fiscal control over the aggregate liability.",
+      "evidence": [
+        {
+          "citation": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC).",
+          "supports": "Establishes that the state's housing obligation under section 26 is subject to available resources and reasonableness, illustrating that judicially imposed accommodation duties interact directly with constrained municipal and provincial budgets."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A housing-rights or welfare economist would argue the contingent liability is the intended internalisation of a real social cost of homelessness, and that leaving accommodation to unfunded discretion (as section 4(14) permits) under-provides a merit good. The competing view is that the fiscal exposure is a feature, not a defect, and that the true problem is the absence of an earmarked funding mechanism rather than the existence of the duty.",
+      "direction": "Does too little to bound the liability: it authorises court-created accommodation obligations on the fiscus without a ceiling, appropriation trigger, or cost-allocation rule, leaving the contingent liability open-ended."
+    },
+    {
+      "provision_anchor": "Clause 3(g), inserted section 4(10)(c), p. 13: 'If a court makes an order for eviction, which includes an order for compensation, the order for eviction may not be executed unless the compensation has been paid or guaranteed to the satisfaction of the court.'",
+      "provision": "Where an eviction order includes an order that the landowner compensate the occupier for improvements, structures, materials or standing crops, the eviction may not be carried out until that compensation has been paid or guaranteed to the court's satisfaction.",
+      "method": "incentives",
+      "claim": "Conditioning execution of a lawful eviction on prior payment of compensation to the occupier for structures they erected creates a perverse incentive to build on and improve land one occupies unlawfully, and raises the cost of recovering one's own property.",
+      "mechanism": "A liability rule that requires the owner to buy out an unlawful occupier's improvements before regaining possession transfers value from owner to occupier and rewards investment in unauthorised structures, because improvements convert into a claim that delays or prices eviction. This weakens the security of the property right and can encourage occupiers to erect improvements strategically to raise the owner's cost of eviction. The result is under-investment by owners in vulnerable properties and a distorted incentive for occupiers to over-invest in fixtures that would otherwise be inefficient.",
+      "evidence": [
+        {
+          "citation": "Calabresi, G. and Melamed, A.D. (1972). 'Property Rules, Liability Rules, and Inalienability: One View of the Cathedral', Harvard Law Review 85(6).",
+          "supports": "Analyses how the choice between property-rule and liability-rule protection alters incentives; a rule forcing owners to pay for improvements before recovering possession shifts protection toward the occupier and changes investment incentives on both sides."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A distributional or law-and-development economist would argue that unimproved-value forfeiture is unjust to occupiers who improved land in good faith and that compensation for useful improvements is a standard efficient rule preventing owner windfalls (the classic bona fide improver doctrine). The competing view is that the section 4(10)(b) factors, including whether improvements were made with consent, already screen strategic behaviour, so the incentive distortion is small.",
+      "direction": "Does too much for occupier improvements relative to property security: it can require owners to fund an unlawful occupier's structures before recovering land, weakening the possessory right and incentivising strategic improvement."
+    }
+  ]
+}

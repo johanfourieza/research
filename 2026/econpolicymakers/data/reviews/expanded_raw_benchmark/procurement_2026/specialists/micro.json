@@ -1,0 +1,81 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "micro",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 25(3), p. 28: 'A 70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c)' [capability, functionality/technical, preference]; read with Annexure 1 items 2.1, 2.3, 2.5 which impose a 70% minimum on functionality, sections 21-23 measures, and capability, with 'None' minimum on cost-effectiveness (2.2).",
+      "provision": "In bid evaluations, suppliers must each separately clear a 70 percent minimum score on capability, on functionality and technical merit, and on preference criteria, while price and cost-effectiveness carry no minimum threshold. A bidder failing any single 70 percent gate is disqualified regardless of how low its price is.",
+      "method": "opportunity",
+      "claim": "Imposing hard 70 percent pass gates on non-price criteria while placing no floor on price allows the state to systematically exclude the lowest-cost responsive bidders, raising the effective price paid and generating allocative loss.",
+      "mechanism": "When non-price criteria act as disqualifying gates rather than weighted trade-offs, the marginal rand of price saving cannot compensate for a marginal shortfall on a gated criterion, so the procurement no longer selects the bidder that minimises cost for a given output. Because cost-effectiveness has no minimum but the other three categories do, the design privileges credentialled incumbents over cheaper marginal entrants and severs price from the award decision at the threshold. The result is a wedge between the price the state pays and the competitive price, which is a deadweight transfer plus foregone output on every contract where a low-price bidder is gated out.",
+      "evidence": [
+        {
+          "citation": "Bandiera, Prat and Valletti (2009), 'Active and Passive Waste in Government Spending: Evidence from a Policy Experiment', American Economic Review 99(4).",
+          "supports": "Documents that procurement design choices, not only corruption, drive large price wedges, and that structural rules over-specifying non-price requirements raise prices paid by the state."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A development or industrial-policy economist would argue that gating on capability and functionality prevents costly non-delivery and low-ball bids that fail, so the higher observed price internalises quality and completion risk rather than representing pure waste. The disagreement turns on whether lifecycle quality is adequately captured within a scored (not gated) trade-off; a price-theory view holds that a weighted approach dominates hard gates because it preserves marginal substitution.",
+      "direction": "Does too much gating on non-price attributes and too little on price: converts continuous trade-offs into disqualifying filters, raising the marginal cost per unit of delivered output."
+    },
+    {
+      "provision_anchor": "Regulation 56(2)(a) and (5), pp. 57-58, read with Annexure 2, pp. 90-91: set-asides mandatory where contract value is at or below R20 million and at least three qualifying suppliers exist; and minimum set-aside targets expressed as percentages of annual procurement budget summing to well over 100% across overlapping categories (e.g. black people 30%, small enterprises 30%, women 18%, etc.).",
+      "provision": "Public bodies must reserve contracts valued up to R20 million for designated categories of suppliers whenever at least three qualifying suppliers exist, and must set aside stated minimum percentages of their annual procurement budget for numerous overlapping demographic and enterprise categories whose targets collectively far exceed the total budget.",
+      "method": "opportunity",
+      "claim": "Mandatory set-asides restrict the eligible bidder pool on a large share of contracts and the aggregate targets are arithmetically infeasible, forcing procuring institutions to forego lower-cost suppliers and to allocate against conflicting constraints.",
+      "mechanism": "Restricting eligibility to a designated category truncates the supply curve faced by the buyer, so the clearing price rises by the difference between the restricted and unrestricted marginal supplier's cost, an opportunity cost borne by the fiscus and end-users. Requiring only three qualifying suppliers means the restricted market can be thin and imperfectly competitive, weakening the price discipline that normally offsets a narrower pool. Because the listed target percentages overlap and sum past 100 percent of the budget, they cannot all bind simultaneously, leaving allocation to be resolved by administrative discretion rather than by cost-minimising selection.",
+      "evidence": [
+        {
+          "citation": "Krasnokutskaya and Seim (2011), 'Bid Preference Programs and Participation in Highway Procurement Auctions', American Economic Review 101(6).",
+          "supports": "Finds bid preference and set-aside programmes change participation and raise procurement costs, with the magnitude depending on the thinness of the preferred pool."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists focused on distribution and structural transformation would argue the measured price premium is the intended price of expanding the supplier base and correcting historical exclusion, and that dynamic entry effects can lower future costs as new suppliers gain scale. A price-theory reviewer does not adjudicate that goal but flags that thin restricted markets and infeasible aggregate targets weaken the competitive mechanism that would otherwise limit the static cost.",
+      "direction": "Does too much restriction of the eligible pool relative to available competitive suppliers, and sets aggregate targets that overshoot the feasible allocation, raising per-contract cost and creating unresolvable constraint conflicts."
+    },
+    {
+      "provision_anchor": "Regulation 7(1) and 7(3)(c), p. 14: RFQ requires quotations 'from at least three bidders'; permits fewer if 'there are less than three suppliers on the prospective supplier database that meet the requirements'. Regulation 56(2)(b), 59(2)(b), 62(1)(b): set-asides/pre-qualification/subcontracting conditioned on 'at least three potential qualifying suppliers'.",
+      "provision": "For low-value quotations and for set-aside, pre-qualification and subcontracting decisions, the sufficiency of competition is treated as satisfied once three qualifying suppliers exist, below which the requirement is waived or relaxed.",
+      "method": "strategic",
+      "claim": "A fixed three-supplier trigger provides too little protection against tacit collusion and bid rotation in thin markets, where a small known set of eligible bidders can coordinate prices.",
+      "mechanism": "Competitive discipline in auctions depends on the number and independence of bidders; with only three eligible and identifiable suppliers, the gains from tacit coordination rise sharply and detection is harder, so quoted prices can sit well above cost. Because eligibility restrictions under the set-aside and subcontracting rules deliberately narrow the pool, the three-supplier floor may be reached precisely where markets are already concentrated. Repeated procurement across periods further enables rotation strategies that sustain supra-competitive prices without explicit agreement.",
+      "evidence": [
+        {
+          "citation": "Porter and Zona (1993), 'Detection of Bid Rigging in Procurement Auctions', Journal of Political Economy 101(3).",
+          "supports": "Demonstrates that procurement auctions with few bidders are susceptible to detectable bid-rigging patterns, and that thin fields facilitate collusive pricing."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A market-design economist might accept three quotes as a pragmatic administrative minimum given the transaction cost of soliciting more, and note that the three-supplier rule is a floor rather than a ceiling on solicitation. The competing view is that requiring more bidders on low-value contracts wastes administrative resources for gains that are small per contract; the price-theory concern is that the floor becomes the norm precisely in the concentrated markets created elsewhere in the regulations.",
+      "direction": "Does too little to guard against collusion in thin markets: a fixed three-supplier threshold is invariant to how concentrated or repeated the market is, understating the number of independent bidders needed for price discipline."
+    },
+    {
+      "provision_anchor": "Regulation 29(3), p. 31: contract scope variations may not exceed 15% (infrastructure above R100 000), 10% (consultancy above R30 000), 20% (other goods and services); Regulation 29(4): the accounting officer 'may approve a variation or amendment... in excess of the thresholds... if there are good grounds'.",
+      "provision": "Contract scope may be varied up to fixed percentage caps of the original value, but the accounting officer may approve variations above those caps whenever there are good grounds, with no numerical ceiling on the discretionary override.",
+      "method": "incentives",
+      "claim": "Allowing unbounded discretionary variation above stated caps invites strategic low-balling at the bid stage followed by post-award renegotiation, undermining the price signal on which the award was made.",
+      "mechanism": "If bidders anticipate that scope and price can be expanded after award through a discretionary override, the low initial bid becomes an option to win rather than a commitment to a price, so the winning bid ceases to reveal the true cost of delivery. This shifts competition away from efficient cost and toward the ability to secure and later renegotiate, raising realised lifecycle cost above the awarded price. The caps are meant to bound this behaviour, but an open-ended good-grounds exception restores the incentive the caps were designed to remove.",
+      "evidence": [
+        {
+          "citation": "Bajari, Houghton and Tadelis (2014), 'Bidding for Incomplete Contracts: An Empirical Analysis of Adaptation Costs', American Economic Review 104(4).",
+          "supports": "Shows that contract change orders and adaptation drive substantial ex post cost increases and that bidders strategically anticipate renegotiation when scope is adjustable."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Infrastructure and contract economists would argue that fixed caps are too rigid for genuinely incomplete long-horizon projects where unforeseen conditions require adaptation, and that a discretionary override with published reasons is the efficient response to incompleteness. The price-theory concern is not that flexibility is wrong but that an override without any numerical ceiling or competitive re-test removes the discipline the caps provide against strategic low-balling.",
+      "direction": "Does too little to constrain post-award renegotiation: the discretionary override has no upper bound, weakening the ex ante price signal and encouraging strategic underbidding."
+    },
+    {
+      "provision_anchor": "Regulation 4(4)(a) and 4(6), pp. 9-11: for a 'strategic category' with a 'limited supplier base', sourcing 'may include... long term collaborative partnerships', subject to a duty to 'regularly review its limited supplier base' and 'ensure that these partnerships do not prevent open competitive procurement from new and emerging suppliers'.",
+      "provision": "For high-value goods critical to service delivery that have few suppliers, a public body may enter long-term collaborative partnerships with existing suppliers, provided it periodically reviews the supplier base and ensures the partnership does not block new entrants.",
+      "method": "strategic",
+      "claim": "Sanctioning long-term sole-relationship partnerships in exactly the markets that are already concentrated risks entrenching incumbents and foreclosing entry, raising long-run prices despite the stated safeguard.",
+      "mechanism": "In concentrated markets a long-term exclusive relationship removes the recurring threat of losing the contract, which is the main force disciplining an incumbent's price and effort. The safeguard duty to review and not foreclose entry is qualitative and self-administered, so it does not create a binding periodic competitive test that would restore that discipline. Over time the state's investment in the relationship becomes a switching cost, giving the incumbent bargaining power that translates into higher call-off prices, the dynamic hallmark of lock-in.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Transaction-cost and relational-contracting economists would argue that long-term partnerships economise on repeated bidding costs and support relationship-specific investment and quality that spot procurement cannot, so the arrangement can lower total cost in complex supply. The price-theory concern is that in a thin market the absence of a scheduled recompetition allows the incumbent to appropriate those savings as rents rather than passing them to the buyer.",
+      "direction": "Does too little to preserve competitive pressure in concentrated markets: it authorises long-term incumbency without a mandatory periodic recompetition, so the entry safeguard lacks a binding mechanism."
+    }
+  ]
+}

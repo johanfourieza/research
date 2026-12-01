@@ -1,0 +1,49 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "behavioural",
+  "flags": [
+    {
+      "provision_anchor": "Section 29 (Written particulars of employment) and Sections 31 to 35 (Record-keeping, payment of remuneration, payslips, and deductions), page 1: performers deemed employees for these provisions.",
+      "provision": "Businesses that engage performers for advertising, artistic and cultural work must issue written particulars of employment, keep employment records, produce payslips, and administer remuneration and deductions as they would for staff employees. Many of the parties engaging performers are small production houses, individual clients, or event organisers with no payroll infrastructure.",
+      "method": "mechanism",
+      "claim": "The provisions assume engagers will comply with administrative employment duties, but small and occasional engagers face high fixed compliance costs and are likely to respond by informal non-compliance or by avoiding formal engagement altogether.",
+      "mechanism": "Compliance with record-keeping and payslip duties requires standing administrative capacity that occasional or micro-scale engagers do not possess. When the fixed cost of compliance is large relative to a single short engagement, agents tend to default to the path of least resistance, which is either ignoring the requirement or restructuring the relationship to avoid it. A rule that assumes frictionless adoption of employer obligations will therefore see actual behaviour diverge sharply from the behaviour the rule presumes.",
+      "evidence": [
+        {
+          "citation": "Kleven, H., & Waseem, M. (2013). 'Using Notches to Uncover Optimization Frictions and Structural Elasticities: Theory and Evidence from Pakistan.' Quarterly Journal of Economics, 128(2).",
+          "supports": "Demonstrates that discrete regulatory and administrative thresholds produce bunching and avoidance behaviour, with responses concentrated among agents facing the largest relative compliance frictions."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A labour economist or enforcement specialist may argue that administrative duties are exactly what create the paper trail needed to protect vulnerable workers, and that behavioural non-compliance is a reason to strengthen enforcement rather than a defect of the rule. The competing view holds that the presence of friction does not undermine the policy's protective goal, only its speed of adoption.",
+      "direction": "The provision does too little to accommodate the limited administrative capacity and attention of small and occasional engagers, raising the risk that stated obligations are not translated into actual practice."
+    },
+    {
+      "provision_anchor": "Preamble/main clause, page 1: intention 'to deem all performers in the performance of advertising, artistic and cultural activities as employees'; and page 2 rationale citing performers 'frequently excluded from basic labour protections due to their classification as \"independent contractors\".'",
+      "provision": "All performers engaged in advertising, artistic and cultural activities are to be treated as employees for a set of statutory protections, regardless of how the parties themselves characterise the relationship. The classification is imposed by default rather than chosen by the parties.",
+      "method": "incentives",
+      "claim": "Making employee status the mandatory default changes the choice architecture facing engagers and may shift the margin on which they respond, favouring fewer, larger, or offshore engagements over frequent local ones.",
+      "mechanism": "Defaults are powerful because agents tend to accept whatever status requires no active decision, but when a default carries a cost, agents with the capacity to switch away from it will do so on other margins. Here the default of employee status raises the marginal cost of each local engagement, so engagers may consolidate work into fewer performers, substitute toward pre-recorded or foreign-produced content, or shorten engagements to stay below salient thresholds. The behavioural response operates on the composition and location of work, not only on wages, which a rule presuming stable demand for the same performers would not capture.",
+      "evidence": [
+        {
+          "citation": "Madrian, B., & Shea, D. (2001). 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.' Quarterly Journal of Economics, 116(4).",
+          "supports": "Establishes that default settings strongly shape realised outcomes because agents follow the path requiring no active choice, implying that a mandatory default alters behaviour differently from a rule agents opt into."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist may argue that a mandatory default is precisely appropriate where the previous default (independent contractor status) was itself a product of unequal bargaining power and misclassification, so removing choice corrects rather than distorts the market. The disagreement concerns whether the prior classification reflected genuine preferences or an exploited default.",
+      "direction": "The provision does too much in the sense of applying a uniform mandatory classification without a salient opt-in or graduated pathway, increasing the likelihood of avoidance responses on unregulated margins."
+    },
+    {
+      "provision_anchor": "Section 7 and Sections 9 to 19, page 1: regulation of working time, ordinary hours, overtime, rest periods, meal intervals, and work on Sundays and public holidays applied to performers.",
+      "provision": "Performers in advertising, artistic and cultural work are to be covered by rules governing ordinary working hours, overtime, rest periods, meal intervals, and premium pay for Sundays and public holidays. Creative production frequently involves irregular, project-based, and intensive bursts of work that do not map onto a standard working-time schedule.",
+      "method": "mechanism",
+      "claim": "Working-time rules designed around a regular schedule may be poorly matched to the salient features of project-based creative work, producing categorisation confusion about when hours accrue and how overtime is triggered.",
+      "mechanism": "Rules that are cognitively simple in a standard employment setting become ambiguous when the underlying activity is irregular, because parties cannot easily perceive when a threshold such as overtime or a rest-period breach has been crossed. Bounded rationality means engagers and performers will apply heuristics and may systematically misjudge accrued entitlements, generating disputes and unpredictable liabilities rather than reliable compliance. A rule assumes agents can compute their obligations; where the computation is opaque, actual behaviour will be driven by rough approximations that diverge from the rule's intent.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Sectoral-determination specialists may argue that working-time provisions can be tailored through subsequent sectoral rules or ministerial variation, so the apparent mismatch is a transitional detail rather than a structural flaw. The competing view is that implementation detail, not the deeming itself, determines whether hours rules bind sensibly.",
+      "direction": "The provision does too little to adapt the salience and computability of working-time thresholds to irregular project-based work, leaving obligations that agents cannot readily perceive or apply."
+    }
+  ]
+}

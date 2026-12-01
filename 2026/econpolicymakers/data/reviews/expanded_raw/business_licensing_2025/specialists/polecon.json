@@ -1,0 +1,62 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Clause 4(4)(a), p.13: 'A designation process referred to in subsection (3) may be initiated by— (a) an application, in a form as prescribed by the Minister... by an industry association, sector association or interested person'",
+      "provision": "An industry or sector association may apply to have a category of business declared as requiring a licence, and the responsible Minister may then designate that category by notice, making a licence compulsory for anyone carrying on that activity. Once designated, unlicensed operation becomes an offence.",
+      "method": "strategic",
+      "claim": "Allowing incumbent industry associations to petition for the licensing of an activity creates a channel through which established firms can raise entry barriers against competitors under the cover of regulatory necessity.",
+      "mechanism": "Licensing requirements are a classic instrument of entry restriction: incumbents benefit when new entrants face fixed compliance costs they have already absorbed. By naming industry and sector associations as formal initiators of designation, the provision gives concentrated producer interests a low-cost, direct petition route while the dispersed consumers and would-be entrants who bear the cost have weak incentives to organise against each designation. The result is a predictable asymmetry in who uses the mechanism, biasing designations toward those that suppress competition rather than those that address genuine externalities.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Establishes that regulation, including licensing, is frequently acquired by industry and designed for its benefit, restricting entry to protect incumbents."
+        },
+        {
+          "citation": "Kleiner, M. & Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2), S173-S202.",
+          "supports": "Empirically documents that licensing raises prices and restricts entry with limited quality gains, consistent with a producer-protection motive."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A regulatory economist focused on market failure would argue that industry-initiated designation can efficiently surface information about which activities genuinely pose health, safety or fraud risks, since associations know their sector best, and that the mandatory public-comment procedure in Clause 4(3) provides an offsetting check. The public-choice concern is that the comment period is a weak counterweight when benefits are concentrated and costs are diffuse.",
+      "direction": "The provision does too much to empower concentrated producer interests to expand the scope of compulsory licensing, and does too little to screen designation requests for genuine public-interest justification versus rent-seeking."
+    },
+    {
+      "provision_anchor": "Clause 16(1)(a)-(e), p.23: 'The licensing authority may... designate any specified area within its jurisdiction to be a trading area for the exclusive participation of small enterprises' with support 'reduced municipal rates and fees; financial incentives and grants'",
+      "provision": "A municipality may reserve defined geographic areas for the exclusive participation of small enterprises and may attach benefits such as reduced rates, grants and training to firms operating there. The boundaries and the eligibility category are set and altered by the local authority.",
+      "method": "incentives",
+      "claim": "Granting local officials discretion to reserve valuable trading zones for a favoured category and to attach fee reductions and grants creates high-value, low-transparency allocation decisions that invite capture and clientelist targeting.",
+      "mechanism": "Exclusive access to a trading location plus subsidised rates is an economic rent whose value accrues to whoever is admitted to the zone. When admission depends on discretionary local designation rather than a transparent rule, applicants have strong incentives to invest in political relationships, side payments or affiliation with officials rather than in productive capacity. The absence of specified allocation criteria or auction-type mechanisms means the rent is dissipated in influence activity and the beneficiaries are selected by patronage rather than efficiency.",
+      "evidence": [
+        {
+          "citation": "Krueger, A. (1974), 'The Political Economy of the Rent-Seeking Society', American Economic Review, 64(3), 291-303.",
+          "supports": "Shows that discretionary allocation of restricted economic access (e.g., licences, quotas) induces wasteful competition for the rent and welfare loss beyond the standard deadweight cost."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A development or spatial economist would defend the provision as a legitimate place-based tool to redress the exclusion of township and informal-area traders documented in the preamble, arguing that some administrative discretion is unavoidable given heterogeneous local conditions (which Clause 13 explicitly recognises). The public-choice objection is not to the redistributive goal but to the unstructured discretion as the means, which is separable from the goal.",
+      "direction": "The provision does too little to constrain discretionary allocation through published, rule-based criteria or competitive assignment, leaving too much room for capture of a valuable and subsidised entitlement."
+    },
+    {
+      "provision_anchor": "Clause 21(1), p.27: authorised officer 'may, without a warrant, confiscate and remove any goods'; Clause 20(1), p.26: enter premises on 'reasonable grounds'; Clause 23(2), p.29: administrative fines up to R10,000; Clause 18, p.24-25.",
+      "provision": "An enforcement officer who reasonably suspects that a business is operating without a licence may confiscate and remove goods without a prior warrant and may impose escalating administrative fines, subject to internal codes of conduct and oversight to be established by the licensing authority.",
+      "method": "incentives",
+      "claim": "Conferring warrantless confiscation and fining powers on locally appointed officers, with oversight left to the same authority that appoints them, creates strong incentives and opportunities for extraction of bribes from informal and small traders.",
+      "mechanism": "When a frontline official can inflict a large, immediate loss (seizure of a trader's entire stock) at low evidentiary threshold and with delayed and internal review, the trader's willingness to pay to avoid that loss is high, which is precisely the condition under which petty corruption flourishes. Self-oversight by the appointing authority weakens the credibility of any commitment to constrain abuse, because the monitor and the beneficiary of enforcement revenue are the same body. The escalation structure of fines further raises the stakes of each encounter and the return to a settled bribe.",
+      "evidence": [
+        {
+          "citation": "Olken, B. & Barron, P. (2009), 'The Simple Economics of Extortion: Evidence from Trucking in Aceh', Journal of Political Economy, 117(3), 417-452.",
+          "supports": "Provides direct evidence that officials with discretionary stopping and penalty power extract bribes systematically from mobile traders/transporters."
+        },
+        {
+          "citation": "Becker, G. & Stigler, G. (1974), 'Law Enforcement, Malfeasance, and Compensation of Enforcers', Journal of Legal Studies, 3(1), 1-18.",
+          "supports": "Formalises how enforcer incentives and weak monitoring generate malfeasance, motivating structural safeguards on discretionary enforcement power."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An enforcement-focused or rule-of-law scholar would note that Clause 18(4) requires a code of conduct, training and periodic review, and that Clause 20 subjects private dwellings to a warrant requirement, arguing these are adequate procedural checks. The public-choice reply is that oversight internal to the appointing authority lacks credible independence and that the warrantless-seizure carve-out in Clause 21 is the operative power where extraction occurs.",
+      "direction": "The provision grants too much discretionary coercive power at the frontline and provides too little independent, external oversight to make the constraint on abuse credible."
+    }
+  ]
+}

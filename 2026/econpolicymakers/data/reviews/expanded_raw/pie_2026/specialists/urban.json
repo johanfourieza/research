@@ -1,0 +1,69 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "urban",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3, proposed section 4(14), p. 14: 'if the court determines that the occupier is an unlawful occupier ... the court may choose to grant an eviction order without requiring the municipality or any organ of state to provide alternative accommodation or land.' Read with proposed section 4(6)(c) and the new 'alternative accommodation' definition (Clause 1(a), p. 7) as 'temporary accommodation'.",
+      "provision": "A court may grant an eviction order without requiring any organ of state to provide alternative accommodation, and where accommodation is provided it is defined as temporary shelter meeting minimum emergency-housing standards. This weakens any expectation that evicted occupiers will be resettled at or near their previous location.",
+      "method": "genequilibrium",
+      "claim": "Facilitating eviction from central, well-located land without a binding relocation-in-place requirement will push low-income households to peripheral locations, raising commuting costs and weakening the labour-market matching that dense cities provide.",
+      "mechanism": "Unlawful occupation of inner-city buildings and central land is in large part a revealed-preference response to the value of proximity to jobs, transport and informal markets. Lowering the cost of eviction while making relocation optional or temporary and peripheral raises the effective 'price' of central location for the poorest households, sorting them toward the urban fringe. Because agglomeration benefits and job access decay sharply with distance, the second-order effect is reduced labour-market access and earnings for displaced households, and forgone agglomeration output for the city, even where the private eviction is efficient for the landowner.",
+      "evidence": [
+        {
+          "citation": "Bertaud, A. (2018). Order Without Design: How Markets Shape Cities. MIT Press.",
+          "supports": "Documents how the value of urban land reflects job access and how policies that displace the poor to the periphery raise commuting burdens and reduce labour-market reach."
+        },
+        {
+          "citation": "Duranton, G. and Puga, D. (2004). 'Micro-foundations of urban agglomeration economies', in Handbook of Regional and Urban Economics, Vol. 4.",
+          "supports": "Establishes that matching, sharing and learning gains from density decline with distance, so peripheral relocation forgoes agglomeration benefits."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or property-rights economist would argue that secure tenure for owners raises the return to building maintenance and redevelopment, so clearing hijacked buildings can restore higher-value central use and ultimately expand housing supply and agglomeration. The disagreement is empirical: whether displaced households can access substitute central housing, or are pushed to the periphery, depends on the elasticity of formal low-income housing supply, which this bill does not address.",
+      "direction": "Does too little to secure in-place or comparably-located relocation, thereby permitting spatial dispersal of low-income households away from job-rich central locations."
+    },
+    {
+      "provision_anchor": "Clause 1(a), p. 7, definition of 'alternative accommodation' as 'temporary accommodation ... reasonable in the circumstances, taking into account minimum standard ... location, and availability of land and resources'; and Memorandum 2.1 and 3.1(a), pp. 19-21, stating the aim to 'relieve municipalities of the huge financial burden' because 'people tend to stay for long'.",
+      "provision": "The accommodation that must be offered to people facing eviction is explicitly temporary and is qualified by the availability of land and resources, with the stated purpose of reducing the ongoing municipal cost of housing displaced people. Location is only one factor a court weighs, not a guaranteed feature of the accommodation.",
+      "method": "incentives",
+      "claim": "Defining relocation accommodation as temporary and resource-contingent gives municipalities an incentive to site it on cheap peripheral land, entrenching spatial exclusion rather than relieving it.",
+      "mechanism": "Land at the urban core is expensive precisely because of its access value; land at the periphery is cheap. A municipality instructed to minimise cost and provide only temporary shelter faces a clear incentive to locate emergency accommodation where land is cheapest, which is where job access is worst. The behavioural response of the responsible organ of state is thus to trade off location against fiscal cost in a way that systematically disfavours central siting, reinforcing the segregated spatial structure the housing system already exhibits.",
+      "evidence": [
+        {
+          "citation": "Alonso, W. (1964). Location and Land Use. Harvard University Press; and Muth, R. (1969). Cities and Housing.",
+          "supports": "The monocentric model shows that land prices fall with distance from centres of activity, so cost-minimising siting of public accommodation gravitates to low-access periphery."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A fiscal economist would note that municipal budgets are genuinely constrained and that open-ended, centrally-located temporary housing obligations could crowd out other services or become permanent liabilities; from that view, resource-contingent temporary accommodation is a rational rationing device rather than a design flaw. The disagreement concerns how heavily to weight location access against the fiscal contingent liability.",
+      "direction": "Does too much to prioritise cost-minimisation in accommodation siting and too little to constrain peripheral location, biasing relocation toward low-access land."
+    },
+    {
+      "provision_anchor": "Clause 4(a), proposed section 5(1)(bA), p. 14: a court may grant an urgent eviction order only if 'it is just and equitable ... taking into consideration the circumstances of the unlawful occupation, including the pace, scale and frequency of such occupation'; Memorandum 3.11(b), p. 24.",
+      "provision": "In urgent eviction proceedings, a court must weigh the pace, scale and frequency of unlawful occupation in the area when deciding whether eviction is just and equitable. Faster, larger or more frequent occupation makes it more likely a court treats the occupation as warranting urgent removal.",
+      "method": "strategic",
+      "claim": "Making the ease of urgent eviction depend on the pace, scale and frequency of occupation in an area creates a dynamic incentive that can accelerate rather than deter coordinated land occupation.",
+      "mechanism": "When the legal treatment of an occupation depends on its speed and scale, prospective occupiers and organisers face a strategic environment in which the sequencing of entry matters. Depending on how courts read the clause, either early small-scale occupiers are treated more leniently, encouraging pre-emptive incremental settlement, or the criterion invites a race to establish facts on the ground before a threshold is reached. Either way the provision introduces threshold and timing effects into the location-choice problem, and its net directional effect on occupation is ambiguous rather than clearly deterrent.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A law-and-economics specialist could argue the clause simply gives courts flexibility to distinguish opportunistic mass invasions from long-standing settlement, improving deterrence of organised land grabs. The competing view is that the deterrent effect on organisers dominates any perverse timing incentive, which is an empirical question the drafting does not resolve.",
+      "direction": "Introduces an ambiguous threshold effect where the intended direction is deterrence; as drafted it may do too little to deter and could invert incentives toward faster occupation."
+    },
+    {
+      "provision_anchor": "Memorandum 1.2, p. 19: 'Owners of land, developers and investors do not feel protected ... which impacts negatively on investment'; and 2.2, p. 20: restoring investor confidence so 'infrastructure investment will grow'. Operationalised by Clause 2 (offences, fines to R2,000,000), Clause 3, and Clause 5 (owner-initiated eviction).",
+      "provision": "The stated economic rationale is that strengthening owner protections and penalising those who arrange or incite occupation will restore investor confidence and stimulate infrastructure investment, thereby reducing poverty and unemployment. The instruments are new criminal offences, large fines, and streamlined eviction procedures.",
+      "method": "identification",
+      "claim": "The claimed causal chain from stronger eviction powers to increased urban investment, growth and reduced unlawful occupation is asserted without identification and may confound tenure security with the underlying housing-supply shortage that drives occupation.",
+      "mechanism": "Unlawful occupation of central buildings and land reflects an excess demand for affordable, well-located housing relative to formal supply. Strengthening owners' eviction and penalty powers changes the distribution of occupancy rights but does not by itself expand the stock of affordable central housing, so displaced demand re-emerges elsewhere. The memorandum treats investor confidence as the binding constraint on investment and growth without evidence isolating eviction risk from other determinants such as construction costs, servicing backlogs and demand, so the predicted growth and poverty effects are not identified.",
+      "evidence": [
+        {
+          "citation": "Glaeser, E. and Gyourko, J. (2018). 'The Economic Implications of Housing Supply', Journal of Economic Perspectives, 32(1).",
+          "supports": "Shows that where housing supply is constrained, demand pressure persists and re-emerges; changing occupancy rights without adding supply does not resolve the underlying shortage."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Property-rights and macro-development economists would argue that credible enforcement of ownership is a precondition for redevelopment finance, so improved tenure security can plausibly unlock supply-side investment over time. The disagreement is over whether the binding constraint on well-located affordable housing is enforcement risk or the cost and regulation of supply itself.",
+      "direction": "Claims too much for the investment and growth channel and does too little to address the housing-supply shortage that generates the occupation the bill targets."
+    }
+  ]
+}

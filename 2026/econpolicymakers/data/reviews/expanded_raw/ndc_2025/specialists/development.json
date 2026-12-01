@@ -1,0 +1,62 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.d Institutional arrangements, p.17: 'The envisaged new institutional arrangements will involve local communities in collecting data, supported by local authorities working with provincial and national governments. Information will be reported and DFFE will develop a national inventory of impacts.'; Section 2.c, p.10: 'Reliable, comparable, spatially and socially disaggregated data ... are not readily available, urgently requiring finance to build up a robust picture of the distribution ... to target adaptation investments.'",
+      "provision": "A national government department will build an inventory of climate impacts and vulnerability by having local communities collect data, coordinated by local and provincial authorities, in order to target adaptation investment at the most vulnerable households and municipalities. The current spatially and socially disaggregated data needed for this targeting are acknowledged to be unavailable.",
+      "method": "mechanism",
+      "claim": "The plan to target adaptation spending on the most vulnerable rests on a household-level data and administrative capacity base that the document itself states does not yet exist, so targeting is likely to be inaccurate and to miss the poorest at the point spending begins.",
+      "mechanism": "Effective targeting requires either a usable poverty or vulnerability register or reliable proxy indicators collected at the relevant spatial unit; the policy concedes both are absent and depends on the weakest tier of the state, local government, to generate them. Where administrative capacity is thin and data are built bottom-up in parallel with disbursement, allocation defaults to areas with the strongest local administrations rather than the highest need, producing inclusion and exclusion errors that are regressive. The stated intra-provincial heterogeneity of vulnerability makes coarse spatial targeting a poor substitute, widening the gap between intended and realised incidence.",
+      "evidence": [
+        {
+          "citation": "Alderman, H. (2002), 'Do local officials know something we don't? Decentralization of targeted transfers in Albania', Journal of Public Economics 83(3): 375-404.",
+          "supports": "Shows that decentralised, locally administered targeting produces substantial leakage and capture and that outcomes depend heavily on local administrative capacity and incentives."
+        },
+        {
+          "citation": "Coady, D., Grosh, M. and Hoddinott, J. (2004), 'Targeting of Transfers in Developing Countries: Review of Lessons and Experience', World Bank.",
+          "supports": "Documents wide variation in targeting performance across programmes and shows that data quality and implementation capacity are primary determinants of whether transfers reach the intended poor."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance or environmental economist might argue that geographic targeting on a few high-vulnerability provinces is administratively cheap and adequate given that adaptation goods such as flood defence and water infrastructure are partly non-excludable at community scale, so household-level precision is unnecessary. The competing view is that broad spatial allocation is defensible precisely because fine targeting is infeasible, and that building the data system is itself a valuable investment even if early disbursement is imperfect.",
+      "direction": "The policy commits to precise targeting of the most vulnerable while providing too little concrete state capacity and data infrastructure to deliver it, so it promises more targeting accuracy than the described mechanism can produce in the near term."
+    },
+    {
+      "provision_anchor": "Section 6, p.21: 'South Africa will maintain, its access goal ... to access four times this amount annually by 2030 (USD 8 billion, R120 billion) ... For each US dollar raised in public climate finance, 3 to 10 additional US dollars are raised from private sources.' Section 8.b (BTR1), p.37-38: 'the country received a total of USD 827.68 million ... averaging USD 413.85 million per year. Of this amount, approximately 80% was provided in the form of loans, 6% as grant ... less than 1% allocated exclusively to adaptation.'",
+      "provision": "The plan sets a goal of accessing eight billion US dollars of international climate finance per year by 2030 and assumes that each public dollar mobilises three to ten additional private dollars, while its own recent reporting shows realised inflows averaging under half a billion US dollars per year, roughly eighty percent as loans and under one percent dedicated to adaptation.",
+      "method": "identification",
+      "claim": "The financing assumptions underpinning implementation are an order of magnitude above realised inflows and rely on a private leverage ratio that recent experience contradicts, so the development benefits contingent on this finance are unlikely to materialise at the assumed scale.",
+      "mechanism": "The gap between an eight billion dollar annual target and realised inflows near four hundred million dollars means that adaptation actions justified by that finance are, on current evidence, largely unfunded commitments. The three-to-ten private leverage claim is an average drawn from favourable contexts; mobilisation ratios for adaptation in low-income and climate-vulnerable settings are typically far lower because adaptation goods generate weak private returns. Building poverty and vulnerability interventions on an aspirational finance envelope creates the risk that the state either does not deliver the promised protection or diverts scarce domestic fiscal resources to close the gap.",
+      "evidence": [
+        {
+          "citation": "OECD (2023), 'Climate Finance Provided and Mobilised by Developed Countries in 2013-2021', OECD Publishing.",
+          "supports": "Reports that private finance mobilised per public dollar is modest on average and that adaptation attracts a small share of private mobilisation relative to mitigation, undercutting high leverage assumptions for adaptation."
+        },
+        {
+          "citation": "Buchner, B. et al. (2023), 'Global Landscape of Climate Finance 2023', Climate Policy Initiative.",
+          "supports": "Shows adaptation finance remains a small fraction of total climate finance and is predominantly public, with limited private co-financing, consistent with low mobilisation ratios for adaptation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A finance or macro economist might argue that setting an ambitious external access goal is a legitimate negotiating and signalling strategy under the Paris Agreement rather than a domestic budget assumption, and that stating a target does not commit the fiscus. The competing view is that the target is diplomatic and that its non-attainment carries no domestic cost; the development concern is that adaptation interventions for the poorest are nonetheless anchored to it.",
+      "direction": "The plan does too much assuming: it scales its poverty-relevant adaptation ambitions to a finance level and private leverage ratio that are far above realised experience, leaving vulnerable-population interventions under-resourced if the assumption fails."
+    },
+    {
+      "provision_anchor": "Section 3.e, p.18: 'South Africa is seeking international support for sanitation infrastructure upgrading in rapidly growing informal settlements (with a focus on secondary cities) ...'; Section 2.c, p.10: vulnerability higher for households who 'live in an informal dwelling'; Section 3.b risk 5, p.12: 'increased mortality ... especially informal settlements'.",
+      "provision": "The adaptation programme directs sanitation and settlement upgrading, disaster services, and health surveillance towards residents of rapidly growing informal settlements, whose livelihoods and dwellings are identified as the most climate-exposed.",
+      "method": "incentives",
+      "claim": "Concentrating adaptation upgrading and services on informal settlements without addressing tenure or settlement dynamics may induce further in-migration and informal densification in hazard-prone locations, partially offsetting the intended risk reduction.",
+      "mechanism": "Improving amenities and services in specific informal settlements raises their relative attractiveness, and where the underlying driver is rural-to-urban migration under climate stress, upgrading can accelerate settlement and densification in the very locations flagged as high-hazard. Because the policy treats informality as a target for services rather than analysing the settlement decisions of poor migrants, the behavioural response can concentrate more people and assets in flood- and heat-exposed areas. The net effect on exposure is ambiguous and could be adverse if upgrading outpaces hazard mitigation.",
+      "evidence": [
+        {
+          "citation": "Field, E. (2005), 'Property Rights and Investment in Urban Slums', Journal of the European Economic Association 3(2-3): 279-290.",
+          "supports": "Demonstrates that tenure and amenity conditions materially change household investment and location behaviour in informal settlements, establishing that upgrading alters incentives to settle and invest."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "An urban or health economist would argue that the mortality and morbidity gains from sanitation and disease surveillance in dense informal settlements are large and immediate, and that withholding upgrading to avoid attracting migrants is both inhumane and unlikely to work because migration is driven by labour-market and climate push factors, not amenities. The competing view holds that the induced-settlement effect is second-order relative to direct health benefits.",
+      "direction": "The provision does too little to pair settlement upgrading with the tenure, land-use, and hazard-siting instruments that would prevent the upgrading from drawing more poor households into exposed locations."
+    }
+  ]
+}

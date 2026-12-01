@@ -1,0 +1,64 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "fiscal_federalism",
+  "flags": [
+    {
+      "provision_anchor": "Clause 1(a), proposed definition of “alternative accommodation”, page 7; clause 3(h), proposed sections 4(13)–(14), pages 13–14. Section 4(13)(a) permits a court to require that accommodation or land “must be made available” by a joined municipality, other organ of state or landowner.",
+      "provision": "When granting an eviction order, a court may require a joined municipality, another organ of state or another landowner to make temporary accommodation or land available to the unlawful occupier. The legislation does not establish an order of responsibility, a cost-sharing rule or a funding mechanism among those parties.",
+      "method": "fiscal",
+      "claim": "The accommodation obligation is insufficiently assigned across spheres and may operate as an unfunded, unpredictable mandate for the institution selected by the court.",
+      "mechanism": "A municipality, province or national organ of state cannot budget reliably when its liability depends on joinder and case-specific judicial discretion rather than a defined functional assignment. Because municipalities are routinely joined and control local land-use and emergency services, they may become residual providers even where another sphere owns the affected land or controls the relevant housing programme. Diffuse responsibility also weakens accountability and creates incentives for each sphere to argue that another institution should supply or finance the accommodation.",
+      "evidence": [
+        {
+          "citation": "Bird, Richard M., and Michael Smart. 2002. “Intergovernmental Fiscal Transfers: International Lessons for Developing Countries.” World Development 30(6): 899–912.",
+          "supports": "The article explains that expenditure responsibilities and transfer arrangements must be designed together if subnational governments are to face clear accountability and adequate financing."
+        },
+        {
+          "citation": "Boadway, Robin, and Anwar Shah. 2009. Fiscal Federalism: Principles and Practice of Multiorder Governance. Cambridge University Press.",
+          "supports": "The book develops the fiscal-federalism principle that expenditure assignments should be explicit and matched by own-source revenues or predictable intergovernmental transfers."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Housing economists may argue that judicial flexibility is necessary because homelessness risks and available land vary sharply between cases, making a rigid statutory assignment inefficient. The competing fiscal-federalism view is that flexibility over the remedy need not entail ambiguity over which sphere finances and administers it.",
+      "direction": "The legislation does too little to specify which sphere bears the accommodation function, how costs are apportioned and which transfer finances the obligation."
+    },
+    {
+      "provision_anchor": "Clause 3(b), proposed section 4(2A), page 11; clause 4(c), proposed section 5(2A), page 15. Each provides that the provincial human settlements department, municipality and “any other organ of state having an interest” must join or be joined in eviction proceedings.",
+      "provision": "In both ordinary and urgent eviction proceedings, the relevant provincial human settlements department and municipality must become parties, while every other organ of state with an interest must also join or be joined. No materiality threshold or exemption based on the remedy sought is specified.",
+      "method": "mechanism",
+      "claim": "Blanket mandatory joinder may impose duplicated litigation and administrative costs across spheres even in cases where an organ of state has no feasible remedy to supply.",
+      "mechanism": "Every joined institution must receive papers, assess its exposure, obtain instructions and participate through legal and administrative personnel. These fixed costs arise separately in each sphere and may be large relative to the value or complexity of smaller cases. In urgent proceedings, coordinating multiple public parties can also slow decisions, shifting costs to courts, landowners, occupiers and emergency-service budgets.",
+      "evidence": [
+        {
+          "citation": "Djankov, Simeon, Rafael La Porta, Florencio Lopez-de-Silanes, and Andrei Shleifer. 2003. “Courts.” Quarterly Journal of Economics 118(2): 453–517.",
+          "supports": "The cross-country study associates greater procedural formalism with longer judicial proceedings, supporting the general concern that compulsory procedural steps can increase delay and resource use."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Legal and housing specialists may contend that universal joinder prevents orders that ignore public housing capacity and reduces later litigation over institutional responsibility. The competing economic view is that those benefits may be obtainable through notice and targeted joinder when a public remedy is plausibly at issue, without requiring full party status in every case.",
+      "direction": "The legislation requires too much uniform intergovernmental participation and provides too little screening according to an institution’s responsibility, exposure or ability to provide relief."
+    },
+    {
+      "provision_anchor": "Clause 6(b), proposed section 7(2), page 17. Where a municipality owns or controls the land, the provincial Executive Council member or nominee “must” appoint one or more persons with dispute-resolution expertise to mediate.",
+      "provision": "Whenever a municipality owns, administers or controls land involved in a dispute, the designated provincial Executive Council member or nominee must appoint a mediator. The legislation specifies neither a funding source nor a timetable, caseload threshold or service standard for this provincial function.",
+      "method": "strategic",
+      "claim": "The mandatory provincial mediation function may create a capacity bottleneck and shift the cost of municipal land disputes upward without corresponding provincial control over their incidence.",
+      "mechanism": "Municipal decisions concerning land management and litigation determine how many disputes enter the provincial mediation workload, while the province must procure or supply mediators. This separation of decision-making from marginal cost can weaken incentives to contain avoidable disputes and can produce queues when provincial capacity is fixed. The absence of deadlines or funding rules also makes the intended reduction in court delay dependent on uneven provincial administrative capacity.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Dispute-resolution specialists may argue that placing appointment outside the landowning municipality supplies valuable neutrality and that successful mediation will save litigation costs for all spheres. The competing view is that neutrality does not by itself determine who should fund the service or how provincial capacity should respond to municipality-generated demand.",
+      "direction": "The legislation imposes too much unconditional provincial responsibility while specifying too little about financing, municipal cost participation, appointment deadlines and capacity standards."
+    },
+    {
+      "provision_anchor": "Memorandum on the Objects of the Bill, section 5, page 25: “The estimated cost for the implementation of the amendments the State (once enacted) is R1,3 billion.”",
+      "provision": "Implementation by the state is estimated to cost R1.3 billion, but the fiscal statement does not divide that amount among national, provincial and municipal governments or identify the expenditure baseline, implementation period or financing instrument.",
+      "method": "identification",
+      "claim": "The aggregate cost figure is insufficient to determine whether the spheres receiving new duties will have adequate and predictable resources to perform them.",
+      "mechanism": "The amendments allocate litigation participation, mediation and possible accommodation functions to different institutions, each with a distinct budget process and revenue base. An aggregate estimate cannot reveal whether costs are recurrent or once-off, which sphere faces them, or whether existing grants already fund the relevant activity. Without that counterfactual and allocation, fiscal authorities cannot distinguish a funded mandate from a transfer of costs to provincial or municipal budgets.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-finance practitioners may argue that detailed allocations belong in later budgets and conditional-grant frameworks rather than primary legislation. The competing view is that an implementation estimate cannot substantiate affordability across spheres unless its assumptions, time horizon and institutional incidence are disclosed before the duties take effect.",
+      "direction": "The fiscal statement provides too little disaggregation and documentation to match the estimated R1.3 billion cost to the spheres and institutions assigned implementation duties."
+    }
+  ]
+}

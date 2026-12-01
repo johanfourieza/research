@@ -1,0 +1,54 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "finance",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 18(1)-(6), pp.18-19: 'The Minister may dissolve the Board if ... the Minister loses confidence in the ability of the Board to perform its functions effectively and efficiently'; on dissolution 'National Treasury must instruct the Chief Executive Officer or another functionary ... to be the accounting authority of the Fund until such time as a new Board is appointed.'",
+      "provision": "A national health financing fund's governing board may be dissolved when the responsible minister loses confidence in it, following an inquiry and cabinet approval, after which a single official acts as the sole accounting authority until a new board is appointed within three months. The fund is the single purchaser and single payer for health care services.",
+      "method": "strategic",
+      "claim": "Concentrating dissolution power in a minister over the board of the sole national health purchaser weakens the credible independence of an institution that allocates a very large pooled fund, raising the risk of politically-timed intervention and weaker external discipline on the fund.",
+      "mechanism": "The fund is a single-payer intermediary channelling large pooled contributions into provider payments, so its governance credibility functions much like that of a systemic financial intermediary whose independence supports commitment and risk control. A discretionary dissolution trigger tied to ministerial 'confidence', even with an inquiry, shortens the effective independence horizon of the board and creates an incentive for the board to align with ministerial preferences on purchasing and reserving rather than long-horizon financial soundness. The three-month interregnum under a single accounting authority further concentrates decision rights over fund allocation at moments of maximum political salience.",
+      "evidence": [
+        {
+          "citation": "Cukierman, Webb and Neyapti (1992), 'Measuring the Independence of Central Banks and Its Effect on Policy Outcomes', World Bank Economic Review 6(3).",
+          "supports": "Establishes that legal provisions allowing easy dismissal of governing bodies by the executive correlate with weaker institutional independence and worse policy outcomes, a mechanism transferable to any large financial intermediary board."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-administration and accountability specialists would argue that a minister accountable to Parliament must retain removal powers over a fund spending public money, and that the inquiry and cabinet steps are adequate safeguards. The competing view is that democratic accountability, not board independence, is the relevant discipline for a tax-financed purchaser, and that overly entrenched boards can themselves become sources of capture and unaccountable risk-taking.",
+      "direction": "The provision does too little to insulate the governance of a systemically important single payer from discretionary executive intervention; the dissolution trigger is broad ('loses confidence') rather than tied to specified, verifiable financial or fiduciary failures."
+    },
+    {
+      "provision_anchor": "Regulation 10(1), p.11: 'The Board must establish ... (a) an audit and risk committee; (b) a finance committee ...'; Regulation 10(3), pp.11-12: 'The Board must ... determine their composition, functions and terms of reference ... determine the operating procedures ... including quorums for decisions.'",
+      "provision": "The board of a national single-payer health fund must establish an audit and risk committee and a finance committee, but the board itself determines each committee's composition, functions, terms of reference, quorums and operating procedures, subject only to a requirement that each committee include at least one board member.",
+      "method": "mechanism",
+      "claim": "Leaving the mandate, independence and minimum composition of the risk and finance committees almost entirely to board self-determination provides no floor on risk-management capacity for an institution managing very large financial flows.",
+      "mechanism": "For a large financial intermediary, the effectiveness of risk oversight depends on independent, adequately resourced and clearly mandated risk and audit functions with defined authority, not merely on their nominal existence. Because the regulation delegates composition, terms of reference and quorum design back to the board it oversees, the risk-oversight function can be structurally weak or self-referential, and its stringency will vary with each successive board. Absent a specified minimum standard for risk-committee independence and technical composition, the mechanism does not guarantee that concentration, reserving, provider-payment and liquidity risks are systematically identified and constrained.",
+      "evidence": [
+        {
+          "citation": "Basel Committee on Banking Supervision (2015), 'Corporate governance principles for banks'.",
+          "supports": "Sets out that board risk and audit committees of large financial institutions require defined mandates, independence and technical competence rather than discretionary self-design, because internally-set risk governance tends to be weaker than externally-anchored standards."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Corporate-governance specialists would defend delegation to the board as consistent with standard company-law practice, where boards design their own committee terms of reference, and would argue that the Companies Act and PFMA cross-references supply an adequate baseline. The competing view is that flexible self-governance allows the board to tailor risk oversight to evolving circumstances better than a fixed regulatory template.",
+      "direction": "The provision does too little: it mandates that the risk and finance committees exist but sets no minimum standard for their independence, technical composition, resourcing or authority relative to the institution's scale of financial risk."
+    },
+    {
+      "provision_anchor": "Regulation 13(1), p.13: the Board must cooperate to achieve 'sustainable and affordable universal access', including 'related to the Fund's role as single purchaser and single payer', 'ensuring the sustainability of funding' and 'strategic purchasing'. Regulation 20(1), p.20 and Reg 25(7), p.26: Advisory Committee decisions on benefits and pricing 'must be incorporated into the Benefit or Pricing data bases of the Fund' once Minister-approved.",
+      "provision": "A single national fund is the sole purchaser and payer for health care services, and committees set the benefits and the prices the fund pays; the governing board is charged with ensuring the sustainability of that funding and with strategic purchasing decisions across the entire sector.",
+      "method": "genequilibrium",
+      "claim": "Concentrating benefit definition and provider pricing in one monopsony purchaser without governance provisions addressing systemic funding-shortfall and payment-arrears risk exposes the entire health-provider ecosystem to a single point of financial failure.",
+      "mechanism": "A single-payer fund is a monopsony credit-and-payment node on which the solvency and liquidity of hospitals, clinics, pharmacies and suppliers across the country depend. If the fund's revenue falls short of the benefits and prices committed, provider payments become the adjustment margin, transmitting a fund-level shortfall into sector-wide arrears, provider insolvency and credit contraction, much as a distressed dominant payer transmits stress through a supply chain. The governance regulations assign responsibility for 'sustainability of funding' to the board but contain no explicit mechanism, reserving standard, or contingency provision to prevent a funding gap from becoming a systemic payment failure.",
+      "evidence": [
+        {
+          "citation": "Checherita-Westphal and Rother (2012), 'The impact of high government debt on economic growth and its channels', European Economic Review; and IMF work on government payment arrears (Flynn and Pessoa, IMF Technical Notes on expenditure arrears).",
+          "supports": "Documents how public payment arrears propagate financial distress to private suppliers and contractors dependent on a single public payer, illustrating the transmission channel from a public financing shortfall to private-sector illiquidity."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health economists and public-finance specialists would note that monopsony purchasing is precisely the intended cost-containment mechanism and that funding adequacy is set by fiscal and enabling legislation outside these governance regulations, so raising systemic-risk concerns here is arguably misplaced. The competing view is that concentration of purchasing improves allocative efficiency and bargaining power, and that payment risk is a fiscal question, not a governance-regulation question.",
+      "direction": "The provision does too little to embed systemic-risk management: it establishes a single point of purchasing and payment for the whole sector without governance requirements for reserving, liquidity buffers, or payment-arrears contingency proportionate to that concentration."
+    }
+  ]
+}

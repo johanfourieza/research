@@ -1,0 +1,60 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Section 83(2)(a) and (b) deeming power, Notice R. 7020 p.1: 'hereby give notice of my intention to deem all performers in the performance of advertising, artistic and cultural activities as employees'",
+      "provision": "All performers engaged in advertising, artistic and cultural activities are reclassified by rule as employees for the purposes of working-time, leave, remuneration, minimum-wage, occupational-injury and termination law, regardless of the terms of their individual engagements. The reclassification applies uniformly across the sector without any threshold, exemption, or test of the actual relationship.",
+      "method": "mechanism",
+      "claim": "A blanket deeming rule that reclassifies an entire heterogeneous sector without a graduated test forecloses the discretion needed to separate genuine dependent relationships from arm's-length commissions, producing high classification error in both directions.",
+      "mechanism": "Employment status in creative work spans a continuum from salaried ensemble members to one-off freelance commissions, but a single rule assigns one label to all. Rules economize on administrative discretion and reduce capture and arbitrariness, yet a rule this coarse imposes the full employment obligation set on relationships that bear none of the indicia of dependence the notice itself cites. The design choice of a bright-line rule over a multi-factor standard trades away accuracy for predictability, and where the underlying phenomenon is highly heterogeneous the accuracy loss is large.",
+      "evidence": [
+        {
+          "citation": "Kaplow, L. (1992), 'Rules versus Standards: An Economic Analysis', Duke Law Journal 42(3).",
+          "supports": "Formal treatment of when bright-line rules dominate standards, showing rules are inferior where the regulated conduct is heterogeneous and infrequent, which characterizes project-based creative engagements."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists concerned with worker vulnerability would argue that a standard invites costly, asymmetric litigation that individual performers cannot fund, so a bright-line rule that resolves ambiguity in favour of protection is the efficient response to bargaining-power imbalance. The regulatory-design counterview is that the coarseness itself creates avoidance and distortion; the two views weight administrability against accuracy differently.",
+      "direction": "The provision does too much: it applies a uniform employment classification across a continuum of relationships where a threshold or rebuttable presumption would target the same protective goal with less classification error."
+    },
+    {
+      "provision_anchor": "Full incorporation of BCEA Sections 7, 9-19, 20-25, 29, 31-35, 37-39, 41 plus NMW Act, COIDA, and LRA 198B(10)(a), Notice R. 7020 pp.1-2",
+      "provision": "Engagers of performers become liable for the full apparatus of employment compliance, including regulation of working time, record-keeping, payslips, written particulars, leave accrual, notice and severance obligations, minimum-wage floors, and occupational-injury registration. These obligations attach even to short-duration or single-event engagements.",
+      "method": "incentives",
+      "claim": "Attaching the complete fixed-cost compliance apparatus to short and irregular engagements raises the per-transaction cost of hiring performers disproportionately and creates incentives to substitute away from the covered work arrangement.",
+      "mechanism": "Compliance obligations such as record-keeping, written particulars, payslips, and leave accrual carry substantial fixed administrative costs that are trivial when amortized over a long employment relationship but large relative to the value of a one-day commission. Rational engagers respond by reducing the number of distinct engagements, shifting work offshore or informal, or bundling performers through intermediaries to avoid direct liability. The behavioural response undermines the very coverage the rule intends to expand.",
+      "evidence": [
+        {
+          "citation": "Autor, D. (2003), 'Outsourcing at Will: The Contribution of Unjust Dismissal Doctrine to the Growth of Employment Outsourcing', Journal of Labor Economics 21(1).",
+          "supports": "Documents that raising the cost or liability of direct employment induces measurable substitution toward outsourced and intermediated arrangements."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists may argue that fixed compliance costs are modest relative to the welfare gains from extending injury cover and minimum-wage protection to precarious workers, and that formalization has offsetting productivity benefits. The regulatory-economics concern is narrower: the compliance-cost structure is poorly matched to the transaction structure of the sector, not that protection is unwarranted.",
+      "direction": "The provision does too much for short-duration engagements: it imposes the full compliance apparatus without a de minimis threshold or a lighter regime scaled to engagement length."
+    },
+    {
+      "provision_anchor": "Absence of definition or scoping of 'performers in the performance of advertising, artistic and cultural activities', Notice R. 7020 p.1",
+      "provision": "The category of persons reclassified as employees is described only as performers in advertising, artistic and cultural activities, with no definition of who counts as a performer, what constitutes a covered activity, or which contracting party bears the employer obligations. Coverage boundaries are left to subsequent interpretation and enforcement.",
+      "method": "strategic",
+      "claim": "An undefined coverage boundary invites strategic recharacterization of roles and contracting structures to fall just outside the deemed category, eroding the rule's effective scope.",
+      "mechanism": "When a rule's applicability turns on an undefined term, regulated parties structure transactions around the ambiguity, relabelling performers as crew, consultants, or licensors of image rights to exit the deemed class. The enforcing agency must then litigate scope case by case, reintroducing the very discretion and unpredictability the deeming rule was meant to eliminate. The gap between nominal and effective coverage widens with the value of avoidance.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Some economists and legal scholars hold that leaving definition to adjudication allows adaptive, fact-sensitive application that a rigid statutory definition cannot achieve, and that anti-avoidance jurisprudence eventually closes gaps. The competing view accepts avoidance as a transitional cost outweighed by flexibility.",
+      "direction": "The provision does too little definitional work: it specifies the legal consequence but not the class it applies to, leaving the operative boundary and the identity of the liable party unspecified."
+    },
+    {
+      "provision_anchor": "Deeming grounded on 'representations received following Government Notice No. 42900 of 4 December 2019' and 'widespread evidence and stakeholder representations', Notice R. 7020 p.2",
+      "provision": "The reclassification is justified by reference to stakeholder representations and general evidence that performers often work under employment-like conditions, without any published quantification of how many performers this describes or of the distribution of engagement types in the sector. The evidentiary basis for a sector-wide rule rests on submitted representations.",
+      "method": "identification",
+      "claim": "A sector-wide rule justified by aggregated stakeholder representations lacks the causal and distributional evidence needed to establish that employment-like conditions are typical rather than confined to a subset, weakening the basis for uniform coverage.",
+      "mechanism": "Stakeholder representation processes are subject to selection: the parties most motivated to submit are those with the strongest grievance, so representations can overstate the prevalence of dependent relationships across the whole sector. Without a representative measure of the distribution of engagement types, a rule calibrated to the represented cases will be miscalibrated for the unrepresented majority. The regulatory-design concern is that consultation-based evidence is a weak identification strategy for a decision that binds an entire sector.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Public-administration and labour scholars argue that vulnerable, atomized workers rarely appear in formal consultation and that regulators must act on qualitative and representational evidence rather than await datasets that will never be collected. On this view the evidentiary standard demanded here would paralyze protective regulation.",
+      "direction": "The provision does too little to establish prevalence: it asserts that employment-like conditions are common without publishing the distributional evidence that would justify uniform rather than targeted coverage."
+    }
+  ]
+}

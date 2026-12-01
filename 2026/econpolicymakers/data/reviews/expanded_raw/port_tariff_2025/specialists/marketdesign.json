@@ -1,0 +1,69 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.1, pp. 12-14: choice of rate-of-return over price cap; Table 1 (WEGO losses 2021/22 to 2025/26); §5.10 WEGO formula, p. 42",
+      "provision": "The regulator will continue to set port tariffs by allowing the port authority to recover its reported costs plus a return on its asset base, and will retain an efficiency-adjustment mechanism that has recorded worsening measured efficiency losses each year rather than gains.",
+      "method": "incentives",
+      "claim": "Rate-of-return regulation with full cost pass-through and claw-back of over-recovery leaves the regulated monopoly with weak high-powered incentives to reduce cost, and the record of the bolt-on efficiency mechanism shows it has not substituted for those missing incentives.",
+      "mechanism": "Under cost-plus regulation the firm retains none of the gains from lowering cost because over-recovery is clawed back, so the marginal return to efficiency effort is near zero and the firm may prefer expansion of the rate base (the Averch-Johnson effect). The efficiency mechanism intended to offset this caps its own effect at a small share of return on equity and has produced growing measured losses, indicating the penalty is too weak or too poorly measured to close the incentive gap. The document itself concedes little responsiveness has been observed.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5).",
+          "supports": "Establishes that rate-of-return regulation distorts input choice toward over-capitalisation and blunts cost-minimisation incentives."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Formalises the trade-off between low-powered cost-plus schemes and high-powered price caps under asymmetric information about the firm's cost."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "The document argues, and some regulatory economists would agree, that in a post-state-capture environment intensive line-by-line cost oversight has independent value in deterring misappropriation, and that a low beta plus claw-back reduces the firm's revenue risk, which may matter more than efficiency incentives while the firm's governance is being reformed. The counter-view is that these audit benefits could be retained under a hybrid or price-cap scheme without preserving the full cost-plus distortion.",
+      "direction": "Does too little to create high-powered cost-reduction incentives; the efficiency mechanism's incentive cap of 7.5-10 percent of return on equity is too small relative to the measured losses it is meant to correct."
+    },
+    {
+      "provision_anchor": "§5.6 Taxation Expense, pp. 37-38: standards for applying corporate vs equitable tax rate; requirement of 'detailed and credible plan for incorporation' and 'concurrence from the Department of Transport and National Treasury'",
+      "provision": "The port authority may only have the higher corporate tax rate built into its allowed revenue if it presents a credible incorporation plan for the tariff period and documented concurrence from named government departments; otherwise a lower group-based tax rate applies, and if incorporation is claimed but does not occur the higher allowance is later reversed via claw-back.",
+      "method": "strategic",
+      "claim": "Making the allowed tax rate contingent on the authority's own claims about a future corporatisation date that it partly controls creates a signalling and gaming problem, because the party that benefits from the higher allowance is the party asserting the event will occur.",
+      "mechanism": "The authority has private information about, and some influence over, the timing of its own incorporation, while the higher tax allowance raises the revenue it may collect. This is a classic asymmetric-information setting in which the informed party has an incentive to overstate the likelihood of the triggering event. The claw-back with equitable-rate correction is the designed remedy, but because it repays users only in a later period without a time-value penalty on the over-collection, the authority can still profit from optimistic signalling and delayed reversal.",
+      "evidence": [
+        {
+          "citation": "Spence, M. (1973), 'Job Market Signaling', Quarterly Journal of Economics 87(3).",
+          "supports": "Establishes conditions under which an informed party sends signals about an unobserved state; costless or weakly-penalised signals are uninformative."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or fiscal economist might argue the required published concurrence from Treasury and Transport, plus published deviation letters, makes the signal costly enough and observable enough to be credible, and that the equitable rate is the conservative default so users are protected on the downside. The competing view within information economics is that concurrence from related state entities is a weak commitment device when all parties share an interest in a favourable price path.",
+      "direction": "Does too little to make the incorporation signal costly to the authority; the claw-back lacks an interest or penalty component that would deter optimistic over-claiming of the corporate-rate trigger."
+    },
+    {
+      "provision_anchor": "§5.1.4 RAB Depreciation, p. 26: 'the methodology is not prescriptive on the lifespan of assets in the Authority's Regulatory Asset Base thus granting the Authority the autonomy to determine the lifespan of capitalised assets'; §5.1.2(a) five-year threshold and TOC treatment",
+      "provision": "The regulated port authority is permitted to set the assumed useful lives of its own capitalised assets, which determine the depreciation and return recovered through tariffs, with the methodology imposing no prescribed asset-life schedule.",
+      "method": "mechanism",
+      "claim": "Delegating determination of asset lives to the regulated firm hands a party with private information and a financial interest control over a parameter that directly inflates or shapes its allowed revenue, a textbook regulatory information-asymmetry failure.",
+      "mechanism": "Useful life directly drives annual depreciation and the profile of return on the trended asset base; the firm knows its true asset condition and the regulator does not. Because longer or strategically chosen lives can smooth or raise recovery, and the regulator cannot cheaply verify the true engineering life, the firm can select parameters that maximise recovered revenue subject to the constraints elsewhere. The RAB criteria explicitly list minimising regulatory information asymmetry as a design goal, yet this delegation moves in the opposite direction.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Shows that regulated firms exploit private information about cost and technology parameters, and that regulators must design mechanisms to constrain such parameters rather than delegate them."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An engineering-informed or accounting-oriented reviewer would argue the firm holds the only reliable information on true asset condition, so firm-determined lives are more accurate than a generic prescribed schedule, and that the claw-back and prudency tests discipline abuse. The information-economics counter is that accuracy and incentive-compatibility differ: the firm's private information is useful only if the mechanism removes its incentive to shade the estimate.",
+      "direction": "Does too little to constrain a revenue-relevant parameter; the absence of any prescribed asset-life bands or independent verification requirement leaves too much discretion with the informed, interested party."
+    },
+    {
+      "provision_anchor": "§5.1.1(d), pp. 20-21: discretionary reduction of the historical-cost RAB adjustment where the NPA Board 'requests a deviation ... in order to ensure the good credit ratings of the Authority', supplying its own credit metric calculations",
+      "provision": "The port authority's board may request that a scheduled reduction in its regulated asset base be softened by submitting its own credit-metric calculations arguing the reduction would threaten its credit rating, and the regulator retains discretion to grant the deviation.",
+      "method": "strategic",
+      "claim": "Allowing the regulated firm to trigger a favourable asset-base deviation by submitting its own credit-rating case invites strategic use of self-generated, hard-to-verify metrics to preserve a higher rate base.",
+      "mechanism": "The board benefits from a larger asset base because return is earned on it, and it controls the credit-metric calculations it submits. Since the regulator cannot cheaply audit the counterfactual rating impact and the firm chooses the modelling assumptions, the firm can present a case that supports its preferred outcome. Publication of the deviation letter provides transparency but not verification, so the asymmetry between the firm's private modelling and the regulator's ability to check it remains.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A financial or macro-stability reviewer would argue that protecting the credit rating of an entity about to be corporatised has genuine value, since a rating downgrade raises the cost of debt that ultimately flows back into tariffs, so responsiveness to credible credit concerns is efficient. The information-economics concern is not with the goal but with letting the interested party supply the evidence that triggers relief.",
+      "direction": "Does too little to insulate the discretionary asset-base relief from firm-supplied evidence; an independent credit assessment requirement is absent."
+    }
+  ]
+}

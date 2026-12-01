@@ -1,0 +1,85 @@
+{
+  "policy_id": "procurement_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14(1)-(4), pp. 19-20; Regulation 21(2)(d), p. 25; Regulation 13(1)(c), p. 19: direct procurement and competitive negotiation permitted on national security, sole supplier, emergency grounds, with approval by the accounting officer and website publication within 7 days.",
+      "provision": "A procuring institution may bypass competitive bidding and buy directly from a single supplier on grounds such as emergency, national security, sole-supplier conditions, or when changing suppliers is impractical or costly, provided the accounting officer approves, records reasons, and publishes the award within seven days.",
+      "method": "strategic",
+      "claim": "The breadth and self-certified nature of the exceptions to competition create discretionary channels that officials and connected suppliers can invoke strategically to avoid open tendering.",
+      "mechanism": "Non-competitive methods concentrate discretion in the accounting officer and rely on ex-post reason-recording rather than ex-ante external authorisation. Because the qualifying conditions (impractical or costly to switch, emergency that cannot be accommodated by other methods) are broadly worded and self-assessed, they lower the cost of routing high-value contracts outside price competition. Rent-seeking suppliers and captured officials respond to the availability of a low-scrutiny channel by reclassifying procurements into it, so the exception migrates from the margin to routine use.",
+      "evidence": [
+        {
+          "citation": "Bandiera, Prat and Valletti (2009), 'Active and Passive Waste in Government Spending: Evidence from a Policy Experiment', American Economic Review 99(4): 1278-1308.",
+          "supports": "Documents that a large share of excess procurement cost arises through discretionary channels and weak monitoring rather than price differences alone, showing how discretionary procurement modes raise cost."
+        },
+        {
+          "citation": "Coviello, Guglielmo and Spagnolo (2018), 'The Effect of Discretion on Procurement Performance', Management Science 64(2): 715-738.",
+          "supports": "Finds that greater buyer discretion in awarding contracts is associated with worse outcomes and favouritism toward incumbent and connected suppliers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Procurement design economists who emphasise flexibility argue that rigid rules force inefficient outcomes when specifications are genuinely incomplete or urgent, and that discretion in the hands of accountable officials improves value for money. On this view the concern overstates capture risk and understates the cost of forcing complex or urgent purchases through slow open tenders; the competing position is that ex-post publication plus audit is a proportionate safeguard.",
+      "direction": "The provision does too little to constrain entry into non-competitive channels: it relies on self-certification and ex-post disclosure rather than prior independent authorisation or quantitative caps on the share of spend awarded non-competitively."
+    },
+    {
+      "provision_anchor": "Regulation 25(2)-(3), p. 27-28: total score out of 100 allocated among capability, functionality, preference and price, with 'A 70% minimum threshold applies in respect of each of the evaluation criteria referred to in subregulation (2)(a) to (c).' Annexure 1, pp. 88-89, minimum thresholds of 70% on functionality, sections 21-23 measures, and capability.",
+      "provision": "In evaluating bids, an institution assigns weights across capability, functionality, preference and price out of 100 points, and a bidder must reach a minimum of 70 percent on each of the capability, functionality and preference criteria or be treated as non-responsive and disqualified regardless of total score.",
+      "method": "incentives",
+      "claim": "Stacking multiple independent 70 percent pass thresholds on non-price criteria mechanically narrows the eligible bidder pool and can exclude low-price responsive bidders, weakening price competition.",
+      "mechanism": "Each independent minimum threshold acts as a conjunctive filter: a bidder must clear every gate simultaneously, so the probability of any given bidder surviving falls multiplicatively as the number of gates rises. Setting the gates at 70 percent on capability, functionality and preference disqualifies otherwise competitive suppliers before price is even considered, reducing the number of price-competing bids and raising expected award prices. Bidders respond by investing in threshold-clearing paperwork and formal credentials rather than in the lowest-cost technical solution.",
+      "evidence": [
+        {
+          "citation": "Decarolis (2014), 'Awarding Price, Contract Performance, and Bids Screening: Evidence from Procurement Auctions', American Economic Journal: Applied Economics 6(1): 108-132.",
+          "supports": "Shows that scoring and screening rules materially change which bidders win and the price and performance outcomes of procurement, establishing that evaluation design affects competitive intensity and cost."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists focused on quality assurance and transformation objectives would argue that minimum thresholds are precisely the mechanism to prevent a race to the bottom on quality and to embed developmental goals that price-only scoring ignores; they would treat the reduced pool as the intended screening of unqualified suppliers rather than a distortion. The disagreement turns on whether the excluded bidders are genuinely unqualified or merely lower-cost.",
+      "direction": "The provision does too much screening by imposing multiple simultaneous high pass marks on non-price criteria, which over-filters the bidder pool relative to a design that weights criteria continuously or applies a single overall threshold."
+    },
+    {
+      "provision_anchor": "Regulation 5(2)-(4), pp. 11-12: 'A prospective supplier must self-register on the prospective supplier database ... before it can submit a bid'; procuring institution must verify submitted information against available data sources for each bid. Regulation 27(2), p. 29: shortlisted bidders subject to mandatory security vetting including criminal, ownership, financial and regulatory checks.",
+      "provision": "A supplier may not submit any bid unless it has first self-registered on a central database with identity, ownership, beneficial-owner, banking and accreditation details, which the institution must verify for each bid, and shortlisted bidders must additionally pass mandatory vetting covering criminal, beneficial-ownership, financial and regulatory checks.",
+      "method": "opportunity",
+      "claim": "Mandatory pre-registration plus per-bid verification plus mandatory vetting imposes fixed compliance costs that fall disproportionately on small and new suppliers and deter marginal entrants.",
+      "mechanism": "Compliance requirements of this kind are largely fixed per bidder and per bid rather than proportional to contract size, so they represent a larger share of the expected margin for small and low-value bidders. Facing a fixed cost to register, maintain data, and undergo vetting, marginal suppliers rationally decline to bid on smaller contracts, shrinking the effective supplier base. This runs counter to the policy's own stated objective of not limiting new entrants and emerging suppliers, and reduces competition on exactly the low-value contracts the set-aside regime targets at small firms.",
+      "evidence": [
+        {
+          "citation": "OECD (2018), 'SMEs in Public Procurement: Practices and Strategies for Shared Benefits', OECD Public Governance Reviews.",
+          "supports": "Documents that administrative burden, registration and qualification requirements are a leading barrier to SME participation in public procurement and depress the number of SME bids."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with corruption and beneficial-ownership transparency would argue these requirements are necessary to screen out shell companies and excluded persons, and that the integrity gains outweigh the entry deterrence; the competing view is that lighter, tiered verification for low-value contracts would sacrifice too much screening. The tension is between compliance-cost minimisation and integrity screening.",
+      "direction": "The provision does too much by applying uniform registration and per-bid verification obligations regardless of contract value, rather than scaling verification intensity to contract size or risk."
+    },
+    {
+      "provision_anchor": "Regulation 71, pp. 68-69 (interventions); Regulations 74, 55, 62, 66, 73(6), 78, 86-88: repeated obligations to submit reports to the Public Procurement Office 'in the manner, form and period required by that Office' and to publish reports on official websites within fixed periods.",
+      "provision": "Institutions must submit numerous reports to a central oversight office in a manner, form and period the office itself determines, publish awards, contracts, variations, gateway reviews, complaint outcomes and non-compliance reports on their websites within fixed short windows, and respond to identified breaches within set timeframes.",
+      "method": "mechanism",
+      "claim": "The cumulative reporting, verification and publication mandate concentrates a large administrative load and open-ended discretion over reporting formats in a single office, creating implementation and capacity bottlenecks that can render the obligations nominal.",
+      "mechanism": "Effective oversight requires that the central office can process, verify and act on the volume of reports the regulations generate; if the reporting flow exceeds its capacity, the mandates become box-ticking rather than binding constraints. Because the office unilaterally sets the manner, form and period of reporting, procuring institutions face uncertainty and repeated re-tooling costs, and the marginal report yields little enforcement because review capacity is the binding constraint. The design therefore risks the appearance of transparency without the enforcement that gives disclosure its disciplining value.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Transparency and anti-corruption economists would argue that mandatory publication has independent value because civil society, media and competitors monitor the disclosed data even if the central office cannot, so the enforcement bottleneck is partly circumvented by decentralised scrutiny. On that view the design does not over-centralise but rather crowds in external monitoring; the competing concern is that data quality and completeness still depend on the under-resourced office.",
+      "direction": "The provision does too much centralised reporting relative to demonstrated review capacity and does too little to fix stable, predictable reporting standards, leaving format discretion open-ended and enforcement capacity unaddressed."
+    },
+    {
+      "provision_anchor": "Regulation 29(3)-(4), p. 31: variation of contract scope may not exceed 15%/10%/20% of original value for stated categories, but 'An accounting officer or accounting authority may approve a variation ... in excess of the thresholds ... if there are good grounds for doing so.'",
+      "provision": "Changes to the scope of an awarded contract are capped at fixed percentages of the original contract value depending on the category of goods or services, but the accounting officer may approve variations above those caps whenever there are good grounds to do so.",
+      "method": "strategic",
+      "claim": "A numerical variation cap that can be exceeded on unspecified 'good grounds' invites strategic underbidding followed by post-award scope expansion, undermining the discipline of the original competitive award.",
+      "mechanism": "If the cap can be waived on discretionary grounds, bidders anticipate that a low initial bid can be renegotiated upward after award, so the binding constraint on final cost is the post-award variation decision rather than the competitive tender. This weakens the incentive to bid true cost and rewards firms skilled at post-award renegotiation, shifting rents from the state to incumbents. The discretionary override converts a hard rule into a soft one whose bite depends entirely on the accounting officer's willingness to invoke 'good grounds'.",
+      "evidence": [
+        {
+          "citation": "Bajari, Houghton and Tadelis (2014), 'Bidding for Incomplete Contracts: An Empirical Analysis of Adaptation Costs', American Economic Review 104(4): 1288-1319.",
+          "supports": "Shows that bidders anticipate post-award adaptation and change orders and price accordingly, so renegotiation and scope changes systematically affect bidding behaviour and realised cost."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Contract-theory economists emphasising incomplete contracts would argue that some discretionary variation authority is efficient because genuine unforeseen contingencies arise in complex and infrastructure work, and a rigid cap would force costly re-tendering; on that view the override is a necessary safety valve rather than a loophole. The disagreement is about how often 'good grounds' reflect genuine contingency versus strategic exploitation.",
+      "direction": "The provision does too little to constrain discretion above the caps by leaving 'good grounds' undefined and unaccompanied by an external approval or an aggregate limit on cumulative variations."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "policy_id": "ndc_2025",
+  "subfield": "macrofiscal",
+  "flags": [
+    {
+      "provision_anchor": "Section 8c, page 39-40: \"An estimated USD 344 billion will be required by 2030 to support both the full implementation of the just energy transition and to bridge the gap between the country's adaptation needs and costs.\" Read with Section 6, page 23: access goal of \"USD 8 billion, R120 billion\" annually by 2030.",
+      "provision": "The government sets an implementation cost of approximately USD 344 billion by 2030 for the energy transition and adaptation, while stating an international climate-finance access goal of only USD 8 billion per year by 2030. The remaining financing burden falls to domestic public resources, private mobilisation, or is left unspecified.",
+      "method": "fiscal",
+      "claim": "The financing plan pairs a very large stated cost with a comparatively small and contingent external-finance target, leaving an implicit residual that will likely fall on the domestic fiscus and raise debt-sustainability risk.",
+      "mechanism": "If international finance reaches only the stated USD 8 billion per year (roughly USD 40 billion over five years) against a USD 344 billion need, the gap must be met from domestic borrowing, reallocated expenditure, or forgone investment. In a fiscally constrained economy with elevated debt-to-GDP and a high sovereign risk premium, additional public borrowing to close a gap of this magnitude raises the interest bill and can crowd out other spending. Because the external target is explicitly conditional on developed-country mobilisation, the plan embeds a contingent liability that materialises domestically if the condition is not met.",
+      "evidence": [
+        {
+          "citation": "International Monetary Fund, South Africa 2023 Article IV Consultation Staff Report (IMF Country Report No. 23/194, 2023).",
+          "supports": "Documents South Africa's rising public debt trajectory, elevated interest costs, and limited fiscal space, establishing that large unfunded commitments raise sustainability risk."
+        },
+        {
+          "citation": "National Treasury of South Africa, Budget Review 2024, Chapter on fiscal policy and debt.",
+          "supports": "Reports gross debt approaching and exceeding 70 percent of GDP and debt-service costs as one of the fastest-growing expenditure items, constraining capacity to absorb new obligations."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development-finance economists may argue that the cost figure is a needs estimate rather than a committed public liability, so no domestic borrowing is triggered unless projects are funded, and that much of the transition capital is private and blended rather than sovereign. A monetary economist might add that concessional and grant finance carries no debt cost. The counter-view is that historical disbursement has been dominated by loans, so the fiscal-risk framing remains relevant.",
+      "direction": "The provision does too little to reconcile a large stated cost with a small assured finance source, leaving the residual financing arrangement and its fiscal incidence undefined."
+    },
+    {
+      "provision_anchor": "Section 8c, page 39: \"the country received a total of USD 827.68 million in international financial support during the period 2021-2022 ... Of this amount, approximately 80% was provided in the form of loans\". Read with Section 5c, page 21: \"the cost of capital for these investments must be reduced to avoid unsustainable debt levels\".",
+      "provision": "Reported international climate support has been delivered predominantly as loans (approximately 80 percent) rather than grants, while the strategy itself acknowledges that the cost of capital for transition investment must fall to avoid unsustainable debt levels.",
+      "method": "fiscal",
+      "claim": "Relying on loan-based climate finance to fund the transition adds to the external and public debt stock and interest burden, working against the document's own stated debt-sustainability objective.",
+      "mechanism": "Loan-financed climate spending increases gross debt and future debt-service obligations, particularly where borrowing is in foreign currency and exposes the fiscus to exchange-rate risk. If the returns to adaptation and transition investment accrue slowly or are non-monetary, debt-service can outpace realised fiscal benefit, tightening the sustainability constraint. The strategy recognises this tension but does not specify a grant-versus-loan mix that would keep the debt path stable.",
+      "evidence": [
+        {
+          "citation": "South Africa First Biennial Transparency Report to the UNFCCC (2024), section on support received.",
+          "supports": "Records the loan-heavy composition of received climate finance cited in the policy, confirming the debt-accumulating channel."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Climate-finance specialists may contend that concessional loans at below-market rates carry a grant-equivalent element and that productive investment raises future GDP and thus repayment capacity, so debt ratios need not worsen. The competing view holds that if project returns are uncertain or long-dated, the near-term rise in debt-service is real regardless of concessionality.",
+      "direction": "The provision does too little to set a target composition of finance, allowing debt-creating instruments to dominate despite a stated aim of limiting debt."
+    },
+    {
+      "provision_anchor": "Section 6, page 23: \"For each US dollar raised in public climate finance, 3 to 10 additional US dollars are raised from private sources\" and access goal to \"mobilise a far greater amount on this basis\".",
+      "provision": "The financing strategy assumes that each unit of public climate finance mobilises between three and ten additional units from private sources, and the overall mobilisation target is built on this leverage assumption.",
+      "method": "identification",
+      "claim": "The three-to-ten leverage ratio is presented as a planning parameter without conditions or evidence quality, and mobilisation ratios of this size are not robustly established, so the total finance projection may be substantially overstated.",
+      "mechanism": "Mobilisation ratios depend heavily on sector, instrument, country risk, and whether private capital is genuinely additional rather than displacing what would have occurred anyway. Empirical studies of blended finance find average private mobilisation per public dollar well below the upper end of this range, and often below one for the least-developed contexts. Embedding an optimistic ratio in a plan means the assured public component understates the true public effort required, biasing the fiscal gap downward.",
+      "evidence": [
+        {
+          "citation": "OECD (2020), Amounts Mobilised from the Private Sector by Development Finance Interventions, OECD Publishing.",
+          "supports": "Estimates average private-finance mobilisation ratios per public dollar that are typically below one to around two, well under the upper bound assumed in the policy, and lower in higher-risk settings."
+        },
+        {
+          "citation": "Convergence, State of Blended Finance (annual reports, 2021-2023).",
+          "supports": "Documents realised leverage ratios in blended climate finance that vary widely and are frequently at the low end, particularly in Sub-Saharan Africa."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Practitioners in project finance may argue that specific instruments such as guarantees and first-loss facilities can achieve high leverage in renewable-energy projects with predictable cash flows, so the upper range is attainable in the electricity sector. The competing view is that economy-wide averages, especially including adaptation where cash flows are weak, are far lower, making a blanket ratio unreliable for aggregate planning.",
+      "direction": "The provision does too much by adopting an optimistic leverage assumption, understating the public financing effort and overstating expected private inflows."
+    },
+    {
+      "provision_anchor": "Section 5c, pages 20-21: mitigation target of \"350-420 Mt CO2 eq in 2030\" and \"320-380 Mt CO2 eq in 2035\", with achievement of the lower range stated to depend on international support (page 22: \"The extent to which South Africa can achieve these mitigation targets, and particularly the lower range, relates to support that developed countries continue to provide\").",
+      "provision": "Emissions targets are set as ranges for 2030 and 2035, with the more stringent lower bound made explicitly conditional on continued international financial support from developed countries.",
+      "method": "strategic",
+      "claim": "Conditioning the ambitious end of the target on external finance creates a strategic dependency in which the domestic fiscal and mitigation outcome is determined by another party's discretionary transfers, weakening the credibility and planning value of the target.",
+      "mechanism": "When a policy outcome is contingent on discretionary external transfers, domestic actors face uncertainty about which trajectory will bind, delaying private investment decisions in low-carbon capacity that depend on a clear price and quantity path. The conditionality also gives the government a partial fiscal hedge but transfers planning risk onto firms and provinces that must implement adaptation and transition measures. In general equilibrium, an unresolved target range affects the cost of capital for transition projects because investors price in the risk that support does not arrive and the softer target prevails.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Equity-oriented and development economists may argue that conditionality is legitimate under the common-but-differentiated-responsibilities principle and correctly assigns the marginal abatement cost to those with historical responsibility and greater capacity. A fiscal economist's competing concern is that, whatever the ethical merits, conditionality reduces the target's usefulness as a domestic planning and investment anchor.",
+      "direction": "The provision does too little to specify what the domestic fiscus will fund unconditionally, leaving the binding trajectory and its investment signal indeterminate."
+    }
+  ]
+}

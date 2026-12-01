@@ -1,0 +1,49 @@
+{
+  "policy_id": "chrome_export_2025",
+  "subfield": "environ",
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 2: 'the Commission will establish a permit processing system for chrome ore ... exporters will be required to apply to the Commission for an export permit.' Read with s6(1)(d) of Act 71 of 2002 (quoted p.2): export 'except under the authority of and in accordance with the conditions stated in a permit issued by the Commission'.",
+      "provision": "Anyone wishing to export raw chrome ore must first obtain a permit from a state commission, which will set conditions on such exports. The stated aim is to keep more ore in the country for domestic processing.",
+      "method": "incentives",
+      "claim": "By restricting exports of raw ore, the measure functions as an implicit tax on ore producers that transfers rents to domestic smelters, and the wedge between the world price and the depressed domestic price is the effective harm imposed on the upstream extraction sector.",
+      "mechanism": "An export restriction on an intermediate input lowers the domestic price of that input below the world price by cutting off the outside sales option, creating a wedge that operates like a negative price shock to miners and a subsidy to downstream ferrochrome producers. This changes incentives at the extraction margin: some ore that would be profitable to mine at the world price becomes unprofitable at the suppressed domestic price, reducing output and employment upstream even as it protects downstream processors. Because the transfer is a pure redistribution of resource rents rather than a correction of an externality, it generates deadweight loss equal to the value of mutually beneficial export trades foregone.",
+      "evidence": [
+        {
+          "citation": "OECD (2010, 2014), 'The Economic Impact of Export Restrictions on Raw Materials', OECD Trade Policy Studies.",
+          "supports": "Empirically documents that export restrictions on raw materials depress domestic input prices, transfer rents to downstream processors, reduce upstream output, and generate net welfare losses across producing economies."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Industrial-policy and development economists would argue that the price wedge is the intended instrument for capturing beneficiation externalities and learning-by-doing spillovers in the domestic value chain, and that dynamic gains can exceed the static allocative loss. The counter-view from resource economics is that such infant-industry gains are rarely realised and the input subsidy is typically capitalised as rent by incumbent smelters rather than reinvested.",
+      "direction": "The measure does too much price suppression on the upstream extraction sector: it imposes an uncompensated implicit levy on ore producers to subsidise processors, without any pricing of an actual externality."
+    },
+    {
+      "provision_anchor": "Section 3, page 2: 'Assuming that a permit application is properly completed, and that any other requirements have been duly met, the Commission will issue an applicant with an export permit.' No allocation rule, volume cap, pricing, or transferability specified.",
+      "provision": "The commission will issue export permits to applicants who complete the application and meet unspecified requirements, but the notice sets no quantitative cap, no price or fee for a permit, and no rule for whether permits may be transferred or traded between firms.",
+      "method": "mechanism",
+      "claim": "Because the permit regime specifies neither a binding quantity, a permit price, nor tradability, it cannot achieve cost-effective allocation of the constrained export volume and invites rent-seeking rather than efficient rationing.",
+      "mechanism": "A well-designed quantity instrument allocates a scarce right either by auction or by a tradable permit market so that the right flows to its highest-value user and the scarcity rent is either revealed or captured publicly. A discretionary, case-by-case administrative issuance with no cap and no price gives the regulator no mechanism to equalise the marginal value of exports across applicants, so allocation depends on administrative judgement rather than willingness to pay. This design invites lobbying and creates uncertainty over who receives permits, dissipating the very resource rent the policy purports to manage.",
+      "evidence": [
+        {
+          "citation": "Weitzman, M. L. (1974), 'Prices vs. Quantities', Review of Economic Studies 41(4).",
+          "supports": "Establishes the framework for choosing and designing quantity versus price instruments; a quantity instrument without a defined cap or tradability cannot deliver cost-effective allocation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists would note this is only an enabling notice and that allocation rules, caps, and possible fees may be specified in subsequent regulations, so judging design completeness now is premature. The counter-view is that the absence of any allocation principle even in outline is itself an economically material design gap that shapes stakeholder expectations and investment during the comment period.",
+      "direction": "The measure does too little on mechanism design: it establishes a rationing power without specifying the allocation rule, pricing, or transferability needed to make the restriction cost-effective."
+    },
+    {
+      "provision_anchor": "Section 2, page 1: decline 'attributed to a combination of binding constraints, including rising electricity costs, global market pressures and the unregulated export of raw chrome ore.' Section 1: intervention 'aimed at reviving South Africa's Chrome industry'.",
+      "provision": "The intervention treats unregulated raw-ore export as one of the binding constraints causing decline of the domestic chrome value chain, alongside electricity costs and global market conditions, and selects export control as a remedy.",
+      "method": "identification",
+      "claim": "The notice asserts that raw-ore export is a cause of value-chain decline without evidence isolating it from electricity costs and global demand, so the export control may target a symptom rather than the binding constraint it names.",
+      "mechanism": "The stated diagnosis lists three co-occurring pressures but provides no analysis attributing the decline to any one of them. If the binding constraint is electricity cost or global ferrochrome demand, restricting ore exports will not restore smelter competitiveness and will impose upstream losses without achieving the downstream objective. Causal misattribution leads to an instrument matched to the wrong constraint, so the abatement of the targeted 'harm' (raw export) yields little corrective benefit.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Industrial-policy analysts may hold that in a value chain with multiple simultaneous constraints, relieving any one lever still shifts margins toward domestic processing, so precise causal attribution is unnecessary for directional benefit. The environmental-economics counter is that without identifying the binding constraint, resources are spent correcting a channel that may not be the operative one, with real upstream costs.",
+      "direction": "The measure does too little to justify its choice of instrument: it commits to an export restriction without establishing that raw export, rather than the electricity or demand constraints it also names, is the operative cause."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 24(1)(a)-(d), pp. 24-26; 25(1)-(4), pp. 26-28; and 26(1)-(2), pp. 28-29. The National Treasury or an authorised person may attach, block and ultimately forfeit property associated with an actual or suspected contravention, including transformed property and property held by another person.",
+      "provision": "The National Treasury or an authorised person may attach property, block accounts and prohibit dealings when there are reasonable grounds to suspect that assets are connected to a contravention. The powers extend to transformed property, benefits derived from suspected conduct and, in some circumstances, other property of persons suspected of involvement.",
+      "method": "incentives",
+      "claim": "Asset-control powers triggered by suspicion and extending beyond the directly implicated asset may deter lawful transactions and financing more strongly than is necessary to induce compliance.",
+      "mechanism": "A firm exposed to a low-probability but high-cost account freeze may avoid transactions that are lawful but difficult to document or classify, especially when working capital depends on continuous access to bank accounts. Banks and other counterparties will also price the risk of attachment into credit, collateral and onboarding decisions. Because judicial review occurs after the administrative action, eventual reversal may not repair liquidity losses, interrupted production or reputational damage.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that rapid attachment on reasonable suspicion is necessary because capital and crypto assets can be transferred or concealed before an adjudication is completed. They may also regard administrative-law review, notice before forfeiture and return deadlines as sufficient safeguards against systematic overreach.",
+      "direction": "The provisions permit too broad a range of assets and counterparties to be immobilised on suspicion, with too little ex ante calibration to the value at risk or the expected harm from delay."
+    },
+    {
+      "provision_anchor": "Regulation 23(1)-(4), pp. 23-24, read with regulations 2-17. The National Treasury or an authorised person may grant or withdraw exemptions, grant permissions retrospectively, and impose conditions that it determines; no decision criteria or processing periods are specified.",
+      "provision": "The National Treasury or an authorised person may exempt classes or individual persons from transaction restrictions, withdraw exemptions, grant permissions for particular or broader categories of transactions, and attach conditions. Individual permissions must be written, but the regulations prescribe neither substantive decision criteria nor processing deadlines.",
+      "method": "strategic",
+      "claim": "Open-ended permission and exemption powers create regulatory uncertainty and opportunities for unequal access, influence-seeking and selective treatment among otherwise comparable transactions.",
+      "mechanism": "When approval criteria and response times are unspecified, regulated parties cannot reliably price whether or when a transaction will proceed. Firms with greater legal expertise, established regulatory relationships or capacity to wait can obtain an advantage over smaller or newer rivals. The ability to withdraw exemptions and impose transaction-specific conditions also shifts resources from productive activity toward securing and preserving favourable administrative treatment.",
+      "evidence": [
+        {
+          "citation": "Laffont, Jean-Jacques, and Jean Tirole. 1991. “The Politics of Government Decision-Making: A Theory of Regulatory Capture.” Quarterly Journal of Economics 106(4): 1089-1127.",
+          "supports": "The model shows how information asymmetry, interest-group organisation and discretionary regulatory decisions can produce capture and departures from welfare-maximising regulation."
+        },
+        {
+          "citation": "Gulen, Huseyin, and Mihai Ion. 2016. “Policy Uncertainty and Corporate Investment.” Review of Financial Studies 29(3): 523-564.",
+          "supports": "The study documents a negative relationship between policy uncertainty and corporate investment, supporting the mechanism through which unpredictable permissions and conditions can delay investment."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Macroeconomic and financial-stability specialists may favour broad discretion because capital-flow risks can change faster than detailed rules can be amended. They may contend that published class permissions, written individual decisions and administrative-law review preserve flexibility while limiting arbitrary treatment.",
+      "direction": "The regulations confer too much case-specific discretion without stating decision criteria, service standards, expiry rules or a structured basis for differentiating between applicants."
+    },
+    {
+      "provision_anchor": "Regulations 2(1)-(4), pp. 5-6, and 3(1)-(4), pp. 6-7. Transactions above determined thresholds must pass through authorised dealers or authorised crypto asset service providers, whose permitted activities and conditions are determined through their appointments and Treasury directions.",
+      "provision": "Transactions in foreign currency, gold or crypto assets above a threshold generally must be conducted through an authorised intermediary or receive official permission. Authorised intermediaries may perform only expressly approved activities and must collect the information and documents required to establish compliance.",
+      "method": "mechanism",
+      "claim": "Making a limited class of authorised intermediaries the compulsory gateway for covered transactions may raise entry barriers, concentrate compliance capacity and pass regulatory costs to users.",
+      "mechanism": "Authorisation creates a valuable gateway position because users cannot readily substitute an unauthorised supplier for covered transactions. Fixed costs of approval, transaction screening and interpreting discretionary conditions favour large incumbents and can reduce competitive pressure on fees and service quality. For crypto assets, users able to transact through offshore or decentralised channels may instead leave the supervised market, weakening both competition and observability.",
+      "evidence": [
+        {
+          "citation": "Djankov, Simeon, Rafael La Porta, Florencio Lopez-de-Silanes, and Andrei Shleifer. 2002. “The Regulation of Entry.” Quarterly Journal of Economics 117(1): 1-37.",
+          "supports": "Cross-country evidence associates more burdensome official entry regulation with greater corruption and unofficial activity rather than consistently better public outcomes; the institutional setting differs from financial intermediation, so the support is indirect."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Financial-regulation specialists may argue that concentrated gateways produce economies of scale in customer verification, reporting and supervision, and that authorisation improves accountability. They may also contend that any increase in concentration is an acceptable cost of reducing evasion and illicit cross-border transfers.",
+      "direction": "The provisions impose too much reliance on compulsory authorised gateways without specifying transparent entry standards, interoperability requirements or constraints on intermediary-imposed documentation burdens."
+    },
+    {
+      "provision_anchor": "Regulation 31(1)-(2), p. 35, read with regulations 2(1), 3(1), 4(1), 7(1), 8(1)-(2), 12(4), 14(1)-(2) and 17(2). The Minister may determine threshold amounts later by Gazette notice, while numerous prohibitions and duties depend on those thresholds.",
+      "provision": "The Minister may determine transaction thresholds by later notice, and transactions not exceeding the applicable threshold may not be prohibited. Numerous licensing, declaration, compulsory-offer, reporting and approval obligations apply only when a transaction or aggregate value exceeds such a threshold.",
+      "method": "incentives",
+      "claim": "Undefined and readily adjustable thresholds make the scope and compliance cost of major obligations unpredictable and create incentives to restructure transactions around regulatory cut-offs.",
+      "mechanism": "Until the thresholds are published, firms cannot determine which transactions require approval, reporting or use of an authorised intermediary. Once set, a sharp threshold encourages splitting, delaying or reclassifying transactions when the private cost of doing so is less than the compliance burden. Different aggregation language across the regulations may further reward formal restructuring even when the underlying economic exposure is unchanged.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Macroeconomic specialists may argue that thresholds must remain adjustable because exchange rates, inflation, market depth and external vulnerability change over time. They may also expect anti-avoidance enforcement and transaction aggregation to limit artificial splitting without sacrificing policy responsiveness.",
+      "direction": "The regulations provide too little rule-based guidance for setting, indexing and aggregating thresholds, while allowing threshold changes to alter the regulated perimeter without a stated calibration framework."
+    },
+    {
+      "provision_anchor": "Regulation 21(1)-(4), pp. 22-23. Administrative sanctions include a financial amount determined by the National Treasury or authorised person, suspension or revocation, personnel disqualification and transaction restrictions; sanctions may be conditionally suspended or settled before formal institution.",
+      "provision": "The National Treasury or an authorised person may impose financial and non-financial sanctions on authorised intermediaries for breaching any regulatory provision or condition. The decision-maker determines monetary amounts and sanction periods and may negotiate settlement or suspend part of a sanction subject to conditions.",
+      "method": "incentives",
+      "claim": "Sanctions without stated ceilings or calibration criteria may produce over-compliance, inconsistent settlements and excessive withdrawal from transactions whose regulatory classification is uncertain.",
+      "mechanism": "An intermediary facing an unbounded financial sanction, licence loss or personnel disqualification will compare the full downside with the relatively small revenue from an individual transaction. It may therefore reject lawful but complex customers, demand documentation beyond what is socially useful or discontinue marginal services. Broad settlement and suspension discretion can also make expected penalties depend on bargaining capacity rather than consistently observable features of the breach.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement specialists may contend that sanctions must be flexible enough to match the scale of transactions and the gains from non-compliance, which can vary greatly. They may also view licence sanctions and negotiated settlements as necessary tools when fixed monetary penalties would be either trivial for large institutions or ruinous for small ones.",
+      "direction": "The provisions confer too much discretion over sanction size, duration and settlement, and specify too little about proportionality, aggravating factors, mitigating factors and treatment of comparable breaches."
+    },
+    {
+      "provision_anchor": "Regulation 20(1), pp. 21-22, and regulation 29(1)(a) and (d), pp. 30-31. Treasury may order any person to furnish any information at that person's disposal which it deems necessary, while non-compliance and negligent incorrect statements are offences.",
+      "provision": "The National Treasury or its authorised appointee may order any person to furnish information in any available form when the decision-maker considers it necessary for administering the regulations. Failure to comply, or negligently supplying an incorrect statement, can constitute a criminal offence.",
+      "method": "opportunity",
+      "claim": "An information power without relevance, materiality or proportionality limits may impose excessive retrieval and verification costs and encourage defensive overproduction of records.",
+      "mechanism": "The expected penalty for an incomplete or negligently incorrect response gives recipients an incentive to search, reconcile and preserve information beyond what is likely to affect an enforcement decision. These fixed compliance costs fall particularly heavily on smaller firms, trusts and occasional cross-border transactors that lack dedicated compliance systems. Broad demands can also divert supervisory resources toward low-value information, reducing the attention available for higher-risk conduct.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that regulators cannot define all relevant information in advance because ownership structures and transfer mechanisms adapt strategically. They may regard broad information access, constrained by necessity and constitutional protections during searches, as essential to overcoming regulated parties' informational advantage.",
+      "direction": "The provision demands potentially too much information without an explicit materiality or proportionality test, a defined response period, or differentiation according to transaction risk and respondent capacity."
+    },
+    {
+      "provision_anchor": "Regulations 22 and 31, pp. 23 and 35; regulation 32(3), p. 35; and regulation 33, p. 35. Forms and thresholds may be prescribed later, existing manuals and directives remain operative, and the new regulations commence on publication.",
+      "provision": "The regulations take effect on publication, while necessary forms and transaction thresholds may be prescribed separately. Existing decisions, permissions, manuals, circulars, directives and guidance issued under the repealed regime continue in force until amended, withdrawn or replaced.",
+      "method": "mechanism",
+      "claim": "Immediate commencement combined with later subordinate instruments and indefinite continuation of legacy materials may leave regulated parties facing overlapping or incomplete compliance rules.",
+      "mechanism": "Obligations that depend on prescribed forms, thresholds or procedures may be difficult to perform from the commencement date if those instruments are not simultaneously available. Continuing all legacy materials preserves operational continuity but also requires firms to determine whether each old instruction is compatible with the new definitions, institutional roles and transaction coverage. Divergent interpretations by intermediaries can produce inconsistent access, duplicated system changes and precautionary transaction delays.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Regulatory-administration specialists may argue that preserving existing manuals and permissions is the least disruptive transition and that authorised intermediaries already possess the relevant operational knowledge. They may also expect forms and thresholds to be published concurrently with commencement even though the draft does not require this sequence.",
+      "direction": "The transitional design allows too little implementation lead time and does too little to establish a hierarchy, compatibility test or expiry process for instruments carried over from the repealed regime."
+    }
+  ]
+}

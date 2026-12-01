@@ -1,0 +1,60 @@
+{
+  "policy_id": "bela_admissions_2025",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14(6)(b) and 14(7), pp. 12-13: 'the learner will not be permitted on school premises or admitted to the school while he or she has not been immunised or exempted' and 'the principal ... must, in the best interest of other learners ... not admit the learner to the school.'",
+      "provision": "A child may not be permitted on school premises and must not be admitted where the parent cannot show proof of immunisation or an approved exemption within thirty days of written notice from the school. The child must instead be immunised through the free primary health care programme within that period.",
+      "method": "incidence",
+      "claim": "Conditioning school access on immunisation proof shifts the burden of documentation and health-system navigation disproportionately onto the poorest households, whose children are also least likely to already hold complete immunisation records, concentrating exclusion among the already disadvantaged.",
+      "mechanism": "Immunisation coverage and possession of records are correlated with household income, distance to clinics, and caregiver time, all of which are scarcer among poor and rural families. Making enrolment contingent on producing proof, even with a free vaccination pathway, imposes a fixed compliance cost (clinic visits, transport, waiting time, documentation) that falls hardest on households least able to absorb it. The incidence of exclusion therefore lands on children whose exclusion from schooling carries the largest long-run welfare loss.",
+      "evidence": [
+        {
+          "citation": "Wiysonge et al. (2012), 'Individual and contextual factors associated with low childhood immunisation coverage in sub-Saharan Africa', PLoS ONE 7(5):e37905",
+          "supports": "Documents that low immunisation coverage in sub-Saharan Africa is concentrated among poorer, less educated, and rural households, indicating the exclusion burden of an immunisation-proof condition would fall disproportionately on disadvantaged children."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public health economists and epidemiologists would argue the provision generates a positive externality by protecting the school community from outbreaks, and that herd immunity benefits the poor most because they have least access to curative care. They would contend the welfare gain from higher coverage outweighs the distributional cost of temporary exclusion, particularly given the free vaccination pathway provided.",
+      "direction": "Does too much exclusion: the thirty-day hard bar on admission and premises access is a stronger sanction than needed to achieve compliance and concentrates its cost on the poorest, when provisional admission during a documentation grace period would achieve the same coverage goal with less regressive incidence."
+    },
+    {
+      "provision_anchor": "Regulation 21(6)(a), p. 17: preference 'to a learner whose parent lives in the feeder zone ... closest to the school', 'has a sibling in the school', or 'whose parent's work address is in the feeder area'; read with reg 13(6)-(7) proof-of-address requirements, pp. 12.",
+      "provision": "Where feeder zones are set, admission preference must be given to children whose parent lives closest to the school, has a sibling already enrolled, or whose parent works within the zone, and applicants must submit proof of residential or work address to be assessed against these criteria.",
+      "method": "distributional incidence",
+      "claim": "Proximity- and sibling-based admission preferences, verified by formal address documentation, tend to reproduce existing residential segregation and wealth sorting in access to higher-quality schools, entrenching intergenerational inequality of educational opportunity.",
+      "mechanism": "In a setting with sharp spatial inequality, residence near well-resourced schools is itself a function of household wealth, so allocating scarce places by proximity converts the housing market's inequality into unequal school access. Sibling preference locks in incumbents' advantage across cohorts, and formal address proof (utility bills, leases, employer letters) is harder to produce for informal-settlement and informally-employed households. The combined effect is that the distributional incidence of good-school access tracks pre-existing income and locational advantage rather than learner need or ability.",
+      "evidence": [
+        {
+          "citation": "Burgess, Greaves, Vignoles & Wilson (2015), 'What Parents Want: School Preferences and School Choice', The Economic Journal 125(587):1262-1289",
+          "supports": "Shows that proximity-based and preference-based school admission systems interact with residential sorting to advantage wealthier families in accessing preferred schools."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Urban and education economists note that the drafting also lists 'the need for geographical and spatial transformation' as a zoning factor (reg 21(3)(d)) and permits non-adjacent feeder zones (reg 21(2)), which are explicit tools to counteract segregation. They would argue proximity criteria reduce transport costs and time burdens that themselves fall on the poor, so the net distributional effect depends on how HODs draw zones rather than on the preference rule alone.",
+      "direction": "Does too little to offset sorting: the mandatory preference ranking privileges proximity and incumbency by default, while spatial-transformation considerations are only discretionary factors for the HOD, so absent active zone design the provision tilts allocation toward already-advantaged households."
+    },
+    {
+      "provision_anchor": "Regulation 10, p. 8: a learner must be admitted to the total school programme and may not be denied access, examinations, reports or transfer certificates on the ground that the parent 'is unable to pay school fees or has not paid the required school fees or has been exempted.'",
+      "provision": "A child must be admitted and given full access to classes, activities, examinations, reports and transfer certificates, and may not be penalised, on the ground that the parent cannot pay, has not paid, or has been exempted from school fees.",
+      "method": "incentives",
+      "claim": "Guaranteeing full non-excludability of school services irrespective of fee payment, without a corresponding funding backstop in the same instrument, can erode fee collection at fee-charging schools and shift the cost onto governing-body budgets, with ambiguous net effects on equity within schools.",
+      "mechanism": "Once families know that non-payment carries no exclusion from any part of the school programme, the private incentive to pay fees weakens for those able but unwilling to pay, while genuinely poor exempted families are correctly protected. If aggregate collections fall and the exemption compensation from the fiscus does not fully cover the gap, fee-charging schools serving mixed-income communities absorb the shortfall, potentially degrading quality for all learners including the poor the rule intends to protect. The redistributive intent within a school thus depends critically on whether the state reimburses the foregone fees, which the instrument does not address.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Human-rights and welfare economists would argue non-excludability is precisely the point: education access should not hinge on a household's liquidity, and any behavioural leakage from able non-payers is second-order compared with the harm of excluding poor children. Public-finance specialists would counter that the compensation mechanism, not the admissions rule, determines whether the burden falls on other parents or the fiscus, placing the concern outside this instrument.",
+      "direction": "Does too little to specify incidence: the rule strongly protects access but is silent on who bears the resulting revenue gap, leaving open the possibility that the cost is shifted onto governing-body budgets rather than the fiscus, which would blunt the intended pro-poor redistribution."
+    },
+    {
+      "provision_anchor": "Regulation 13(6)-(7), p. 12: 'Valid proof of the parent's residential or work address must be submitted' with acceptable forms including municipal utility bills, signed leases, or employer letters; affidavits accepted only 'supported by additional documentation'.",
+      "provision": "An applicant must submit valid proof of residential or work address, such as a recent municipal utility bill, a signed lease, or an employer letter, with a sworn affidavit accepted only when backed by further documentation such as a bank statement or a letter from the property owner.",
+      "method": "mechanism",
+      "claim": "The documentary proof-of-address requirements are calibrated to formal-sector, formally-housed households and impose disproportionate compliance costs and administrative exclusion risk on informally-housed and informally-employed families.",
+      "mechanism": "Utility accounts, registered leases, and employer letterheads are artefacts of formal tenure and formal employment, both of which are absent for a large share of low-income South African households living in informal settlements or working in the informal economy. Requiring affidavits to be corroborated by bank statements or property-owner letters reintroduces the same formality barrier the affidavit was meant to bypass. The mechanism thereby produces targeting errors of exclusion concentrated among the poor, undermining the equitable-access purpose stated elsewhere in the instrument.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Market-design and administrative economists would argue verifiable address proof is necessary to make proximity-based allocation credible and to deter fraudulent zone-shopping by wealthier families gaming feeder-zone preferences, which itself protects genuine local applicants. They would see the standalone affidavit route (13(7)(c)) as a reasonable safety valve and locate any residual exclusion in implementation rather than design.",
+      "direction": "Does too much documentary gatekeeping: the layered proof requirements exceed what is needed to verify residence for many poor households and raise the risk of excluding eligible informally-housed learners, relative to a lighter-touch verification standard."
+    }
+  ]
+}

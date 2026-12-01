@@ -1,0 +1,58 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Clause 6(1)-(4), pp. 13-14: 'A licensing authority may, on application by a person... issue a business license authorising a business to carry on a designated business undertaking'; 'A licensing authority must issue a business license applied for... unless (a) the business premises does not comply with any applicable prescribed requirements relating to town planning, the safety or health standards'. Read with Clause 4(1), p. 10.",
+      "provision": "A business that operates in a category the Minister has designated may not trade lawfully unless it holds a licence, and a licence may be refused where the premises do not meet town-planning, health or safety standards. Most informal and survivalist traders operate from premises that cannot satisfy such standards.",
+      "method": "incidence",
+      "claim": "Conditioning lawful trading on premises meeting town-planning, health and safety standards places the compliance burden disproportionately on informal and survivalist operators who lack fixed, compliant premises, so the incidence of the licensing regime falls hardest on the poorest traders.",
+      "mechanism": "In a high-informality economy, a large share of enterprise activity is survivalist and operates from home, pavements or temporary structures that cannot meet town-planning or fixed-premises health standards. When lawful operation is tied to those standards, the traders least able to comply are precisely those with the fewest assets and lowest earnings, so a formalisation requirement functions as a regressive de facto barrier to entry. The distributional result is that formalisation excludes the poor from legality rather than drawing them into it.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009), 'Conceptualising Informality: Regulation and Enforcement', Indian Journal of Labour Economics 52(1).",
+          "supports": "Provides the framework in which firms respond to regulation by staying informal, adjusting to comply, or complying at high cost, showing that the burden of compliance requirements falls on marginal small operators."
+        },
+        {
+          "citation": "Skinner, C. (2008), 'Street Trade in Africa: A Review', WIEGO Working Paper.",
+          "supports": "Documents that South African street and informal traders typically operate from premises incapable of meeting fixed-premises regulatory standards, so premises-based licensing conditions disproportionately affect them."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-health or urban-planning economist would argue that premises standards address genuine externalities (food safety, congestion, fire risk) and that exempting the poorest from them shifts costs onto consumers and neighbours. The counter-view is that the standards are justified on efficiency grounds and that the exemption mechanism, not the standard, is where redress should occur.",
+      "direction": "The provision does too much conditioning of legality on fixed-premises standards relative to the capacity of informal operators to meet them, and thereby risks excluding the intended beneficiaries from the formal economy."
+    },
+    {
+      "provision_anchor": "Clause 21(1), p. 27: an authorised officer 'may, without a warrant, confiscate and remove any goods from the premises of a business' reasonably suspected of operating without a licence. Read with Clause 20(1)(a), p. 26 (entry on 'reasonable grounds to believe') and Clause 19(2)(h), p. 26 (power to 'close any premises').",
+      "provision": "An officer who reasonably suspects that a business is operating without a licence may, without a warrant, confiscate and remove goods from the business premises and may close the premises pending investigation.",
+      "method": "incentives",
+      "claim": "Warrantless confiscation of goods on the basis of an officer's suspicion, targeting the informal sector that holds inventory rather than fixed capital, creates strong incentives for rent-seeking and predatory enforcement against poor traders.",
+      "mechanism": "Discretionary, warrantless seizure powers exercised on a low 'reasonable suspicion' threshold lower the cost to officials of extracting bribes, because a trader faces the immediate loss of working stock and must weigh that against an informal payment. For survivalist traders whose entire capital is perishable or portable inventory, the expected loss from seizure is large relative to income, making them maximally vulnerable to extortion. This raises the effective and uncertain cost of operating informally without necessarily inducing formalisation, and can push activity further underground or reduce it.",
+      "evidence": [
+        {
+          "citation": "Olken, B. and Barron, P. (2009), 'The Simple Economics of Extortion: Evidence from Trucking in Aceh', Journal of Political Economy 117(3).",
+          "supports": "Shows that officials with discretionary stopping and seizure powers systematically extract rents, and that the structure of enforcement discretion determines the level of extortion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An enforcement-focused economist would argue that immediate seizure is the only credible deterrent where offenders are mobile and judgment-proof, and that requiring warrants would render enforcement toothless. The competing view holds that deterrence value justifies the discretion despite its rent-seeking risk; the disagreement turns on the relative magnitude of deterrence gains versus extortion losses, which is an empirical question left unaddressed.",
+      "direction": "The provision grants too much unconstrained discretionary seizure power relative to procedural safeguards, expanding the scope for rent extraction against the traders the Act purports to include."
+    },
+    {
+      "provision_anchor": "Section 5, 'FINANCIAL IMPLICATIONS OF THE BILL', pp. 55-56: 'There are no significant financial implications envisaged for the fiscus'; provinces and municipalities that 'had not implemented the appropriate systems would have to streamline and further increase their organisation'. Read with Clauses 6, 17, 18, 22-25 imposing issuing, database, enforcement and appeal functions on licensing authorities (municipalities).",
+      "provision": "Municipalities are required to issue and renew licences, maintain a licence database, appoint and train enforcement officers, and establish internal appeal authorities, while the accompanying financial statement anticipates no significant cost to the state.",
+      "method": "fiscal",
+      "claim": "The regime assigns substantial administrative, database, enforcement and adjudication functions to municipalities of widely varying capacity while asserting no significant fiscal cost, understating a contingent liability and the risk of implementation failure in weak-capacity local governments.",
+      "mechanism": "Standing up a licensing system requires staff, information systems, trained inspectors and functioning appeal bodies; assigning these to local governments without dedicated funding is an unfunded mandate. In development contexts, formalisation programmes routinely fail not for lack of legal design but for lack of state administrative capacity to deliver them, so a statute that presumes uniform capacity across metros and poor rural municipalities will produce highly uneven implementation. The unrecognised cost either falls back on the fiscus later as a contingent liability or leaves the system inoperative where capacity is weakest, precisely the disadvantaged areas the redress principle targets.",
+      "evidence": [
+        {
+          "citation": "Andrews, M., Pritchett, L. and Woolcock, M. (2017), 'Building State Capability: Evidence, Analysis, Action', Oxford University Press.",
+          "supports": "Documents that policy reforms assuming administrative capacity that does not exist produce 'isomorphic mimicry' and implementation failure, particularly in local government."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A fiscal-federalism economist might argue that municipalities already perform licensing under the repealed Businesses Act, so the marginal cost is genuinely modest and the 'no significant implications' statement is defensible. The competing view is that the new database, officer-training, code-of-conduct and internal-appeal obligations are materially more demanding than the prior regime, so the cost is understated.",
+      "direction": "The financial assessment does too little to quantify and fund the administrative and enforcement burden placed on low-capacity municipalities, creating an unrecognised contingent liability and implementation-failure risk."
+    }
+  ]
+}

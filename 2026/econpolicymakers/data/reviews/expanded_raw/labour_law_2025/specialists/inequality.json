@@ -1,0 +1,49 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Clause 22, UIA new sections 24-29 (pp. 25-29); section 24(2)(a) 'for a period of 17.32 weeks'; and the Memorandum, Clause 3(e), p. 39: the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial implications'. UIA section 12 amendment retaining benefit rate at 'a rate of 66% of the earnings' (p. 24).",
+      "provision": "Parental benefits paid from the state unemployment insurance fund are set at up to roughly 17.3 weeks of income replacement, at 66 percent of prior earnings up to a ceiling, and may be shared or claimed by two contributing parents rather than a single mother. Any parent who is a contributor and in a qualifying parental relationship, including fathers and adoptive and commissioning parents, may claim.",
+      "method": "incidence",
+      "claim": "Because benefits are contributory and earnings-linked at 66 percent up to a ceiling, the expansion channels public transfers disproportionately toward formally employed, higher-earning households and away from the unemployed and informal-sector parents who are absent from the poorest deciles.",
+      "mechanism": "Eligibility requires being a contributor to the fund with at least thirteen weeks of prior employment, which excludes the informally employed and the never-employed who are concentrated among the poor. A replacement rate proportional to prior earnings pays more in absolute terms to higher earners, so the distributional incidence of the additional benefit days tilts toward the upper part of the employed earnings distribution rather than toward the bottom of the overall income distribution. Extending claims to a second parent enlarges outlays for two-earner households, which are on average better off than single-earner or no-earner households.",
+      "evidence": [
+        {
+          "citation": "Bhorat, H., Kanbur, R., and Stanwix, B. (2017), 'Minimum Wages in Sub-Saharan Africa: A Primer', World Bank Research Observer 32(1)",
+          "supports": "Documents that formal-sector employment in South Africa is concentrated above the bottom of the household income distribution, so that contributory, employment-conditioned benefits systematically miss the poorest, who are disproportionately unemployed or informally engaged."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A social-insurance specialist would counter that the fund is a contributory scheme, not a poverty-targeted transfer, and that its purpose is smoothing income for contributors rather than redistribution across the whole population; on that view earnings-linked benefits are appropriate and the incidence critique misapplies a targeting standard to an insurance instrument. A gender economist would add that extending benefits to fathers advances an equity objective the Constitutional Court required.",
+      "direction": "The provision does too little to reach the poorest parents, because it conditions the expanded benefit on formal-sector contribution history and scales it to prior earnings, so the marginal public expenditure accrues mainly to employed, higher-earning households."
+    },
+    {
+      "provision_anchor": "Clause 22, UIA new section 24(2)(b), p. 25: two contributors entitled to '17.32 weeks plus 10 days, shared between the two parents'; and Memorandum FINANCIAL IMPLICATIONS, p. 49: 'The amendments that deal with changes to dispute resolution... are not estimated to lead to increased operating costs'. No financial estimate is provided for the parental benefit expansion.",
+      "provision": "The bill converts a four-month maternity benefit into a shareable parental benefit that two contributing parents may draw for a combined period exceeding four months, and extends eligibility to adoptive parents of children up to six years old and to commissioning parents, without an accompanying costing of the additional draws on the fund.",
+      "method": "fiscal",
+      "claim": "The expansion of the eligible claimant pool and the addition of a second-parent entitlement raise the fund's benefit outlays by an unquantified amount, creating a contingent liability whose distributional consequences cannot be assessed because no fiscal estimate is provided.",
+      "mechanism": "Adding fathers, adoptive parents, and commissioning parents as claimants and permitting an aggregate entitlement above four months increases the number and duration of benefit spells the fund must finance. The Constitutional Court itself declined to read an interim arrangement into the UIA precisely because it was uncertain about the financial implications, signalling that the cost is material and unresolved. Without a costing, the sustainability of the fund's reserves and any consequent need to raise contribution rates or ration benefits are unknown, and the incidence of any future adjustment falls on contributors who are again disproportionately the formally employed.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-finance specialist might argue the Unemployment Insurance Fund has historically run surpluses large enough to absorb the expansion without contribution increases, making the omitted costing immaterial in practice. A constitutional-law specialist would note the expansion is court-mandated remediation, so fiscal silence does not reflect a discretionary choice about scope.",
+      "direction": "The provision does too little to quantify and disclose the fiscal cost of an entitlement expansion, leaving an open-ended contingent liability whose eventual financing incidence is unstated."
+    },
+    {
+      "provision_anchor": "Clause 4, BCEA section 41(2), p. 13: severance pay raised from 'one' to 'two week's remuneration for each completed year of continuous service'; read with Schedule 3 item 12(2), p. 23-24: 'entitlement to severance pay equal to two week's remuneration only applies to a completed year of service... which commenced after the commencement of this Act'.",
+      "provision": "Employees dismissed for operational reasons or on the employer's insolvency are entitled to severance pay of two weeks' remuneration for each completed year of service, doubled from the previous one week, but only for years of service beginning after the law takes effect.",
+      "method": "incentives",
+      "claim": "Doubling statutory severance raises the cost of shedding labour and thereby the implicit cost of hiring, which can reduce formal-sector job creation and shift the incidence of the change onto labour-market outsiders who are disproportionately poor.",
+      "mechanism": "Higher mandated separation costs increase the expected total cost of an employment relationship, discouraging marginal hiring and encouraging substitution toward capital, casual arrangements, or the on-call contracts the bill separately regulates. The protection accrues to those already in stable formal employment, while the deterrent to hiring falls on the unemployed seeking entry, a group concentrated in the lower income distribution. The distributional effect is therefore to transfer resources toward relatively secure insiders at the potential expense of outsiders' employment prospects.",
+      "evidence": [
+        {
+          "citation": "Betcherman, G. (2015), 'Labor Market Regulations: What Do We Know about Their Impacts in Developing Countries?', World Bank Research Observer 30(1)",
+          "supports": "Reviews evidence that employment protection provisions in developing countries tend to redistribute toward incumbent workers and can dampen formal hiring, with adverse effects concentrated on labour-market entrants."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A labour economist emphasising search frictions and insurance would argue severance provides consumption smoothing for displaced workers where unemployment insurance is thin, and that the empirical employment effect of moderate severance increases is often small and imprecisely estimated. The prospective-only application also limits the near-term cost increase, weakening the disincentive claim.",
+      "direction": "The provision does more to raise the value transferred to retained-then-displaced insiders and correspondingly risks doing too little for outsiders, by increasing the marginal cost of formal hiring."
+    }
+  ]
+}

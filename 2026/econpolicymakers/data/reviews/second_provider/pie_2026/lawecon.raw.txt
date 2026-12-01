@@ -1,0 +1,80 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "law_economics",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3(g), proposed section 4(10)(a)-(c), pp. 12-14: a court may order compensation for improvements, structures, materials or crops, and an eviction order containing compensation \"may not be executed unless the compensation has been paid or guaranteed to the satisfaction of the court.\"",
+      "provision": "When ordering an eviction, a court may award compensation for improvements, structures, materials or crops obtained by one party from another. If compensation is awarded, the eviction cannot be executed until payment has been made or guaranteed to the court's satisfaction.",
+      "method": "strategic",
+      "claim": "Conditioning execution on compensation without a defined valuation rule may give an unlawful occupier a strategically valuable claim that delays recovery of land and weakens the owner's effective right to exclude.",
+      "mechanism": "Because consent and usefulness are factors rather than prerequisites, even an unconsented investment may generate a compensable claim. An occupier can consequently increase the cost or delay of eviction by constructing improvements or disputing their value, while an owner facing urgent recovery must fund or guarantee an uncertain award. The resulting holdout risk can reduce investment in vulnerable property and encourage costly valuation litigation.",
+      "evidence": [
+        {
+          "citation": "Calabresi, Guido and A. Douglas Melamed. 1972. \"Property Rules, Liability Rules, and Inalienability: One View of the Cathedral.\" Harvard Law Review 85(6): 1089-1128.",
+          "supports": "The article explains how replacing an owner's property-rule protection with a judicially priced liability rule changes bargaining incentives and can create valuation and transaction-cost problems."
+        },
+        {
+          "citation": "Besley, Timothy. 1995. \"Property Rights and Investment Incentives: Theory and Evidence from Ghana.\" Journal of Political Economy 103(5): 903-937.",
+          "supports": "The study provides theory and evidence that the security and enforceability of property rights affect incentives to invest in land."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A distributional or housing economist may argue that compensation prevents unjust enrichment when an owner retains useful structures or crops and that the listed factors allow courts to reject opportunistic claims. The competing view is stronger where compensation is limited to objectively valuable benefits and courts can resolve valuation promptly.",
+      "direction": "The provision gives too much leverage to claims based on unconsented improvements by suspending eviction without specifying valuation, offsets for occupation-related losses, or safeguards against strategic construction."
+    },
+    {
+      "provision_anchor": "Clause 1(a), proposed definition of \"alternative accommodation,\" p. 7; clause 3(h), proposed section 4(13)-(14), pp. 13-14: accommodation may be provided by an owner, organ of state or person in charge, and a court may condition eviction on accommodation or land being supplied by a joined municipality, organ of state or \"another landowner.\"",
+      "provision": "A court considering an eviction may join a municipality, another public body or another landowner and condition the eviction on that party making alternative accommodation or land available. The court may alternatively grant eviction without requiring public alternative accommodation once it determines that the occupier is unlawful.",
+      "method": "incidence",
+      "claim": "The provisions leave the incidence of rehousing costs insufficiently predictable and may transfer those costs to a private landowner who did not cause or benefit from the unlawful occupation.",
+      "mechanism": "The text does not establish a priority among the original owner, government bodies and another landowner, nor does it specify reimbursement when a private party supplies accommodation. Potentially liable owners therefore cannot readily price the expected burden, and joined parties have incentives to litigate over who must provide the resource. The power to dispense with public accommodation does not remove this uncertainty because the criteria governing that choice are not stated.",
+      "evidence": [
+        {
+          "citation": "Calabresi, Guido and A. Douglas Melamed. 1972. \"Property Rules, Liability Rules, and Inalienability: One View of the Cathedral.\" Harvard Law Review 85(6): 1089-1128.",
+          "supports": "The article provides the relevant framework for examining how legal rules assign entitlements and impose losses on parties, including the transaction costs created by judicial rather than clearly specified allocation."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A public-law or housing specialist may contend that flexible allocation is necessary because municipal capacity, available land and the risk of homelessness differ between cases. The competing economic view is that courts can place the burden on the least-cost provider after receiving case-specific evidence, making a fixed statutory priority inefficient.",
+      "direction": "The provisions specify too little about which party bears accommodation costs and allow too much exposure of unrelated private landowners without an explicit reimbursement or contribution rule."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed section 3(1), (1A) and (2), pp. 9-10: prohibits anyone from inciting, arranging, organising or permitting occupation without consent; consideration includes administration costs, services, connection fees and socioeconomic infrastructure; maximum penalties are R2 million and two years' imprisonment.",
+      "provision": "Any person who incites, arranges, organises or permits occupation of land without the authorised party's consent commits an offence, whether or not payment is received. Payments covered by the offence include administration charges, services, connection fees and socioeconomic infrastructure, while only legal costs collected solely to oppose eviction proceedings are expressly excluded.",
+      "method": "incentives",
+      "claim": "The breadth of the prohibited conduct and payment categories may over-deter lawful assistance and service provision while increasing the importance of discretionary enforcement.",
+      "mechanism": "The expected sanction combines a potentially large fine, imprisonment, forfeiture and repayment, but terms such as \"organise\" and \"permit\" do not distinguish predatory land-invasion businesses from community coordination or humanitarian services. Service providers, advisers and community organisations may withdraw where they cannot cheaply verify consent or determine whether their activities facilitate occupation. Because the legal-cost exception is confined to opposing eviction proceedings, assistance before proceedings or on related legal issues may also face avoidable uncertainty.",
+      "evidence": [
+        {
+          "citation": "Polinsky, A. Mitchell and Steven Shavell. 2000. \"The Economic Theory of Public Enforcement of Law.\" Journal of Economic Literature 38(1): 45-76.",
+          "supports": "The review shows that optimal sanctions must account for enforcement probability, enforcement costs and the social costs of deterring desirable conduct or sanctioning parties in error."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "An enforcement economist may argue that broad coverage is necessary because organisers can avoid a payment-based offence, use intermediaries or disguise charges as services. The competing view is that prosecutorial screening and judicial sentencing can preserve legitimate assistance while applying severe sanctions to organised appropriation.",
+      "direction": "The offence covers too broad a range of facilitative conduct and ancillary payments relative to the limited statutory exclusions and the severity of the available sanctions."
+    },
+    {
+      "provision_anchor": "Clause 3(a)-(c), proposed section 4(2), (2A) and (3), p. 11; clause 4(b)-(c), proposed section 5(2), (2A) and (2B), pp. 14-15: the provincial human-settlements department and municipality must be served and joined, as must any other organ of state \"having an interest in the proceedings.\"",
+      "provision": "In ordinary and urgent eviction proceedings, the relevant provincial human-settlements department and municipality must join or be joined as parties. Any other public body having an interest in the proceedings must also join or be joined.",
+      "method": "mechanism",
+      "claim": "Mandatory joinder without a materiality test for the public body's interest may raise litigation costs and delay enforcement even when an additional party cannot supply relevant relief.",
+      "mechanism": "Every joined body acquires procedural tasks involving service, pleadings, evidence and representation, so the marginal cost of adjudication rises with the number of parties. The undefined concept of an interest gives litigants incentives to identify additional bodies to obtain resources, spread liability or delay disposition. These costs may be especially consequential in urgent proceedings, where delay can permit occupation to expand and make later enforcement more expensive.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A procedural-law or public-finance specialist may argue that compulsory joinder avoids unenforceable orders, reveals available accommodation and prevents the later relitigation of public obligations. That benefit may exceed the added cost when government bodies routinely possess information or remedial capacity unavailable to the original parties.",
+      "direction": "The provisions require too much joinder because they contain no threshold of material responsibility, remedial capacity or necessity for adding an interested public body."
+    },
+    {
+      "provision_anchor": "Clause 6(b), proposed section 7(2), p. 17: when a municipality is the owner, organ of state or person in charge, the provincial Executive Council member or nominee \"must\" appoint a dispute-resolution expert to facilitate meetings and attempt mediation, on conditions that the appointing official may determine.",
+      "provision": "When a municipality owns, administers or controls disputed land, a designated provincial executive official or nominee must appoint a dispute-resolution expert to convene interested parties and attempt mediation. The appointing official may determine the conditions governing that process.",
+      "method": "mechanism",
+      "claim": "Mandatory appointment without a statutory trigger, timetable or rule coordinating mediation with court proceedings may add an administratively controlled stage whose delay costs exceed its settlement benefits in some cases.",
+      "mechanism": "The provincial official controls appointment and conditions but bears only part of the costs generated by delay, while the municipality and land users bear the immediate consequences. Parties expecting delay to improve their bargaining position have weaker incentives to settle promptly, particularly if occupation is expanding or possession itself has value. Mediation can reduce litigation costs when agreement is feasible, but the text does not identify cases suitable for mediation or constrain the duration of the appointment process.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A dispute-resolution specialist may argue that mediation lowers court costs, improves information and produces more durable arrangements than adjudication, especially where relocation requires coordination. The competing view is strongest if mediation proceeds concurrently with litigation and provincial officials can appoint mediators quickly.",
+      "direction": "The provision imposes too much procedural compulsion while specifying too little about timing, suitability, accountability and the relationship between mediation and adjudication."
+    }
+  ]
+}

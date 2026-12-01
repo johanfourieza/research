@@ -1,0 +1,70 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "micro",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED TO PROVIDE ENERGY MANAGEMENT PLAN AND ENERGY DATA', p. 36: 'All legal entities that consume energy are required to develop an Energy Management Plan' and 'All legal entities that are requested by the Department... to provide data'.",
+      "provision": "Every legal entity that consumes energy must develop an energy management plan, and any legal entity may be required to submit detailed energy consumption and production data on request. The obligation is defined without reference to any size, energy-intensity, or turnover cut-off in this passage.",
+      "method": "opportunity",
+      "claim": "Applying a fixed compliance obligation to all energy-consuming legal entities regardless of size imposes a per-entity cost that is a large share of small operators' resources while yielding little marginal informational value from them.",
+      "mechanism": "The administrative burden of preparing an energy management plan and completing facility-level questionnaires is largely a fixed cost that does not scale with firm size, so it falls disproportionately on small entities in average-cost terms. Because the bulk of national energy consumption is concentrated in a small number of large facilities, the marginal data contribution of small entities is low relative to the resources those entities must divert from productive uses. Allocative efficiency is reduced when compliance resources are drawn from small firms whose data adds little to the policy objective.",
+      "evidence": [
+        {
+          "citation": "OECD (2014), 'Regulatory Enforcement and Inspections', OECD Best Practice Principles for Regulatory Policy.",
+          "supports": "Documents that fixed regulatory compliance costs are regressive in firm size and that risk- or materiality-based targeting improves the cost-effectiveness of information-gathering regimes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A statistician or energy-planning specialist would argue that comprehensive coverage prevents selection bias and captures aggregate consumption in fragmented sectors, and that the schedule of sectors and facility thresholds elsewhere in the document effectively narrows the population. The competing view holds that near-complete coverage is worth the small-firm burden because energy planning depends on totals rather than on marginal facilities.",
+      "direction": "Does too much: the obligation is drawn more broadly across entity size than the marginal informational value justifies, and would be more efficient if thresholds concentrated reporting on high-consumption facilities."
+    },
+    {
+      "provision_anchor": "Annexure C, questionnaire 1-363, tables a–k, p. 70–73: each appliance table requires 'MSRP — Manufacturer Suggested Retail Price' and 'Annual Sales — Units introduced into SA market' by model.",
+      "provision": "Manufacturers and importers of listed household appliances must report, per model, the suggested retail price, annual sales volumes, energy use, and energy class through a government portal each year. This applies to all firms operating in the household appliance industry group that make or import the covered products.",
+      "method": "strategic",
+      "claim": "Mandatory annual disclosure of model-level prices and sales volumes to a central repository creates conditions that can facilitate tacit coordination among a concentrated set of appliance suppliers.",
+      "mechanism": "Collecting firm-identified price and quantity data by model at a single point, especially in concentrated markets, can lower the cost of monitoring rivals' pricing and output if the information is shared or leaks. Price theory holds that oligopolistic coordination is easier to sustain when firms can observe each other's prices and detect deviations quickly. Even absent intentional disclosure, the existence of a centralized dataset raises the risk of coordinated pricing above the competitive level, which transfers surplus from consumers to producers and generates deadweight loss.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1964), 'A Theory of Oligopoly', Journal of Political Economy 72(1).",
+          "supports": "Establishes that the enforcement of collusion depends on the ability to detect price cutting, so improved observability of rivals' prices raises the sustainability of coordinated outcomes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An industrial-organization economist could argue the risk is low if the data is held confidentially by the regulator and never disseminated, and that price and sales data are needed to weight energy-efficiency policy by market share. The competing view is that the collusion channel is inert unless the data is published or shared, so the appropriate response is data-governance rules rather than a concern about the data request itself.",
+      "direction": "Does too much: the price and sales-volume fields go beyond what energy-efficiency measurement strictly requires and create a coordination risk that narrower energy-attribute reporting would avoid."
+    },
+    {
+      "provision_anchor": "Annexure C 'INTRODUCTION', p. 69: the objective is 'to reduce the energy consumption of household appliances by increasing the number of energy efficient in the SA market through the introduction of Minimum Energy Performance Standards (MEPS)'.",
+      "provision": "The stated purpose of collecting appliance energy and price data is to support the introduction of minimum energy performance standards that would remove less-efficient models from the market. Success is measured by total energy savings from appliances that comply with the standards.",
+      "method": "incidence",
+      "claim": "Minimum energy performance standards raise the purchase price of covered appliances and remove low-cost models, shifting the burden toward low-income households that value up-front price over lifetime energy savings.",
+      "mechanism": "Efficiency standards typically increase the manufacturing cost and retail price of appliances while lowering running costs over the product's life. Households facing binding liquidity constraints weight the higher up-front price heavily and may be unable to finance the more efficient unit, so a standard that removes cheaper models can price some households out entirely or push them toward the used market. The distributional incidence of the resulting price increase therefore falls more heavily on lower-income buyers, even where the lifetime cost calculation favors the efficient appliance.",
+      "evidence": [
+        {
+          "citation": "Allcott, H. and Greenstone, M. (2012), 'Is There an Energy Efficiency Gap?', Journal of Economic Perspectives 26(1).",
+          "supports": "Reviews evidence that up-front cost and financing constraints affect appliance purchase decisions and that mandated efficiency improvements carry distributional consequences that depend on how much consumers discount future energy savings."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An environmental economist would counter that the data collection itself is neutral and that where consumers systematically undervalue energy savings (behavioral or informational failures) a standard can raise welfare on net, including for low-income households through lower bills. The competing view is that the correct benchmark is not the current price distribution but the lifetime cost, and that grid-reliability externalities justify the standard the data supports.",
+      "direction": "Does too little to distinguish incidence: the data schema records model-level price but the regime that the data feeds does not, on this text, provide for exemptions or graduated treatment that would limit the burden on price-sensitive buyers."
+    },
+    {
+      "provision_anchor": "Annexure B, 'Types of data required', item 4, p. 36: 'Quantities of physical output (in the case of manufacturing)'; and individual questionnaires (e.g. p. 44, Questionnaire 4-23 Mining of Gold) requiring energy per carrier and physical output at facility level.",
+      "provision": "Reporting facilities must submit, per facility, both total energy consumption by carrier and quantities of physical output, allowing the authority to compute energy intensity per unit of production. This is required annually for each facility exceeding the applicable threshold.",
+      "method": "incentives",
+      "claim": "Requiring facility-level energy-per-unit-of-output data, when it may later inform efficiency targets or standards, gives firms an incentive to distort measured output or energy allocation across facilities to appear more efficient.",
+      "mechanism": "Once a reported ratio of energy to physical output can affect a firm's future regulatory position, the metric becomes a target and firms have an incentive to manage the numbers rather than the underlying process. Firms can reallocate reported energy use or output across facilities, reclassify activities, or time reporting to present favorable intensity figures. Marginal reasoning implies firms will invest in reporting management up to the point where its cost equals the expected regulatory benefit, which diverts effort from genuine efficiency improvements and degrades the quality of the data collected.",
+      "evidence": [
+        {
+          "citation": "Sallee, J. and Slemrod, J. (2012), 'Car Notches: Strategic Automaker Responses to Fuel Economy Policy', Journal of Public Economics 96(11–12).",
+          "supports": "Documents that firms strategically manipulate reported product attributes in response to threshold-based efficiency regulation, distorting the measured metric relative to real performance."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A data-quality specialist could argue that as long as the current regulation only collects data and attaches no consequences, the incentive to distort is weak, and that audit and verification provisions elsewhere would deter manipulation. The competing view is that the concern only becomes material once the data is used to set binding targets, which this text does not yet do.",
+      "direction": "Does too little on verification: the schema collects intensity-relevant data without, in this text, specifying audit or cross-checking mechanisms that would blunt the incentive to misreport once the data acquires regulatory consequences."
+    }
+  ]
+}

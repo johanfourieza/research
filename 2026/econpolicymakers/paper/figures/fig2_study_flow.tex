@@ -1,0 +1,82 @@
+% Figure 2. The study sequence, from the Gazette frame to the blind ratings.
+% Every number is a macro written by 01_reviews.R and 02_validation.R.
+% Compile from this directory:  pdflatex -output-directory=../../output/figures fig2_study_flow.tex
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{positioning,arrows.meta,calc,backgrounds}
+\input{leapcolours}
+\input{../../output/tables/fig_counts_reviews}
+\input{../../output/tables/fig_counts_validation}
+\newcommand{\N}[1]{\textbf{\small #1}}
+\input{force169}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1.15cm,
+  step/.style 2 args={draw=#1, line width=0.7pt, fill=white, rounded corners=2pt, align=center,
+                      inner sep=4pt, text=leapink, font=\scriptsize, text width=#2, minimum height=1.05cm},
+  drop/.style={draw=leapgrey, line width=0.5pt, fill=leapgreytint, rounded corners=2pt, align=center,
+               inner sep=3pt, text=leapmute, font=\tiny, text width=2.3cm},
+  arr/.style={-{Latex[length=1.7mm,width=1.4mm]}, line width=0.6pt, draw=leapmute},
+  stub/.style={line width=0.5pt, draw=leapgrey},
+  rowtitle/.style={rotate=90, font=\small\bfseries, align=center}]
+
+% ---- lane backgrounds ----------------------------------------------------------
+\begin{scope}[on background layer]
+  \fill[leapbluetint] (0.9,5.9) rectangle (16.5,8.15);
+  \fill[leapplumtint] (0.9,3.0) rectangle (16.5,5.45);
+  \fill[leapbluetint] (0.9,0.3) rectangle (16.5,2.75);
+\end{scope}
+\node[rowtitle, text=leapblue] at (0.45,7.25) {Policies};
+\node[rowtitle, text=leapplum] at (0.45,4.55) {Concerns};
+\node[rowtitle, text=leapblue] at (0.45,1.85) {Ratings};
+
+% ---- row 1: policies (the authors' enumeration and selection) -----------------------
+\node[step={leapblue}{3.15cm}] (b11) at (2.75,7.45)
+  {\N{\nFrame} items in national government document listings, July 2025 to June 2026};
+\node[step={leapblue}{3.15cm}] (b12) at (6.7,7.45)
+  {\N{\nComment} open for public comment};
+\node[step={leapblue}{3.15cm}] (b13) at (10.65,7.45)
+  {\N{\nDrafts} draft bills, regulations, policies and white papers};
+\node[step={leapblue}{3.15cm}] (b14) at (14.6,7.45)
+  {\N{\nPolicies} instruments selected: \nCore{} in the window and \nSupplement{} supplement; \nDirect{} direct, \nSectoral{} sectoral, \nNotObvious{} not obvious};
+\draw[arr] (b11) -- (b12); \draw[arr] (b12) -- (b13); \draw[arr] (b13) -- (b14);
+\node[drop] (d14) at (14.6,6.3) {\nNotSelected{} in-window drafts not selected; the selection spans sectors and visibility};
+\draw[stub] (b14.south) -- (d14.north);
+
+% ---- row 2: concerns (the machine run) --------------------------------------------
+\node[step={leapplum}{2.35cm}] (b21) at (2.35,4.75)
+  {\N{\nPolicies} scoping passes choose eight fields each; \nFields{} distinct fields};
+\node[step={leapplum}{2.35cm}] (b22) at (5.55,4.75)
+  {\N{\nSpecialist} specialist reviews, each independent};
+\node[step={leapplum}{2.35cm}] (b23) at (8.75,4.75)
+  {\N{\nRawFlags} complete specialist concerns};
+\node[step={leapplum}{2.35cm}] (b24) at (11.95,4.75)
+  {\N{\nPolicies} aggregation passes merge duplicates and keep disagreement};
+\node[step={leapplum}{2.35cm}] (b25) at (15.15,4.75)
+  {\N{\nRetained} retained concerns: \nMulti{} raised by several fields, \nSingle{} by one; \nEvidence{} references};
+\draw[arr] (b21) -- (b22); \draw[arr] (b22) -- (b23); \draw[arr] (b23) -- (b24); \draw[arr] (b24) -- (b25);
+\node[drop] (d22) at (5.55,3.6) {\nTruncated{} of \nSpecialist{} responses reached the token limit};
+\draw[stub] (b22.south) -- (d22.north);
+\node[drop] (d25) at (15.15,3.4) {Reduction reflects merging and truncation; two reviews kept unmerged};
+\draw[stub] (b25.south) -- (d25.north);
+
+% ---- row 3: ratings (the blind panel) ----------------------------------------------
+\node[step={leapblue}{2.35cm}] (b31) at (2.35,2.05)
+  {\N{\nSampledAI} machine concerns sampled: three per core instrument, one from the supplement};
+\node[step={leapblue}{2.35cm}] (b32) at (5.55,2.05)
+  {\N{\nItems} items after adding \nHuman{} human concerns, \nPos{} published findings and \nNeg{} planted mistakes};
+\node[step={leapblue}{2.35cm}] (b33) at (8.75,2.05)
+  {\N{\nForms} forms of \nPerForm{} items; one presentation, origin hidden};
+\node[step={leapblue}{2.35cm}] (b34) at (11.95,2.05)
+  {\N{\nInvited} South African economists invited};
+\node[step={leapblue}{2.35cm}] (b35) at (15.15,2.05)
+  {\N{\nRaters} completed a form: \nRatings{} ratings, \nRatingsAI{} on machine concerns};
+\draw[arr] (b31) -- (b32); \draw[arr] (b32) -- (b33); \draw[arr] (b33) -- (b34); \draw[arr] (b34) -- (b35);
+\node[drop] (d31) at (2.35,0.7) {\nCitationsRated{} citation entries; \nCitationStringsRated{} distinct reference strings. Cited works exist};
+\draw[stub] (b31.south) -- (d31.north);
+\node[drop] (d34) at (11.95,0.9) {\nNoResponse{} did not complete a form};
+\draw[stub] (b34.south) -- (d34.north);
+\forcesixteennine
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,60 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'TYPES OF DATA REQUIRED' items 3-4 and each sub-sector questionnaire, e.g. Questionnaire 1-35202 (p.38) and Questionnaire 12-351 (p.58): entities self-report 'Annual energy consumption per carrier' and 'Quantities of physical output' via the online portal, with no stated verification, audit, or penalty regime.",
+      "provision": "Firms in listed industrial and mining sub-sectors must annually self-report their facility-level energy consumption by carrier and their physical output through an online portal, with no described mechanism for verifying, auditing, or cross-checking the figures they submit.",
+      "method": "mechanism",
+      "claim": "A mandatory self-report of energy intensity data with no verification layer and no described penalty is a mechanism vulnerable to strategic misreporting whenever the reported figures may inform future obligations such as efficiency targets, carbon pricing, or load-shedding allocation.",
+      "mechanism": "When a regulator collects data that agents believe may later condition costly obligations on them, truthful reporting is not incentive-compatible unless reports are audited or tied to independently observable quantities. Energy consumption and output are private information held by the firm; absent verification against metered utility billing or customs records, firms can shade output up or energy down to appear more efficient, or shade the reverse if they anticipate energy allocation being rationed on reported need. The resulting dataset embeds the strategic bias rather than the true energy-intensity distribution, degrading the very statistic the collection is meant to produce.",
+      "evidence": [
+        {
+          "citation": "Roger B. Myerson (1981), 'Optimal Auction Design', Mathematics of Operations Research 6(1): 58-73.",
+          "supports": "Establishes the revelation-principle logic that truthful reporting must be made incentive-compatible; a self-report mechanism that conditions no rewards or penalties on report accuracy gives agents latitude to misreport when future stakes depend on the report."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A statistical-agency economist might argue that where the data are used purely for aggregate energy-balance accounting and never fed back to condition firm-level obligations, strategic incentives are weak and firms will report at low cost from existing meters. The concern sharpens only to the extent the reported figures are later linked to MEPS enforcement, tariffs, or allocation decisions, which the text neither confirms nor rules out.",
+      "direction": "The provision does too little: it specifies what data to collect but omits the verification and incentive machinery needed for the reports to be reliable, so the collected statistic will carry an unknown and uncorrectable bias."
+    },
+    {
+      "provision_anchor": "Annexure C, household appliance questionnaire tables a-k (pp.70-73): manufacturers and importers must report 'MSRP — Manufacturer Suggested Retail Price', 'Annual Sales — Units introduced into SA market', 'EnergyClass', and model-level energy use, submitted through the same shared EEMS portal.",
+      "provision": "Appliance manufacturers and importers must report, per model, their suggested retail price, annual unit sales into the domestic market, verified energy class, and energy use, all submitted through a common government data portal.",
+      "method": "strategic",
+      "claim": "Requiring competing appliance suppliers to lodge model-level price and sales-volume data with a common repository creates a channel through which competitively sensitive information could leak or be inferred, altering pricing and entry incentives in a concentrated market.",
+      "mechanism": "Prices and unit volumes are the core strategic variables in oligopolistic competition. When rivals' current price and quantity positions become knowable through a shared collection point, firms can coordinate tacitly or unilaterally soften price competition, because the informational uncertainty that sustains competitive pricing is removed. Even without deliberate disclosure, aggregation and any subsequent publication or breach converts a statistical exercise into a facilitating device for parallel pricing, a well-recognised antitrust hazard.",
+      "evidence": [
+        {
+          "citation": "Kai-Uwe Kühn and Xavier Vives (1995), 'Information Exchanges among Firms and their Impact on Competition', Office for Official Publications of the European Communities.",
+          "supports": "Surveys the theory and evidence that exchange of disaggregated, firm-specific price and quantity data raises the risk of collusive outcomes, distinguishing it from exchange of aggregated or historical data."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An energy-efficiency policy economist would note that price and sales data are needed to weight energy savings by market penetration, so collecting them serves a legitimate design purpose. The competition concern turns entirely on the confidentiality regime and on whether data are held disaggregated, aggregated before any release, and firewalled from disclosure; the text is silent on all three, so a reviewer confident in strict confidentiality would discount the flag.",
+      "direction": "The provision does too much on the collection side relative to its stated MEPS objective: reporting energy class and units suffices to measure market-level savings, while additionally mandating firm- and model-level MSRP introduces competitively sensitive data whose confidential handling is not specified."
+    },
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED': 'All legal entities that consume energy are required to develop an Energy Management Plan', and 'All legal entities that are requested by the Department ... to provide data' (p.36); threshold clause 'where a facility exceeds the above-threshold contained in the Regulations' references a threshold not reproduced in the text.",
+      "provision": "Every legal entity that consumes energy is required to prepare an energy management plan, and any legal entity may be compelled to provide data on request, while the facility size threshold that determines who must report is defined only by reference to another regulation not contained in the document.",
+      "method": "mechanism",
+      "claim": "An obligation that nominally binds all energy-consuming legal entities, combined with a discretionary 'on request' trigger and a threshold defined only by external cross-reference, leaves the scope of the mandate indeterminate and administered case by case.",
+      "mechanism": "A well-specified reporting mechanism requires a clear, observable eligibility rule so that agents know ex ante whether they are in scope and the administrator applies a uniform standard. A universal 'all entities that consume energy' clause coupled with a discretionary 'if requested' clause makes the effective obligation depend on administrative selection rather than a stated criterion, which invites inconsistent enforcement and gives firms an incentive to remain unnoticed rather than to comply. The unresolved threshold amplifies this because the boundary between reporting and exempt facilities cannot be located from the instrument itself.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An administrative-law-minded economist might argue that a discretionary request power gives the regulator flexibility to target the largest energy users at lowest aggregate compliance cost, which can be efficient. The counter-view is that discretion without a published rule raises the shadow cost of compliance uncertainty and undermines the comparability of a data series intended for national energy accounting.",
+      "direction": "The provision simultaneously does too much and too little: the universal clause nominally sweeps in every energy-consuming entity regardless of materiality, while the operative threshold and trigger are underspecified, leaving the true reporting population undetermined."
+    },
+    {
+      "provision_anchor": "Annexure B and Annexure C 'DATA SUBMISSION MECHANISM': submission solely 'through the Energy Efficiency Monitoring System web portal at http://www.eems.gov.za/ which will come live when the regulations come into effect', combined with 'DEADLINE: within 90 days of the coming into operation of these Regulations' (pp.36, 69).",
+      "provision": "All required data must be submitted exclusively through a single government web portal that is stated to become operational only when the regulations take effect, and the first submission is due within 90 days of that same commencement date.",
+      "method": "opportunity",
+      "claim": "Mandating one submission channel that does not yet exist while starting a 90-day compliance clock at commencement concentrates operational risk in a single untested system and imposes deadweight compliance cost if the portal is unavailable or defective at launch.",
+      "mechanism": "A single mandatory channel with no fallback creates a system-level bottleneck: if the portal launches late or malfunctions, every regulated entity is simultaneously unable to comply through no fault of its own, and firms must nonetheless expend resources preparing and re-preparing submissions. Because the deadline runs from the same event that brings the untested portal live, there is no slack to absorb implementation failure, converting an administrative reporting duty into a source of unavoidable compliance cost and legal exposure.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An e-government implementation specialist might argue that a single standardised portal lowers long-run reporting cost and improves data comparability relative to fragmented channels, and that launch risk is a transitional issue. The design objection is narrower: the absence of any alternative channel or of a deadline that runs from portal availability rather than regulatory commencement.",
+      "direction": "The provision does too little on implementation robustness: it provides no redundant submission route and no decoupling of the deadline from the launch of an as-yet-nonexistent system, leaving no margin for predictable implementation failure."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "inequality",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3(h), new section 4(14), p. 14: \"if the court determines that the occupier is an unlawful occupier... the court may choose to grant an eviction order without requiring the municipality or any organ of state to provide alternative accommodation or land.\"",
+      "provision": "A court may grant an eviction order without requiring any municipality or state body to provide alternative accommodation or land to the evicted occupiers. This applies once a court has determined that the occupiers hold no lawful right to occupy.",
+      "method": "incidence",
+      "claim": "Removing the effective obligation to provide alternative accommodation shifts the full burden of eviction onto the poorest households, who face homelessness with no compensating transfer.",
+      "mechanism": "Unlawful occupiers of urban land and hijacked buildings are drawn disproportionately from the lowest income deciles who cannot access formal or affordable housing. When a court can evict without any accommodation being secured, the cost of the eviction falls entirely on the evicted household in the form of homelessness or displacement to more marginal locations, while the benefit accrues to landowners and municipalities relieved of the provision cost. The distributional incidence is therefore sharply regressive: the net welfare loss is concentrated on households with near-zero assets and no substitute shelter.",
+      "evidence": [
+        {
+          "citation": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)",
+          "supports": "Establishes that the state's housing obligation under section 26 must give particular attention to those in desperate need, indicating that the affected population is the most deprived and that removing accommodation guarantees concentrates hardship on them."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist would argue the previous open-ended accommodation obligation imposed an unbounded contingent liability on municipalities that is itself regressive if it crowds out other pro-poor spending, so limiting it may free resources for broader housing programmes with better coverage. The disagreement turns on whether the released fiscal space is in fact redirected to the poor or simply saved.",
+      "direction": "Does too little to protect the poorest households against the concentrated welfare loss of eviction; it withdraws a targeted in-kind transfer (alternative accommodation) without substituting any other transfer to the affected group."
+    },
+    {
+      "provision_anchor": "Clause 3(e), new section 4(6)(a)-(b), p. 12, and Memorandum 3.8, p. 23: deletion of the six-month distinction so that \"the period of occupation\" becomes one factor among several rather than a threshold, justified as equal treatment under section 9.",
+      "provision": "Courts must decide eviction on a general just-and-equitable standard that treats length of occupation as merely one factor to weigh, removing the previous rule that gave stronger protection to people who had occupied land for longer than six months.",
+      "method": "distributional incidence",
+      "claim": "Collapsing the duration-based tiers into a single discretionary standard removes protection that was concentrated on long-settled households, who typically have the deepest local ties and highest displacement costs.",
+      "mechanism": "Length of occupation is a proxy for accumulated place-specific investments: children in local schools, established informal livelihoods, and community networks that reduce poverty at the margin. The prior tiered rule targeted stronger procedural protection at exactly the households for whom displacement is most costly. Replacing a bright-line threshold with unstructured judicial discretion diffuses protection across all occupiers equally in form, which in welfare terms withdraws protection from the long-settled poor and reallocates it toward recent occupiers, altering the incidence of eviction risk regressively among the affected population.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A legal-equality perspective and some public economists would argue that duration thresholds create arbitrary cliffs and horizontal inequities between households one day either side of the line, and that a holistic standard is fairer. The competing view holds that discretion allows courts to weigh actual hardship rather than a crude time proxy, potentially improving targeting rather than worsening it.",
+      "direction": "Does too little to preserve targeted protection for long-settled households; it converts a rule that concentrated protection where displacement costs are highest into a diffuse standard that spreads protection thinly and unpredictably."
+    },
+    {
+      "provision_anchor": "Clause 2, new section 3(1)(b) and 3(1A), pp. 9-10: prohibits any person who incites, arranges, organises or permits occupation even without payment; 3(1A) treats \"membership fees of a scheme of unlawful occupiers, legal costs, administration costs, services, services connection fees\" as prohibited consideration, with a narrow carve-out only for costs of opposing eviction.",
+      "provision": "It becomes a criminal offence, punishable by a fine up to two million rand or imprisonment, to organise or permit land occupation even where no personal profit is taken, and collective contributions for services connections or shared administration by groups of occupiers are treated as unlawful consideration.",
+      "method": "incentives",
+      "claim": "Criminalising unpaid organising and pooled service payments removes the low-cost self-provisioning mechanisms through which poor communities substitute for absent state services, worsening their material deprivation.",
+      "mechanism": "Informal settlements frequently rely on collective action to fund shared water connections, sanitation and administration because the state does not supply these. By classifying membership fees and service-connection payments as prohibited consideration, the provision raises the expected penalty on the very coordination that lets deprived households pool resources for basic services. The behavioural response is to suppress collective self-provision, leaving the poorest with worse services and no compensating public supply, which deepens non-income poverty even for those who are never evicted.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A law-and-order or property-rights economist would argue the target is exploitative 'hijackers' who extract rents from vulnerable occupiers, and that suppressing this organising protects the poor from predation rather than harming them. The disagreement is empirical: whether the collected fees predominantly reflect extraction by intermediaries or genuine cost-sharing by residents.",
+      "direction": "Does too much criminalisation of collective payment: the broad definition of prohibited consideration sweeps in benign cost-pooling for basic services alongside the exploitative rent extraction it intends to target."
+    },
+    {
+      "provision_anchor": "Clause 3(g), new section 4(13)(a)-(b) and 4(10)(c), pp. 13-14: a court \"may\" set alternative accommodation as a condition of eviction only where the organ of state is joined, and an eviction order including compensation may not be executed until compensation is paid or guaranteed. Memorandum 5, p. 25: total estimated implementation cost R1.3 billion.",
+      "provision": "Where a state body is joined to proceedings, a court may make provision of temporary alternative accommodation a condition of eviction, and any eviction order that includes compensation cannot be enforced until the compensation is paid or guaranteed. The government estimates the total cost of implementing these amendments at R1.3 billion.",
+      "method": "fiscal",
+      "claim": "The single R1.3 billion cost estimate omits the contingent liability arising from accommodation and compensation conditions, understating the fiscal exposure whose adequacy determines whether protection for the poor is actually delivered.",
+      "mechanism": "Whether the poor are protected against homelessness depends on municipalities and provinces being able to fund temporary accommodation and guaranteed compensation when courts impose these as conditions. A flat aggregate estimate with no separation of recurrent accommodation costs, no distribution across fiscally uneven municipalities, and no scenario analysis leaves the contingent liability unquantified. If the true cost exceeds provision, cash-strapped municipalities will predictably decline to be joined or resist accommodation conditions, so the nominal protection for vulnerable groups will not bind where poverty is deepest and municipal revenue weakest.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A macro-fiscal economist might accept a single planning figure at the introduction stage as adequate for tagging purposes and argue detailed costing belongs in later regulations, so the omission is procedurally normal rather than a substantive defect. The competing view is that without disaggregation the protective provisions are unfunded mandates whose distributional promise cannot be assessed.",
+      "direction": "Does too little to quantify the contingent liability underpinning accommodation and compensation guarantees, leaving the credibility of protection for poor households dependent on undocumented and unevenly distributed municipal capacity."
+    }
+  ]
+}

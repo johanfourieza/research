@@ -1,0 +1,55 @@
+rater_id,field,item,flag_id,code_burden,code_onesided,code_ideology,code_commonsense
+B2,Agricultural,what_is_missing,NA,TRUE,FALSE,FALSE,FALSE
+B3,Macroeconomics,what_is_missing,NA,TRUE,FALSE,FALSE,FALSE
+B5,Development,what_is_missing,NA,TRUE,FALSE,TRUE,FALSE
+C2,Applied microeconomics,what_is_missing,NA,TRUE,FALSE,FALSE,FALSE
+E1,Macroeconomics,what_is_missing,NA,FALSE,FALSE,FALSE,FALSE
+E2,Development,what_is_missing,NA,FALSE,TRUE,FALSE,FALSE
+A1,Macroeconomics,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+A2,Environmental,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+A4,Econometrics,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+B2,Agricultural,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+B3,Macroeconomics,perceived_purpose,NA,FALSE,TRUE,FALSE,FALSE
+B8,Economic history and institutions,perceived_purpose,NA,FALSE,FALSE,FALSE,TRUE
+C1,Public economics,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+C3,Agricultural,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+D1,Macroeconomics,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+D3,Economic history and institutions,perceived_purpose,NA,FALSE,FALSE,TRUE,FALSE
+D5,Development,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+E1,Macroeconomics,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+E3,Development,perceived_purpose,NA,FALSE,FALSE,FALSE,FALSE
+A1,Macroeconomics,flag_comment,EF09,TRUE,FALSE,TRUE,FALSE
+A1,Macroeconomics,flag_comment,EF04,TRUE,FALSE,FALSE,FALSE
+A1,Macroeconomics,flag_comment,EF10,FALSE,FALSE,FALSE,FALSE
+A2,Environmental,flag_comment,EF08,FALSE,FALSE,FALSE,FALSE
+A3,Development,flag_comment,EF09,FALSE,FALSE,TRUE,FALSE
+A3,Development,flag_comment,EF07,FALSE,FALSE,TRUE,FALSE
+A3,Development,flag_comment,EF03,FALSE,FALSE,TRUE,FALSE
+A4,Econometrics,flag_comment,EF05,FALSE,FALSE,FALSE,FALSE
+A4,Econometrics,flag_comment,EF09,FALSE,FALSE,TRUE,FALSE
+A4,Econometrics,flag_comment,EF03,FALSE,FALSE,TRUE,FALSE
+B2,Agricultural,flag_comment,EF23,TRUE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF21,FALSE,FALSE,FALSE,TRUE
+B3,Macroeconomics,flag_comment,EF13,FALSE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF16,FALSE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF05,FALSE,TRUE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF20,TRUE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF23,FALSE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF22,FALSE,TRUE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF18,FALSE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF15,FALSE,FALSE,FALSE,FALSE
+B3,Macroeconomics,flag_comment,EF17,FALSE,FALSE,FALSE,TRUE
+B3,Macroeconomics,flag_comment,EF14,FALSE,FALSE,TRUE,FALSE
+B3,Macroeconomics,flag_comment,EF19,FALSE,FALSE,FALSE,FALSE
+B8,Economic history and institutions,flag_comment,EF20,FALSE,FALSE,FALSE,TRUE
+B8,Economic history and institutions,flag_comment,EF22,FALSE,FALSE,FALSE,TRUE
+B8,Economic history and institutions,flag_comment,EF15,FALSE,TRUE,FALSE,FALSE
+B8,Economic history and institutions,flag_comment,EF17,FALSE,FALSE,FALSE,TRUE
+B8,Economic history and institutions,flag_comment,EF14,FALSE,FALSE,FALSE,FALSE
+B8,Economic history and institutions,flag_comment,EF19,FALSE,TRUE,TRUE,FALSE
+C2,Applied microeconomics,flag_comment,EF27,TRUE,FALSE,FALSE,FALSE
+C2,Applied microeconomics,flag_comment,EF19,TRUE,FALSE,FALSE,FALSE
+C3,Agricultural,flag_comment,EF19,FALSE,FALSE,FALSE,TRUE
+E1,Macroeconomics,flag_comment,EF56,FALSE,FALSE,FALSE,FALSE
+E1,Macroeconomics,flag_comment,EF46,FALSE,FALSE,FALSE,FALSE
+E1,Macroeconomics,flag_comment,EF47,FALSE,FALSE,FALSE,FALSE

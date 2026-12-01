@@ -1,0 +1,279 @@
+{
+  "policy_id": "ai_policy_2026",
+  "policy_summary": "The draft policy sets a national framework to guide South Africa's development, deployment, and regulation of AI, aiming for 'inclusive economic growth, job creation, cost reduction, and a developing Africa.' It directs substantial public resources: funding for supercomputing/data-centre infrastructure, national and regional 'AI factories', last-mile connectivity (5G/6G, fibre, LEO satellites), AI research grants, startup accelerators and an AI Innovation Fund, tax breaks and subsidies for private participation, and preferential procurement carve-outs for MSMEs and youth/women-led firms. It embeds AI across education, healthcare, agriculture, and public administration; establishes new institutions (National AI Commission, AI Ethics Board, AI Regulatory Authority, AI Ombudsperson, AI Insurance Superfund, National AI Safety Institute) and repositions ICASA and other regulators into a cross-sectoral forum. It adopts a risk-based regulatory model (EU AI Act-inspired), data-protection and data-sovereignty rules aligned to POPIA, labour-market transition/reskilling strategies, cross-border data-flow protocols, and energy/critical-minerals provisions to power compute. It reallocates data (treating non-private data as a public good), imposes accountability, transparency, and bias-mitigation obligations on developers, and seeks to redress historical inequities.",
+  "panel": [
+    {
+      "subfield": "growth",
+      "reason": "The policy is fundamentally about technology diffusion, R&D returns, productivity, and reallocation; central to assessing whether the innovation-ecosystem interventions will actually raise growth."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Core of the policy is regulatory design—risk-based tiers, sandboxes, new authorities, compliance costs, and rules-versus-discretion; can flag capture and compliance-burden trade-offs against innovation."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Policy repeatedly addresses job displacement, reskilling/upskilling, labour-market transition, and wages for digital workers; assesses employment effects and human-capital responses."
+    },
+    {
+      "subfield": "development",
+      "reason": "Policy targets poverty, informality, the digital divide, state capacity, and targeting of marginalised communities; brings credible-evidence scrutiny on whether interventions reach intended beneficiaries."
+    },
+    {
+      "subfield": "indpolicy",
+      "reason": "Heavy use of subsidies, tax incentives, procurement carve-outs, AI Centres of Excellence and 'AI factories' is classic industrial policy; convened to scrutinise rent creation, targeting, and external constraints, likely diverging from the growth specialist's optimism."
+    },
+    {
+      "subfield": "digital",
+      "reason": "The subject is platforms, data as an input, network effects, cross-border digital services, and treating data as a public good—directly its domain and central to data-sovereignty and platform-regulation provisions."
+    },
+    {
+      "subfield": "energy",
+      "reason": "Policy makes explicit commitments on electricity, water, grid capacity, and critical minerals to power data centres in an energy-constrained country; flags supply-security and cost realism the tech-focused fields miss."
+    },
+    {
+      "subfield": "public",
+      "reason": "Novel fiscal instruments (AI Insurance Superfund, tax breaks, subsidies, open-data 'public good' treatment, funding new agencies) raise incidence, externality-pricing, and optimal-policy questions and their fiscal cost."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Section 4.5(a), p. 24: DCDT to 'oversee AI regulatory compliance ... the governance and regulation of AI, as well as the regulation of AI'; combined with 4.5(a) 'facilitate public-private partnerships' and 9.2 pillar on AI for growth, startups and industry promotion.",
+      "provision": "The lead department is simultaneously charged with promoting artificial-intelligence adoption, facilitating public-private partnerships and championing industry growth, and with overseeing regulatory compliance and the regulation of artificial intelligence.",
+      "subfields": [
+        "regulation"
+      ],
+      "method": "incentives",
+      "claim": "Vesting both industry-promotion and regulatory-oversight functions in the same body creates a structural conflict of objectives that increases the risk of regulatory capture and lax enforcement.",
+      "mechanism": "A body whose success is measured by adoption and investment has an incentive to relax enforcement that would slow adoption, and its close working relationships with the firms it promotes give those firms privileged influence over rule-making. This combination of promoter and regulator roles is the classic precondition for capture identified in the regulation literature. The effect is systematically weaker enforcement of the safety and fairness obligations the policy also asserts.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science, 2(1), 3-21.",
+          "supports": "Foundational analysis showing regulators tend to be captured by the industries they oversee, especially where their mandate aligns with industry interests."
+        },
+        {
+          "citation": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics, 106(4), 1089-1127.",
+          "supports": "Models how overlapping promotional and regulatory functions increase vulnerability to capture and reduce enforcement stringency."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Some argue that co-location of promotion and regulation improves regulator expertise and industry understanding, which is valuable in a technical field. The competing view from regulatory design is that expertise can be shared without merging objectives, and that separating the promotion mandate from the enforcement mandate better preserves credible enforcement.",
+      "direction": "Does too little to separate the promotional mandate from the enforcement mandate, concentrating conflicting objectives in one department."
+    },
+    {
+      "provision_anchor": "Section 4.6(e) and Section 9.3.1.1, p.28 and p.54: 'AI Insurance Superfund: Modelled after the Road Accident Fund, to compensate individuals or entities harmed by AI-driven outcomes... a safety net in cases where liability is difficult to determine, especially for systems operating in ambiguous decision-making spaces.'",
+      "provision": "A publicly backed compensation fund, modelled on the national road-accident compensation scheme, would be established to pay individuals or entities harmed by AI-driven outcomes in cases where legal liability cannot be assigned, acting as a payer of last resort for damages caused by automated systems.",
+      "subfields": [
+        "development",
+        "public",
+        "regulation"
+      ],
+      "method": "fiscal",
+      "claim": "A state-backed fund that compensates AI harms where liability is undeterminable creates an open-ended and unbounded contingent fiscal liability and weakens the incentive of developers and deployers to reduce harm, replicating a model with a documented history of insolvency.",
+      "mechanism": "When a public fund absorbs the cost of harms whose liability is difficult to determine, it absorbs claims that private insurers would price or refuse and developers and deployers internalise less of the expected cost of unsafe systems, weakening incentives to invest in safety and shifting the externality onto taxpayers. Because the trigger is defined by liability ambiguity rather than a capped, priced risk pool, claims volume is endogenous to how much unsafe AI is deployed. The reference model, the Road Accident Fund, has accumulated large and persistent unfunded liabilities, illustrating how compensation funds with weak actuarial discipline and open-ended claim definitions become fiscally unsustainable and crowd out other spending.",
+      "evidence": [
+        {
+          "citation": "Auditor-General of South Africa, annual audit outcomes and Road Accident Fund Annual Reports (various years, including 2019-2023), reporting accumulated unfunded liability exceeding R300 billion.",
+          "supports": "Documents that the named model institution carries a large and growing unfunded liability, evidencing the contingent-liability risk of replicating it."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Law-and-economics and insurance scholars argue that a compensation pool can be efficient and welfare-improving where victims cannot identify a solvent defendant and risk is genuinely diffuse, encouraging AI adoption. They note that mandatory ex-ante risk-rated levies on AI deployers, rather than general revenue, could fund the pool actuarially and function as a Pigouvian charge, weakening the moral-hazard critique. The concern is not that pooling is wrong in principle but that the drafting specifies no funding mechanism, caps, eligibility test, or risk-rating, and anchors itself to an insolvent precedent.",
+      "direction": "Does too much of socialising AI harm costs without the actuarial funding, contribution structure, claim caps, eligibility limits, or risk-rating needed to bound fiscal exposure and preserve harm-prevention incentives."
+    },
+    {
+      "provision_anchor": "Section 4.6(a)-(g) and Section 4.7, p.25-28 (National AI Commission, AI Ethics Board, AI Regulatory Authority issuing certifications and audits, AI Ombudsperson, National AI Safety Institute, Integrated AI-Powered Monitoring Centre) with a National AI Regulatory Forum coordinating ICASA, Information Regulator, Competition Commission, SARB, FSCA, CSIR, DTIC.",
+      "provision": "Several new national bodies would be created to govern artificial intelligence, including a coordinating commission, an ethics board, a regulatory authority that issues certifications and conducts audits, a safety institute, an ombudsperson and a monitoring centre, while overlapping oversight roles are also assigned to existing sector regulators, coordinated through a new cross-regulator forum.",
+      "subfields": [
+        "development",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Standing up six or more new AI-specific institutions with overlapping and undefined jurisdictional boundaries assumes state administrative capacity that is not evidenced, absorbs scarce skilled personnel and budget at high opportunity cost, and creates duplicative compliance obligations and coverage gaps that weaken accountability.",
+      "mechanism": "Building functioning regulators requires specialised technical staff, stable funding and enforcement capacity, all binding constraints in the South African public sector where existing regulators already face shortfalls. Multiple overlapping bodies compete for the same thin pool of AI-literate officials, raising the risk of unfilled posts and institutions that exist on paper but do not function, while resources consumed by governance architecture are diverted from interventions with more direct development returns such as connectivity and skills. Where several regulators hold concurrent authority over the same conduct without a clear allocation rule, firms face inconsistent or duplicated requirements and each regulator can assume another is acting, producing both overlap and under-coverage; coordination forums reduce but do not eliminate this because they lack decision rights over member bodies. The resulting uncertainty raises fixed compliance costs disproportionately for smaller developers and startups.",
+      "evidence": [
+        {
+          "citation": "Andrews, M., Pritchett, L. & Woolcock, M. (2017). Building State Capability: Evidence, Analysis, Action. Oxford University Press.",
+          "supports": "Documents 'isomorphic mimicry' where states adopt the form of best-practice institutions without the function, and argues capacity must be built incrementally rather than through simultaneous institutional proliferation."
+        },
+        {
+          "citation": "OECD (2021), 'OECD Regulatory Policy Outlook 2021', OECD Publishing.",
+          "supports": "Documents that fragmented and overlapping regulatory mandates raise administrative burden and compliance cost and reduce regulatory coherence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Governance and innovation-policy economists hold that establishing clear institutional mandates early is a precondition for credible regulation and attracts investment, that a dense architecture signals commitment and provides useful redundancy and checks, and that phasing under the staged 2025-2028 roadmap mitigates capacity strain. The competing view is that under severe capacity constraints a single lean coordinating unit or lead authority with delegated sector functions outperforms a full institutional suite that risks non-function and jurisdictional dispute.",
+      "direction": "Does too much institution-building relative to available state capacity and to the clarity of mandate allocation, creating more bodies than it assigns non-overlapping powers to, when a leaner sequenced structure would conserve scarce administrative and technical resources."
+    },
+    {
+      "provision_anchor": "Explanatory Note, pp. 2-3: 'the use of open-ended language ... such as \"establish guidelines/standards\"'; and Section 9.4.1.1, pp. 61-62 listing OPTIONS for principles-based regulation, guardrails approach, Just AI approach, and legislation, without selecting among them.",
+      "provision": "The document deliberately leaves core regulatory terms and the choice of regulatory approach open-ended, presenting multiple mutually exclusive regulatory models as unresolved options to be settled later, while stating that guidelines espoused in the policy must be followed.",
+      "subfields": [
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "Leaving the regulatory approach and key definitions unspecified while asserting binding obligations creates legal and commercial uncertainty that deters irreversible investment and invites strategic delay by regulated parties.",
+      "mechanism": "Investment in artificial-intelligence systems involves sunk costs whose returns depend on the eventual compliance regime; when firms cannot forecast which regime will apply, option value favours waiting rather than committing. Regulated parties also have incentive to lobby during the open period to shape definitions in their favour, and to defer compliance while rules remain contestable. Discretion left this broad shifts risk from the drafter to investors and raises the risk premium on artificial-intelligence projects.",
+      "evidence": [
+        {
+          "citation": "Dixit, A. and Pindyck, R. (1994), 'Investment under Uncertainty', Princeton University Press.",
+          "supports": "Establishes that uncertainty over future policy raises the option value of delaying irreversible investment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Adaptive-regulation scholars argue that open-ended language is appropriate for fast-moving technology and that premature specificity risks locking in obsolete rules. The competing view is that rules provide the predictability firms need to invest, and that the rules-versus-discretion trade-off here tilts too far toward discretion given the stated goal of attracting startups and investment.",
+      "direction": "Does too little to constrain regulatory discretion and specify rules, leaving too much to be determined after the policy takes effect."
+    },
+    {
+      "provision_anchor": "Section 5.1, p.29; Section 9.4.1.1, p.59-60 (risk classification, mandatory gender and human-rights impact assessments for all AI systems, independent certification of high-risk applications); Section 9.6.2.1, p.76 (optional licensing requirement for high-risk AI); Section 4.7 and Section 9.4.1.1, p.26-28, p.61.",
+      "provision": "Deployers of higher-risk AI systems would face cumulatively layered compliance obligations, including staged ethics checklists, mandatory human-rights and gender impact assessments, independent certification, algorithmic audits, engagement with multiple oversight bodies, and a possible licensing requirement before deployment, applied across a broad and undefined set of use cases.",
+      "subfields": [
+        "digital",
+        "growth"
+      ],
+      "method": "incentives",
+      "claim": "A broad, cumulatively layered compliance and certification regime raises the fixed cost of deploying AI, which slows technology diffusion disproportionately for smaller adopters and entrants, reinforces the incumbency advantages that network effects already confer in digital markets, and can push adoption toward informality or abroad.",
+      "mechanism": "Compliance obligations that are largely fixed costs (audits, certifications, impact assessments, multi-regulator engagement) act as a regressive per-unit tax on adoption: a large platform amortises them across a huge user base while a startup cannot, so they deter the marginal adopter and can entrench dominant firms. Because economy-wide productivity gains from general-purpose technologies depend on diffusion and the complementary learning-by-doing accumulated through deployment, a regime that front-loads certification and licensing before deployment delays those gains. The open-ended scope compounds the effect by creating regulatory uncertainty that raises the option value of waiting.",
+      "evidence": [
+        {
+          "citation": "Crémer, J., de Montjoye, Y.-A. & Schweitzer, H. (2019). Competition Policy for the Digital Era. Report for the European Commission.",
+          "supports": "Documents how network effects, data access and switching costs entrench digital incumbents and how regulatory design can either mitigate or aggravate concentration."
+        },
+        {
+          "citation": "Brynjolfsson, E., Rock, D., & Syverson, C. (2021). 'The Productivity J-Curve: How Intangibles Complement General Purpose Technologies.' American Economic Journal: Macroeconomics, 13(1), 333-372.",
+          "supports": "Shows that GPT productivity gains depend on complementary intangible investment accumulated through deployment and learning, which front-loaded compliance can delay."
+        },
+        {
+          "citation": "Comin, D., & Hobijn, B. (2010). 'An Exploration of Technology Diffusion.' American Economic Review, 100(5), 2031-2059.",
+          "supports": "Documents that cross-country income differences are strongly linked to the speed of technology diffusion, so measures that slow adoption carry large growth costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in ethics, consumer protection, law and risk regulation argue that ex ante assessment prevents costly harms, reduces adverse selection among AI vendors and builds the trust needed for durable adoption, so a modest diffusion delay buys higher-quality long-run diffusion; they also note the policy's regulatory sandboxes are designed to lower entrant costs. The disagreement turns on whether the harms averted exceed the diffusion foregone, and on whether sandbox carve-outs are sufficient to offset the fixed-cost burden, neither of which the policy quantifies.",
+      "direction": "Does too much ex ante compliance layering across an undefined scope, and too little to calibrate fixed compliance costs to firm size, define narrowly which use cases trigger the heaviest obligations, or ensure sandboxes offset the entrant burden."
+    },
+    {
+      "provision_anchor": "Section 9.2.1, p.51; Section 9.2.2, p.53; Section 4.4(b), p.23; Section 8.1, p.37: 'targeted subsidies, tax incentives, and procurement policies, ensuring that AI technologies become embedded across industries'; 'Offer tax breaks, funding mechanisms (AI Innovation Fund) and grants for AI adoption'; 'incentives such as tax breaks, grants, and subsidies to encourage private-sector participation, particularly for startups and small businesses.'",
+      "provision": "Government would offer tax breaks, subsidies, grants, compute credits and an innovation fund to firms that adopt or develop AI, spanning startups, small enterprises and priority sectors such as healthcare, agriculture, finance and manufacturing, with the stated aim of embedding AI broadly across industries and raising local innovation and diffusion.",
+      "subfields": [
+        "growth",
+        "indpolicy",
+        "public"
+      ],
+      "method": "opportunity",
+      "claim": "Broad AI subsidies and tax incentives with no selection criteria, additionality test, sunset conditions or performance benchmarks risk deadweight loss by rewarding investment firms would have undertaken anyway, spreading fiscal resources thinly rather than concentrating them where market failures or learning spillovers are genuinely present, and are prone to capture by larger incumbents rather than the credit-constrained startups the policy targets.",
+      "mechanism": "A subsidy raises social welfare only to the extent it induces activity beyond what would occur without it and relieves the actual binding constraint; inframarginal firms that would have adopted AI regardless simply capture a transfer, generating fiscal cost without behavioural change. If the binding constraints are absorptive capacity, complementary skills, electricity reliability or firm management quality rather than input scarcity, input subsidies produce little measured productivity effect and can crowd out private funding. Because larger firms have the administrative capacity to claim incentives and the profits to absorb credits, untargeted breadth lowers the marginal return per rand relative to a conditioned, time-bound and benchmarked instrument, and the roadmap builds in no evaluation design (staggered rollout, eligibility thresholds) to identify effects.",
+      "evidence": [
+        {
+          "citation": "Rodrik, D. (2004). 'Industrial Policy for the Twenty-First Century.' Harvard Kennedy School Faculty Research Working Paper RWP04-047.",
+          "supports": "Argues that effective industrial policy requires embedded selection criteria, benchmarks, and built-in sunset clauses to discipline rent recipients; open-ended untargeted support fails these tests."
+        },
+        {
+          "citation": "Criscuolo, C., Martin, R., Overman, H. & Van Reenen, J. (2019). 'Some Causal Effects of an Industrial Policy.' American Economic Review, 109(1), 48-85.",
+          "supports": "Finds discretionary firm subsidies produce heterogeneous and often small effects dependent on programme design; poorly targeted transfers show weak effects on productivity."
+        },
+        {
+          "citation": "OECD (2020), 'The Effects of R&D Tax Incentives and Their Role in the Innovation Policy Mix,' OECD Science, Technology and Industry Policy Papers No. 92.",
+          "supports": "Reviews evidence that R&D tax incentive additionality varies widely and is often lower for large firms, and that design features determine whether public funds induce genuinely additional investment."
+        },
+        {
+          "citation": "Bloom, N., Van Reenen, J., & Williams, H. (2019). 'A Toolkit of Policies to Promote Innovation.' Journal of Economic Perspectives, 33(3), 163-184.",
+          "supports": "Reviews evidence on which innovation policy instruments have identified effects and notes effectiveness depends on relieving the actual binding constraint."
+        },
+        {
+          "citation": "Cirera, X., & Maloney, W. F. (2017). The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up. World Bank.",
+          "supports": "Documents that in developing economies weak firm capabilities and complementary factors, not lack of R&D funding, are often the binding constraint on innovation returns."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Innovation and development economists argue that compute credits, open data and startup grants address genuine market failures (non-rival knowledge, thin venture capital, financing constraints on young firms) where additionality is high, that in a thin AI ecosystem early diffusion itself is the market failure so breadth is justified, and that narrow targeting risks government picking losers where the state lacks the information to select frontier activity. The disagreement is empirical: whether the binding constraint in South Africa is input scarcity or absorptive capacity, and whether the market-failure case holds broadly or only for early-stage credit-constrained firms.",
+      "direction": "Does too little on targeting, additionality and conditionality, and too much untargeted breadth of subsidy without benchmarks, eligibility screens or expiry that would concentrate support where the marginal productivity effect is genuine."
+    },
+    {
+      "provision_anchor": "Section 9.2.2.1, p.51-53: 'Create legal exemptions enabling government to procure solutions directly from social entrepreneurs, small and medium-sized enterprises, women, and youth-led startups, as well as academic, research and innovation institutions'; Section 8.1, p.37 preferential incentives.",
+      "provision": "Government would create legal exemptions from standard competitive procurement so that it can buy AI solutions directly from designated categories of suppliers, including small enterprises, women- and youth-led startups and publicly funded research institutions, and would direct tax breaks and subsidies preferentially toward these firms.",
+      "subfields": [
+        "growth",
+        "indpolicy"
+      ],
+      "method": "opportunity",
+      "claim": "Preferential procurement and subsidy targeted by firm size and ownership rather than by demonstrated capability sever the link between firm productivity and market access, creating a protected rent that weakens the competitive pressure driving cost reduction and quality improvement, impeding the reallocation of resources toward the most productive AI producers.",
+      "mechanism": "Productivity growth in a diffusing general-purpose technology depends on resources flowing to high-productivity firms and away from low-productivity ones. Committing to buy directly from a favoured supplier class without competitive tender converts the public sector into a captive market and removes the price and performance discipline competition supplies, so firms optimise on qualifying for the exemption rather than on delivering the best solution, and the rent can be capitalised into higher prices or lower effort. Because AI involves rapidly evolving quality frontiers and strong returns to scale in compute and data, insulating suppliers from competition dampens the selection pressure that drives diffusion and can entrench small, sub-scale suppliers.",
+      "evidence": [
+        {
+          "citation": "Hsieh, C.-T., & Klenow, P. J. (2009). 'Misallocation and Manufacturing TFP in China and India.' Quarterly Journal of Economics, 124(4), 1403-1448.",
+          "supports": "Shows that policies severing the link between firm productivity and resource allocation produce large aggregate TFP losses through misallocation."
+        },
+        {
+          "citation": "Restuccia, D., & Rogerson, R. (2008). 'Policy Distortions and Aggregate Productivity with Heterogeneous Establishments.' Review of Economic Dynamics, 11(4), 707-720.",
+          "supports": "Demonstrates that firm-specific distortions favouring particular producers lower aggregate productivity by misallocating inputs across heterogeneous firms."
+        },
+        {
+          "citation": "OECD (2017), 'Public Procurement for Innovation: Good Practices and Strategies.'",
+          "supports": "Documents that non-competitive or set-aside procurement can raise prices and reduce quality when not paired with performance conditions and periodic recompetition, though targeted innovation procurement can crowd in capability if well designed."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and distributional economists argue that ownership-targeted procurement corrects for historical exclusion and thin capital access that themselves cause misallocation, so the measured distortion may partly offset a prior one, and that anchor public demand is a proven lever for infant-firm learning that can be treated as a legitimate learning subsidy rather than pure rent. There is genuine tension between static allocative efficiency and dynamic capability-building among previously excluded firms, and the net effect on long-run productivity is contested.",
+      "direction": "Does too much targeting of demand and subsidy by firm characteristics unrelated to productivity, and too little conditioning of support on recompetition, performance milestones or graduation requirements that would preserve reallocation pressure."
+    },
+    {
+      "provision_anchor": "Section 9.2.2.1, p.51-52: 'Non-private/non-regulated data must be treated as a public good to drive equitable development... Local personal data provides market intelligence and many other advantages – thus it must be treated as a public good. Compensate the public institutions appropriately for their contributions in the development of data ecosystems.'",
+      "provision": "Non-private and non-regulated data would be designated a public good and made openly available to developers through open-data initiatives and data commons, while public institutions that contribute data would be compensated for their role in building data ecosystems.",
+      "subfields": [
+        "digital",
+        "public"
+      ],
+      "method": "incentives",
+      "claim": "Declaring data a public good while simultaneously promising to compensate contributing public institutions creates an internally inconsistent pricing signal, and the label misapplies the technical concept because data is typically excludable, so the two commitments cannot both hold and the regime risks either under-provision of costly data curation or foreclosure of the openness it seeks.",
+      "mechanism": "A public good in the economic sense is non-excludable and non-rival, but most valuable datasets are excludable and their value depends on costly ongoing curation, labelling and maintenance rather than being automatic. If access is priced at zero the marginal incentive to invest in dataset quality collapses and curators cannot recover fixed costs; yet if public institutions are compensated per contribution, access rents re-emerge and the data ceases to be freely accessible. Without a defined mechanism specifying who pays, at what price, and how quality is maintained, the two commitments conflict and the likely equilibrium is a stock of poorly maintained datasets that neither startups nor incumbents can rely on.",
+      "evidence": [
+        {
+          "citation": "Jones, C. I. & Tonetti, C. (2020). 'Nonrivalry and the Economics of Data.' American Economic Review, 110(9), 2819-2858.",
+          "supports": "Formalises data as a nonrival input and shows that the welfare-optimal allocation of data-sharing rights depends critically on who holds and prices the data, and that mispriced data access distorts investment in data creation."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Open-data advocates and some development economists argue that the strong nonrivalry of data means the marginal cost of sharing is near zero, so wide access is welfare-enhancing, the state is the natural data holder and can fund curation from general revenue, and the ambiguity may permit useful case-by-case pricing. Innovation economists counter that without appropriable returns, private and public curators will under-invest in the costly work of collecting, cleaning and maintaining data.",
+      "direction": "Does too much declaratory reclassification of data and too little to specify the pricing, access-cost recovery and rights-allocation mechanism needed to reconcile the access and compensation norms and avoid under-provision of curation."
+    },
+    {
+      "provision_anchor": "Section 9.1.2.1, 'Energy Preparedness for the AI Age', p.47: 'Take specific measures to ensure the availability of electricity, water and other environmental resources to power the operation of appropriate levels of compute resources (and provide favourable terms for locally based data centres in the national energy mix).'",
+      "provision": "The government commits to ensuring the availability of electricity and water to power compute resources and to offering favourable terms to locally based data centres within the national energy mix.",
+      "subfields": [
+        "energy"
+      ],
+      "method": "opportunity",
+      "claim": "Committing scarce firm generation capacity and favourable energy terms to data centres in a supply-constrained grid imposes an opportunity cost on other electricity users that the provision does not price or quantify.",
+      "mechanism": "South Africa's grid has operated under recurrent load-shedding and a structural reserve-margin deficit, so any incremental firm demand from data centres competes directly with households, industry and existing commitments for a binding supply constraint. Large-scale AI compute is energy-intensive and demands high-availability, near-baseload power, the scarcest category of supply. 'Favourable terms' for data centres implies an implicit cross-subsidy or preferential dispatch whose cost falls on other users through higher tariffs or greater curtailment risk. Without an explicit assessment of the marginal cost of the electricity and water diverted, the allocative efficiency of the commitment cannot be evaluated.",
+      "evidence": [
+        {
+          "citation": "International Energy Agency (2024), 'Electricity 2024: Analysis and forecast to 2026', Chapter on data centres and AI electricity demand.",
+          "supports": "Documents the material and rapidly rising electricity intensity of data centres and AI compute, and the challenge of meeting this demand from constrained grids."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A growth-oriented development economist would argue that anchoring hyperscale data centres can attract investment that funds new generation capacity, such as self-supplied renewables and storage, so the net effect on the grid could be neutral or positive if data centres bring their own supply. The concern is strongest if data centres draw on the shared grid at preferential terms rather than adding dedicated capacity.",
+      "direction": "Does too little to quantify and internalise the opportunity cost of diverting scarce firm electricity and water to compute, and too much in pre-committing favourable terms before that cost is established."
+    },
+    {
+      "provision_anchor": "Section 9.3.2.1, p.56-57: 'Facilitate cross-border data transfers... implementing the National Policy on Data and Cloud to ensure data security and sovereignty'; Section 9.1.2.1, p.45-46: 'invest in local infrastructure and related data sovereignty measures'; 'reduce the country's current hardware dependence on the US and China.'",
+      "provision": "Cross-border data flows in sectors such as financial services, e-commerce, logistics and healthcare would be governed by data-sovereignty and localisation-oriented rules, including investment in domestic infrastructure to reduce reliance on foreign cloud and hardware providers.",
+      "subfields": [
+        "digital"
+      ],
+      "method": "opportunity",
+      "claim": "Data-localisation and sovereignty requirements raise the cost of compute and cloud services for domestic firms that would otherwise access cheaper, larger-scale foreign infrastructure, imposing an efficiency cost that is largest for the small firms the policy elsewhere seeks to help.",
+      "mechanism": "Cloud and AI compute exhibit strong economies of scale, so global hyperscalers can supply compute far below the cost of a subscale domestic data centre. Requiring local storage or processing forces firms onto higher-cost domestic infrastructure, raising input prices for exactly the AI training and inference workloads the policy wants to expand. The opportunity cost is the foregone output and innovation from cheaper foreign compute, and this cost is regressive because large firms can build in-house capacity while startups cannot.",
+      "evidence": [
+        {
+          "citation": "Bauer, M., Lee-Makiyama, H., van der Marel, E. & Verschelde, B. (2014). The Costs of Data Localisation. ECIPE Occasional Paper No. 3/2014.",
+          "supports": "Estimates negative GDP and investment effects of data-localisation requirements across several economies, driven by higher IT and cloud costs for domestic firms."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with national security, resilience and rent capture argue that sovereignty over sensitive data and reduced geopolitical hardware dependence carry option value and bargaining benefits that offset the static efficiency loss. The direction of the net effect depends on how binding the localisation is and whether it applies to non-sensitive as well as sensitive data.",
+      "direction": "Risks doing too much localisation relative to the compute-cost penalty it imposes, particularly if sovereignty measures extend beyond genuinely sensitive personal data to routine commercial data."
+    }
+  ],
+  "disagreements": []
+}

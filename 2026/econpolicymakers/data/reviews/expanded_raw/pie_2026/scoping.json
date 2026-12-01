@@ -1,0 +1,38 @@
+{
+  "policy_id": "pie_2026",
+  "policy_summary": "The Bill amends South Africa's 1998 Prevention of Illegal Eviction Act to make eviction of unlawful occupiers easier and cheaper for landowners and municipalities. It redefines 'land' to include buildings (targeting high-rise 'hijacking'), narrows tenure protections, deletes the six-month occupation-period distinction courts previously weighed, and creates a new criminal offence (up to R2m fine / 2 years) for inciting or organising occupation even without payment, with forfeiture of proceeds. It reassigns the burden and cost of providing 'temporary alternative accommodation' (per the National Housing Code) explicitly onto municipalities and provinces, mandates joinder of provincial human-settlements departments and municipalities in eviction proceedings, and imposes mandatory MEC-led mediation where a municipality owns the land. The State estimates R1.3bn implementation cost. The policy thus reallocates the fiscal burden of housing the evicted toward provinces/municipalities, shifts risk and returns between landowners/investors and occupiers, and changes deterrence incentives around informal occupation.",
+  "panel": [
+    {
+      "subfield": "housing",
+      "reason": "Core subject: tenure security, informal settlement, temporary-accommodation standards and the supply/demand response of occupiers and owners to easier eviction."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "The Bill shifts the alternative-accommodation and mediation burden onto provinces/municipalities via mandatory joinder—classic unfunded-mandate and function-assignment analysis against the R1.3bn cost estimate."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Eviction procedure, forfeiture, new offences and litigation/enforcement incentives are directly law-and-economics questions of property rights and liability rules."
+    },
+    {
+      "subfield": "crime",
+      "reason": "The new incitement offence and large fines are a deterrence instrument; convened to assess whether sanctions and enforcement capacity will actually change occupation behaviour—likely to diverge from housing on whether deterrence dominates displacement."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Distributional incidence: deleting occupation-period distinctions and easing eviction shifts risk onto poor/vulnerable occupiers; assesses who bears the burden and targeting of the alternative-accommodation duty."
+    },
+    {
+      "subfield": "land",
+      "reason": "Redefining land and 'person in charge', tenure security and land-as-collateral effects on investment incentives; convened to represent the property-rights/investment view likely to diverge from inequality and housing."
+    },
+    {
+      "subfield": "urban",
+      "reason": "High-rise 'hijacking', spatial sorting, agglomeration and congestion effects of eviction and relocation to temporary accommodation in cities."
+    },
+    {
+      "subfield": "finance",
+      "reason": "The Bill's stated aim of restoring investor confidence and protecting owners/developers touches credit allocation and property-investment risk—assesses whether the reform actually improves the risk-return of real-estate finance."
+    }
+  ]
+}

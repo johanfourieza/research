@@ -1,0 +1,279 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "policy_summary": "The Draft Revised White Paper overhauls South Africa's citizenship, civil registration, immigration and refugee protection regimes. It reallocates the basis for granting residency and citizenship from time-in-country to a merit/points-based system (PBS) targeting skilled workers and investors; introduces new visa categories (skilled worker, start-up/investment, remote-work, sports/arts, sectoral) and PR quotas with window periods; creates an Intelligent Population Register and Digital ID with mandatory biometric birth/death registration for all residents including foreigners; enables the banking and taxation of all immigrants regardless of status (to exit the FATF grey list); enforces a First Safe Country Principle and route-based refugee approach with bilateral returns agreements while retaining the 1951 Convention; digitalises visa and asylum adjudication using machine learning; establishes new institutions (Citizenship Advisory Panel, Immigration Advisory Board, unified Review/Appeals Authority, specialised Immigration Courts); and introduces administrative overstay fines. It directs state administrative capacity, IT investment, fiscal revenue (taxes, fines, visa fees), and labour-market access, and reshapes who may enter, work, invest, and integrate into the economy.",
+  "panel": [
+    {
+      "subfield": "migration",
+      "reason": "Core subject: labour-market effects of migrant selection, remittances, the fiscal impact of migrants, and the design of points-based and skilled-worker visa channels."
+    },
+    {
+      "subfield": "labour",
+      "reason": "The skilled-worker visa, employer sponsorship, self-sponsorship for PR, spousal work rights, and low-skill sectoral visas directly shape hiring, wages, search frictions, and employer power over workers."
+    },
+    {
+      "subfield": "development",
+      "reason": "Informality, opportunistic asylum use, state capacity to run PBS/Digital ID, the 'scandal of invisibility,' and targeting of protection in a developing-country context with weak administrative reach."
+    },
+    {
+      "subfield": "public",
+      "reason": "Fiscal design of taxing all immigrants regardless of status, overstay fines as revenue, visa fees, and the public-goods/cost trade-offs of universal civil registration; convened to weigh revenue and incidence against enforcement."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "The PBS, quota-and-window-period allocation, Trusted Employer/Tour Operator schemes, and biometric Digital ID are mechanism-design and asymmetric-information problems (screening, signalling, gaming); likely to diverge from public/development on how well merit criteria can be gamed."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Asylum and visa provisions turn on how applicants actually respond to first-safe-country rules, need-based Section 22 visas, and overstay fines versus bans—behavioural response may diverge sharply from the assumed compliance in the design."
+    },
+    {
+      "subfield": "digital",
+      "reason": "The Intelligent Population Register, Digital ID, ETA, and ML-based adjudication raise data-as-input, interoperability, platform lock-in, and error/fraud-detection concerns distinct from other reviewers."
+    },
+    {
+      "subfield": "lawecon",
+      "reason": "Litigation and enforcement incentives dominate the immigration-courts, appeals authority, overstay-fine, and constitutional-rights provisions; convened to assess enforcement design and the litigation loopholes the policy itself flags, a viewpoint likely to diverge from the efficiency framing."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Section 1.1.4, p.11-12; Section 3.2, pp.20-22: legislative amendments to enable the financial sector and SARS to bank and tax all immigrants without regard to immigration status, combined with compulsory biometric civil registration and the assurance that civil registration will not be used to progress to a different immigration status.",
+      "provision": "The banking sector and the revenue authority would be empowered to open accounts for and tax all immigrants residing in the country regardless of immigration status, with population-register biometric data available to monitor financial flows, and with a stated assurance that registration data will not be used to determine or change immigration status.",
+      "subfields": [
+        "development",
+        "digital",
+        "labour",
+        "lawecon",
+        "migration",
+        "public"
+      ],
+      "method": "incentives",
+      "claim": "Requiring undocumented migrants to enter formal financial and tax records while the same records are integrated with immigration enforcement creates conflicting incentives that may drive economic activity further into cash, informal and cross-border channels rather than formalising it, because the non-use assurance is a policy statement unbacked by an enforceable legal firewall.",
+      "mechanism": "Migrants weigh the benefits of formal banking and tax registration against the risk that recorded identity and biometric data expose them to detection, fining or deportation, given that the same document establishes a specialised enforcement authority, immigration courts, integrated intelligence databases, and declares overstayers undesirable. Because compliance and revenue capture depend on voluntary participation and third-party reporting, and because a promise the government has an incentive to break later will not be believed today, rational undocumented users substitute toward cash, informal remittance networks and cross-border payment services outside the jurisdiction. The very data the policy seeks to capture becomes selectively unobservable, undermining both the financial-inclusion and grey-list objectives and the enforcement objective, and the scheme collects data on the compliant while missing the population it most needs to reach.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",
+          "supports": "Provides the framework that informality responds to the interaction of regulation and the credibility and cost of enforcement; raising exposure without lowering enforcement risk drives evasion rather than compliance."
+        },
+        {
+          "citation": "Demirguc-Kunt, Klapper, Singer, Ansar and Hess (2018/2021), Global Findex Database, World Bank.",
+          "supports": "Documents that fear of documentation requirements and mistrust of authorities are among the leading self-reported reasons the unbanked remain outside formal financial systems, supporting the substitution-away response when banking is coupled to enforcement."
+        },
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977). 'Rules Rather than Discretion: The Inconsistency of Optimal Plans.' Journal of Political Economy 85(3): 473-492.",
+          "supports": "Establishes the time-inconsistency problem: a promise a government has an incentive to break later will not be believed today, undermining the behaviour the promise was meant to induce."
+        },
+        {
+          "citation": "Kleven, H.J., Knudsen, M.B., Kreiner, C.T., Pedersen, S., & Saez, E. (2011). 'Unwilling or Unable to Cheat? Evidence from a Tax Audit Experiment in Denmark.' Econometrica, 79(3), 651-692.",
+          "supports": "Demonstrates that self-reported income compliance collapses where third-party information and enforcement visibility are weak, supporting the prediction that enforcement-linked formalisation drives income out of observable channels."
+        },
+        {
+          "citation": "Kleven, Kreiner and Saez (2016), 'Why Can Modern Governments Tax So Much? An Agency Model of Firms as Fiscal Intermediaries', Economica 83(330), 219-246.",
+          "supports": "Compliance and revenue capture depend on third-party reporting through formal firms and banks; actors expecting adverse consequences from visibility exit to informal or cash arrangements where third-party trails do not exist."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-finance, anti-money-laundering, monetary and tax-administration specialists argue that severing banking and tax registration from immigration status is precisely the standard remedy that broadens the tax base and supports grey-list exit, and that international experience with financial inclusion of migrants supports voluntary uptake. The competing view holds that without a statutory firewall and independent oversight the perceived, not merely legal, exposure risk is the binding variable, so the design may capture less of the informal migrant tax base than a firewalled, formalisation-only channel would. The net effect turns on whether migrants believe the firewall is credible, an empirical and institutional-trust question the text does not resolve.",
+      "direction": "Does too little to establish an enforceable, credibly separated firewall between financial or tax registration and immigration enforcement, leaving the incentive to formalise weaker than the stated revenue and inclusion objectives require."
+    },
+    {
+      "provision_anchor": "Section 3.3.3.3, pp.34-35: skilled worker visa allowing employers across industries to sponsor foreign workers for the duration of the employment contract, renewable through the sponsoring employer, with those who fail to renew required to depart; self-sponsored permanent residence available after successful renewal.",
+      "provision": "Foreign workers may hold a work visa only for the duration of an employment contract with a sponsoring employer and must renew through that employer, with those who fail to renew required to leave the country; after a successful renewal a worker may apply for permanent residence without employer involvement.",
+      "subfields": [
+        "labour",
+        "marketdesign"
+      ],
+      "method": "incentives",
+      "claim": "Tying visa validity and renewal to a single sponsoring employer during the initial and renewal periods creates monopsony power and a hold-up problem that suppresses wages and mobility for sponsored workers, and the self-sponsorship route mitigates this only after the worker has already spent one or more contract periods locked to a sponsor.",
+      "mechanism": "When a worker's legal right to remain depends on continuous employment with a named sponsor, the cost of quitting or being dismissed rises to include deportation, which collapses the worker's reservation wage and bargaining threat point. Employers internalise this and can pay below the competitive wage, extract longer hours and suppress complaints, because the worker's outside option is exit from the country. The party that controls the exit option can extract surplus, and the self-sponsorship option at the permanent-residence stage relieves this only after the most vulnerable early period during which the tie binds.",
+      "evidence": [
+        {
+          "citation": "Naidu, Nyarko and Wang (2016), 'Monopsony Power in Migrant Labor Markets: Evidence from the United Arab Emirates', Journal of Political Economy 124(6).",
+          "supports": "Shows that employer-tied visa regimes give firms monopsony power and that relaxing the tie raised migrant wages, directly demonstrating the wage-suppression mechanism of employer-sponsored visas."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A trade, growth or labour economist argues that employer sponsorship is administratively necessary to verify genuine job offers and prevent fraudulent entry, and that the self-sponsorship pathway adequately limits the duration of tied dependence, so the design already internalises the concern. The competing view holds that the efficiency gains from verified matching do not remove the transitional monopsony distortion, which binds precisely during the unprotected early window when the visa is not portable between employers.",
+      "direction": "Does too much tying of legal status to a single named employer during the temporary phase, and too little to guarantee portability of the visa between employers before the self-sponsorship stage is reached."
+    },
+    {
+      "provision_anchor": "Section 1.1.3, 3.2.1, pp.8, 11, 22-23: creation of an Intelligent Population Register as the compulsory foundation for a national Digital ID using AI, machine learning, biometrics and real-time data integration, with civil registration and biometric provision compulsory for all who live in the country.",
+      "provision": "The government would replace the existing population register with a single integrated digital register storing biometric and identity data for every person in the country, including all foreigners and undocumented residents, and would make this register the mandatory foundation for a national Digital ID used across government services, with enrolment compulsory for everyone residing in the territory.",
+      "subfields": [
+        "digital"
+      ],
+      "method": "mechanism",
+      "claim": "Designating a single mandatory identity register as the compulsory input to all digitalised government services creates a monopoly data platform whose failure, capture or design errors propagate across every dependent service, and whose winner-take-all centralisation forecloses competing or redundant identity mechanisms.",
+      "mechanism": "Digital identity is a platform with strong network effects: once it is the sole credential for accessing services, its value and lock-in grow with each service that adopts it, and switching costs for both government and users become prohibitive. Centralising identity into one register concentrates a single point of failure, so an outage, breach or erroneous record cascades into simultaneous exclusion from health, education, banking and social protection. Because the register is mandatory and monopoly-provided, there is no competitive discipline or fallback rail, and design decisions taken now become effectively irreversible as the installed base of dependent services grows.",
+      "evidence": [
+        {
+          "citation": "World Bank (2019), 'ID4D Practitioner's Guide: Version 1.0', World Bank Group, Washington DC.",
+          "supports": "Documents that foundational digital ID systems create high switching costs and single-point-of-failure risks, and recommends redundancy, federation and graceful-failure design because centralised identity becomes load-bearing for many downstream services."
+        },
+        {
+          "citation": "Muralidharan, Niehaus and Sukhtankar (2016), 'Building State Capacity: Evidence from Biometric Smartcards in India', American Economic Review 106(10): 2895-2929.",
+          "supports": "Shows that biometric identity infrastructure can improve service delivery but that authentication failures produce real exclusion from entitlements, demonstrating the exclusion cascade from a single mandatory credential."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and public-finance specialists argue that a single interoperable register is precisely the point, since fragmented registers raise transaction costs, enable fraud and defeat the invisibility problem the policy targets, and that redundancy is wasteful duplication. The counter-view within network economics is that efficiency gains of centralisation must be weighed against systemic fragility and irreversibility; the two sides disagree on how to price low-probability, high-consequence failure and lock-in.",
+      "direction": "Does too much centralisation: it makes one register the sole mandatory rail for all services without provision for competing credentials, fallback authentication or graceful degradation, over-concentrating platform risk."
+    },
+    {
+      "provision_anchor": "Section 3.3.1, p.31 and Section 3.3.3.3, p.34: general work visa requiring a labour department certificate confirming that despite a diligent search no suitable citizen or permanent resident could be found, with critical-skills and general work visas to be consolidated into a single points-adjudicated skilled worker visa.",
+      "provision": "Employers seeking to hire foreign workers must satisfy a labour-market test administered by the labour department confirming that no suitable citizen or resident could be found, with the general work and critical-skills categories to be consolidated into a single points-adjudicated visa.",
+      "subfields": [
+        "labour"
+      ],
+      "method": "opportunity",
+      "claim": "Labour-market-test certification requirements impose large administrative delay costs that the policy's own data show collapsed general work visa uptake, diverting demand toward substitute visa channels rather than eliminating the underlying labour need.",
+      "mechanism": "A binding labour-market test raises the fixed cost and time of a compliant hire, so employers substitute toward lower-friction channels rather than forgoing the worker. The policy's own figures show general work visas fell from ten percent to one percent of issuances after the certificate requirement, while spousal section 11(6) and relative's visas rose sharply, indicating that the constraint displaced rather than reduced foreign labour demand. This substitution defeats the labour-protection purpose while adding deadweight administrative cost and channelling workers into visas with weaker labour-market matching.",
+      "evidence": [
+        {
+          "citation": "Draft Revised White Paper on CIRP (2025), Section 3.3.1, p.31, DHA administrative visa issuance statistics 2014-2016 versus 2018-2020 and April 2021-March 2025 section 11(6) versus work-visa application counts.",
+          "supports": "The policy's own data show general work visa share fell to one percent while section 11(6) applications reached 122,304 against 18,320 general work applications, evidencing channel substitution under the certification burden."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist favouring labour-market protection argues the certificate requirement legitimately protects resident workers from displacement and that the observed substitution reflects abuse to be closed, not a reason to loosen testing. The competing view holds that the friction did not reduce the underlying labour demand but merely displaced it into channels with weaker matching, and that consolidation will reproduce the same substitution unless the points system is genuinely lower-cost to use.",
+      "direction": "The prior labour-market-test design does too much gatekeeping friction on the direct work-visa channel, and the consolidation risks doing too little to prevent the same substitution unless the points system is genuinely lower-cost to use."
+    },
+    {
+      "provision_anchor": "Sections 3.3.7.2 and 3.3.7.3, pp.40-41: establishment of a single Home Affairs Review, Appeals, Waivers and Exemptions Authority reporting to the Minister of Home Affairs while retaining stated independence, alongside specialised Immigration Courts, motivated by urgent High Court interdicts that halt enforcement and applicants disappearing before completing review.",
+      "provision": "A single internal review body that both reviews departmental decisions and reports to the Minister who heads the department would hear appeals on visas, deportation, citizenship and civil registration, while new specialised courts are created partly to reduce the urgent court interventions that currently halt deportations.",
+      "subfields": [
+        "lawecon"
+      ],
+      "method": "mechanism",
+      "claim": "Housing the appeal body inside the department it reviews, while framing the reform around curbing interdicts that stop enforcement, creates a structure in which the incentive to expedite removals may compromise the impartiality and reliability of first-instance review.",
+      "mechanism": "An adjudicator that reports to the Minister whose officials made the original decision lacks the institutional independence that makes review a credible constraint on error. If the design's stated purpose is to reduce the frequency with which courts halt deportations, the review body faces an incentive to clear enforcement rather than to correct wrongful decisions, raising the error rate of removals. Because non-refoulement and wrongful deportation impose severe and partly irreversible costs, the litigation channel exists precisely as a backstop against those errors; weakening it without a genuinely independent first-instance filter shifts risk onto the least protected parties.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1995). 'The Appeals Process as a Means of Error Correction.' Journal of Legal Studies 24(2): 379-426.",
+          "supports": "Models appeal and review as error-correction mechanisms whose value depends on the reviewer being able to detect and reverse first-instance mistakes, which requires independence from the original decision-maker."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An administrative-efficiency perspective argues that a dedicated internal authority plus specialised courts reduces backlogs and forum-shopping, and that judicial review of the Authority's decisions preserves the ultimate independent check. The competing view is that judicial review is a costly and slow backstop, and that a first-instance reviewer reporting to the same Minister does not add the independent error-correction that justifies an appeal layer.",
+      "direction": "Does too little on independence: it labels the review body independent while placing it under the Minister who oversees the challenged decisions, and simultaneously seeks to narrow the external litigation route that currently constrains enforcement error."
+    },
+    {
+      "provision_anchor": "Section 1.1.1 and Section 3.4.4, pp.11, 50: First Safe Country Principle requiring asylum claims to be made in the first safe country reached and rejecting claims from those who transited through designated safe countries, with success depending on bilateral and returns agreements with transit countries.",
+      "provision": "Asylum seekers who passed through a designated safe country before arriving would be ineligible to claim protection, with implementation contingent on the government first concluding bilateral return agreements with transit and third countries; in the absence of such agreements, applicants could be rejected without any state to which they can be returned.",
+      "subfields": [
+        "behavioural",
+        "development",
+        "marketdesign"
+      ],
+      "method": "strategic",
+      "claim": "Making asylum ineligibility contingent on bilateral return agreements that do not yet exist creates a strategic gap in which claimants are excluded from protection but cannot lawfully be returned, producing a population of rejected but non-removable persons who fall into deeper informality and destitution, and this failure is compounded because transit states have no unilateral incentive to accept returnees.",
+      "mechanism": "The safe-country bar reduces the recognised caseload on paper, but removal requires a cooperating receiving state, and transit countries incur costs and gain little from accepting returns, so absent side-payments or linked concessions they will decline or delay. If designation and rejection proceed faster than agreements are concluded, the result is a stock of persons denied status yet physically present and legally unremovable, who lose access to documentation and formal work and deepen poverty and informal labour supply rather than reducing pressure on the system. Behaviourally, the rule assumes agents perform a forward-looking calculation about where they are legally required to claim asylum, but people fleeing persecution move under information constraints along established smuggling routes toward existing diaspora networks, so penalising a movement decision already made produces concealment rather than redirection.",
+      "evidence": [
+        {
+          "citation": "European Commission (2021). The Dublin Regulation and its impact on asylum applications. Brussels: EU Commission.",
+          "supports": "The first-safe-country experience shows that responsibility-allocation rules depend on functioning inter-state transfer mechanisms and generate large populations of non-removable rejected applicants and secondary destitution where receiving-state cooperation is absent."
+        },
+        {
+          "citation": "Triandafyllidou, A., Bartolini, L., and Guidi, C.F. (2019). Exploring the links between enhancing regular pathways and discouraging irregular migration. European University Institute.",
+          "supports": "Documents that restricting regular access channels tends to shift migration into irregular and concealed forms rather than reducing it, consistent with the concealment response described."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in international law, security or refugee policy argue that the principle is standard international practice, that the text explicitly conditions success on agreements being in place so the concern is one of sequencing rather than design, and that a deterrent signal reduces future inflows regardless of enforceability. The competing view is that the policy signals rejection intent ahead of the enabling agreements, that the counterparty cooperation on which feasibility rests is not individually rational for transit states to provide, and that the poverty and informality consequences fall on the excluded population regardless of the eventual legal architecture.",
+      "direction": "Does too little to sequence exclusion after removal capacity is secured, so it authorises exclusion whose feasibility rests on counterparty cooperation the design does not incentivise, over-producing refused-but-unremovable and destitute persons."
+    },
+    {
+      "provision_anchor": "Section 3.3.3.3 and 3.3.4.2, pp.32-37; Section 3.3.4.1: Points-Based System whose success depends on adjusting criteria over time without Parliament passing legislation for each modification, with criteria set by the Minister on advisory-panel recommendation and adjustable weights, thresholds and new criteria.",
+      "provision": "Eligibility for skilled-worker visas and permanent residence would be determined by a points scorecard whose criteria and thresholds the Minister may adjust administratively over time without new legislation for each change, administered by home affairs officials and an advisory panel.",
+      "subfields": [
+        "behavioural",
+        "development",
+        "marketdesign"
+      ],
+      "method": "mechanism",
+      "claim": "A frequently and discretionarily adjustable points scorecard produces mis-targeted and gamed applications, deters genuinely qualified applicants who cannot predict a moving standard, and where verification and administrative capacity are weak generates arbitrariness, backlogs and rent-seeking rather than transparent merit-based selection.",
+      "mechanism": "The efficiency claim rests on applicants selecting themselves accurately against criteria that are understood and stable enough to plan around. Points systems are scoring contests in which applicants invest in whatever attributes are rewarded, so if points proxy poorly for economic contribution applicants over-invest in cheap-to-acquire signals such as nominal qualifications or job offers arranged for points rather than genuine productivity. When thresholds move administratively without a published calibration rule, long-lead decisions such as relocating or studying become unpredictable, raising the option value of waiting and thinning the applicant pool of exactly the high-skilled candidates the policy seeks. Reliable selection also requires consistent verification of qualifications, investment and social contribution across officials; where that capacity is thin and criteria sit outside legislative scrutiny, adjudication becomes opaque and vulnerable to inconsistency and corruption, undermining the stated predictability.",
+      "evidence": [
+        {
+          "citation": "Papademetriou, D.G., and Hooper, K. (2019). Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems. Migration Policy Institute.",
+          "supports": "Documents that pure points systems can select applicants who score well on measurable attributes but fare poorly in the labour market, that predictability and employer linkage materially affect who applies and succeeds, and that points systems require substantial administrative infrastructure and periodic recalibration to function."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists argue that administrative flexibility is the strength of the system, letting the state respond quickly to shortages, that transparency and predictability can be preserved through published guidance, and that leading systems combining points with employer job offers and periodic recalibration achieve good outcomes. The competing view holds that responsiveness does not dominate the behavioural cost of imperfect applicant foresight and the manipulability of unconstrained discretion, and that in a capacity-constrained administration with a documented backlog institutional weakness is the binding constraint.",
+      "direction": "Does too little to guarantee transparency and stability of the scorecard, to tie points weights to measured labour-market outcomes, and to specify verification capacity and safeguards, risking selection on manipulable signals and mis-targeted applications."
+    },
+    {
+      "provision_anchor": "Section 3.3.7.4, p.41 and Table 4, p.43: re-introduction of administrative fines for overstayers, with DHA able to impose substantial overstay fines that must be paid before re-entry is allowed instead of declaring people undesirable, framed as generating income for the Department while reducing administrative burden.",
+      "provision": "A foreign national who overstays a visa would pay a substantial administrative fine before being permitted to re-enter, replacing the current practice of declaring overstayers undesirable and barring future travel, with the fine framed as a source of revenue for the administering department.",
+      "subfields": [
+        "behavioural",
+        "lawecon",
+        "public"
+      ],
+      "method": "incentives",
+      "claim": "Converting overstay from a categorical status penalty into a priced, payable fine reframes overstaying as a purchasable option that weakens deterrence for those who can afford it, while designating the fine as departmental revenue creates a fiscal incentive to maximise collectable violations rather than to minimise overstays.",
+      "mechanism": "A bar on future entry is a non-negotiable barrier, whereas a fee is a cost weighed against the benefit of staying longer, so pricing a previously prohibited act makes overstaying a rationally optional purchase for affordable travellers and can crowd out the informal compliance norm. Simultaneously, when the penalty is explicitly justified as departmental income, the agency's budget becomes partly contingent on the behaviour it is meant to deter, so fine levels are pushed toward the revenue-maximising rather than the deterrence-optimal level, and enforcement intensity responds to the department's fiscal position rather than to the social cost of overstaying. The optimal deterrence penalty and the revenue-maximising penalty generally differ, and the revenue and compliance objectives are therefore in tension.",
+      "evidence": [
+        {
+          "citation": "Gneezy, U., and Rustichini, A. (2000). A Fine Is a Price. Journal of Legal Studies, 29(1), 1-17.",
+          "supports": "Demonstrates that introducing a monetary fine for a previously prohibited behaviour can increase that behaviour by reframing it as a priced, permissible option."
+        },
+        {
+          "citation": "Makowsky, M.D. and Stratmann, T. (2009). 'Political Economy at Any Speed: What Determines Traffic Citations?' American Economic Review 99(1): 509-527.",
+          "supports": "Shows empirically that when fine revenue accrues to the enforcing jurisdiction, citation issuance responds to the jurisdiction's fiscal position rather than solely to underlying violations."
+        },
+        {
+          "citation": "Becker, G.S. (1968). 'Crime and Punishment: An Economic Approach.' Journal of Political Economy 76(2): 169-217.",
+          "supports": "Provides the framework in which optimal penalties are set by expected harm and probability of detection, distinct from the enforcer's revenue objective."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Fiscal and public-administration economists argue that a payable fine improves on a poorly enforced undesirability regime that clogs appeals and yields nothing, that earmarking cost-recovery revenue to fund enforcement capacity is common and defensible, and that a monetary instrument is less distortionary than a quantity ban. The competing view weights the marginal weakening of the deterrent frame and the bias that revenue-linked enforcement introduces into both the level and targeting of penalties above the realised administrative relief and revenue.",
+      "direction": "Does too much monetisation of a compliance norm and provides no rule tying the fine to the social cost of overstaying or insulating enforcement intensity from the department's fiscal interest, while risking too little deterrence among those who can afford the fine."
+    },
+    {
+      "provision_anchor": "Section 3.3.4.1, p.37 and Section 1.1.2, p.11: introduction of a quota and window-period-based system to regulate the number of permanent residence approvals annually and a quota and annual window period for time-bound economic pathways to citizenship.",
+      "provision": "The number of permanent residency and citizenship approvals would be capped by an annual quota with a fixed application window period, set periodically by the department in consultation with other government bodies.",
+      "subfields": [
+        "labour"
+      ],
+      "method": "mechanism",
+      "claim": "Fixed annual quotas combined with narrow application windows can create rationing distortions and queuing that adversely select the applicant pool, deterring high-skill applicants whose employment decisions are time-sensitive.",
+      "mechanism": "Skilled workers and investors face outside options in competing destination countries and make location decisions on a short horizon tied to job offers. A binding quota with a discrete application window introduces lottery-like uncertainty and waiting cost into the residency decision, raising the expected time to secure status. Because the most mobile and marketable workers have the lowest tolerance for such uncertainty, quota rationing can retain lower-mobility applicants and deter precisely the high-value migrants the policy seeks to attract.",
+      "evidence": [
+        {
+          "citation": "Papademetriou, D.G. and Hooper, K. (2019), 'Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems', Migration Policy Institute.",
+          "supports": "Documents that rigid supply-side selection caps and processing delays reduce responsiveness to labour demand and can deter high-demand skilled applicants relative to demand-driven systems."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A political-economy or public-administration specialist argues that quotas are needed to align intake with absorptive capacity and public services, and that the predictability of the quota offsets the queuing cost. The competing view holds that capacity management does not justify the adverse selection distortion, which falls hardest on the most mobile high-skill applicants.",
+      "direction": "Does too much quantity rationing through fixed caps and windows, and too little to guarantee fast throughput for time-sensitive high-skill applicants who face competing offers abroad."
+    },
+    {
+      "provision_anchor": "Section 3.3.3.3, p.34-35: skilled worker visa open to workers at all education and experience levels, sponsored by employers across all industries, adjudicated through the points-based system whose thresholds are set administratively rather than by legislation.",
+      "provision": "Employers across all industries may sponsor foreign workers for the duration of an employment contract under a single work visa that is open to workers at every education and experience level, with selection governed by a points-based system whose thresholds are set administratively rather than by legislation.",
+      "subfields": [
+        "migration"
+      ],
+      "method": "genequilibrium",
+      "claim": "Extending employer-sponsored work visas to all skill levels, including low-skilled labour, without a binding volume cap concentrates any wage and employment effects on the least-skilled domestic workers, who are already the most exposed segment of the labour market.",
+      "mechanism": "In a labour market with high structural unemployment concentrated among low-skilled workers, an inflow of substitutable low-skilled migrant labour depresses wages and displaces native workers most strongly where local labour supply is already slack and wages are near their floor. The document couples an all-skill-level visa with a points system whose thresholds can be adjusted administratively, so the volume of low-skilled admission is not fixed by statute and can drift with employer demand. The distributional incidence therefore falls on the workers with the least bargaining power, even if aggregate output rises.",
+      "evidence": [
+        {
+          "citation": "Card, D. (2001). 'Immigrant Inflows, Native Outflows, and the Local Labor Market Impacts of Higher Immigration.' Journal of Labor Economics, 19(1), 22-64.",
+          "supports": "Shows migration effects operate through local labour-market adjustment and fall unevenly across skill groups, with the largest measured pressure on workers who are close substitutes for the arriving migrants."
+        },
+        {
+          "citation": "Borjas, G.J. (2003). 'The Labor Demand Curve Is Downward Sloping: Reexamining the Impact of Immigration on the Labor Market.' Quarterly Journal of Economics, 118(4), 1335-1374.",
+          "supports": "Provides evidence that skill-cell-specific immigrant inflows reduce wages of comparable native workers, supporting the concern that low-skilled admission concentrates incidence on low-skilled natives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Many labour economists find aggregate wage effects of immigration small or near zero and emphasise complementarities, capital adjustment and new demand creation, holding that migrant labour fills genuine shortages, raises firm productivity and can be net job-creating. The competing view is that the sign of the effect depends heavily on how substitutable migrants are for unemployed natives, which is contested and on which the South African evidence base is thin.",
+      "direction": "Does too little to bound low-skilled admission: it opens sponsorship at all skill levels without a statutory volume cap on the segments where domestic displacement risk is highest."
+    }
+  ],
+  "disagreements": []
+}

@@ -1,0 +1,55 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14, page 10-11: \"Where public health establishments with renal dialysis facilities are limited and prioritisation is practised, preference should be given to patients with 'a better prognosis in accordance with national clinical guidelines or approved clinical protocols by the Director-General.\"",
+      "provision": "When public dialysis capacity is scarce and rationing is required, facilities must give preference to patients with a better clinical prognosis, following national clinical guidelines set by the health authority.",
+      "method": "mechanism",
+      "claim": "A prognosis-ranking rationing rule creates a strong incentive for patients and referring clinicians to strategically present or overstate favourable prognostic information, degrading the quality of the very data on which the allocation depends.",
+      "mechanism": "When a scarce, life-sustaining slot is allocated by ranking patients on assessed prognosis, the assessment itself becomes the object of strategic behaviour, because reported comorbidities, adherence history and functional status are partly soft information observed by the referring clinician and patient. Referring physicians who advocate for their own patients have an incentive to shade prognostic reports upward, and patients have an incentive to misrepresent behavioural factors such as adherence. Because the allocation mechanism does not condition on independently verifiable signals or reward truthful disclosure, it is not incentive-compatible, and the ranking will be systematically distorted toward whoever can manipulate the assessment most effectively.",
+      "evidence": [
+        {
+          "citation": "Roth, A. E., Sonmez, T., and Unver, M. U. (2004), 'Kidney Exchange', Quarterly Journal of Economics 119(2):457-488.",
+          "supports": "Demonstrates that medical allocation mechanisms must be designed for incentive compatibility so that participants have no reason to misrepresent private information; ranking rules that reward manipulable reports produce distorted allocations."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A clinical ethicist or a health economist focused on cost-effectiveness would argue that prognosis-based prioritisation maximises expected life-years or QALYs per scarce machine-hour, and that in practice prognosis is assessed by clinicians with professional norms and multidisciplinary committees that limit gaming. The competing view holds that allocative efficiency gains from targeting scarce capacity to those who benefit most outweigh the residual manipulation risk.",
+      "direction": "The rule does too little to specify a manipulation-resistant assessment procedure: it defines the ranking objective but not the verification and incentive structure needed to make reported prognosis truthful."
+    },
+    {
+      "provision_anchor": "Regulation 3(2), page 3: \"A renal dialysis facility license is required for all dialysis facilities, except the facilities housed in state health establishments\"; Regulation 4(10) and 5(2), pages 5-6: licence application and renewal \"accompanied by a fee determined by the Provincial Department's office responsible for licensing\".",
+      "provision": "All private dialysis facilities must obtain and periodically renew a provincial licence with an application fee, while facilities inside state health establishments are exempt from licensing and need only register.",
+      "method": "incidence",
+      "claim": "Applying costly licensing and renewal requirements to private facilities while exempting state facilities creates an asymmetric regulatory burden that shifts the effective cost and compliance signalling onus onto private providers, with uncertain effect on where marginal patients can obtain care.",
+      "mechanism": "Licensing functions as a costly signal of quality that private entrants must pay while incumbents inside the state face only registration. Because the fee and compliance costs fall only on private facilities, the regulation alters relative entry costs across the two sectors and changes the marginal location where capacity is added. Where private facilities exit or do not enter marginal areas because of the asymmetric burden, and state facilities are capacity-constrained, patients may face longer travel or waiting despite the quality-assurance intent.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public finance or regulatory economist would argue that state facilities are already subject to internal accountability and Norms and Standards oversight, so the exemption avoids duplicative cost rather than conferring a genuine competitive advantage, and that licensing fees are small relative to fixed capital costs of a dialysis facility and therefore unlikely to distort entry materially.",
+      "direction": "The provision applies too little symmetry: identical quality obligations are enforced through a licence-and-fee gate for private providers but only a registration step for state providers, creating differential entry cost for economically equivalent activity."
+    },
+    {
+      "provision_anchor": "Regulation 4(5), page 5: \"The Head of Department must grant or refuse the licence within 30 days\"; Regulation 4(2)(m), page 4: applicant must supply \"any other information the Head of Department may consider necessary\"; Regulation 4(9): licence valid \"not exceeding four years\".",
+      "provision": "A provincial official must decide each licence application within 30 days and may demand any additional information deemed necessary, and licences are valid for a period the official sets, up to four years.",
+      "method": "strategic",
+      "claim": "Open-ended official discretion over required information and over licence duration, combined with a short statutory decision window, creates asymmetric information between regulator and applicant that invites inconsistent, non-transparent licensing outcomes.",
+      "mechanism": "Because the regulator can demand unspecified additional information and can set a licence term anywhere up to four years, the applicant cannot fully anticipate the decision criteria, and the regulator holds private, unobservable standards. This information asymmetry weakens the applicant's ability to prepare a complete application and enables discretionary variation across otherwise identical facilities. The short 30-day window can then be met by refusal or by resetting the clock through repeated information requests, so the binding constraint becomes the regulator's discretion rather than a transparent standard.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An administrative-law-oriented economist would counter that flexible information requests and variable licence terms allow the regulator to tailor scrutiny to genuinely heterogeneous facilities and to shorten terms for higher-risk operators, and that the written-reasons and appeal provisions constrain arbitrary use of discretion, making the flexibility efficient rather than distortionary.",
+      "direction": "The provision grants too much unspecified discretion and too little ex ante disclosure of decision criteria, leaving applicants unable to observe the standard against which they are judged."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)-(2), pages 12-13: facilities \"required to provide identifiable patient data to the National Department of Health, or a juristic person assigned by the department\" and to \"submit requisite patient data and a complete questionnaire ... on an annual basis\"; Regulation 17(3)(b): records must show \"the number of patients refused acceptance to the chronic dialysis programme and the reasons therefor\".",
+      "provision": "Every dialysis facility must report identifiable patient data annually to the national health authority or its assigned agent, including the number of patients refused admission to chronic dialysis and the reasons for refusal.",
+      "method": "incentives",
+      "claim": "Requiring facilities to self-report their own refusal decisions to a supervising authority creates an incentive to record refusals in the most defensible rather than the most accurate way, limiting the reporting system's value for monitoring rationing.",
+      "mechanism": "When the reporting entity is also the entity whose rationing decisions are being audited, the reported justification for each refusal is self-serving information. Facilities anticipating scrutiny have an incentive to code refusals under sanctioned prognostic categories rather than under capacity constraints or discretionary factors, because the former are defensible under the guidelines and the latter invite censure. The resulting data will understate capacity-driven and discretionary exclusions, biasing the national picture toward the appearance of clinically justified rationing.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A health-systems economist would argue that mandatory standardised reporting, even if imperfectly truthful, is a large improvement over no data at all, and that audit, inspection and the multidisciplinary committee minutes required elsewhere provide cross-checks that discipline misreporting, so the information generated is still useful for allocation planning.",
+      "direction": "The provision does too little to separate the reporting agent from the audited decision-maker or to require independently verifiable refusal categories, so it collects data whose accuracy the reporting incentives undermine."
+    }
+  ]
+}

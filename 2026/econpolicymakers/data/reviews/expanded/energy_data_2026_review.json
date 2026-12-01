@@ -1,0 +1,240 @@
+{
+  "policy_id": "energy_data_2026",
+  "policy_summary": "The Draft Regulations mandate that all legal entities consuming energy (with facility-level thresholds) in energy-intensive sub-sectors—ferrous and non-ferrous metals, cement/lime, mining, iron & steel, pulp & paper, basic and other chemicals, aluminium—plus household-appliance manufacturers and importers, develop Energy Management Plans and submit annual facility-level data on energy consumption by carrier, physical output, activities, and (for appliances) model-level energy use, sales volumes and retail prices, via an online portal (EEMS). The regulation does not price energy or set standards directly, but it reallocates real compliance resources (measurement, reporting, IT, staff time) onto private firms and builds state informational capacity that underpins downstream instruments such as Minimum Energy Performance Standards and the Standards & Labelling project. Its economic core is therefore an information/mandatory-disclosure regime with distributional compliance-cost burdens, competitive and market-structure implications, and value as a public good for energy planning.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Central: assesses compliance-cost design, rules-versus-discretion in the threshold and 'requested' triggers, reporting burden proportionality, and risk of regulatory capture in a self-reported data regime."
+    },
+    {
+      "subfield": "energy",
+      "reason": "Core subject-matter specialist on energy-carrier accounting, TJ conversions, grid and supply-security relevance, and whether the collected data actually supports efficiency and transition policy."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Mandatory disclosure is a mechanism-design and asymmetric-information problem; evaluates self-reporting incentives, verification, and whether firms will misreport energy/output/price data absent audit design."
+    },
+    {
+      "subfield": "io",
+      "reason": "Facility-level thresholds and fixed compliance costs bear asymmetrically on small versus large firms and affect entry/exit; appliance sales and MSRP disclosure raises competitive-intelligence and collusion-facilitation concerns—likely to diverge from the regulation view that disclosure is benign."
+    },
+    {
+      "subfield": "micro",
+      "reason": "Quantifies opportunity cost and deadweight loss of compliance burden versus the informational value produced, and the marginal reasoning behind threshold design."
+    },
+    {
+      "subfield": "development",
+      "reason": "Speaks to state capacity to run the EEMS portal and enforce, informality/non-response in mining and industrial sub-sectors, and credible-evidence standards for whether the data-collection actually yields the intended energy savings."
+    },
+    {
+      "subfield": "environ",
+      "reason": "Frames the data regime as infrastructure for pricing/abating energy-related externalities and MEPS, and weighs whether disclosure alone changes behaviour—convened to diverge from behavioural on the efficacy of information versus pricing."
+    },
+    {
+      "subfield": "behavioural",
+      "reason": "Assesses whether mandatory data plus labelling (S&L/MEPS) actually shifts firm and consumer choices given salience, defaults and bounded rationality, versus the assumption that disclosure produces energy savings."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED TO PROVIDE ENERGY MANAGEMENT PLAN AND ENERGY DATA' (p. 36): 'All legal entities that consume energy are required to develop an Energy Management Plan' and 'All legal entities that are requested by the Department ... to provide data'; 'SCHEDULE OF SECTORS' threshold clause 'where a facility exceeds the above-threshold contained in the Regulations'; cross-reference to R 142 of 24 February 2012.",
+      "provision": "Every legal entity that consumes energy must develop an energy management plan, and any legal entity may be required to submit energy data whenever the administering department requests it, while a separate list of covered sub-sectors and a facility-size threshold limit mandatory detailed reporting. The population actually bound is described in more than one inconsistent way, and the numeric threshold is referenced but not stated where the obligation is set out.",
+      "subfields": [
+        "behavioural",
+        "development",
+        "energy",
+        "environ",
+        "marketdesign",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "The scope of who must report is defined by overlapping and inconsistent criteria—universal coverage of all energy-consuming entities, a discretionary request power, and a threshold-based limit whose numeric value is not reproduced in the operative text—so entities cannot determine ex ante whether they are in scope and the administering agency cannot construct a reliable compliance register.",
+      "mechanism": "A reporting mandate can only be administered and complied with if the regulated population is bounded by a clear, observable rule that entities can cheaply parse at the point of decision. When one clause claims universal coverage, another makes the duty depend on administrative request, and a third references an unstated threshold in a separate regulation, the cost of determining applicability rises and ambiguity resolves toward non-action, especially for marginal facilities near the threshold. The resulting dataset over-represents large, well-resourced firms with compliance staff and under-represents borderline entities, producing coverage gaps and non-comparable panels across years and sectors. In a low-capacity setting this ambiguity produces either over-inclusion that floods the collector or under-inclusion that leaves the target frame incomplete, and it invites selective enforcement and disputes over coverage. Poor targeting at the design stage is inherited by every downstream use, including grid-demand modelling, tariff planning and the targeting of instruments at the largest energy externalities.",
+      "evidence": [
+        {
+          "citation": "Bettinger, Long, Oreopoulos and Sanbonmatsu (2012), 'The Role of Application Assistance and Information in College Decisions: Results from the H&R Block FAFSA Experiment', Quarterly Journal of Economics 127(3).",
+          "supports": "Demonstrates that reducing the complexity and information cost of determining and completing an application sharply raises take-up, indicating that obligations requiring off-form lookups suppress participation."
+        },
+        {
+          "citation": "OECD (2012), Recommendation of the Council on Regulatory Policy and Governance, OECD Publishing.",
+          "supports": "Sets out that regulations should clearly identify who is subject to them and be accessible and predictable to reduce compliance and enforcement costs; the overlapping scope definitions cut against this principle."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory-design, administrative-law and public-finance economists argue variously that the operative threshold is fixed in the parent regulation (R 142 of 2012) and known to affected operators, so the ambiguity is cosmetic; that firms above any material threshold employ staff whose job is to locate cross-referenced thresholds, so the friction is trivial; and that a broad universal duty paired with a discretionary request power is a deliberate and efficient tiered design that lets the regulator target collection without re-gazetting. The competing view holds that courts and firms read plain regulatory text, that a self-executing duty should carry its own trigger on its face, that marginal-threshold entities may lack compliance capacity, and that unbounded discretion degrades predictability and comparability and raises selective-enforcement and capture risk.",
+      "direction": "Does too little to define the regulated population precisely and to present the applicability trigger at the point of decision; the scope is simultaneously over-broad and under-specified, and the threshold should be stated where the obligation is described so entities can self-classify without an external lookup."
+    },
+    {
+      "provision_anchor": "Annexure C, Questionnaire 1-363, tables a–k (pp. 47–50 / 70–73) and 'INTRODUCTION' (pp. 46/68/69): manufacturers and importers report per model 'EnergyClass — Verified energy class', 'Annual Sales — Units introduced into SA market', 'MSRP — Manufacturer Suggested Retail Price' and model-level energy use, submitted through the EEMS portal; programme success 'determined by the total amount of energy savings ... that comply with the set MEPS'.",
+      "provision": "Manufacturers and importers of listed household appliances must report, model by model, the verified energy class, annual unit sales into the domestic market, the suggested retail price and energy use, submitted annually through a shared government portal in support of a minimum energy performance standards programme whose success is measured by total energy savings from compliant appliances.",
+      "subfields": [
+        "behavioural",
+        "development",
+        "energy",
+        "io",
+        "marketdesign",
+        "micro",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "Compelling all competing appliance suppliers to lodge model-level prices and sales volumes in a common government repository both creates a strategic incentive to shade self-reported classifications and figures toward the values most favourable to the firm and assembles the price-and-quantity monitoring infrastructure that can facilitate tacit coordination or otherwise soften competition in a concentrated market, while the reported values that drive the programme's own success metric are produced by the parties the metric evaluates.",
+      "mechanism": "Prices and unit volumes are the core strategic variables in oligopolistic competition, and collusion is easier to sustain when rivals can observe each other's prices and quantities and detect deviations quickly. Collecting disaggregated, firm-identified data at a single point across a small number of importers and manufacturers means that leakage, subject access, insufficiently aggregated publication or a breach can reduce the informational uncertainty that sustains competitive pricing, functioning as a facilitating device for parallel pricing independent of any regulator intent. Separately, where a self-reported figure both determines regulatory standing and is costly for the regulator to verify, agents shade reports toward favourable values; the field labelled 'verified' does not specify who verifies or against what test, and firms facing minimum energy performance standards have a direct incentive to report models at or above a class boundary and to shade sales to shape the programme's apparent success. Because the programme's stated measure of success is the share of compliant appliances, the data generating that metric is produced by the parties the metric evaluates, biasing the measured outcome upward.",
+      "evidence": [
+        {
+          "citation": "Kühn, K.-U. and Vives, X. (1995), 'Information Exchanges Among Firms and their Impact on Competition', Office for Official Publications of the European Communities.",
+          "supports": "Analyses conditions under which exchange of disaggregated firm-level price and quantity information facilitates collusion and softens competition, particularly in concentrated markets, distinguishing it from aggregated or historical data."
+        },
+        {
+          "citation": "Stigler, G. J. (1964), 'A Theory of Oligopoly', Journal of Political Economy, 72(1), 44–61.",
+          "supports": "Establishes that the ability to detect price cuts through observed transaction data is the central determinant of whether oligopolists can sustain coordinated prices."
+        },
+        {
+          "citation": "Kühn, K.-U. (2001), 'Fighting collusion by regulating communication between firms', Economic Policy, 16(32), 167–204.",
+          "supports": "Analyses how the exchange of disaggregated price and quantity information between competitors facilitates collusion and why competition authorities treat such information exchanges as suspect."
+        },
+        {
+          "citation": "Reiss and White (2008), 'What changes energy consumption? Prices and public pressures', RAND Journal of Economics 39(3); and the widely documented gap between rated and on-road performance in vehicle emissions and appliance labelling programmes internationally.",
+          "supports": "Documents that reported or rated performance figures used in labelling and standards regimes diverge from independently measured performance, consistent with strategic reporting when self-declared values carry regulatory weight."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Market-design, industrial-organisation, statistical-agency and energy-efficiency specialists argue that mandatory self-reporting is a standard first step to which verification and audit can be added later; that a one-way confidential flow of data to a regulator differs fundamentally from a horizontal information exchange; that the data are held confidentially and only aggregates are published, so no facilitating device or competitor-facing disclosure is created; and that model-level price and sales data are needed to weight energy savings by market penetration. The competing view is that an unverified self-report field, absent a specified independent test and penalty, does not yield data reliable enough to drive a standards programme, and that the collusion and confidentiality hazards arise because the instrument specifies collection without specifying confidentiality, aggregation thresholds or restrictions on onward sharing, which the text is silent on.",
+      "direction": "Does too much on the collection side relative to the stated MEPS objective, compelling model-level price and volume data whose confidential handling is not specified, and too little to insulate the reported classification and figures from the reporting party's own interest by specifying an independent verification mechanism, consequences of misreporting, and confidentiality and aggregation safeguards."
+    },
+    {
+      "provision_anchor": "Annexure B, 'TYPES OF DATA REQUIRED' items 3–4 and sub-sector questionnaires (e.g. Questionnaire 1-35202, p. 38; Questionnaire 12-351, p. 58; Questionnaire 4-23 Mining of Gold, p. 44); Annexure D activity table (p. 74 / p. 51), Categories A–H: 'Annual energy consumption per carrier', 'Quantities of physical output', and value-chain data on prices, costs, reserves, capacity, utilisation and tariffs, self-reported via the online portal with no stated verification, audit or penalty regime.",
+      "provision": "Facilities in the covered industrial and mining sub-sectors, and entities across the energy value chain, must annually self-report facility-level energy consumption by carrier, physical output, and, where applicable, prices, costs, reserves, capacity, utilisation and tariffs through an online portal, with no described mechanism for verifying, auditing or cross-checking the figures submitted.",
+      "subfields": [
+        "development",
+        "energy",
+        "marketdesign",
+        "micro"
+      ],
+      "method": "incentives",
+      "claim": "A mandatory self-report of energy-intensity, cost, capacity and reserve data with no verification layer and no described penalty is vulnerable to strategic misreporting whenever the reported figures may inform future obligations such as efficiency targets, carbon pricing, tariff determinations, licensing or load-shedding allocation, because firms have an incentive to shade the numbers toward the values that improve their regulatory position.",
+      "mechanism": "Energy consumption, output, costs, capacity and reserves are private information held by the firm; absent verification against metered utility billing, customs records or an independent test, truthful reporting is not incentive-compatible once agents believe the data may later condition costly obligations. Firms can shade output up or energy down to appear more efficient, reallocate reported energy or output across facilities, reclassify activities, or time reporting to present favourable intensity figures; regulated network entities in particular have an incentive to overstate costs and understate available capacity where allowed revenue depends on the reported base. Because compliance quality is unverifiable at the individual-response level, the resulting measurement error is correlated with firms' competitive and regulatory positions rather than random, and it embeds itself in the aggregate statistics, degrading the value of the data for supply-security assessment, cost-of-transition estimates and any target-setting the data would inform. Absent a firewall between statistical collection and rate-setting or allocation use, these strategic distortions are inherited by every downstream use.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review, 52(5), 1052–1069.",
+          "supports": "Establishes that rate-of-return regulated firms have incentives to distort reported capital and cost figures relative to true efficient levels, the classic basis for strategic cost misreporting under regulation."
+        },
+        {
+          "citation": "Myerson, R. B. (1981), 'Optimal Auction Design', Mathematics of Operations Research 6(1): 58-73.",
+          "supports": "Establishes the revelation-principle logic that truthful reporting must be made incentive-compatible; a self-report mechanism that conditions no rewards or penalties on report accuracy gives agents latitude to misreport when future stakes depend on the report."
+        },
+        {
+          "citation": "Sallee, J. and Slemrod, J. (2012), 'Car Notches: Strategic Automaker Responses to Fuel Economy Policy', Journal of Public Economics 96(11–12).",
+          "supports": "Documents that firms strategically manipulate reported product attributes in response to threshold-based efficiency regulation, distorting the measured metric relative to real performance."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Statistical-agency economists argue that where the data are used purely for aggregate energy-balance accounting and never fed back to condition firm-level obligations, strategic incentives are weak and firms report at low cost from existing meters, and that legal penalties for false submission combined with audit powers generally discipline reporting. The competing view is that the incentive to misreport bites as soon as firms perceive the data may be linked to MEPS enforcement, tariffs, licensing or allocation, and that the text neither confirms nor rules out such use, leaving the reliability of the statistic unestablished.",
+      "direction": "Does too little on verification and use-firewall: the instrument specifies what data to collect but omits the verification, audit and incentive machinery and the separation of statistical use from regulatory determination needed for the reports to be reliable."
+    },
+    {
+      "provision_anchor": "Annexure B and Annexure C 'DATA SUBMISSION MECHANISM' (pp. 36, 37, 69): submission solely 'through the Energy Efficiency Monitoring System web portal at http://www.eems.gov.za/ which will come live when the regulations come into effect'; 'DEADLINE ... within 90 days of the coming into operation of these Regulations'.",
+      "provision": "Regulated entities must submit all required data exclusively through a single government web portal that is stated to become operational only when the regulations take effect, with the first submission due within 90 days of that same commencement date and no alternative submission channel provided.",
+      "subfields": [
+        "behavioural",
+        "development",
+        "marketdesign",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Mandating one submission channel that does not yet exist while starting the compliance clock at the same commencement event concentrates all operational risk in a single untested system, front-loads a compliance bottleneck under deadline pressure, and can render timely compliance impossible if the portal is delayed, unavailable or defective at launch.",
+      "mechanism": "A single mandatory channel with no fallback means any friction in registration, navigation, availability or capacity translates directly into missed submissions rather than being routed around, and every regulated entity is simultaneously unable to comply through no fault of its own if the portal launches late or malfunctions. Because the deadline runs from the same event that brings the untested portal live, there is no slack to absorb implementation failure, and filers face first-time registration under deadline pressure, a configuration associated with procrastination and last-minute congestion. In environments where public digital-infrastructure delivery is uncertain, this transfers implementation risk from the state to the regulated party, converts a reporting duty into a source of unavoidable compliance cost and legal exposure, and disproportionately drops out entities that encounter portal difficulties.",
+      "evidence": [
+        {
+          "citation": "Madrian and Shea (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",
+          "supports": "Establishes that participation outcomes are highly sensitive to the ease of the required action and to defaults, indicating that a single high-friction channel with no fallback depresses completion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "E-government, implementation and public-administration specialists argue that a single standardised portal is precisely what produces clean, machine-readable data, lowers long-run processing cost and avoids the reconciliation cost of multiple channels, that portal teething problems are transitional, and that commencement can be timed to follow portal readiness so the sequencing risk is an easily managed administrative detail. The competing view is that in low-capacity settings the gap between promulgation and functioning digital systems is routinely large, that binding deadlines should not be contingent on infrastructure whose availability is asserted rather than guaranteed, and that a fallback channel or a deadline keyed to verified portal availability is a low-cost hedge against foreseeable failure.",
+      "direction": "Does too little on implementation robustness: it provides no redundant submission route and no decoupling of the deadline from the launch of an as-yet-nonexistent system, leaving no margin for predictable implementation failure."
+    },
+    {
+      "provision_anchor": "Annexure B, 'SCHEDULE OF SECTORS AND DESCRIPTION OF DATA REQUIRED' and 'Types of data required' items 3–5 (p. 36); energy carrier tables and 'Physical output' tables (pp. 38–65) requiring 'Annual energy consumption per carrier' and 'Quantities of physical output', collected 'Annually'.",
+      "provision": "Energy-intensive facilities in mining, metals, cement, chemicals and pulp and paper must report, once per year for the prior financial year, their total annual consumption of each energy carrier alongside physical output quantities, with no sub-annual, real-time or metered load-profile data requested and no charge, permit obligation or emissions cap tied to the reported quantities.",
+      "subfields": [
+        "energy",
+        "environ"
+      ],
+      "method": "opportunity",
+      "claim": "The regime collects fuel-by-carrier and output data that would support pricing the carbon and local-pollution externalities of industrial energy use and could compute energy intensity, yet it attaches no marginal price or quantity constraint and omits the temporal load-profile information most relevant to grid-constraint management, so the collection burden buys limited value for the abatement and supply-security objectives while changing measurement without changing the marginal incentive to abate.",
+      "mechanism": "An externality is corrected only when the emitter faces a price or quantity constraint at the margin; a reporting duty alone leaves the private marginal cost of fuel unchanged and therefore leaves emissions at the unregulated level, with the behavioural response limited to weak reputational or anticipated-regulation effects. Separately, grid adequacy and constraint problems are driven by coincident peak demand and its timing rather than by annual energy totals, so two facilities with identical annual consumption can impose very different stresses on a constrained network; annual carrier totals therefore yield efficiency-benchmarking data but cannot inform peak-demand forecasting, demand-response design or where grid reinforcement is needed. Because mandatory collection consumes scarce measurement, metering and administrative resources at firms and the department, the design allocates reporting effort toward a dataset with weak marginal value for the supply-security, grid-constraint and abatement questions the energy system most needs answered.",
+      "evidence": [
+        {
+          "citation": "Tietenberg, T. (1998), 'Disclosure Strategies for Pollution Control', Environmental and Resource Economics 11(3-4): 587-602.",
+          "supports": "Reviews evidence that mandatory disclosure programmes can produce some emission reductions but are weaker and less reliable than pricing or cap instruments, supporting the concern that disclosure without a price under-delivers abatement."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Energy-efficiency, public-economics and information-economics specialists argue that annual consumption-per-output data is exactly right for the stated efficiency-benchmarking and MEPS objectives, that load-profile data is already held by the network operator through metering so duplicating it would be wasteful, and that disclosure is a deliberate first step: building a verified emissions inventory is a precondition for later pricing, mandatory reporting can itself trigger low-cost managerial efficiency responses, and separate instruments such as the carbon tax already supply the price signal. The competing view is that as drafted the regulation stops at disclosure and supplies no marginal price or quantity constraint, so abatement is left below the socially efficient level, and that the annual aggregate frequency omits the load-shape information needed for grid-constraint and peak-demand analysis.",
+      "direction": "Does too little on incentives and temporal granularity: it gathers externality-relevant and intensity-relevant data but supplies no marginal price or quantity constraint and no load-shape information, though the frequency choice may be intentional given an efficiency-benchmarking reading of the purpose."
+    },
+    {
+      "provision_anchor": "Annexure C, 'REPORTING ON HOUSEHOLD APPLIANCE CONSUMPTION DATA', objective statement (pp. 46/68/69): the objective is 'to reduce the energy consumption of household appliances ... The project's measure of success will thus be determined by the total amount of energy savings derived from the number of appliances in the market that comply with the set MEPS.'",
+      "provision": "The stated success measure for the appliance component is the total energy savings arising from appliances in the market that comply with minimum energy performance standards, so the programme's effectiveness is assessed by attributing observed energy savings to the standards-and-labelling intervention.",
+      "subfields": [
+        "development"
+      ],
+      "method": "identification",
+      "claim": "Attributing market-wide energy savings to the standards-and-labelling programme without a counterfactual conflates the programme's effect with secular trends in appliance efficiency and prices, producing a success metric that cannot credibly identify the causal impact.",
+      "mechanism": "Appliance efficiency improves over time for reasons independent of any single jurisdiction's policy, including global manufacturing trends and import composition, so total observed savings overstate the marginal contribution of the domestic programme. A defensible impact estimate requires a comparison to what savings would have occurred absent the standards, which the design does not provide for. Without a credible counterfactual the reported savings will be biased upward and cannot support claims about the intervention's effectiveness.",
+      "evidence": [
+        {
+          "citation": "Allcott, H. and Greenstone, M. (2012), 'Is There an Energy Efficiency Gap?', Journal of Economic Perspectives 26(1): 3-28.",
+          "supports": "Documents that estimated energy savings from efficiency interventions are frequently confounded and that credible causal identification, rather than engineering or market-total accounting, is required to establish real savings."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An energy-policy analyst argues that engineering-based savings accounting is standard international practice for standards-and-labelling programmes and adequate for administrative monitoring. The competing view from causal-inference practice is that administrative accounting of compliant-appliance savings systematically omits the counterfactual and therefore cannot distinguish programme effects from background trends.",
+      "direction": "Does too little to build in a counterfactual or evaluation design, so the success metric overstates causal impact by attributing all savings from compliant appliances to the programme."
+    },
+    {
+      "provision_anchor": "Annexure C, 'REPORTING ON HOUSEHOLD APPLIANCE CONSUMPTION DATA', objective statement and questionnaire fields (pp. 46-50 / 68-73): 'introduction of Minimum Energy Performance Standards (MEPS)', with fields including 'Annual energy use' and 'MSRP'.",
+      "provision": "The appliance data supports the introduction of minimum energy performance standards that would remove less-efficient models from the market, a quantity-restriction approach that bans products below an efficiency threshold and whose success is measured by total energy savings from compliant appliances.",
+      "subfields": [
+        "environ",
+        "micro"
+      ],
+      "method": "incidence",
+      "claim": "Using minimum energy performance standards rather than a price on the underlying externality equalises a technical characteristic rather than marginal abatement cost, forgoing the cost-heterogeneity savings a price instrument would capture, and by raising purchase prices and removing low-cost models it shifts the burden toward low-income and liquidity-constrained households that weight up-front price over lifetime energy savings.",
+      "mechanism": "A uniform standard achieves a given energy saving at higher total cost than a price instrument when the marginal cost of efficiency improvement varies across manufacturers and appliance classes, because it does not let low-cost abaters do more. At the same time, standards typically raise manufacturing cost and retail price while lowering running costs; households facing binding liquidity constraints weight the higher up-front price heavily and may be unable to finance the more efficient unit, so removing cheaper models can price some households out entirely or push them toward the used market. The distributional incidence of the resulting price increase therefore falls more heavily on lower-income buyers, even where the lifetime cost calculation favours the efficient appliance. The collected retail-price data would in principle allow assessment of these costs, but the instrument is a uniform standard, so the cost-effectiveness loss relative to pricing is built in.",
+      "evidence": [
+        {
+          "citation": "Newell, R. G., Jaffe, A. B., Stavins, R. N. (1999), 'The Induced Innovation Hypothesis and Energy-Saving Technological Change', Quarterly Journal of Economics 114(3): 941-975.",
+          "supports": "Documents that appliance energy efficiency responds to prices and to standards and analyses the relative roles of standards versus price signals, supporting the point that standards and prices have different cost-effectiveness properties."
+        },
+        {
+          "citation": "Allcott, H. and Greenstone, M. (2012), 'Is There an Energy Efficiency Gap?', Journal of Economic Perspectives 26(1).",
+          "supports": "Reviews evidence that up-front cost and financing constraints affect appliance purchase decisions and that mandated efficiency improvements carry distributional consequences that depend on how much consumers discount future energy savings."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Behavioural and energy-efficiency economists argue that consumers systematically undervalue future energy costs, so appliance standards can be welfare-improving, including for low-income households through lower bills, where a price alone would not shift purchases; on that view standards address an internality that pricing misses, the correct benchmark is lifetime cost rather than the current price distribution, and grid-reliability externalities further justify the standard. The competing view is that the magnitude and existence of that gap remain contested, that a uniform standard forgoes cost-heterogeneity savings, and that the regime as drafted does not provide exemptions or graduated treatment to limit the burden on price-sensitive buyers.",
+      "direction": "Leans toward doing too much through uniform quantity standards and too little through pricing, and does too little to distinguish incidence: the data schema records model-level price but the regime it feeds does not provide for exemptions or graduated treatment that would limit the burden on price-sensitive buyers."
+    },
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED...' and 'SCHEDULE OF SECTORS' (pp. 36–37): reporting is triggered per facility 'where a facility exceeds the above-threshold contained in the Regulations', with a separate questionnaire required 'for each facility that exceeds the threshold'.",
+      "provision": "Facilities in the covered industrial sub-sectors must submit energy and output data only where the facility exceeds a size threshold, with a separate return required for each facility above that threshold.",
+      "subfields": [
+        "io"
+      ],
+      "method": "incentives",
+      "claim": "A per-facility size threshold that discretely determines whether reporting obligations attach creates an incentive for firms to structure operations to stay below the threshold, distorting facility scale and entry decisions relative to the least-cost configuration.",
+      "mechanism": "When a compliance cost attaches discretely once a facility crosses a size threshold, firms face a marginal incentive to fragment operations across multiple sub-threshold facilities or to hold facility scale just below the cutoff. This bunching distorts the choice of plant size away from the least-cost configuration and can deter expansion of an existing site in favour of a less efficient split. The magnitude depends on the size of the compliance burden relative to operating scale, but the notch structure itself generates the distortion regardless of the reporting purpose.",
+      "evidence": [
+        {
+          "citation": "Kleven, H. J. (2016), 'Bunching', Annual Review of Economics, 8, 435–464.",
+          "supports": "Reviews empirical evidence that discrete thresholds in regulatory and tax schedules induce firms and individuals to bunch below the cutoff, distorting the size distribution."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Environmental and administrative specialists argue that the threshold's actual value may be set high enough that only very large facilities are affected, in which case fragmentation is technologically infeasible and the distortion negligible, and that a de minimis threshold is standard practice to limit reporting burden on small operators so that any efficiency loss from bunching is small relative to the burden saved. The competing view is that the notch structure itself generates a distortion at the margin.",
+      "direction": "May do too little to smooth the compliance obligation across the threshold, leaving a discrete notch rather than a graduated obligation that would avoid the incentive to fragment or cap facility scale."
+    }
+  ],
+  "disagreements": []
+}

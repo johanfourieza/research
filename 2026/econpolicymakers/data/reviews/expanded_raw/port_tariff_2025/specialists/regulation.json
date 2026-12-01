@@ -1,0 +1,57 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.1, pp. 12-14, decision to retain rate-of-return (adapted Revenue Required) methodology: 'in the current circumstances a move to price cap regulation is not supported'; Section 5.1 (RAB) return on capital and beta 5.5.4 'The lower beta continues to reduce the risk adjusted equity returns on the RAB, which incentivises increased delivery of CAPEX, which will lead to higher values of the RAB and in turn higher returns.'",
+      "provision": "Port charges are set by allowing the port landlord to recover its costs plus a regulated return on the value of its assets, with any over-recovery returned to users in a later period. The document retains this cost-plus approach rather than switching to a fixed price cap, on the grounds that the operator has not responded to existing efficiency incentives.",
+      "method": "incentives",
+      "claim": "A cost-plus return calculated on the asset base creates an incentive to expand and gold-plate the regulated asset base rather than to control costs, because higher asset values mechanically raise allowed revenue.",
+      "mechanism": "Under rate-of-return regulation the regulated firm earns a return proportional to the value of capital in its asset base, so its allowed profit rises whenever the asset base grows, independent of whether the investment lowers users' costs. This is the classic Averch-Johnson incentive to over-capitalise and to specify assets more expensively than an efficient operator would. The document itself acknowledges this ('incentives to increase costs, for example by gold plating') yet the passage in the beta section frames higher RAB and higher returns as a desirable outcome that 'incentivises increased delivery of CAPEX', which conflates capacity delivery with return-maximising capital expansion.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L.L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5): 1052-1069.",
+          "supports": "Establishes that a firm allowed a return on its capital base has an incentive to over-invest in capital relative to the cost-minimising input mix."
+        },
+        {
+          "citation": "Joskow, P.L. (2014), 'Incentive Regulation in Theory and Practice: Electricity Distribution and Transmission Networks', in Economic Regulation and Its Reform (NBER/University of Chicago Press).",
+          "supports": "Reviews the comparative incentive properties of rate-of-return versus price-cap/incentive regulation, including the capital-bias and cost-padding problems of cost-of-service regimes."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "The document's own reasoning, which a regulatory economist focused on capture and misappropriation would endorse, is that in a post-state-capture environment the intensive line-by-line cost scrutiny that rate-of-return regulation requires is itself valuable, and that the operator has demonstrably underspent rather than overspent CAPEX (54% achievement), so the gold-plating risk is muted in practice. On that view the binding problem is under-investment, not over-capitalisation, and a price cap would worsen maintenance underspend.",
+      "direction": "The chosen methodology does too little to reward genuine cost efficiency and too much to reward asset-base expansion; the allowed return is tied to capital value rather than to service outcomes or an efficient cost frontier."
+    },
+    {
+      "provision_anchor": "Section 5.1.1(d), pp. 20-21: Regulator 'will retain the discretion to reduce the change to the RAB associated with the introduction of HC valuation' where '(ii) The Board/governing body of the NPA requests a deviation from this methodology in order to ensure the good credit ratings of the Authority'; Section 5.6, p. 37, tax rate switched to corporate rate on the Authority's 'detailed and credible plan for incorporation'.",
+      "provision": "The regulator may depart from the standard asset-valuation rule and keep the asset base higher than the rule would produce when the regulated firm's own board requests it in order to protect the firm's credit rating, and may grant the firm a more favourable tax allowance based on the firm's own plan and evidence of incorporation.",
+      "method": "strategic",
+      "claim": "Building a discretionary escape valve that the regulated firm can trigger by asserting a threat to its own credit rating creates a channel for regulatory capture and gives the firm a strategic incentive to overstate financial distress.",
+      "mechanism": "When a rule permits deviation on the regulated entity's own motivated request, the entity has private information about its finances and an incentive to present that information so as to obtain the more favourable valuation or tax treatment. Because the regulator cannot fully verify the firm's credit-metric claims, the firm can extract a higher asset base or lower clawback by strategically framing distress, and the discretion invites lobbying pressure that is the mechanism of capture. Publication of the deviation letter mitigates but does not remove the asymmetry, since the underlying credit-rating counterfactual is not independently observable.",
+      "evidence": [
+        {
+          "citation": "Stigler, G.J. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+          "supports": "Foundational account of how regulated industries capture discretionary regulatory instruments to secure favourable treatment."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4): 1089-1127.",
+          "supports": "Shows how information asymmetry and discretion create rents that a regulated firm can capture, and how rules constrain this relative to discretion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance or corporate-finance specialist would argue the discretion is economically justified: a genuine credit-rating downgrade during incorporation raises the cost of debt for a monopoly infrastructure landlord, ultimately passed to users, so preserving rating headroom can lower long-run financing costs. On that view rigid rule-following during a structural transition could impose larger costs than the capture risk, and the publication requirement is a reasonable transparency safeguard.",
+      "direction": "The provision grants too much unstructured discretion to depart from the valuation and tax rules on the firm's own initiative; it lacks an independent verification standard for the claimed credit-rating threat, tilting the rules-versus-discretion balance toward discretion at the point most exposed to capture."
+    },
+    {
+      "provision_anchor": "Section 5.5.4 Beta, p. 35: 'The Regulator will thus continue to apply an asset beta of 0.35 over the period' and 'the preference of the Regulator is to maintain an asset beta of 0.35 post incorporation'; Section 5.5.5 Gearing, p. 36: 'an appropriate gearing ... is (at least) 50%'.",
+      "provision": "The allowed return on equity is calculated using a fixed risk parameter (asset beta of 0.35) and a fixed 50% gearing assumption, both of which the regulator states it prefers to keep unchanged even after the firm is turned into a standalone corporate entity whose actual risk and financing structure will differ.",
+      "method": "mechanism",
+      "claim": "Freezing the risk and gearing parameters across a structural reform that the document itself says will change the firm's systematic risk, beta, and capital structure produces an allowed return that no longer corresponds to the firm's true cost of capital.",
+      "mechanism": "The whole point of the CAPM-based WACC is to set the allowed return equal to the risk-adjusted opportunity cost of capital; if the firm's actual beta and gearing change on incorporation but the parameters are held fixed by regulatory preference, the allowed return will be systematically mis-set. If the fixed parameters understate true risk, the firm is under-compensated and investment is deterred (reinforcing the observed CAPEX underspend); if they overstate it, users overpay. A parameter chosen for stability rather than measured from the incorporated entity's own data breaks the mechanism linking allowed return to actual capital cost.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory economist emphasising predictability and stability (an explicit Directive 23 objective) would defend a 'line drawn in the sand' beta precisely because frequent re-estimation of a non-traded monopoly's beta is noisy and invites contestation, and because the clawback and implied government guarantee genuinely lower systematic risk. The competing view is that stability of the return parameter is worth more than annual recalibration accuracy, especially given the absence of a traded comparator.",
+      "direction": "The provision does too little to update the cost-of-capital parameters to the entity actually being regulated after incorporation; it prioritises fixed values over measured risk, risking a persistent gap between allowed and true return in either direction."
+    }
+  ]
+}

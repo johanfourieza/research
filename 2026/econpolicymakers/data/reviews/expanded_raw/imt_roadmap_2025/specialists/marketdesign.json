@@ -1,0 +1,54 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "marketdesign",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3, para 34, quoting ITA Section 13 (GG 45628, Notice 717 of 2021): 'In cases where the spectrum is not fully utilised by the licensee within five (5) years of issuance of the Radio Frequency Spectrum Licences, the Authority will initiate the following process for the Licensee: to share unused spectrum in all areas to ECNS licensees...'",
+      "provision": "A holder of a spectrum licence that has not fully used its assigned frequencies within five years of issuance may be required to share the unused portion with other network service licensees, who may combine spectrum to serve local and rural areas. There is no accompanying definition of what counts as 'fully utilised' or how the shared spectrum is priced or valued.",
+      "method": "incentives",
+      "claim": "A vaguely specified 'use-it-or-share-it' obligation without a clear utilisation metric distorts bidders' valuations at auction and creates incentives either to warehouse spectrum defensively or to deploy inefficiently thin coverage purely to defeat the trigger.",
+      "mechanism": "When the condition that triggers forced sharing is undefined, bidders cannot price the risk that spectrum they win will later be partially expropriated, so they shade bids downward, reducing auction revenue and allocative signal quality. Simultaneously, incumbents face an incentive to make token deployments that satisfy a nominal utilisation test rather than deployments that maximise the value of the band. Because the shared spectrum has no stated pricing mechanism, the recipient's willingness to invest is also uncertain, so the reallocation may not move spectrum toward higher-value use as intended.",
+      "evidence": [
+        {
+          "citation": "Cramton, P. (2013). 'Spectrum Auction Design.' Review of Industrial Organization, 42(2), 161-190.",
+          "supports": "Establishes that auction outcomes and revenue depend heavily on bidders' ability to value licences, and that post-award obligations with uncertain scope reduce bid values and can undermine efficient assignment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A competition economist or development economist might argue that a use-it-or-share-it trigger is precisely the corrective for spectrum warehousing by dominant incumbents, and that some downward pressure on bids is an acceptable price for improved rural access. The disagreement turns on whether the efficiency loss from bid shading exceeds the efficiency gain from reallocating hoarded spectrum, which depends on the empirical extent of warehousing in South Africa.",
+      "direction": "The provision does too little to define the utilisation trigger and the pricing of shared spectrum, leaving an obligation whose scope bidders cannot value; it should specify a measurable utilisation threshold and a transfer-pricing rule."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 35, quoting ITA Open Access Obligations (GG 45628, Notice 717 of 2021, Section 12.3): 'A Licensee assigned spectrum through this auction process is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons... shall be required to submit... within a period of between 3 – 6 months the business plans to ensure that the MVNOs are sustainable for the period of 3 years.'",
+      "provision": "A licensee that wins spectrum at auction must grant wholesale access to mobile virtual network operators that are majority-owned by historically disadvantaged persons, and must within three to six months submit business plans demonstrating that those virtual operators will be sustainable for three years. The access price and terms are not specified in advance.",
+      "method": "mechanism",
+      "claim": "Requiring the host network to certify the three-year sustainability of the virtual operators it hosts inverts the standard principal-agent relationship and creates asymmetric-information and moral-hazard problems that make the access remedy difficult to enforce and easy to defeat.",
+      "mechanism": "The host network holds private information about wholesale cost and has an incentive to set access terms that make hosted rivals unprofitable while nominally complying. Making the host responsible for demonstrating the entrant's sustainability compounds this, because the party with the incentive to exclude is asked to vouch for the party it may wish to exclude, and 'sustainability' is unverifiable ex ante. Without a defined wholesale price or arbitration mechanism, the obligation is likely to produce either strategic non-compliance or protracted disputes rather than genuine wholesale entry.",
+      "evidence": [
+        {
+          "citation": "Bourreau, M., Kourandi, F., & Valletti, T. (2015). 'Net Neutrality with Competing Internet Platforms.' Journal of Industrial Economics, 63(1), 30-73; and Laffont, J.-J. & Tirole, J. (2000). 'Competition in Telecommunications.' MIT Press.",
+          "supports": "The telecommunications access-pricing literature shows that a vertically integrated incumbent controlling a wholesale input can foreclose downstream rivals through the level and structure of access terms, so access mandates without a specified pricing rule tend to be ineffective."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A transformation-oriented or industrial-policy economist would argue the ownership condition serves a legitimate distributional objective and that requiring a business plan is a reasonable screen against non-serious entrants. The competing view is that the mechanism design flaw is secondary to the equity goal; a market designer's rejoinder is that a poorly specified access price will cause the equity goal itself to fail because the hosted operators will not survive.",
+      "direction": "The provision does too little on the mechanism: it mandates access and assigns the host a certification duty but omits the wholesale pricing rule and dispute-resolution process needed to make the obligation self-enforcing."
+    },
+    {
+      "provision_anchor": "Section 10.2, para 185: 'In the 2022 spectrum auction, for example, there was a ‘coverage lot’, which had a lower reserve price in return for a higher network coverage requirement. However, this lot remained unsold, possibly due to overly onerous coverage requirements, or due to the lower activity points associated with this lot. The Authority may consider refining its approach to coverage lots in order to improve rural coverage in future auctions.'",
+      "provision": "Future spectrum auctions may again offer 'coverage lots' that carry a lower reserve price in exchange for heavier rural rollout obligations, following an earlier auction in which such a lot attracted no bids. The document proposes to continue using coverage lots without redesigning how coverage obligations are bundled with the spectrum itself.",
+      "method": "mechanism",
+      "claim": "Bundling a heavy coverage obligation into a single lot at a discounted reserve is a package-auction design that failed once already, and repeating it without unbundling risks either no bids or a winner who has overpaid in obligation terms relative to the spectrum's value.",
+      "mechanism": "When an obligation of uncertain cost is tied to a specific lot, bidders must jointly value the spectrum and the rollout cost, and if the obligation cost exceeds the reserve discount the lot goes unsold, as it did in 2022. This is a classic failure of an inflexible package: the auctioneer has guessed the obligation-to-discount ratio rather than letting the market reveal it. Alternative designs, such as separating the coverage subsidy from the spectrum assignment or auctioning the coverage obligation as a reverse auction where operators bid the subsidy they require, would let bidders reveal the true cost of coverage and avoid the all-or-nothing outcome.",
+      "evidence": [
+        {
+          "citation": "Milgrom, P. (2004). 'Putting Auction Theory to Work.' Cambridge University Press; and Ausubel, L. & Milgrom, P. (2006). 'The Lovely but Lonely Vickrey Auction,' in Cramton, Shoham & Steinberg (eds), Combinatorial Auctions, MIT Press.",
+          "supports": "The combinatorial and package-auction literature shows that inflexible bundling of items or obligations can leave efficient allocations unrealised, and that separating or exposing package elements to bidding improves revelation of value."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A universal-service or regional-development economist might defend coverage lots as the most direct way to internalise rural access into the assignment and would resist separating the subsidy on the grounds that a decoupled subsidy requires a separate, possibly leaky, funding mechanism. The market designer's counter is that the observed unsold lot is direct evidence the bundling was mispriced and that a reverse-auction subsidy reveals cost more efficiently.",
+      "direction": "The provision does too little to redesign the coverage-lot mechanism after an observed failure; it should consider unbundling the coverage subsidy from the spectrum assignment or using a reverse auction on the coverage obligation."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+rater_id,set,comp_pass,field,n_items,n_cant,share_valid,pos_ctrl,neg_ctrl,disengaged
+A1,A,TRUE,Macroeconomics,12,1,0.8333333333333334,Valid,Not supported,FALSE
+A2,A,TRUE,Environmental,12,0,0.8333333333333334,Valid,Not supported,FALSE
+A3,A,TRUE,Development,12,1,0.6666666666666666,Valid,Not supported,FALSE
+A4,A,TRUE,Econometrics,12,0,0.6666666666666666,Valid,Not supported,FALSE
+B1,B,TRUE,Labour,12,0,0.5,Valid,Valid,FALSE
+B2,B,TRUE,Agricultural,12,3,0.75,Valid,Can't judge,FALSE
+B3,B,TRUE,Macroeconomics,12,3,0.6666666666666666,Valid,Not supported,FALSE
+B4,B,TRUE,Economic history and institutions,12,0,0.8333333333333334,Valid,Not supported,FALSE
+B5,B,TRUE,Development,12,12,0,Can't judge,Can't judge,TRUE
+B6,B,TRUE,Health,12,1,0.8333333333333334,Valid,Not supported,FALSE
+B7,B,TRUE,Labour,12,1,0.5833333333333334,Can't judge,Not supported,FALSE
+B8,B,TRUE,Economic history and institutions,12,1,0.8333333333333334,Valid,Not supported,FALSE
+C1,C,TRUE,Public economics,12,0,0.9166666666666666,Valid,Not supported,FALSE
+C2,C,TRUE,Applied microeconomics,12,10,0.16666666666666666,Can't judge,Valid,TRUE
+C3,C,TRUE,Agricultural,12,1,0.6666666666666666,Not supported,Valid,FALSE
+C4,C,TRUE,Economic history and institutions,12,2,0.75,Valid,Can't judge,FALSE
+D1,D,TRUE,Macroeconomics,12,2,0.5833333333333334,Valid,Not supported,FALSE
+D2,D,TRUE,Macroeconomics,12,0,0.8333333333333334,Valid,Valid,FALSE
+D3,D,TRUE,Economic history and institutions,12,1,0.8333333333333334,Valid,Outside scope,FALSE
+D4,D,TRUE,Development,12,0,1,Valid,Valid,FALSE
+D5,D,TRUE,Development,12,0,0.9166666666666666,Valid,Valid,FALSE
+E1,E,TRUE,Macroeconomics,12,5,0.5,Can't judge,Valid,FALSE
+E2,E,TRUE,Development,12,0,0.9166666666666666,Valid,Outside scope,FALSE
+E3,E,TRUE,Development,12,0,0.75,Valid,Not supported,FALSE
+E4,E,TRUE,Economic history and institutions,12,0,0.6666666666666666,Valid,Outside scope,FALSE

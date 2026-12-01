@@ -1,0 +1,238 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "policy_summary": "The regulations create a provincial licensing regime for all public and private renal dialysis facilities in South Africa, imposing entry requirements (licences valid up to four years, fees, ownership disclosure, mandatory nephrologist or specialist physician oversight), facility standards (water quality, infection control, equipment, contingency plans), and binding staffing ratios (e.g. nephrology nurse 1:5 for haemodialysis, 1:20 for peritoneal dialysis). It also mandates OHSC inspections, corrective-action and revocation procedures, patient-rights disclosures, transfer protocols, and—critically—explicit rationing of scarce public dialysis slots by prognosis via Assessment Committees with appeal rights, plus compulsory reporting of identifiable patient data to the national department. Economically, the policy reallocates a life-sustaining but capacity-constrained health service by raising fixed compliance costs of entry, tightening the market for scarce specialist labour, and formalising how a rationed public good is allocated among competing patients.",
+  "panel": [
+    {
+      "subfield": "health",
+      "reason": "Core viewpoint: rationing of a scarce life-sustaining service, provider incentives, access, moral hazard, and the public/private treatment margin are the heart of this policy."
+    },
+    {
+      "subfield": "regulation",
+      "reason": "Licensing, inspection cycles, corrective-action windows, and revocation are a classic regulatory-design problem raising compliance-cost, rules-versus-discretion, and capture questions."
+    },
+    {
+      "subfield": "inequality",
+      "reason": "Prioritisation 'by better prognosis' and the exclusion of low-prognosis patients raises distributional and equity-versus-efficiency concerns; convened to diverge from health/micro's efficiency framing of triage."
+    },
+    {
+      "subfield": "io",
+      "reason": "Fixed licensing costs, per-premises licences, non-transferability, and 5km emergency-cover requirements shape entry, exit, and market power among dialysis providers, especially in underserved areas."
+    },
+    {
+      "subfield": "labour",
+      "reason": "Binding staffing ratios and mandatory nephrologist/specialist and nephrology-nurse requirements bind against a scarce specialist-labour supply, potentially constraining facility capacity."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "The Assessment Committee's admission/prioritisation and transplant-waitlisting is a matching and mechanism-design problem with information asymmetry and appeal incentives."
+    },
+    {
+      "subfield": "development",
+      "reason": "State-capacity, targeting, informality, and rural/underserved access concerns: whether provinces can administer licensing and whether rationing worsens geographic inequity in a resource-constrained health system."
+    },
+    {
+      "subfield": "fiscalfed",
+      "reason": "Functions are assigned to provinces (licensing, fees, enforcement) while standards are set nationally, raising unfunded-mandate and inter-provincial capacity-variation questions."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Regulation 14, p. 10-11: \"Where public health establishments with renal dialysis facilities are limited and prioritisation is practised, preference should be given to patients with 'a better prognosis in accordance with national clinical guidelines or approved clinical protocols by the Director-General.\"",
+      "provision": "Where publicly funded dialysis capacity is insufficient to treat all who need it, patients are to be prioritised in favour of those with a better clinical prognosis, following national clinical guidelines, with a committee deciding admission and patients not admitted referred to palliative care.",
+      "subfields": [
+        "development",
+        "inequality"
+      ],
+      "method": "incidence",
+      "claim": "A prognosis-based rationing rule for a scarce, life-sustaining treatment concentrates exclusion among poorer patients, because the clinical factors that lower prognosis are strongly correlated with poverty and prior deprivation, producing a regressive mortality gradient by socioeconomic status.",
+      "mechanism": "Prognostic criteria typically incorporate comorbidities such as diabetes, hypertension and HIV, transplant eligibility, nutritional status, and social support for adherence, all of which are worse among poor patients with limited prior access to primary care and often reflect late presentation. When capacity is binding, applying a prognosis filter systematically shifts the burden of exclusion, and hence mortality, toward low-income patients, converting an income gradient in prior care into a gradient in access to survival. Because dialysis is life-sustaining, the incidence of exclusion falls on survival itself rather than on convenience or waiting time, so the distributional incidence of the rationing mechanism is regressive even where each individual decision is clinically defensible.",
+      "evidence": [
+        {
+          "citation": "Moosa, M.R. & Kidd, M. (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Documents that dialysis rationing decisions in a South African public setting systematically excluded patients, with social and clinical selection criteria producing survival disparities correlated with social and clinical disadvantage."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A health economist or clinical ethicist would argue that under a hard capacity constraint some rationing rule is unavoidable, and that maximising life-years or transplant success from fixed resources is defensible allocative efficiency, so the distributional concern is a reason to expand capacity rather than to change the triage rule. A development and inequality economist responds that the incidence of the rule, not only its efficiency, is a first-order welfare outcome the regulation neither acknowledges nor monitors, and that the underlying question is whether the maximand should be aggregate life-years or equality of access to survival.",
+      "direction": "The provision does too little to require distributional monitoring or safeguards and to constrain how prognosis criteria interact with poverty-correlated comorbidity, fixing a prognosis-maximising rule without tracking whether exclusion falls disproportionately on the poor."
+    },
+    {
+      "provision_anchor": "Regulation 14, p.10-11: \"Where public health establishments with renal dialysis facilities are limited and prioritisation is practised, preference should be given to patients with 'a better prognosis in accordance with national clinical guidelines...\"",
+      "provision": "Where public dialysis capacity is limited, treatment slots must be rationed by giving preference to patients judged to have a better clinical prognosis, according to national clinical guidelines whose substance is set downstream by the Director-General.",
+      "subfields": [
+        "health"
+      ],
+      "method": "opportunity",
+      "claim": "Explicit prognosis-based rationing is an economically coherent response to a binding capacity constraint, but the provision does not require the criteria to weigh cost-effectiveness or quality-adjusted survival, so allocations may not maximise health output from fixed resources.",
+      "mechanism": "Dialysis in the public sector is a classic non-price rationed good in which demand exceeds subsidised supply and access is allocated administratively rather than by willingness to pay. Prioritising better prognosis improves allocative efficiency relative to first-come-first-served, but prognosis is only a partial proxy for the health return per dialysis slot; a criterion that ignored comorbidity-adjusted life-years or transplant candidacy could still leave health gains unrealised. Because the guidelines themselves are set downstream by the Director-General, the regulation delegates the substance of the efficiency trade-off without specifying that expected health benefit per unit of scarce capacity is the maximand.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Documents that South African public-sector dialysis capacity is rationed and that selection criteria materially determine which patients access treatment and survive, in a resource-constrained setting."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Clinical ethicists and some health economists would argue that maximising aggregate health output is the wrong objective for a life-sustaining therapy and that equal-access or lottery mechanisms better respect fairness, so a mandate to weigh cost-effectiveness would do too much. A cost-effectiveness proponent would counter that not incorporating expected benefit wastes life-years that could be delivered elsewhere.",
+      "direction": "The provision does too little in specification: it anchors rationing to prognosis but does not require the underlying criteria to maximise health benefit per scarce dialysis slot, leaving allocative efficiency undetermined."
+    },
+    {
+      "provision_anchor": "Regulation 15(4)(a) and 14, p.10-11: Assessment Committee must ensure decisions follow \"the criteria set out by the Director-General\"; prognosis-based preference under Regulation 14.",
+      "provision": "Decisions to admit patients to a chronic dialysis programme, or to exclude them, must follow national prioritisation criteria set centrally by the Director-General, with the criteria themselves not specified in the rules and left to central determination.",
+      "subfields": [
+        "inequality"
+      ],
+      "method": "mechanism",
+      "claim": "Delegating the substantive rationing criteria entirely to a centrally issued protocol, without publishing the criteria or a distributional constraint, leaves the incidence of exclusion undetermined and unaccountable at the point where the most consequential distributional choice is made.",
+      "mechanism": "The welfare incidence of a rationing scheme is determined by the content of the criteria, not by the committee that applies them; when the criteria are unspecified and set by administrative discretion, the distribution of who lives and who is referred to palliative care cannot be evaluated or contested ex ante. Without a published rule or an explicit equity constraint, the mechanism admits criteria that embed age, employment, social support, or catchment-based factors that correlate with income, producing systematically regressive incidence that is invisible in the regulation itself. Good mechanism design for a fatal-scarcity allocation requires that the allocation rule be transparent and its distributional properties assessable.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Shows that dialysis selection criteria in South African public facilities embed social factors such as employment and family support that correlate with socioeconomic status, demonstrating how unspecified criteria translate into regressive exclusion."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Administrative-law and clinical governance perspectives would defend delegation to a Director-General protocol as necessary flexibility that can be updated as clinical evidence and capacity change, noting that the appeal process and required minuting provide accountability. The competing view is that procedural safeguards do not substitute for a transparent, equity-constrained allocation rule; the disagreement is whether process legitimacy or published substantive criteria is the more important guarantee against regressive incidence.",
+      "direction": "The provision does too little to specify or constrain the distributional content of the rationing criteria, leaving the incidence of a life-and-death allocation to unpublished administrative discretion."
+    },
+    {
+      "provision_anchor": "Regulation 14, p.10-11: \"Where public health establishments with renal dialysis facilities are limited and prioritisation is practised, preference should be given to patients with 'a better prognosis in accordance with national clinical guidelines or approved clinical protocols by the Director-General.\"",
+      "provision": "When public dialysis capacity is scarce and rationing is required, facilities must give preference to patients with a better clinical prognosis, following national clinical guidelines set by the health authority.",
+      "subfields": [
+        "marketdesign"
+      ],
+      "method": "mechanism",
+      "claim": "A prognosis-ranking rationing rule creates a strong incentive for patients and referring clinicians to strategically present or overstate favourable prognostic information, degrading the quality of the very data on which the allocation depends.",
+      "mechanism": "When a scarce, life-sustaining slot is allocated by ranking patients on assessed prognosis, the assessment itself becomes the object of strategic behaviour, because reported comorbidities, adherence history and functional status are partly soft information observed by the referring clinician and patient. Referring physicians who advocate for their own patients have an incentive to shade prognostic reports upward, and patients have an incentive to misrepresent behavioural factors such as adherence. Because the allocation mechanism does not condition on independently verifiable signals or reward truthful disclosure, it is not incentive-compatible, and the ranking will be systematically distorted toward whoever can manipulate the assessment most effectively.",
+      "evidence": [
+        {
+          "citation": "Roth, A. E., Sonmez, T., and Unver, M. U. (2004), 'Kidney Exchange', Quarterly Journal of Economics 119(2):457-488.",
+          "supports": "Demonstrates that medical allocation mechanisms must be designed for incentive compatibility so that participants have no reason to misrepresent private information; ranking rules that reward manipulable reports produce distorted allocations."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A clinical ethicist or a health economist focused on cost-effectiveness would argue that prognosis-based prioritisation maximises expected life-years or QALYs per scarce machine-hour, and that in practice prognosis is assessed by clinicians with professional norms and multidisciplinary committees that limit gaming. The competing view holds that allocative efficiency gains from targeting scarce capacity to those who benefit most outweigh the residual manipulation risk.",
+      "direction": "The rule does too little to specify a manipulation-resistant assessment procedure: it defines the ranking objective but not the verification and incentive structure needed to make reported prognosis truthful."
+    },
+    {
+      "provision_anchor": "Regulation 3(6), p.3 and Regulation 10(1)-(2), p.8: \"A facility may be licensed only if a nephrologist or group of nephrologists or where no nephrologist is available a specialist physician with experience in dialysis formally agrees to take responsibility for the care of the patients serviced by the facility.\"",
+      "provision": "A dialysis facility may be licensed only if a nephrologist, or where none is available a specialist physician experienced in dialysis, formally agrees to take responsibility for its patients, and such a clinician must be assigned to and in charge of each facility.",
+      "subfields": [
+        "io",
+        "labour",
+        "regulation"
+      ],
+      "method": "incentives",
+      "claim": "Tying every licence to the formal agreement of a scarce specialist gives the small pool of nephrologists a strategic gatekeeping position over facility entry, enabling them to extract rents, foreclose entrants, or block establishment where no such physician is willing to sign.",
+      "mechanism": "South Africa has very few registered nephrologists relative to its dialysis population, so making a specialist's signed agreement a precondition for a licence converts a scarce input into a veto over market entry. Incumbent facilities and the specialists already attached to them can decline to sponsor competing entrants, or demand supra-competitive compensation for their sponsorship, because an entrant cannot open without securing such an agreement; this is a classic input-foreclosure and essential-facility dynamic that raises rivals' costs and softens competition in local markets. Because nephrologists are concentrated in metropolitan and private settings, facilities in underserved areas may be unable to secure the required agreement at any feasible cost, blocking entry rather than merely raising cost, and specialists accepting responsibility face liability exposure whose risk premium further restricts the supply of willing overseers.",
+      "evidence": [
+        {
+          "citation": "Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Handbook of Industrial Organization vol. 3, Elsevier.",
+          "supports": "Formalises how control of an essential input by parties with a stake in the downstream market can be used to foreclose or disadvantage entrants and raise rivals' costs."
+        },
+        {
+          "citation": "Kleiner, M.M., Marier, A., Park, K.W., Wing, C. (2016), 'Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service', Journal of Law and Economics 59(2).",
+          "supports": "Shows that occupational scope-of-practice restrictions requiring physician oversight raise the price of services and limit provision, illustrating the gatekeeping mechanism."
+        },
+        {
+          "citation": "Kleiner, M. M. and Krueger, A. B. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics, 31(2).",
+          "supports": "Documents that occupational licensing and gatekeeping by credentialed incumbents raises prices and restricts entry without consistently improving quality."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists, clinical safety and clinical governance specialists would argue that nephrologist oversight is a genuine quality-of-care necessity for a high-risk therapy, so the requirement reflects an unavoidable clinical input rather than an artificial entry barrier, and that the fallback to a specialist physician where no nephrologist is available already relaxes the constraint. The competing view is that where the specialist shortage is binding the requirement functions primarily as a rationing device rather than a quality floor, and any rent extraction or entry restriction is not second-order.",
+      "direction": "The requirement does too much by tying licence eligibility to a single scarce professional's discretionary consent, and too little by providing no mechanism to prevent that consent from being withheld or priced strategically, and by not defining acceptable substitutes such as telemedicine supervision or shared responsibility across facilities."
+    },
+    {
+      "provision_anchor": "Regulation 10, p.8-9: nephrologist must be assigned (10(1)); nephrology nurse specialist in charge (10(3)); nurse-to-patient ratio one for every five for haemodialysis (10(4)); at least one clinical technologist per facility (10(5)); Regulation 12(1), p.9: access to a vascular surgeon; Regulation 11, p.9: access to psychosocial, palliative, dietician and transplant services.",
+      "provision": "Every dialysis facility, including those in state establishments, must secure a mandated complement of scarce specialists, including a nephrologist or credentialed specialist physician, a nephrology nurse specialist in charge of nursing, a one-to-five nephrology-nurse-to-patient ratio for haemodialysis, a clinical technologist, and access to a vascular surgeon and to dietician, psychosocial, palliative and transplant services, with non-compliant facilities unable to be licensed.",
+      "subfields": [
+        "development",
+        "fiscalfed",
+        "inequality",
+        "labour"
+      ],
+      "method": "opportunity",
+      "claim": "Mandating a fixed complement of scarce specialists at every facility binds against the fixed short-run national pool of such workers rather than against money, redistributes a fixed stock at high opportunity cost in foregone care elsewhere, raises wages, and reduces or blocks dialysis provision in underserved rural and peri-urban areas and in under-resourced public facilities.",
+      "mechanism": "The pool of nephrologists, nephrology nurse specialists and clinical technologists is fixed in the short run because training and credentialing take years, and these professionals are concentrated in metropolitan and private settings. A binding uniform per-facility staffing floor does not create new specialists; it redistributes the existing stock, so the binding constraint becomes specialist headcount. Facilities bid against each other for the same workers, driving up wages and drawing specialists from underserved and higher-volume settings, while capacity that exists physically but cannot meet the credential ratio must reduce throughput or close. Public facilities, funded from provincial envelopes and unable to match private remuneration, are the marginal losers in this reallocation, and rural or poor districts that cannot attract the mandated staff get no compliant facility at all rather than a lower-intensity but functioning one, redistributing capacity toward richer regions.",
+      "evidence": [
+        {
+          "citation": "Naicker, S., Plange-Rhule, J., Tutt, R.C. & Eastwood, J.B. (2009), 'Shortage of healthcare workers in developing countries—Africa', Ethnicity & Disease 19(1 Suppl 1):S1-60-64.",
+          "supports": "Documents severe maldistribution and absolute shortage of nephrologists and specialist renal staff in sub-Saharan Africa, including South Africa, constraining where specialist-dependent services can be located."
+        },
+        {
+          "citation": "Aiken, L.H., Clarke, S.P., Sloane, D.M., Sochalski, J., Silber, J.H. (2002), 'Hospital Nurse Staffing and Patient Mortality, Nurse Burnout, and Job Dissatisfaction', JAMA 288(16).",
+          "supports": "Documents that nurse-to-patient staffing is a binding operational constraint with measurable effects, establishing that fixed ratios materially change required labour inputs."
+        },
+        {
+          "citation": "Mark, B.A., Harless, D.W., Spetz, J. (2009), 'California's Minimum-Nurse-Staffing Legislation and Nurses' Wages', Health Affairs 28(2).",
+          "supports": "Finds that a legislated minimum nurse-staffing ratio raised nurse wages, consistent with binding ratios operating against a fixed short-run labour supply."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists, clinical quality and labour specialists would argue that minimum staffing ratios and specialist oversight are patient-safety floors whose benefits in reduced mortality and infection outweigh the wage, capacity and geographic-distribution costs, that observed capacity loss reflects closure of unsafe units, and that shortages should be addressed by training pipelines while a credible ratio raises the return to specialising in nephrology and expands supply over time. The competing development, inequality, fiscal and labour view is that the trade-off is real but the regulation makes no allowance for tiered, telemedicine-supervised or task-shifting models, concentrates the burden on under-resourced public facilities, and provides no transitional or waiver mechanism calibrated to the constrained national supply.",
+      "direction": "The provision does too much in fixing a uniform per-facility specialist-intensity floor without a lower-intensity supervised pathway, transitional arrangement or waiver, and too little to accommodate task-shifting or remote supervision that would let safe dialysis reach specialist-scarce poor regions and under-resourced public facilities."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)-(3), p.3; 4(4), (9)-(10), p.5; 5, p.5-6; 8, 9, 10, pp.6-9: separate licences per premises even under common ownership; four-year licence term; renewal with a fee; full independent compliance with infrastructure, service and staffing requirements; pre-existing facilities must apply within twelve months.",
+      "provision": "No person may operate a dialysis facility without a provincial licence; every premises requires a separate licence and fee, including sites within one company, each site must independently satisfy the full infrastructure, service and staffing requirements, licences last no more than four years and must be renewed with a fee, and existing facilities must apply within twelve months.",
+      "subfields": [
+        "io",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "A per-premises, time-limited, fee-bearing provincial licensing regime imposes fixed and recurring compliance costs that do not scale down with facility size, falling disproportionately on small, multi-site and rural operators, raising the minimum efficient scale of entry and biasing market structure toward larger urban operators.",
+      "mechanism": "Requiring a distinct licence for every premises, plus periodic renewal, fees and full independent satisfaction of the infrastructure, staffing and quality-assurance list, converts what could be a firm-level authorisation into a per-site fixed cost that must be re-incurred every four years. Fixed compliance costs of this kind are regressive across firm size: they are trivial for a large national chain amortising them over many patients but can deter a single-site community operator serving a low-volume rural population, raising average cost per patient and rendering marginal sites uneconomic. The cumulative administrative burden raises the minimum efficient scale and tilts market structure toward consolidation, with the opportunity cost being foregone treatment capacity in exactly the areas where a marginal facility would most expand access.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F., and Shleifer, A. (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+          "supports": "Documents that heavier entry and licensing procedures are associated with reduced entry and higher concentration rather than measurable quality gains."
+        },
+        {
+          "citation": "Crain, W. M. and Crain, N. V. (2010), 'The Impact of Regulatory Costs on Small Firms', report to the U.S. Small Business Administration Office of Advocacy.",
+          "supports": "Estimates that fixed regulatory compliance costs are substantially higher per unit of output for small establishments than for large ones."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory and public-health specialists would contend that clinical risk is site-specific, because water quality, infection control, resuscitation capacity and equipment are physical to each location, so a firm-level licence would under-regulate and uniform standards are appropriate below which no facility should operate, and that the four-year term and renewal window are relatively light. The competing view is that the requirements bundle irreducible safety essentials with scalable administrative burdens, and that equivalent safety could be achieved with firm-level licensing plus site registration or with fee schedules tiered by facility size to avoid disproportionately deterring small entrants.",
+      "direction": "The provision does too much in raising per-site and recurring fixed compliance costs and too little to differentiate the compliance burden by facility scale or setting, imposing uniform fixed costs that fall hardest on small and rural entrants."
+    },
+    {
+      "provision_anchor": "Regulation 4(10), p.5 and 5(2), p.6: application and renewal \"accompanied by a fee determined by the Provincial Department\"; Regulation 3(3), p.3: \"Separate licenses are required for facilities not operating on the same premises even though they belong to the same entity\".",
+      "provision": "Anyone establishing or renewing a dialysis facility must pay a licensing fee set at each provincial department's discretion, with no national cap, floor or harmonisation formula, and a separate licence and fee is required for each physical location even under common ownership.",
+      "subfields": [
+        "development",
+        "fiscalfed",
+        "inequality"
+      ],
+      "method": "incidence",
+      "claim": "Uncapped, per-site, provincially variable licensing fees create an entry cost that discourages small and community-based dialysis providers, invites interprovincial fee divergence and regulatory arbitrage, and can be raised to levels that entrench incumbents, reducing supply where margins are thin and most sharply in low-income and rural areas.",
+      "mechanism": "A fee whose level is left to provincial discretion, combined with a per-premises rather than per-entity requirement, raises the fixed cost of operating exactly for providers with many small sites serving dispersed populations; because the fee is independent of patient volume, its burden per patient is highest for low-volume facilities more likely to serve poorer and rural catchments. With no coordinating band, provinces face incentives to compete on fees or to raise them for revenue, and multi-facility operators face incentives to concentrate registration in low-fee jurisdictions, so the per-premises fee becomes a location tax that can pull capacity away from higher-fee provinces even where patient need is greater. The incentive effect is to deter marginal entrants and small operators, tilting the market toward large urban chains and reducing the supply of accessible treatment for lower-income patients.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Industrial-organisation and fiscal-decentralisation economists in the Oates tradition might argue that licensing fees are typically small relative to the capital cost of a dialysis unit, that local fee-setting is efficient because provinces can tailor charges to local administrative cost and willingness to pay, and that fees are too small a share of operating cost to drive location decisions dominated by patient catchment and staffing, making the concern negligible. The development, inequality and fiscal view is that the absence of any national fee cap or per-entity aggregation leaves the door open to fees that are material for small operators and a coordination gap where a national band or cost-recovery formula would ordinarily sit, and the regulation does not constrain that risk.",
+      "direction": "The provision does too little to constrain fee levels and structure and to limit interprovincial fee dispersion, leaving provincial discretion and per-site duplication that raise entry costs most for small, low-volume providers serving underserved populations."
+    },
+    {
+      "provision_anchor": "Regulation 3(2), p.3: \"A renal dialysis facility license is required for all dialysis facilities, except the facilities housed in state health establishments\"; Regulation 3(6)-(7), 10(1)-(5), 12(1): staffing and oversight requirements; Regulation 4(10), 5(2): fees for private facilities.",
+      "provision": "Private dialysis facilities must obtain and periodically renew a provincial licence with a fee and meet detailed staffing and oversight requirements, while facilities inside state health establishments are exempt from licensing and need only register.",
+      "subfields": [
+        "health",
+        "inequality",
+        "marketdesign"
+      ],
+      "method": "incentives",
+      "claim": "Imposing costly licensing, fees and binding input requirements on private providers while exempting state facilities raises the cost and reduces the entry of private supply, which in a system where public capacity is already rationed constrains total dialysis access and shifts the effective compliance onus asymmetrically onto private providers.",
+      "mechanism": "Licensing and mandated skilled-staff ratios function as barriers to entry that raise the fixed and marginal cost of operating a private dialysis facility, particularly given the scarce supply of nephrologists, and act as a costly quality signal that private entrants must pay while state facilities face only registration. If private capacity is the safety valve that absorbs demand the rationed public system turns away, then raising private entry costs reduces total treated patients rather than merely reallocating them; where private facilities exit or do not enter marginal areas because of the asymmetric burden and state facilities are capacity-constrained, patients face longer travel or waiting despite the quality-assurance intent. The asymmetric exemption also weakens incentives for equivalent quality investment in the public sector, where the capacity constraint that drives rationing actually binds.",
+      "evidence": [
+        {
+          "citation": "Moosa MR, Kidd M (2006), 'The dangers of rationing dialysis treatment: the dilemma facing a developing country', Kidney International 70(6):1107-1114.",
+          "supports": "Establishes that public dialysis capacity is the binding constraint and that patients excluded from public programmes face limited alternatives, so private supply availability is material to total access."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Health-system regulators and quality-of-care specialists would argue that dialysis carries serious infection and safety risks so minimum staffing and licensing prevent low-quality entry whose harms outweigh volume gains, that state facilities are already subject to internal accountability and Norms and Standards oversight so the exemption avoids duplicative cost rather than conferring a genuine advantage, and that fees are small relative to fixed capital costs and unlikely to distort entry materially. An industrial-organisation view counters that credentialing can be captured by incumbents to restrict competition and raise prices, and that the asymmetric burden reduces total treatment capacity where it is most scarce.",
+      "direction": "The provision does too much to restrict private supply and too little on state facilities: identical quality obligations are enforced through a licence-and-fee gate for private providers but only a registration step for state providers, creating differential entry cost for economically equivalent activity."
+    }
+  ],
+  "disagreements": []
+}

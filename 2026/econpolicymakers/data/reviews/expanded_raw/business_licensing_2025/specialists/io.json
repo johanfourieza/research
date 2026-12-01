@@ -1,0 +1,58 @@
+{
+  "policy_id": "business_licensing_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Clause 16(1)(a), p.23: licensing authority may 'designate any specified area within its jurisdiction to be a trading area for the exclusive participation of small enterprises'; also section heading 'Designated trading areas for citizens and small enterprises' p.22-23.",
+      "provision": "A local licensing authority may declare a defined geographic area within its jurisdiction to be reserved for the exclusive participation of small enterprises, excluding other firms from trading there, and may support those areas with reduced municipal rates, grants, and training.",
+      "method": "incentives",
+      "claim": "Reserving trading areas for the exclusive participation of a defined class of firms erects a legal entry barrier that softens competitive discipline within the protected zone and can raise prices and lower quality for consumers there.",
+      "mechanism": "Exclusive-participation zones legally exclude classes of competitors, converting a contestable local market into a protected one. Firms shielded from entry by larger or non-qualifying rivals face weaker pressure to keep prices low, improve quality, or innovate, because the marginal disciplining threat of entry is removed by statute rather than by cost. Where the protected class is defined by size or citizenship rather than efficiency, the allocation of trade may shift away from lower-cost suppliers toward protected incumbents, and rents accrue to whoever secures a foothold in the zone.",
+      "evidence": [
+        {
+          "citation": "Djankov, La Porta, Lopez-de-Silanes and Shleifer (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+          "supports": "Cross-country evidence that heavier entry regulation is associated with higher corruption and larger informal sectors without commensurate gains in product quality, consistent with entry barriers producing rents rather than consumer benefits."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Development and spatial economists may argue that exclusive zones correct for pre-existing barriers facing small and previously excluded firms (agglomeration support, access to infrastructure, redress), so that the counterfactual is not a competitive market but one in which small firms are crowded out entirely. On that view the provision expands participation rather than restricting competition. The competing empirical question is whether protected incumbents remain disciplined by competition just outside the zone boundary.",
+      "direction": "Does too much exclusion: the power to reserve areas for a defined class is broad and open-ended, with no requirement that the zone remain contestable among the eligible firms or sunset once the initial disadvantage is addressed."
+    },
+    {
+      "provision_anchor": "Clause 4(4)(a), p.13: a designation process 'may be initiated by an application ... by an industry association, sector association or interested person'; read with Clause 4(1)-(2) requiring a licence once a business undertaking is designated.",
+      "provision": "An industry or sector association may apply to have a category of business undertaking formally designated as requiring a licence to operate, and once so designated every business in that category must hold a licence.",
+      "method": "strategic",
+      "claim": "Allowing incumbent industry associations to petition for a licensing requirement across their own sector creates a channel for regulatory capture whereby established firms raise rivals' entry costs under the guise of standard-setting.",
+      "mechanism": "Licensing requirements impose fixed compliance costs that fall disproportionately on new and small entrants, so an incumbent-dominated association has a private incentive to seek designation of its own sector. The provision hands the tool of designation initiation to precisely the parties that benefit from restricting entry, and the Minister need only consider public representations before acting. This is the classic Stigler mechanism of regulation demanded by the regulated to protect incumbent margins, and it operates strategically because associations can time and target applications at segments where entry threats are strongest.",
+      "evidence": [
+        {
+          "citation": "Stigler (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Foundational analysis showing that regulation, including entry licensing, is frequently acquired by and operated for the benefit of the incumbent industry rather than consumers."
+        },
+        {
+          "citation": "Kleiner and Krueger (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).",
+          "supports": "Evidence that licensing requirements restrict entry and raise the returns to licensed incumbents without clear quality gains, indicating incumbent-favouring effects of discretionary licensing scope."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory economists focused on information asymmetries and externalities would argue that industry-initiated designation can be efficient where the sector itself best knows the health, safety, or fraud risks that justify licensing, and that the public-comment and reasons requirements constrain capture. They would point out that designation is capped to Schedule 4 functional areas and subject to ministerial judgement, limiting scope for pure protectionism.",
+      "direction": "Does too little to guard against self-interested use: there is no competition-effects assessment, no requirement that designation demonstrate a market failure rather than a competitor's preference, and no bar on applications originating from parties who benefit from restricting entry."
+    },
+    {
+      "provision_anchor": "Clause 6(7), p.14: 'A license issued in terms of subsection (4) is valid for the period stipulated on the license, which period may not exceed five years'; read with Clause 6(4) mandatory-issue subject to premises and suitability tests.",
+      "provision": "A business licence is valid only for the period stated on it, up to a maximum of five years, after which the business must apply to renew in order to continue operating.",
+      "method": "opportunity",
+      "claim": "Requiring periodic re-licensing of ongoing businesses imposes recurring fixed compliance costs and renewal uncertainty that raise the effective cost of remaining in the market and can deter sunk-cost investment.",
+      "mechanism": "A finite licence term converts a one-time entry cost into a recurring compliance obligation, and the discretion embedded in renewal creates a hold-up risk over sunk investments made during the licence period. Firms anticipating that a renewal could be refused or conditioned will discount the expected return on premises, equipment, and customer relationships, reducing incentives for long-lived investment. The dead-weight is the administrative resource absorbed by periodic renewals that adds no productive value, an opportunity cost borne most heavily by capital-intensive or immobile small firms.",
+      "evidence": [
+        {
+          "citation": "Djankov, La Porta, Lopez-de-Silanes and Shleifer (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+          "supports": "Documents the real resource costs of licensing procedures and their association with informality, supporting the concern that recurring licensing burdens deter formal participation and investment."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Regulatory economists concerned with safety and consumer protection would argue that periodic renewal is the mechanism through which standards are kept current and non-compliant operators are removed, and that a five-year maximum is relatively light. Whether the hold-up concern bites depends on how mechanical and low-cost renewal is made in the still-to-be-issued regulations under clause 31.",
+      "direction": "Potentially does too much recurring burden: mandating a finite term for all designated businesses, rather than open-ended registration with event-triggered review, imposes routine renewal costs even on continuously compliant firms."
+    }
+  ]
+}

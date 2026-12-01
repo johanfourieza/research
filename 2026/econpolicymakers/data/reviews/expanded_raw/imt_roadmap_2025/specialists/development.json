@@ -1,0 +1,54 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3, para 34, quoting ITA Section 13 (GG 45628, Notice 717 of 2021): 'In cases where the spectrum is not fully utilised by the licensee within five (5) years of issuance of the Radio Frequency Spectrum Licences, the Authority will initiate the following process ... to share unused spectrum in all areas to ECNS licensees who may ... address local and rural connectivity in some municipalities including by entrepreneurial SMMEs'",
+      "provision": "A mobile operator that holds spectrum but has not fully used it within five years of receiving its licence may be required by the regulator to share that unused spectrum with other network operators, including small enterprises, to serve local and rural connectivity needs.",
+      "method": "identification",
+      "claim": "The provision assumes unused spectrum can be redirected to rural connectivity via small enterprises, but there is no credible evidence that SMME-led sharing arrangements can profitably close coverage gaps in sparsely populated areas where the incumbent already declined to build.",
+      "mechanism": "The document itself notes that rural coverage gaps coincide with low population density (para 18.1, 185), which is precisely where the revenue per subscriber cannot cover the fixed cost of a base station. If an incumbent with scale economies finds it unprofitable to deploy, a smaller entrant with a subset of shared spectrum faces the same or worse unit economics without the incumbent's cost advantages. The mechanism therefore risks transferring spectrum to actors who also cannot serve the target areas, producing neither coverage nor revenue, unless a subsidy or asymmetric cost structure is identified, which the provision does not supply.",
+      "evidence": [
+        {
+          "citation": "Wallsten, S. (2005). 'Broadband Penetration: An Empirical Analysis of State and Federal Policies.' AEI-Brookings Joint Center Working Paper.",
+          "supports": "Documents that supply-side interventions to extend broadband into low-density areas frequently fail to achieve uptake where underlying demand and revenue do not cover deployment cost."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A market-design economist would argue that use-it-or-share-it obligations combat spectrum hoarding and that small local operators can use lower-cost fixed-wireless or community-network models that incumbents ignore. The competing view holds that the binding constraint is access to spectrum, not economics, and that releasing it to entrepreneurial entrants unlocks locally-tailored deployment. The disagreement turns on whether rural non-coverage reflects a spectrum bottleneck or a fundamental revenue-cost gap.",
+      "direction": "The provision does too little to specify how shared spectrum in low-density areas will be paired with the subsidy, demand-aggregation, or cost-reduction mechanism needed to make rural service viable; it names beneficiaries without a financing model."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 35, quoting ITA 'Open Access Obligations' (GG 45628, Notice 717 of 2021, Section 12.3): 'A Licensee ... is required to provide open access to MVNOs which must have 51% ownership held by persons from Historically Disadvantaged Persons ... shall be required to submit ... business plans to ensure that the MVNOs are sustainable for the period of 3 years.'",
+      "provision": "An operator that acquires spectrum through the auction must give wholesale network access to mobile virtual operators that are majority-owned by historically disadvantaged persons, and must submit business plans demonstrating those virtual operators will be commercially sustainable for three years.",
+      "method": "incentives",
+      "claim": "Requiring the host network operator to certify the three-year sustainability of the very virtual operators it must host creates a conflict of interest and a target that is easily satisfied on paper without altering real access outcomes for disadvantaged entrants.",
+      "mechanism": "The host operator is both the wholesale supplier and the party attesting to the viability of its downstream competitors, so it has an incentive to set wholesale terms that make the mandated MVNO nominally compliant but commercially marginal. Because the obligation is defined by ownership share and a paper business plan rather than by wholesale price benchmarks or realized traffic, the host can meet the letter of the rule while foreclosing effective competition. State capacity to verify genuine sustainability, as opposed to a filed document, is limited, which the draft implicitly concedes elsewhere by citing the Authority's capacity constraints.",
+      "evidence": [
+        {
+          "citation": "Bourreau, M., Kourandi, F., & Valletti, T. (2015). 'Net Neutrality with Competing Internet Platforms.' Journal of Industrial Economics, 63(1), 30-73.",
+          "supports": "Shows that vertically integrated access providers have incentives to set wholesale/access terms that degrade downstream rivals when they control access conditions, illustrating the foreclosure incentive in mandated access."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory economist focused on transformation goals would argue that ownership-based access mandates are the only practical lever to bring historically disadvantaged entrants into a concentrated market and that a business-plan requirement at least screens out non-serious applicants. The competing view is that formal targets, even if imperfectly enforced, shift the distribution over time. The disagreement is over whether nominal compliance advances or crowds out substantive inclusion.",
+      "direction": "The provision does too little on the enforcement and measurement side: it specifies an ownership threshold and a document requirement but no wholesale-price or realized-access metric, leaving the substantive inclusion target under-targeted."
+    },
+    {
+      "provision_anchor": "Section 10.2, para 185: 'In the 2022 spectrum auction ... there was a coverage lot, which had a lower reserve price in return for a higher network coverage requirement. However, this lot remained unsold, possibly due to overly onerous coverage requirements ... The Authority may consider refining its approach to coverage lots in order to improve rural coverage in future auctions of high demand spectrum.'",
+      "provision": "Future auctions of scarce spectrum may include a lot carrying a reduced reserve price in exchange for stronger obligations to build network coverage in under-served areas, an instrument that in a prior auction went unsold.",
+      "method": "mechanism",
+      "claim": "Bundling coverage obligations into a discounted auction lot is a poorly targeted instrument for reaching poor rural populations because the unsold outcome reveals the coverage requirement's implied cost exceeded the discount, and simply lowering the requirement shrinks the coverage actually delivered to the intended beneficiaries.",
+      "mechanism": "A coverage lot forces a single price to clear two things at once, spectrum value and a coverage subsidy, so if bidders value the mandated build-out below the discount they abstain, and if the regulator softens the mandate the poor areas lose the intended coverage. This is a targeting failure: the instrument cannot separately calibrate who is reached and at what cost, unlike an explicit output-based subsidy tied to verified rural connections. Without decoupling the coverage payment from the spectrum price, the regulator cannot tell whether a future sale reflects genuine rural build-out or a diluted obligation.",
+      "evidence": [
+        {
+          "citation": "Cramton, P. (2013). 'Spectrum Auction Design.' Review of Industrial Organization, 42(2), 161-190.",
+          "supports": "Discusses how coverage and build-out obligations embedded in spectrum lots interact with valuations and can depress participation, supporting the point that bundled obligations distort clearing and coverage outcomes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An auction-design specialist may argue that coverage lots are administratively simpler than running a separate subsidy programme and avoid the fiscal outlay and leakage of direct rural subsidies, so a refined reserve price could clear. The competing view accepts second-best in-kind delivery to avoid weak state capacity in running subsidy schemes. The disagreement is over whether bundled in-kind coverage or explicit output-based rural subsidies better reach poor populations given administrative limits.",
+      "direction": "The instrument does too little to separate the coverage-subsidy calibration from the spectrum-price calibration, so it cannot target a defined rural population at a defined cost; the coverage delivered is a residual of bidder valuations rather than a chosen objective."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "migration",
+  "flags": [
+    {
+      "provision_anchor": "Section 3.3.3.3 Work visa policy reforms, p.34-35: skilled worker visa 'would allow South African employers across industries to sponsor foreign workers for the duration of their employment contract' and 'would be open to workers at all education and experience levels'; adjudicated through the PBS.",
+      "provision": "Employers across all industries may sponsor foreign workers for the duration of an employment contract under a single work visa that is open to workers at every education and experience level, with selection governed by a points-based system whose thresholds are set administratively rather than by legislation.",
+      "method": "genequilibrium",
+      "claim": "Extending employer-sponsored work visas to all skill levels, including low-skilled labour, without a binding volume cap concentrates any wage and employment effects on the least-skilled domestic workers who are already the most exposed segment of the South African labour market.",
+      "mechanism": "In a labour market with high structural unemployment concentrated among low-skilled workers, an inflow of substitutable low-skilled migrant labour depresses wages and displaces native workers most strongly where local labour supply is already slack and wages are near their floor. The document couples an all-skill-level visa with a points system whose thresholds can be adjusted administratively, so the volume of low-skilled admission is not fixed by statute and can drift with employer demand. The distributional incidence therefore falls on the workers with the least bargaining power, even if aggregate output rises.",
+      "evidence": [
+        {
+          "citation": "Card, D. (2001). 'Immigrant Inflows, Native Outflows, and the Local Labor Market Impacts of Higher Immigration.' Journal of Labor Economics, 19(1), 22-64.",
+          "supports": "Shows migration effects operate through local labour-market adjustment and fall unevenly across skill groups, with the largest measured pressure on workers who are close substitutes for the arriving migrants."
+        },
+        {
+          "citation": "Borjas, G.J. (2003). 'The Labor Demand Curve Is Downward Sloping: Reexamining the Impact of Immigration on the Labor Market.' Quarterly Journal of Economics, 118(4), 1335-1374.",
+          "supports": "Provides evidence that skill-cell-specific immigrant inflows reduce wages of comparable native workers, supporting the concern that low-skilled admission concentrates incidence on low-skilled natives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Many labour economists find aggregate wage effects of immigration small or near zero and emphasise complementarities, capital adjustment, and the creation of new demand; the competing view is that migrant labour fills genuine shortages, raises firm productivity and can be net job-creating. The South African evidence base on migrant wage effects is thin, and the sign of the effect depends heavily on how substitutable migrants are for unemployed natives, which is contested.",
+      "direction": "The provision does too little to bound low-skilled admission: it opens sponsorship at all skill levels without a statutory volume cap on the segments where domestic displacement risk is highest."
+    },
+    {
+      "provision_anchor": "Section 1.1.4 Immigration Policy Reforms, p.11: legislative amendments 'to enable the financial sector and the South African Revenue Service (SARS) to bank and tax all immigrants in the country without regard to immigration status.' See also Third Principle, p.15, on recording tax obligations of foreign nationals.",
+      "provision": "Legislation will allow banks and the revenue authority to open accounts for and levy tax on all immigrants residing in the country regardless of their immigration status, with the stated aim of monitoring and taxing all financial flows.",
+      "method": "incentives",
+      "claim": "Banking and taxing all migrants irrespective of immigration status while enforcement bodies gain visibility over the same records creates a behavioural incentive for undocumented migrants and their income to move further into cash and informal channels rather than into the formal, taxable system.",
+      "mechanism": "The fiscal benefit of the measure depends on undocumented migrants voluntarily registering in a financial and tax system that is simultaneously integrated with immigration enforcement and a mandatory biometric population register. When formalisation raises the probability of detection and deportation, the expected cost of registering exceeds the private benefit, so agents rationally avoid formal accounts and under-report income. The intended tax base and grey-list compliance gain may therefore be substantially smaller than assumed, and remittance and consumption flows may migrate to informal operators.",
+      "evidence": [
+        {
+          "citation": "Kleven, H.J., Knudsen, M.B., Kreiner, C.T., Pedersen, S., & Saez, E. (2011). 'Unwilling or Unable to Cheat? Evidence from a Tax Audit Experiment in Denmark.' Econometrica, 79(3), 651-692.",
+          "supports": "Demonstrates that self-reported income compliance collapses where third-party information and enforcement visibility are weak, supporting the prediction that enforcement-linked formalisation drives income out of observable channels."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Public-finance and monetary economists focused on anti-money-laundering and grey-list exit would argue the measure improves financial transparency and broadens the tax net, and that severing banking from status is standard best practice; they would contest that enforcement linkage necessarily drives informality if a credible firewall between tax registration and deportation is established. The direction of the net effect turns on whether that firewall is credible, which the text does not specify.",
+      "direction": "The provision attempts too much simultaneous linkage: by tying formalisation to enforcement visibility without a stated data firewall, it risks capturing less of the informal migrant tax base than a formalisation-only design would."
+    },
+    {
+      "provision_anchor": "Section 3.3.5.1 Adopting a Bilateral Migration Model, p.37: 'enabling skilled, semi-skilled, and low-skilled workers from our immediate neighbouring countries to legally work in South Africa under structured and cooperative migration agreements,' replacing dispensation permits for Zimbabwe, Lesotho and Angola.",
+      "provision": "Structured bilateral agreements with neighbouring states will create legal work channels for skilled, semi-skilled and low-skilled regional migrants and will replace the existing special dispensation permits currently held by nationals of specified neighbouring countries.",
+      "method": "strategic",
+      "claim": "Replacing existing dispensation permits with as-yet-unnegotiated bilateral agreements creates a transition period in which previously regularised regional workers may lapse into irregular status, reducing recorded employment and remittance flows through formal channels.",
+      "mechanism": "The dispensation permits currently confer legal status on a large stock of regional migrants; their withdrawal is certain under the policy while the replacement bilateral framework is contingent on multi-country negotiations with uncertain timing and coverage. If replacement lags withdrawal, a stock of workers becomes irregular, loses formal-sector access, and shifts remittances to informal transfer channels, reducing the measurability the policy elsewhere seeks. The dynamic and strategic problem is that counterpart states have their own bargaining incentives, so equitable burden-sharing agreements may not conclude on the assumed schedule.",
+      "evidence": [
+        {
+          "citation": "World Bank (2023). Migration and Development Brief 38 / Remittance Prices Worldwide database.",
+          "supports": "Documents that formal remittance corridors in Southern Africa carry high costs and that status and regulatory frictions push flows into informal channels, supporting the concern that a status gap reduces formal, measurable remittance flows."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Development and trade economists would argue that structured bilateral labour mobility aligned with the African Continental Free Trade Area is superior to ad hoc dispensations, improving matching, protecting workers from exploitation and stabilising flows over the medium term. The disagreement is about transition sequencing rather than the end state; the competing view holds that short-run disruption is outweighed by long-run gains from a rules-based regime.",
+      "direction": "The provision does too little on sequencing: it commits to ending dispensation permits without a stated bridging mechanism to preserve legal status while bilateral agreements are negotiated."
+    }
+  ]
+}

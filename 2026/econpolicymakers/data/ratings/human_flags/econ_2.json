@@ -1,0 +1,30 @@
+﻿{
+    "economist_id":  "econ2",
+    "policy":  "pie",
+    "flags":  [
+                  {
+                      "provision":  "(P2) Court-ordered forfeiture of proceeds and assets acquired through the offences.",
+                      "claim":  "Likely imperfect measurement/quantification of such proceeds and assets.",
+                      "mechanism":  "Since a substantial portion of the payments by the tenants will probably be in cash and probably also not accompanied by documentary proof, significant undercounting of such proceeds and assets may well occur. This implies undermining the forfeiture potential disincentive.",
+                      "method":  "mechanism"
+                  },
+                  {
+                      "provision":  "(P5) Alternative (temporary) accommodation provided by the landowner.",
+                      "claim":  "That the cost of such temporary alternative accommodation may predominantly have to be provided for by the landowner.",
+                      "mechanism":  "No provision for any compensation for the costs incurred by the landowner in the process of providing alternative accommodation is provided for in the act. Such costs may be prohibitive for the landowner proceeding with any court action to solve the problem.",
+                      "method":  "incidence"
+                  },
+                  {
+                      "provision":  "(P10) Determination whether an eviction order is just and equitable.",
+                      "claim":  "In the event the court decides that an eviction order is not just and equitable and especially if further court action becomes too expensive, the landowner’s property rights may be significantly impaired.",
+                      "mechanism":  "It is obviously essential that the court pass judgment on whether a particular case is just and equitable based on its consideration of al the relevant facts. However, should it decide that it is not, implying that eviction is not ordered, and especially if further court action were prohibitively expensive to the landowner in question, his/her property rights may be significantly impaired. This is a difficult matter since a just and equitable result for both the landowner, and the tenants is very important given the basic thrust of the act. It does, however, point to a need to shield landowners from prohibitive litigation costs in order to preserve their property rights.",
+                      "method":  "incidence"
+                  },
+                  {
+                      "provision":  "(P2) Fines up to R2 million.",
+                      "claim":  "The quantum of illicit funds generated in unlawful land and building occupations may be large enough to render a R2 million fine insufficient to serve as a deterrent to such actions.",
+                      "mechanism":  "If the maximum fine of R2 million is too small relative to the potential proceeds from unlawful land and building occupations, it would obviously not serve its purpose.",
+                      "method":  "incentives"
+                  }
+              ]
+}

@@ -1,0 +1,60 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "finance",
+  "flags": [
+    {
+      "provision_anchor": "Section 5.1.1(d) and Section 5.6, p.21 and p.37: RAB valuation deviation available where 'The Board/governing body of the NPA requests a deviation... in order to ensure the good credit ratings of the Authority', and corporate-vs-equitable tax rate switch tied to 'a detailed and credible plan for incorporation'.",
+      "provision": "The regulator may reduce the asset-base valuation change that would otherwise flow through to tariffs when the regulated port entity's board requests a deviation to protect its credit rating, and may switch the tax allowance to the higher corporate rate once the entity presents a credible incorporation plan. In both cases the level of allowed revenue collected from port users is made conditional on the entity's financing structure and credit standing.",
+      "method": "strategic",
+      "claim": "Tying allowed revenue to the regulated entity's credit rating creates a channel through which the entity can extract higher tariffs by invoking financing distress, weakening the regulator's commitment to a lower price path.",
+      "mechanism": "When the regulator commits to protect the entity's credit metrics, the entity gains a credible threat: any valuation or tax treatment that lowers tariffs can be resisted on the grounds that it endangers the credit rating and thus the entity's ability to fund capital works. Because the regulator also bears responsibility for the entity's ongoing sustainability, this is a soft-budget-constraint dynamic in which the party that keeps upside profit prefers to socialise financing risk onto users. The provision therefore does the opposite of a hard commitment device and invites strategic understatement of financial resilience.",
+      "evidence": [
+        {
+          "citation": "Kornai, Maskin and Roland (2003), 'Understanding the Soft Budget Constraint', Journal of Economic Literature 41(4)",
+          "supports": "Formalises how an entity anticipating that its financier or overseer will accommodate its distress under-invests in efficiency and over-extracts resources, the core dynamic when tariffs are made contingent on protecting the entity's financial standing."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A corporate-finance specialist would argue the provision is prudent: a newly incorporated subsidiary assessed standalone by rating agencies genuinely needs stable credit metrics to raise infrastructure debt cheaply, and a downgrade would raise the cost of debt passed through to users anyway. The competing view is that protecting the rating lowers long-run financing costs and is therefore pro-user, not a giveaway.",
+      "direction": "The provision does too much accommodation of the entity's financing preferences and too little to bind the regulator to a rule-based path independent of the entity's asserted credit needs."
+    },
+    {
+      "provision_anchor": "Section 5.5.4 Beta, p.35: 'The inclusion of a claw-back mechanism reduces exposure to systematic risk... it is appropriate for the Regulator to use a β substantially lower than that of other large domestic firms. The Regulator will thus continue to apply an asset beta of 0.35... The preference of the Regulator is to maintain an asset beta of 0.35 post incorporation.'",
+      "provision": "The allowed return on equity is built on a fixed asset beta of 0.35, justified by the claw-back mechanism and regulatory guarantees reducing systematic risk, and this figure is to be retained even after the entity is separated into a standalone company assessed on its own credit risk.",
+      "method": "mechanism",
+      "claim": "Holding the systematic-risk parameter fixed at 0.35 through a corporate restructuring that materially changes the entity's risk exposure risks mispricing the allowed return, either starving or over-rewarding capital.",
+      "mechanism": "Beta measures non-diversifiable risk; incorporation changes the debt structure, credit rating, tax position and implicit guarantee, all of which shift the covariance of the entity's cash flows with the market. Fixing beta by administrative preference rather than re-estimating it after the risk profile changes means the allowed return no longer reflects the true opportunity cost of capital. If beta is set too low the entity cannot attract the capital needed to close the documented capital-expenditure gap; if too high, users overpay for a de-risked monopoly.",
+      "evidence": [
+        {
+          "citation": "Sharpe (1964), 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', Journal of Finance 19(3); Hamada (1972), 'The Effect of the Firm's Capital Structure on the Systematic Risk of Common Stocks', Journal of Finance 27(2)",
+          "supports": "Establish that beta is a function of underlying business and financial (leverage) risk, so a change in capital structure and guarantee status mechanically changes the appropriate beta rather than leaving it fixed."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A regulatory-economics specialist would defend a fixed beta on regulatory-stability grounds: predictability of the allowed return is itself valued by Directive 23, and re-estimating beta from thin, non-traded comparators introduces estimation noise that may be worse than a stable convention. The competing view is that a slightly wrong but stable beta serves the tariff-stability objective better than a volatile 'correct' one.",
+      "direction": "The provision does too little to update a key risk parameter in response to a structural change that it simultaneously acknowledges will alter the entity's risk, risking systematic mispricing of the return on equity in one direction or the other."
+    },
+    {
+      "provision_anchor": "Section 5.6 Taxation, p.38: 'Failure to [publish audited segmental financials] will result in the Regulator not providing for taxation in the revenue required calculation, and revenue required for tax will be deemed to be a part of the allowed return on equity.' Also equitable tax rate contingent on the parent group publishing segmental financials.",
+      "provision": "The tax allowance in the tariff depends on the parent corporate group supplying audited segmental financial statements; if these are not provided, no separate tax allowance is granted and the tax component is folded into the allowed return on equity. The equitable tax rate itself is derived from the parent group's cross-divisional profit and loss position.",
+      "method": "incentives",
+      "claim": "Deriving the regulated entity's tax allowance from the parent group's consolidated tax position and conditioning it on parent disclosure creates a dependency on a third party whose incentives are not aligned with accurate, timely reporting.",
+      "mechanism": "The tax allowance is set by information the parent group controls and which it may have reason to present strategically, since the segmental allocation of profits and losses across divisions directly changes the rate attributed to ports. The penalty for non-disclosure, folding tax into the return on equity, is a blunt fallback whose revenue effect the entity can compare against the cost of disclosure. This gives the group a lever over regulated tax revenue and blurs the boundary between the return on capital and a cost pass-through, undermining the transparency and comparability objectives the methodology relies on.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-finance or tax specialist would argue the equitable tax rate is the economically correct way to prevent the entity claiming a full-rate tax allowance while the group offsets losses and pays less, and that conditioning on audited disclosure is a reasonable enforcement tool. The competing view is that the mechanism protects users from paying phantom tax and that the disclosure penalty is a legitimate incentive for transparency.",
+      "direction": "The provision does too little to insulate the regulated entity's allowed tax from a related party's reporting choices, leaving a key revenue component exposed to the parent's strategic disclosure and allocation decisions."
+    },
+    {
+      "provision_anchor": "Section 5.9 ETIMC, p.41: the mechanism retains 'revenue collected from port users before the NPA is entitled to it' as a credit facility that 'should yield a return for users... equal to the WACC', to be released 'only when conditions require an influence on tariff levels', including countercyclical decisions and 'national objectives'.",
+      "provision": "Money is collected from port users in advance and held as a credit facility that accrues a return at the weighted cost of capital, to be released by the regulator to smooth future tariff spikes or to pursue broader national objectives. The regulator controls the timing and size of both additions to and releases from this pooled balance.",
+      "method": "fiscal",
+      "claim": "A pre-funded, regulator-controlled credit balance that users finance in advance is a contingent liability whose value and release depend on discretionary future decisions, creating intertemporal risk that is not clearly allocated.",
+      "mechanism": "Users advance funds that become a liability of the regulated entity carrying a WACC return, but the conditions for release are broad and discretionary, including undefined national objectives. Whether current users who pay in will be the same users who benefit from a future release is not guaranteed, so the mechanism redistributes across cohorts of port users over time. Because the balance and its return compound over multiple periods, an error in the WACC applied or a delayed release accumulates as a growing claim, and the discretionary trigger makes the timing and incidence of that claim hard for any party to hedge.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory specialist would argue that smoothing genuinely unforeseeable capital-expenditure and volume spikes is welfare-improving because it avoids sharp, distortionary tariff shocks, and that paying users a WACC return fully compensates them for the advance. The competing view is that intertemporal smoothing with fair compensation is superior to letting tariffs spike, and that the facility is a standard regulatory stabilisation tool.",
+      "direction": "The provision does too much in granting discretionary control over an advance-funded balance with broadly defined release triggers, and too little to fix the cross-cohort incidence and the conditions under which the accrued balance must be returned."
+    }
+  ]
+}

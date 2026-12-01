@@ -1,0 +1,58 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Clause 5, section 50A(1)-(2) of BCEA (pp. 15-16) and Labour Relations Amendment Bill Schedule 11 items 1-2 (pp. 84-85): reclassification of an individual as an 'employee' unless the employer demonstrates absence of control, non-integration, and independent client relationships.",
+      "provision": "A person who performs work or provides services for another is legally treated as an employee, with all associated statutory obligations, unless the party receiving the work proves that the worker is not under its control, is not part of its organisation, and does not serve the receiver's clients on terms it sets. This reverses the burden of proof onto the party engaging the worker.",
+      "method": "incentives",
+      "claim": "Reclassifying dependent contractors as employees by default, with the burden of disproof on the engaging party, raises the effective cost of engaging low-skill informal-adjacent labour and may push marginal work relationships further into unrecorded informality rather than into formal protection.",
+      "mechanism": "In a labour market with a large informal and semi-formal margin, firms respond to a rise in the fixed cost and legal risk of a work relationship by substituting away from that relationship at the margin. Where the alternative to a protected engagement is not a formal job but an off-the-books arrangement or non-engagement, a default-employee rule can reduce the number of documented relationships it was intended to protect. The direction of the net effect depends on enforcement reach, which in a capacity-constrained inspectorate is uneven, so the burden falls hardest on firms already visible to the state.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009). 'Conceptualising Informality: Regulation and Enforcement.' Indian Journal of Labour Economics, 52(1).",
+          "supports": "Provides the framework in which firms respond to a regulatory obligation by choosing among compliance, adjustment of the activity, or evasion into informality, showing that a binding rule can shift activity across the formal-informal boundary rather than eliminate the targeted practice."
+        },
+        {
+          "citation": "Ulyssea, G. (2018). 'Firms, Informality, and Development: Theory and Evidence from Brazil.' American Economic Review, 108(8).",
+          "supports": "Demonstrates that regulatory and enforcement changes reallocate firms and workers across formal and informal margins, and that raising the cost of formal engagement induces both intensive-margin informality within firms and extensive-margin exit."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists focused on worker protection would argue that the current definition leaves a growing category of dependent workers wholly outside statutory coverage, and that a default rule corrects genuine misclassification rather than creating new informality; they would note that the affected workers are already unprotected, so the counterfactual is not a formal job lost. The disagreement turns on the elasticity of firm engagement decisions and on how many affected relationships are genuinely at the informal margin versus stable arrangements mislabelled to avoid obligations.",
+      "direction": "The provision may do too much by extending a default classification broadly without a size or earnings carve-out for the smallest engaging parties, increasing the risk that marginal low-income work relationships are not formalised but suppressed or driven underground."
+    },
+    {
+      "provision_anchor": "Clause 2, section 9B(11) of BCEA (p. 7): 'This section does not apply to employers who employ less than ten employees.' Combined with section 9B(2)-(9) protections for on-call workers (pp. 5-7).",
+      "provision": "Employers with fewer than ten employees are entirely exempt from the new obligations governing on-call and variable-hours work, including the requirement to specify guaranteed and maximum hours, to give reasonable notice, to pay for cancelled shifts, and to grant proportional sick leave. These protections apply only once an employer reaches ten employees.",
+      "method": "incentives",
+      "claim": "A sharp exemption threshold at ten employees creates a discontinuity that concentrates the least-protected on-call workers in the smallest firms and gives firms near the threshold an incentive to remain below it.",
+      "mechanism": "Threshold-based regulation creates a notch: the marginal cost of hiring a tenth employee includes the full compliance cost of the on-call regime for the entire workforce. Firms respond by bunching below the threshold, splitting operations, or holding employment down, which is a well-documented behavioural response to size-contingent labour rules. Distributionally, the workers this on-call regime is designed to protect are disproportionately employed by small firms, so the exemption removes protection precisely where the targeted vulnerability is most concentrated.",
+      "evidence": [
+        {
+          "citation": "Garicano, L., Lelarge, C., and Van Reenen, J. (2016). 'Firm Size Distortions and the Productivity Distribution: Evidence from France.' American Economic Review, 106(11).",
+          "supports": "Shows that size-contingent labour regulation produces bunching of firms just below the regulatory threshold and measurable distortions to the firm-size distribution and productivity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Economists concerned with state capacity and compliance costs would defend the exemption on the grounds that small firms cannot bear administrative burdens and that a threshold protects the viability of microenterprises that are major employers of low-income workers. The competing view holds that the targeting loss (excluding the most vulnerable workers) is outweighed by preserving small-firm employment; the balance depends on the size distribution of on-call employment, which is an empirical question not resolved in the drafting.",
+      "direction": "The provision does too little targeting of the protection toward the workers most exposed to on-call abuse, by using a discrete size exemption that removes coverage from the small-firm segment where such work is concentrated, rather than a graduated or activity-based test."
+    },
+    {
+      "provision_anchor": "Clause 22, UIA new sections 24-29 (pp. 25-31), read with clause 3 BCEA section 25 (pp. 8-9) extending parental leave and benefits to four months plus ten days shared, adoption up to age six, and third-trimester miscarriage. Financial Implications statement (p. 47): dispute-resolution changes 'not estimated to lead to increased operating costs'.",
+      "provision": "The Unemployment Insurance Fund must pay parental benefits at 66% of earnings for up to 17.32 weeks (plus ten days where shared) to a substantially widened set of claimants, including adoptive parents of children up to six, commissioning parents, and second parents, subject to a thirteen-week prior-employment condition. The accompanying financial statement asserts no material cost implications.",
+      "method": "fiscal",
+      "claim": "Expanding the pool of parental-benefit claimants and the events triggering benefits creates a contingent liability on the Unemployment Insurance Fund whose magnitude is not quantified, and the stated absence of financial implications is inconsistent with the scope of the eligibility expansion.",
+      "mechanism": "Extending eligibility from birth-mothers to second parents, adoptive parents of older children, and commissioning parents mechanically increases the number of benefit episodes the Fund must finance, since events that previously generated one claim can now generate two, and event categories previously excluded now qualify. The Constitutional Court itself declined to read the interim relief into the UIA precisely because it was uncertain about the financial implications, which signals that the fiscal exposure is non-trivial and unmodelled. A benefit scheme whose costs are asserted to be zero without an actuarial estimate risks either Fund depletion or later benefit denial, both of which fall on low-income contributors who rely on the Fund during income interruption.",
+      "evidence": [
+        {
+          "citation": "Memorandum of Objects, clause 3(e) (p. 37): the Constitutional Court 'has not ruled on a similar interim arrangement for the provisions of the UIA, as the Court was uncertain as to the financial implications of such an amendment.'",
+          "supports": "The policy's own text records judicial recognition that the UIA benefit expansion has material and uncertain financial implications, which is inconsistent with a subsequent statement of no financial implications."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "Public-finance economists might argue the Unemployment Insurance Fund has historically run surpluses that could absorb the expansion, so the contingent liability is manageable and the omission of a costing is a documentation gap rather than a substantive risk. The competing view is that surplus adequacy is cyclical and that a permanent widening of eligibility should be matched to an actuarial projection before the surplus is relied upon; the disagreement is about whether current Fund reserves are a durable buffer.",
+      "direction": "The provision does too little to quantify and provision for a widened benefit obligation, understating a contingent liability on a fund that low-income workers depend on and asserting cost neutrality that the record contradicts."
+    }
+  ]
+}

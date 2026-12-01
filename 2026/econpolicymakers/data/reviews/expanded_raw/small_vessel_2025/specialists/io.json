@@ -1,0 +1,58 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 45(1), p.165-166: 'the Authority may, after consultation with the Director-General and with the concurrence of a governing body, or a club or an organisation affiliated with a governing body, delegate to such, body, club or organisation as an authorised agency' functions including issuing certificates of competence, inspections and certificates of fitness. Read with definition of 'governing body' (p.127) as 'a national water sport governing body'.",
+      "provision": "A national water-sport governing body, or a club affiliated to it, may be delegated the power to issue and cancel the competence certificates and fitness certificates that operators legally require, and delegation requires the concurrence of that governing body. Operators cannot lawfully operate a vessel without these certificates.",
+      "method": "strategic",
+      "claim": "Vesting mandatory certification and inspection powers in incumbent governing bodies and their affiliated clubs creates a self-regulating body with the incentive and ability to restrict entry by rival clubs, training methods or unaffiliated operators.",
+      "mechanism": "When a certification gateway that every operator must pass through is controlled by an industry body composed of incumbents, the body has an incentive to set standards, fees or affiliation requirements that favour its members and disadvantage entrants. The concurrence requirement gives the governing body a veto over who else may be delegated, entrenching a single gatekeeper. Because holding a certificate is a legal precondition to operate, control of the certificate is control of market access, converting a safety function into a potential barrier to entry.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Establishes that regulatory and licensing powers are frequently captured by incumbents and used to restrict entry and raise rents."
+        },
+        {
+          "citation": "Kleiner, M. and Krueger, A. (2013), 'Analyzing the Extent and Influence of Occupational Licensing on the Labor Market', Journal of Labor Economics 31(2).",
+          "supports": "Documents that occupational licensing controlled by incumbents restricts entry and raises prices without clear quality gains."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-interest regulation view holds that delegating to specialised sport bodies economises on the state's limited technical capacity and that safety externalities justify a single competent authority. A safety engineer would argue the concentration is a feature, not a defect, because it standardises competence. The competition concern is strongest only if delegation is exclusive or if fees and affiliation conditions are not disciplined.",
+      "direction": "The provision does too little to constrain the delegated body's discretion over entry: it lacks open-access criteria, fee caps, non-discrimination duties toward unaffiliated operators, and a bar on tying certification to club membership."
+    },
+    {
+      "provision_anchor": "Regulation 32, p.158-160 (accreditation of small vessel training providers) read with Regulation 33, p.160 (Small Vessel Code) and Regulation 27(1), p.152. Reg 32(2)(a)(ii): accreditation 'for a period not exceeding 3 years'; Reg 32(9) and (11): the Authority 'shall refuse to accredit' where a contravention 'cannot be rectified', and shall refuse for 5 years where an involved person contravened.",
+      "provision": "A person may only provide the training required for the competence certificates that operators must hold if accredited by the maritime authority for renewable periods of up to three years, and accreditation must be refused, for five years in the case of an involved person, following certain unrectifiable contraventions. The training content is set by a code established and published by the authority.",
+      "method": "incentives",
+      "claim": "Discretionary, time-limited accreditation of training providers combined with authority-set curriculum concentrates control over the supply of a required input and raises entry costs for new training firms, softening competition among providers.",
+      "mechanism": "Where training is a compulsory input into a licence and its supply is rationed by discretionary accreditation with fixed audit cycles and severe multi-year debarment, incumbent providers face reduced entry threat and can sustain higher prices and lower service quality. The authority's exclusive control of the curriculum removes a dimension on which providers could differentiate and compete. New entrants must incur fixed compliance and quality-system costs before earning revenue, which deters small entrants and tilts the market toward established providers.",
+      "evidence": [
+        {
+          "citation": "Kleiner, M. (2006), Licensing Occupations: Ensuring Quality or Restricting Competition?, W.E. Upjohn Institute.",
+          "supports": "Shows that licensing and mandated training regimes raise entry costs and reduce the number and price competitiveness of service suppliers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Human-capital and safety specialists would argue that standardised accredited training corrects information asymmetry about instructor quality and that the externalities of unsafe skippering justify gatekeeping. The competition concern turns on whether accreditation criteria are objective and non-discretionary; if they are transparent and open, the entry-restricting effect is small.",
+      "direction": "The provision does too much rationing of training supply through discretion and long debarment, and too little to guarantee open, criteria-based accreditation and portability of the curriculum to new entrants."
+    },
+    {
+      "provision_anchor": "Annexure 1 items 14(1), 16(1), 22(2), 24(1), 25(f), 26.1(1), and repeated 'to the satisfaction of the Authority' and 'applicable SANS or equivalent' throughout; Regulation 12(1)(c) 'to the satisfaction of the Authority'; Regulation 52(1) equivalents 'may be accepted by the Authority if the Authority is satisfied'.",
+      "provision": "Numerous construction, equipment and material requirements are defined by reference to a national standards body's standards 'or equivalent, to the satisfaction of the Authority', with the authority holding discretion to accept or reject any claimed equivalent. Vessels must satisfy these standards to obtain the certificate required to operate.",
+      "method": "opportunity",
+      "claim": "Pervasive reliance on a single national standard as the default, with equivalents admitted only at the authority's discretion, can foreclose competing standards, suppliers and imported equipment, raising input costs above the least-cost mix that meets the safety objective.",
+      "mechanism": "When compliance defaults to one national standard and alternatives require case-by-case discretionary approval, the cost and uncertainty of demonstrating equivalence discourages use of otherwise-adequate cheaper or imported products, effectively steering demand to standard-compliant suppliers. This raises the price of hulls, windows, valves, radios and safety gear above the efficient level and misallocates resources toward documentation rather than safety. The discretionary gate also creates scope for inconsistent decisions that favour established products and suppliers.",
+      "evidence": [
+        {
+          "citation": "OECD (2019), 'Competition Assessment Toolkit', Volume 1 Principles.",
+          "supports": "Identifies standards that mandate a single technical solution rather than performance outcomes, and discretionary equivalence approval, as measures that restrict supplier competition and raise costs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Standards economists and safety regulators would argue common standards reduce transaction costs, ensure interoperability and lower the buyer's information burden, and that the 'or equivalent' clause already preserves flexibility. Whether foreclosure is material depends on how readily and cheaply equivalence is granted in practice.",
+      "direction": "The provision leans too far toward prescriptive single-standard compliance and does too little to guarantee low-cost, timely, predictable recognition of equivalent international standards and suppliers."
+    }
+  ]
+}

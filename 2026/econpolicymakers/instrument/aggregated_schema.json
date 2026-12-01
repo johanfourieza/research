@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aggregated panel review of one policy",
+  "type": "object",
+  "required": ["policy_id", "policy_summary", "panel", "flags", "disagreements"],
+  "additionalProperties": false,
+  "properties": {
+    "policy_id": { "type": "string" },
+    "policy_summary": { "type": "string", "minLength": 80, "description": "One paragraph from the scoping step: what the policy does and what resources it directs or reallocates, in economic terms." },
+    "panel": {
+      "type": "array",
+      "description": "The specialists convened for this policy.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["subfield", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "subfield": { "type": "string", "description": "Palette id." },
+          "reason": { "type": "string", "minLength": 30, "description": "One-line reason this specialist was convened." }
+        }
+      }
+    },
+    "flags": {
+      "type": "array",
+      "description": "Merged, deduplicated flags. Every substantive flag is preserved.",
+      "items": {
+        "type": "object",
+        "required": ["provision_anchor", "provision", "subfields", "method", "claim", "mechanism", "evidence", "evidence_strength", "disagreement", "direction"],
+        "additionalProperties": false,
+        "properties": {
+          "provision_anchor": { "type": "string", "minLength": 3, "description": "Exact source location retained for audit and never displayed to respondents." },
+          "provision": { "type": "string", "minLength": 80, "maxLength": 600, "description": "One or two self-contained respondent-facing sentences describing the operative rule and its subject, action and condition without relying on the policy title or a clause number." },
+          "subfields": {
+            "type": "array",
+            "description": "The subfield or subfields that raised this flag. More than one indicates independent viewpoints converging.",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "method": {
+            "type": "string",
+            "enum": ["incentives", "opportunity", "genequilibrium", "incidence", "identification", "strategic", "fiscal", "mechanism"]
+          },
+          "claim": { "type": "string", "minLength": 40, "maxLength": 350 },
+          "mechanism": { "type": "string", "minLength": 120, "maxLength": 1200 },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["citation", "supports"],
+              "additionalProperties": false,
+              "properties": {
+                "citation": { "type": "string" },
+                "supports": { "type": "string" }
+              }
+            }
+          },
+          "evidence_strength": { "type": "string", "enum": ["strong", "moderate", "suggestive", "theoretical"] },
+          "disagreement": { "type": "string", "minLength": 80, "maxLength": 700 },
+          "direction": { "type": "string", "minLength": 50, "maxLength": 400 }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "evidence_strength": { "const": "theoretical" } }, "required": ["evidence_strength"] },
+            "then": { "properties": { "evidence": { "maxItems": 0 } } },
+            "else": { "properties": { "evidence": { "minItems": 1 } } }
+          }
+        ]
+      }
+    },
+    "disagreements": {
+      "type": "array",
+      "description": "Provisions on which the panel reached opposing conclusions. The most valued output of the exercise.",
+      "items": {
+        "type": "object",
+        "required": ["provision", "positions"],
+        "additionalProperties": false,
+        "properties": {
+          "provision": { "type": "string", "minLength": 80 },
+          "positions": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["subfield", "position"],
+              "additionalProperties": false,
+              "properties": {
+                "subfield": { "type": "string", "description": "Palette id holding this position." },
+                "position": { "type": "string", "minLength": 40, "description": "The position, in one or two sentences." }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

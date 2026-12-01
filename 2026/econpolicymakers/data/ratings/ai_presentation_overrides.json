@@ -1,0 +1,12 @@
+{
+  "_meta": {
+    "purpose": "Presentation-only removal of source-revealing language from AI flags used in the blinded survey.",
+    "rule": "Remove references to the review process or contributing subfields without changing the economic interpretation.",
+    "date": "2026-08-04"
+  },
+  "overrides": {
+    "pie:1": {
+      "mechanism": "A court, not the appropriating authority, sets both the trigger and the duration of a spending obligation, so the liability is demand-determined and litigated case by case. Municipalities have narrow own-revenue and depend on conditional grants, so an order to house evictees forces reprioritisation away from budgeted services or accumulation of unfunded liabilities."
+    }
+  }
+}

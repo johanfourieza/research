@@ -1,0 +1,58 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "behavioural",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3, proposed section 25B(3)(a) BCEA (pp. 12, 38-39): if parents cannot conclude an agreement, the mother 'must elect to take four months' parental leave, in which case the other parent is entitled to take 10 days'.' Corresponding UIA default in clause 22, section 26(1)(b) (p. 27).",
+      "provision": "Where two employed parents of a newborn cannot agree on how to divide a shared block of parental leave, the default outcome is that the birth mother takes almost the entire period and the other parent receives only ten days. Parents may depart from this outcome only by concluding and submitting a written sharing agreement to both employers.",
+      "method": "incentives",
+      "claim": "Because the no-agreement default allocates the overwhelming majority of shared leave to the mother, and defaults are known to be sticky, the design will entrench highly unequal take-up between parents even though the stated aim is a divisible entitlement.",
+      "mechanism": "The stated goal is to make leave freely divisible between two employed parents, but the fallback rule is not neutral: absent an affirmative, jointly-executed agreement, the split is four months versus ten days. Behavioural evidence shows defaults are adhered to disproportionately because of inertia, the transaction cost of coordinating and drafting an agreement, and the social salience of the mother as primary carer. The result is that the modal observed outcome will track the default rather than parents' underlying preferences, reproducing the unequal division the reform ostensibly relaxes.",
+      "evidence": [
+        {
+          "citation": "Madrian, B. and Shea, D. (2001), 'The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior', Quarterly Journal of Economics 116(4).",
+          "supports": "Demonstrates that default settings strongly determine observed choices through inertia even when opting out is costless, the mechanism by which the no-agreement default will dominate observed leave-splitting."
+        },
+        {
+          "citation": "Farre, L. and Gonzalez, L. (2019), 'Does paternity leave reduce fertility?', Journal of Public Economics 172; and broader literature on non-transferable ('use it or lose it') paternity quotas in Scandinavia (e.g. Ekberg, Eriksson and Friebel, 2013, Journal of Public Economics).",
+          "supports": "Shows that fathers' leave take-up responds sharply to whether leave is individually reserved (a non-default entitlement) versus transferable, indicating that framing and default structure, not just eligibility, drive uptake."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance or gender economist may argue the default is deliberately protective: it guarantees the birth mother a floor of leave regardless of coordination failure, which has post-partum health value. Others would note the Constitutional Court required equal treatment of parent classes and that the statute does permit equal sharing by agreement, so the default is a fallback, not a mandate. The behavioural point is not that the floor is wrong but that a lopsided fallback predictably becomes the norm.",
+      "direction": "The provision does too little to make equal or father-inclusive sharing the path of least resistance; a more neutral or individually-reserved default would better realise the divisibility the reform claims to create."
+    },
+    {
+      "provision_anchor": "Clause 2, proposed section 9B(2) and 9B(3) BCEA (pp. 5-6): employer 'must specify' maximum hours, availability period and notice periods, which 'must be reasonable and must be determined having regard to all relevant factors'. Section 9B(11): does not apply to employers with fewer than ten employees.",
+      "provision": "An employer that engages workers on an on-call or if-and-when basis must set out in the written employment particulars the maximum hours, the availability window and the notice periods for reporting and cancellation, and those notice periods must be 'reasonable' judged against open-ended factors. Employers with fewer than ten employees are exempt entirely.",
+      "method": "mechanism",
+      "claim": "A 'reasonable notice' standard defined by open-ended multi-factor balancing provides no salient focal number, so employers acting under bounded rationality will default to self-serving short notice periods that are hard for workers to contest ex ante.",
+      "mechanism": "Standards that require weighing an unbounded list of factors impose high cognitive and information costs on both parties and generate no clear reference point, unlike a bright-line rule such as a minimum number of hours' notice. Under bounded rationality, the party drafting the contract resolves the ambiguity in its own favour, and the low-income on-call worker, who is least able to compute what is 'reasonable' or to litigate it, cannot readily assess whether the term complies. The protection therefore attaches only after a dispute is raised through section 198D, which few vulnerable workers will initiate, blunting the intended safeguard.",
+      "evidence": [
+        {
+          "citation": "Kahneman, D. and Tversky, A. (1979), 'Prospect Theory: An Analysis of Decision under Risk', Econometrica 47(2); and anchoring literature (Tversky and Kahneman, 1974, Science 185).",
+          "supports": "Establishes that choices and assessments depend on salient reference points and anchors; the absence of a numeric anchor in a 'reasonableness' standard leaves the drafting party's proposed term as the effective anchor."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Labour lawyers and some contract theorists would defend the standard as necessary flexibility given genuinely heterogeneous business circumstances, arguing a bright-line rule would be arbitrary across sectors and that tribunals develop workable norms over time. The behavioural counter is that ex-post norm development does not help a worker at the point of contracting or deciding whether to complain.",
+      "direction": "The provision does too little to give the protected worker a salient, low-cost benchmark; it substitutes an unbounded standard where a default numeric notice floor would better constrain the informed party."
+    },
+    {
+      "provision_anchor": "Clause 5, proposed section 50A(2) BCEA (p. 13) and Schedule 11 item 2 to the LRA (pp. 83-84): an individual 'is an employee ... unless the employer demonstrates' the three listed factors (no control, not part of the organisation, no work for the employer's clients on the employer's terms).",
+      "provision": "A worker is presumed to be an employee, with the associated statutory obligations owed by the hiring party, unless the hiring party proves the worker is free of its control, is not part of its organisation, and does not serve its clients on its terms. The burden of rebutting the classification rests on the hiring party.",
+      "method": "strategic",
+      "claim": "A rebuttable presumption placing the burden on the firm assumes firms respond by reclassifying correctly, but firms are more likely to restructure work arrangements strategically to defeat the salient factors rather than to extend employee protections.",
+      "mechanism": "The presumption is designed on the premise that firms confronted with a default classification will comply by treating dependent contractors as employees. In practice a sophisticated hiring party, facing a known three-factor test, will engineer its contracts and workflows to satisfy the enumerated escape conditions, since those factors are salient and manipulable, while the worker's actual dependence is unchanged. The behavioural asymmetry is that the firm optimises against the observable test, whereas the worker does not reason strategically about classification, so the rule's real-world incidence diverges from its drafted intent.",
+      "evidence": [
+        {
+          "citation": "Slemrod, J. (2007), 'Cheating Ourselves: The Economics of Tax Evasion', Journal of Economic Perspectives 21(1); and the broader literature on notch/threshold-driven behavioural bunching (Kleven, 2016, Annual Review of Economics).",
+          "supports": "Documents that agents restructure observable characteristics to fall on the favourable side of a legal or fiscal test rather than change underlying substance, the mechanism by which firms defeat a factor-based classification presumption."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Legal-institutional economists would argue that a reverse-onus presumption is precisely the correct response to firm strategic behaviour because it shifts the cost of ambiguity onto the better-informed party, and that courts look at substance over form to defeat sham arrangements. The competing view is that substance-over-form adjudication is slow and case-by-case, so the strategic-restructuring concern persists in the interim for the least protected workers.",
+      "direction": "The provision may do too little to prevent form-over-substance evasion because it enumerates manipulable factors; it relies on ex-post adjudication that the least sophisticated workers are least able to trigger."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "run_meta": {
+    "pilot": true,
+    "note": "v2 panel-of-specialists demonstration on a not-obviously-economic policy. Eight independent specialist agents (Claude Opus 4.8, 2026-07-13), aggregated by rapporteur. Raw specialist outputs in pie_2026/specialists.json; panel selection in pie_2026/scoping.json. Source: a sourced provisions brief (data/raw/policies/pie_2026_brief.md), pending the verbatim gazetted Bill for the scored run. Citations subject to the Phase 4 citation audit.",
+    "instrument_version": "v2 (panel of specialists)",
+    "reviewer_model": "Claude Opus 4.8 (claude-opus-4-8)",
+    "run_date": "2026-07-13"
+  },
+  "review": {
+    "policy_id": "pie_2026",
+    "policy_summary": "The Bill amends the Prevention of Illegal Eviction from and Unlawful Occupation of Land Act (1998). It creates new criminal offences and asset forfeiture for inciting, organising, or profiting from unlawful occupation (P1-P2); widens the 'person in charge' definition and urgent-interdict standing to any party controlling land (P3-P4); defines temporary alternative accommodation and permits courts to order it against organs of state or to grant eviction without it (P5-P6); imposes mandatory joinder of the responsible sphere of government and mandatory mediation on municipal land (P7-P8); empowers courts over demolition, retention, and compensation for structures and improvements (P9); and codifies the 'just and equitable' criteria (P10). Although its subject is not labelled economic, it reallocates rights and obligations over occupied land, changes the expected cost of occupying and of organising occupation, and places a contingent obligation to supply alternative accommodation on municipalities, provinces, and national government.",
+    "panel": [
+      {"subfield": "lawecon", "reason": "The core is a change in property-rights enforcement and deterrence."},
+      {"subfield": "housing", "reason": "Eviction and accommodation provisions act on housing supply, informal settlement, and homelessness."},
+      {"subfield": "land", "reason": "Tenure security and the investment response for owners and occupiers are directly at issue."},
+      {"subfield": "development", "reason": "The occupations arise from a housing backlog and informality; read against root cause and unintended consequences."},
+      {"subfield": "fiscalfed", "reason": "The accommodation obligation and joinder fall on municipalities and provinces (unfunded-mandate problem)."},
+      {"subfield": "crime", "reason": "The new offences and forfeiture are deterrence instruments; assess whether they deter and at what enforcement cost."},
+      {"subfield": "urban", "reason": "Eviction relocates people in space; assess where the displaced go and the spillovers."},
+      {"subfield": "finance", "reason": "Tenure and eviction certainty affect property as collateral, mortgage credit, and property values."}
+    ],
+    "flags": [
+      {
+        "provision": "P5, P6, P7 — court-ordered alternative accommodation for a court-specified period, with the state (municipality/province/national) as guarantor and mandatory joinder.",
+        "subfields": ["lawecon", "housing", "land", "development", "fiscalfed"],
+        "method": "fiscal",
+        "claim": "The accommodation obligation is an open-ended, court-triggered contingent fiscal liability with no attached funding, and it lands hardest on the fiscally weakest sphere, the municipality.",
+        "mechanism": "A court, not the appropriating authority, sets both the trigger and the duration of a spending obligation, so the liability is demand-determined and litigated case by case. Municipalities have narrow own-revenue and depend on conditional grants, so an order to house evictees forces reprioritisation away from budgeted services or accumulation of unfunded liabilities. Five subfields converged on this from different angles: contingent-liability (law-and-economics), unfunded-mandate crowd-out (housing, development), and assignment of an expenditure function without matching finance (fiscal federalism).",
+        "evidence": [
+          {"citation": "City of Johannesburg Metropolitan Municipality v Blue Moonlight Properties 39 (Pty) Ltd 2012 (2) SA 104 (CC)", "supports": "A municipality must provide temporary accommodation and cannot escape the duty by pleading budget, confirming the obligation is real, enforceable, and strains municipal budgets."},
+          {"citation": "Government of the Republic of South Africa v Grootboom 2001 (1) SA 46 (CC)", "supports": "Establishes the enforceable state duty to provide for those rendered homeless, the source of the contingent exposure."},
+          {"citation": "Oates, W.E. (1972). Fiscal Federalism. Harcourt Brace Jovanovich.", "supports": "The mismatch between an assigned expenditure function and revenue means is the core of the unfunded-mandate problem."}
+        ],
+        "evidence_strength": "strong",
+        "disagreement": "Rights-based and social-insurance economists argue the duty exists regardless and that codifying it improves planning and forces municipalities to internalise homelessness costs; the counter is that a court-set period is exogenous to the budget process and leaves the funding sphere unspecified.",
+        "direction": "Too little to fund or bound the obligation: it assigns the duty and its duration but attaches no funding, cap, appropriation, or designated payer."
+      },
+      {
+        "provision": "P1, P2 — new offences (inciting, organising, permitting, profiting from unlawful occupation) with fines up to R2m, up to 2 years imprisonment, and forfeiture.",
+        "subfields": ["lawecon", "development", "crime"],
+        "method": "incentives",
+        "claim": "The Bill relies on the severity of the sanction, but deterrence of the targeted organisers depends on the certainty of detection and conviction, which is low, and many targets are judgment-proof.",
+        "mechanism": "Expected punishment is the probability of sanction times its severity; the empirical literature finds certainty deters while severity of an already-nontrivial penalty adds little. Organisers who profit from selling land they do not own are often asset-poor or hide proceeds, so a R2m fine is uncollectable and only the custodial threat bites, which requires scarce investigative and prosecutorial capacity the Bill does not fund.",
+        "evidence": [
+          {"citation": "Becker, G. (1968). Crime and Punishment: An Economic Approach. Journal of Political Economy 76(2):169-217.", "supports": "Deterrence depends on expected sanction (probability times severity); raising severity while detection stays low yields little marginal deterrence."},
+          {"citation": "Nagin, D. (2013). Deterrence in the Twenty-First Century. Crime and Justice 42.", "supports": "Certainty of apprehension is substantially more effective than severity."},
+          {"citation": "Chalfin, A. & McCrary, J. (2017). Criminal Deterrence: A Review of the Literature. Journal of Economic Literature 55(1).", "supports": "Deterrent effects operate mainly through the probability of sanction; severity effects are weaker."},
+          {"citation": "Shavell, S. (1986). The Judgment Proof Problem. International Review of Law and Economics 6(1):45-58.", "supports": "Monetary sanctions fail to deter actors whose assets fall short of the penalty."}
+        ],
+        "evidence_strength": "strong",
+        "disagreement": "Some hold severe penalties plus forfeiture can still deter organised, profit-driven ringleaders even at modest detection rates, and that expressive effects operate independent of detection.",
+        "direction": "Too much weight on severity and too little on the detection and prosecution capacity that actually drives deterrence."
+      },
+      {
+        "provision": "P1 — criminalising the organisers and the informal payment channel for occupation.",
+        "subfields": ["housing", "development", "urban", "crime"],
+        "method": "genequilibrium",
+        "claim": "Suppressing the organisers of occupation removes a supply channel without relaxing the underlying shortage of affordable, well-located housing, so demand is displaced rather than removed.",
+        "mechanism": "Informal occupation is an equilibrium response to a formal sector that cannot expand quickly, and agglomeration makes central land most valuable. Penalising intermediaries raises the cost and risk of coordinated occupation but leaves the housing deficit and the queue for state housing unchanged, so occupation re-routes into more dispersed, hidden, or replacement forms that are harder to service and upgrade.",
+        "evidence": [
+          {"citation": "Glaeser, E. & Gyourko, J. (2018). The Economic Implications of Housing Supply. Journal of Economic Perspectives 32(1).", "supports": "Where supply is constrained in high-demand locations, demand pressure manifests as higher prices and informality rather than clearing."}
+        ],
+        "evidence_strength": "suggestive",
+        "disagreement": "Property-rights economists view organised paid invasions as predatory extraction whose suppression is welfare-improving regardless of the supply deficit; the housing and urban view is that the binding constraint is supply elasticity, so enforcement only relocates the problem.",
+        "direction": "Too much on the enforcement margin and too little on formal supply, moving occupation rather than reducing it."
+      },
+      {
+        "provision": "P9 — court-ordered compensation for improvements, materials, and standing crops, and retention of structures.",
+        "subfields": ["lawecon", "housing", "land"],
+        "method": "incentives",
+        "claim": "Compensating occupiers for improvements on land they do not own induces over-investment in durable construction precisely to raise the compensation and the hardship barrier to eviction.",
+        "mechanism": "When the payment and the retention right are contingent on the presence of improvements, the occupier internalises the benefit of building while externalising the eviction cost, so the privately optimal response is to over-build relative to the tenure held. Improvements become a strategic entrenchment device rather than productive investment, raising the eventual cost of clearing or upgrading the settlement.",
+        "evidence": [
+          {"citation": "Blume, L., Rubinfeld, D.L. & Shavell, S. (1984). The Taking of Land: When Should Compensation Be Paid? Quarterly Journal of Economics 99(1):71-92.", "supports": "Compensating improvements distorts and typically over-stimulates investment because the investor does not bear the full social cost of the removal."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Development economists in the de Soto tradition argue that rewarding genuine improvements is efficient and fair, recognising real investment by the poor and encouraging upgrading; the dispute is whether the consent and usefulness filters are tight enough to prevent strategic over-building.",
+        "direction": "Too much reward to on-site improvement; a rule limited to necessary preservation costs or set-off would blunt the entrenchment incentive."
+      },
+      {
+        "provision": "P10 — 'just and equitable' criteria, in particular 'duration of occupation'.",
+        "subfields": ["lawecon", "housing", "land", "urban"],
+        "method": "strategic",
+        "claim": "Codifying duration of occupation as a factor that makes eviction harder rewards prolonging and resisting occupation, and directs it toward the most valuable central land.",
+        "mechanism": "If longer possession raises the legal hurdle to eviction, occupiers have a dynamic incentive to establish presence fast, dig in, and delay adjudication, because time converts a weak position into a protected one, and the payoff is largest on high-rent central parcels. Owners face the mirror incentive to litigate pre-emptively, so the criterion can raise strategic occupation and conflict rather than reduce it. This is the adverse-possession dynamic imported into the eviction test.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Development and housing economists defend duration as a fair proxy for reliance interests and settled community ties, whose displacement cost the owner ignores; the strategic critique is that a time-based threshold is gamed by both sides.",
+        "direction": "Too much weight on elapsed time; making speed of the owner's response the operative factor would reverse the entrenchment incentive."
+      },
+      {
+        "provision": "P5 — courts may order the owner to provide alternative accommodation, or grant eviction without it.",
+        "subfields": ["lawecon", "housing"],
+        "method": "incidence",
+        "claim": "Naming the private owner among the providers of alternative accommodation shifts a public welfare obligation onto a private party and reduces the return to owning low-end rental stock.",
+        "mechanism": "Conditioning the right to exclude on the owner supplying housing replaces property-rule protection with a liability rule and taxes whichever owner happens to be litigating for a public good, an arbitrary and concentrated incidence. Anticipating this, owners of marginal units raise the shadow price of letting to poorer, higher-risk tenants, and withdraw, convert, or screen out exactly the vulnerable tenants the Act protects.",
+        "evidence": [
+          {"citation": "City of Johannesburg Metropolitan Municipality v Blue Moonlight Properties 39 (Pty) Ltd 2012 (2) SA 104 (CC)", "supports": "The duty to provide temporary accommodation rests on the state and cannot be shifted onto private owners without compensation."},
+          {"citation": "Diamond, R., McQuade, T. & Qian, F. (2019). The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco. American Economic Review 109(9).", "supports": "Analogous tenant-protection strengthening reduced rental supply by roughly 15 percent via conversion and redevelopment."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Rights-oriented economists argue owners who leave land unsecured contribute to the occupation externality and can fairly bear part of the interim cost; the counter is that concentrated litigation-contingent burdens are an inefficient way to finance a public obligation and that the supply loss falls on the poor.",
+        "direction": "Too much by naming the private owner as a provider; the funding burden should sit with the fiscus."
+      },
+      {
+        "provision": "P6 — the definition of adequate 'alternative accommodation', which in practice is sited far from the occupied land and the urban core.",
+        "subfields": ["urban"],
+        "method": "opportunity",
+        "claim": "Treating a dwelling as fungible across space imposes a large opportunity cost in foregone job access, and the state's cost-minimising incentive is to site relocation on cheap peripheral land, subsidising sprawl.",
+        "mechanism": "People occupy central land because proximity lowers commuting cost and connects them to thick labour markets where agglomeration raises match quality and wages; peripheral relocation severs that access and depresses earnings. Because the order prices land and construction but not the ongoing spatial externality, the state selects cheap peripheral parcels, raising congestion and recurrent transport-subsidy costs that never enter the order.",
+        "evidence": [
+          {"citation": "Kain, J.F. (1968). Housing Segregation, Negro Employment, and Metropolitan Decentralization. Quarterly Journal of Economics 82(2).", "supports": "Distance between residence and jobs lowers employment for constrained households."},
+          {"citation": "Duranton, G. & Puga, D. (2004). Micro-foundations of urban agglomeration economies. Handbook of Regional and Urban Economics vol. 4.", "supports": "Central locations offer thicker labour-market matching and productivity gains peripheral sites lack."},
+          {"citation": "Brueckner, J.K. (2000). Urban Sprawl: Diagnosis and Remedies. International Regional Science Review 23(2).", "supports": "When commuting and congestion externalities are unpriced, development is pushed inefficiently outward."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Housing and labour economists may weight secure tenure and cheaper, larger peripheral units above commute access; the size of the mismatch penalty depends on transit availability.",
+        "direction": "Too much locational distance and too little weight on labour-market access in what counts as adequate accommodation."
+      },
+      {
+        "provision": "P5, P6 — the same faster, more certain eviction, viewed through the credit market.",
+        "subfields": ["finance"],
+        "method": "genequilibrium",
+        "claim": "Making eviction faster and more certain raises the collateral value of land and can expand land-secured credit, but the benefit accrues mainly to already-titled land and largely bypasses the informal plots the Bill targets.",
+        "mechanism": "Lenders price the risk that land can be occupied and that recovery of possession is slow; more certain eviction raises expected recovery value, so creditors extend more credit against land. Cross-country evidence links stronger creditor rights to deeper private credit. But the channel operates only where land is titled and bankable, so the credit expansion concentrates on owners who already held good security, while the low-value informal land at the centre of the Bill stays outside the collateralisable perimeter.",
+        "evidence": [
+          {"citation": "Djankov, S., McLiesh, C. & Shleifer, A. (2007). Private Credit in 129 Countries. Journal of Financial Economics 84(2):299-329.", "supports": "Stronger legal creditor rights and enforcement are robustly associated with larger private-credit-to-GDP ratios."},
+          {"citation": "La Porta, R., Lopez-de-Silanes, F., Shleifer, A. & Vishny, R. (1998). Law and Finance. Journal of Political Economy 106(6):1113-1155.", "supports": "Legal protection of property and creditor claims is associated with deeper financial development."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "This is the sharpest cross-panel disagreement: finance reads faster eviction as a credit-market gain, while law-and-economics, housing, and development read the same provisions as burden-shifting, supply-reducing, and displacing. Development and land-titling scholars (Galiani & Schargrodsky 2010) also find stronger tenure security in poor settings often fails to expand credit because banks will not lend against low-value plots.",
+        "direction": "Over-weights the collateral benefit for already-collateralisable owners; too little converts faster eviction into credit access for the informal land it targets."
+      },
+      {
+        "provision": "P1, P2 — the breadth of the offences ('organising or permitting', 'soliciting payment linked to').",
+        "subfields": ["development", "land"],
+        "method": "incidence",
+        "claim": "Broadly drafted offences risk landing on low-level informal housing intermediaries and ordinary poor occupiers rather than the intended syndicate organisers.",
+        "mechanism": "Shelter for the poorest is mediated by informal actors (shack landlords, backyard rental, committee allocation of occupied land) and by an informal land-sale market that substitutes for a slow formal titling system. Wide wording plus enforcement discretion generates inclusion error, and the poor are least able to litigate the distinction, so the effective incidence of the criminal regime falls on them and pushes the informal market further underground rather than into the formal registry.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Law-and-economics scholars may accept some over-breadth as the price of deterring hard-to-detect organisers; development economists weight inclusion errors on the poor far more heavily.",
+        "direction": "Too broad relative to the stated target, shifting incidence onto informal actors and the poor."
+      },
+      {
+        "provision": "P2 — court-ordered forfeiture of proceeds and assets.",
+        "subfields": ["lawecon"],
+        "method": "strategic",
+        "claim": "Attaching asset forfeiture to these offences creates a policing-for-profit incentive that tilts enforcement toward seizable-asset cases rather than the most harmful invasions.",
+        "mechanism": "When enforcement agencies can capture forfeited assets, the composition of effort tilts toward targets with seizable value and raises the risk of over-enforcement where revenue rather than deterrence drives action.",
+        "evidence": [
+          {"citation": "Baicker, K. & Jacobson, M. (2007). Finders keepers: Forfeiture laws, policing incentives, and local budgets. Journal of Public Economics 91(11-12):2113-2136.", "supports": "When agencies retain forfeiture proceeds, seizure activity responds to the revenue incentive, distorting enforcement priorities."}
+        ],
+        "evidence_strength": "suggestive",
+        "disagreement": "Others argue forfeiture is efficient because it strips the profit from a profit-driven crime; the distortion depends on whether proceeds accrue to the enforcing agency or to general revenue.",
+        "direction": "Too little to insulate enforcement from the revenue motive; proceeds should flow to general revenue rather than the enforcing body."
+      },
+      {
+        "provision": "P2 — forfeiture, viewed through secured lending.",
+        "subfields": ["finance"],
+        "method": "incidence",
+        "claim": "Criminal forfeiture of land or structures can impair or extinguish a registered mortgage bond unless innocent perfected secured creditors are expressly protected.",
+        "mechanism": "Forfeiture transfers the asset to the state; without a carve-out for prior perfected security, a bank holding a bond bears an uncompensated loss it did not price at origination, so lenders raise the cost of, or ration, credit secured on occupation-prone properties.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Asset-forfeiture regimes commonly include innocent-owner and innocent-creditor defences, so real-world exposure of registered bondholders may be limited; the concern is whether the Bill provides that carve-out.",
+        "direction": "Risk of too little statutory protection for perfected security interests, adding an unpriced tail risk to land-secured lending."
+      },
+      {
+        "provision": "P5, P6 — the availability of state-provided accommodation as a predictable consequence of occupation.",
+        "subfields": ["crime", "land"],
+        "method": "incentives",
+        "claim": "Where occupation predictably ends in court-ordered accommodation or land, the expected return to unlawfully occupying rises, partly offsetting the deterrent the offences create.",
+        "mechanism": "A prospective occupier compares the payoff from occupying, including any accommodation obtained after eviction, against lawful alternatives; if occupation becomes a route to state housing, its expected return rises. This moral-hazard effect pulls against the P1-P2 sanctions, and the discretion to evict without accommodation is the lever that limits it.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Housing, rights, and welfare economists treat accommodation as protection of the vulnerable whose incidence dominates any marginal incentive, and dispute that occupation decisions are meaningfully forward-looking about court outcomes.",
+        "direction": "Too much reward attached to the occupied state, raising the returns to the conduct the offences seek to suppress."
+      },
+      {
+        "provision": "P7 — mandatory joinder of several organs of state without a rule fixing which ultimately pays.",
+        "subfields": ["fiscalfed"],
+        "method": "strategic",
+        "claim": "Joinder of multiple government respondents with no designated residual payer invites inter-sphere buck-passing and delay.",
+        "mechanism": "When several governmental parties are exposed to a cost but none is the residual payer, each shifts the burden onto the others, a common-pool dynamic; the equilibrium is contested litigation over which sphere is liable rather than provision of accommodation, raising transaction costs and slowing outcomes for the vulnerable.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Some view joinder as internalising externalities by forcing all affected spheres to the table; others argue existing division-of-revenue rules already resolve residual liability.",
+        "direction": "Too little clarity on cost assignment, producing too much strategic delay."
+      },
+      {
+        "provision": "P7, P6 — joinder and court-set accommodation periods, viewed through enforcement speed.",
+        "subfields": ["finance"],
+        "method": "mechanism",
+        "claim": "Mandatory multi-party joinder and court-set provision periods reintroduce delay and outcome-uncertainty that blunt the collateral-certainty gain the Bill's speed objective is meant to create.",
+        "mechanism": "The value of an enforcement remedy to a secured lender depends on speed and predictability, not existence; joinder of several organs of state and a court-fixed period lengthen and make less certain the time to recover possession, lowering expected recovery values and raising the risk premium in land-secured lending. The provision partly cancels the Bill's own speed objective.",
+        "evidence": [
+          {"citation": "Djankov, S., Hart, O., McLiesh, C. & Shleifer, A. (2008). Debt Enforcement around the World. Journal of Political Economy 116(6):1105-1149.", "supports": "Greater time and cost of enforcement procedures are associated with substantially lower recovery rates on secured claims."}
+        ],
+        "evidence_strength": "moderate",
+        "disagreement": "Housing and administrative-law specialists argue joinder and mediation reduce wrongful eviction and downstream displacement costs, a trade-off outside finance's remit.",
+        "direction": "Too much procedural delay and uncertainty relative to the certainty the collateral channel requires."
+      },
+      {
+        "provision": "P8 — mandatory mediation on municipally owned land, initiated by the provincial authority.",
+        "subfields": ["fiscalfed", "crime"],
+        "method": "incentives",
+        "claim": "Placing control of the mediation with the province while the municipality owns the asset and bears the cost misaligns decision rights from financial responsibility, and the slower municipal-land process creates a target-selection margin.",
+        "mechanism": "Efficiency requires the tier bearing the fiscal consequences to control the decision, but here the province controls timing and mediator selection while the municipality carries the cost, so neither party has the aligned incentive to reach a cost-minimising settlement. Separately, because private land gets expedited interdicts while municipal land is mediation-gated, rational occupiers select municipal land where the expected removal cost is lowest.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Advocates of provincial oversight argue it corrects municipal capacity gaps and curbs self-dealing where the municipality is itself the landowner; and mediation may raise settlement rates, making the net effect ambiguous.",
+        "direction": "Too much decision authority at the sphere that does not bear the residual cost, and too little procedural certainty on municipal land relative to private land."
+      },
+      {
+        "provision": "P3, P4 — the expanded 'person in charge' definition and urgent-interdict standing.",
+        "subfields": ["lawecon", "urban", "land"],
+        "method": "mechanism",
+        "claim": "Broadening standing lowers the transaction cost of enforcing exclusion, which is efficient, but the urgent route weakens the evidentiary filter, accelerates displacement of the location-constrained poor, and blurs who holds the enforceable residual right.",
+        "mechanism": "Clarifying who may act cures a coordination gap, a Coasean efficiency gain. But an urgent interdict compresses the process that separates genuine unlawful occupation from disputed or lawful possession, shifting error cost onto occupiers with valid claims; the faster clearance of central land falls on households with no close spatial substitute; and extending control to a broad class can create overlapping claims that make it harder for lenders to identify the residual risk-bearer.",
+        "evidence": [],
+        "evidence_strength": "theoretical",
+        "disagreement": "Enforcement-focused economists welcome the reduced transaction cost and argue speed is the point given how P9 and P10 reward delay; the counter weights the due-process error cost, the distributional incidence on the central poor, and the collateral ambiguity.",
+        "direction": "The standing expansion is efficiency-improving, but the urgent-interdict power does too little to bound the accuracy, distributional, and clarity costs of speed."
+      }
+    ],
+    "disagreements": [
+      {
+        "provision": "P5, P6 — court-ordered alternative accommodation and eviction without it.",
+        "positions": [
+          {"subfield": "finance", "position": "Faster, more certain eviction raises the collateral value of land and expands land-secured credit; the provision is read favourably through the credit market."},
+          {"subfield": "lawecon", "position": "Naming the owner as a provider is an uncompensated regulatory taking of the right to exclude, and the state duty is an open-ended contingent liability."},
+          {"subfield": "housing", "position": "The duty raises the cost of eviction, reduces the return to low-end rental supply, and is an unfunded mandate on municipalities."},
+          {"subfield": "development", "position": "Eviction without accommodation displaces housing need to other sites rather than resolving it, generating homelessness externalities."},
+          {"subfield": "crime", "position": "Predictable state accommodation raises the ex-ante return to occupying, a moral hazard that offsets the deterrent."}
+        ]
+      },
+      {
+        "provision": "P9 — compensation for improvements.",
+        "positions": [
+          {"subfield": "lawecon", "position": "Compensation over-rewards construction on unlawfully occupied land and entrenches settlement; too much."},
+          {"subfield": "development", "position": "Rewarding genuine improvements is efficient and fair, recognises real investment by the poor, and encourages upgrading; the de Soto view."},
+          {"subfield": "finance", "position": "Compensation is an unpriced discretionary claim that dilutes the secured lender's collateral."}
+        ]
+      },
+      {
+        "provision": "P10 — duration of occupation as a 'just and equitable' criterion.",
+        "positions": [
+          {"subfield": "lawecon", "position": "Weighting duration for occupiers rewards delay and entrenchment; the operative factor should be the speed of the owner's response."},
+          {"subfield": "development", "position": "Duration is a fair proxy for the reliance interests and displacement costs of settled households, which the owner ignores."}
+        ]
+      },
+      {
+        "provision": "P1, P2 — criminalisation of organisers and forfeiture.",
+        "positions": [
+          {"subfield": "crime", "position": "Severity without a rise in the certainty of detection will not deter; many targets are judgment-proof."},
+          {"subfield": "housing", "position": "Criminalising organisers suppresses a supply channel without adding formal units, so it displaces occupation rather than reducing it."},
+          {"subfield": "lawecon", "position": "Organised paid invasions are predatory extraction, so raising their cost is welfare-improving; but forfeiture accruing to the enforcer distorts enforcement toward seizable assets."}
+        ]
+      },
+      {
+        "provision": "P3, P4 — expanded standing and urgent interdict.",
+        "positions": [
+          {"subfield": "lawecon", "position": "Lowers the transaction cost of enforcing the exclusion entitlement, an efficiency gain; but the urgency route raises the wrongful-eviction error cost."},
+          {"subfield": "urban", "position": "Faster clearance of central land accelerates the peripheralisation of the location-constrained poor."},
+          {"subfield": "land", "position": "A broad 'control' definition blurs the identity of the residual rights-holder relevant for collateral."}
+        ]
+      }
+    ]
+  }
+}

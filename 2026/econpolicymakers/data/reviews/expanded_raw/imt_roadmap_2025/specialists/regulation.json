@@ -1,0 +1,54 @@
+{
+  "policy_id": "imt_roadmap_2025",
+  "subfield": "regulation",
+  "flags": [
+    {
+      "provision_anchor": "Section 8.2, paras 132-139, pg. 37-38: 'An option is for the Authority to disengage partially from co-ordination and interference management... the Authority would come into the picture only when licensees are not able to come to an agreement.'",
+      "provision": "The spectrum regulator proposes to withdraw from actively coordinating and resolving radio interference disputes between mobile network operators, intervening only where operators cannot reach agreement themselves, on the reasoning that licensees usually cooperate and the regulator can offer little technical help.",
+      "method": "strategic",
+      "claim": "Delegating interference resolution to bilateral negotiation between a small number of incumbent operators creates scope for strategic hold-out and asymmetric bargaining that disadvantages smaller or entrant licensees who lack equivalent bargaining power.",
+      "mechanism": "In a concentrated market, interference coordination is a bilateral bargaining problem in which the party with more sites, more spectrum, or more to lose from delay holds greater leverage. Removing a neutral backstop that resolves disputes on defined terms allows a larger incumbent to impose delay costs on a smaller rival, since the entrant's service quality degrades while negotiations drag. The residual 'come into the picture only when licensees cannot agree' rule provides no timeline or default allocation, so the threat point favours whoever can tolerate stalemate longest.",
+      "evidence": [
+        {
+          "citation": "Coase, R.H. (1959), 'The Federal Communications Commission', Journal of Law and Economics, 2, 1-40.",
+          "supports": "Establishes that clear property rights allow bargaining over interference, but also that well-defined rights and low transaction costs are preconditions; where bargaining power is asymmetric and defaults are absent, outcomes need not be efficient."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A market-design economist would argue that operators generally do cooperate on interference because mutual disruption is costly to both, and that regulator-mediated resolution is slow and adds administrative cost, so lighter-touch coordination is efficient. The concern here is not that self-management is wrong in principle but that the drafted mechanism specifies no default rule, deadline, or arbitration standard, which is where the residual bargaining risk lies.",
+      "direction": "Does too little: it removes a coordination backstop without specifying the fallback default allocation, dispute deadline, or arbitration criteria that would discipline the residual bargaining."
+    },
+    {
+      "provision_anchor": "Section 3.3, para 34, pg. 14: ITA Section 13 quoted — 'In cases where the spectrum is not fully utilised by the licensee within five (5) years... the Authority will initiate the following process... to share unused spectrum in all areas to ECNS licensees.' Also para 35 (open access to HDP-majority MVNOs).",
+      "provision": "A licensee that has not fully used its assigned spectrum within five years may be required to share the unused spectrum with other network service licensees, and licensees winning spectrum at auction must provide wholesale open access to mobile virtual operators that are majority-owned by historically disadvantaged persons.",
+      "method": "incentives",
+      "claim": "A use-it-or-share-it trigger combined with mandated open access at auction reduces the expected private return to acquiring and building out spectrum, which is capitalised into lower auction bids and can dampen the very infrastructure investment the policy seeks to encourage.",
+      "mechanism": "The value a bidder places on spectrum equals the discounted profit from exclusive use net of build-out cost. A rule that transfers unused capacity to rivals after five years, plus an obligation to wholesale to designated MVNOs, truncates the upside and shortens the effective exclusivity horizon, lowering willingness to pay and the incentive to invest ahead of demand. Because 'fully utilised' is undefined, licensees also face regulatory uncertainty over when the trigger bites, which raises the risk premium applied to the whole assignment.",
+      "evidence": [
+        {
+          "citation": "Cramton, P. (2002), 'Spectrum Auctions', in Cave, Majumdar and Vogelsang (eds), Handbook of Telecommunications Economics, Vol. 1, Elsevier.",
+          "supports": "Analyses how licence conditions and post-auction obligations are capitalised into bids and can affect efficient assignment and subsequent investment incentives."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A competition or development economist would counter that unused warehoused spectrum is itself an efficiency loss and that sharing and open-access obligations correct hoarding and entry barriers, raising overall welfare even if incumbent bids fall. The disagreement turns on whether the binding constraint is spectrum scarcity (favouring sharing) or investment shortfall (favouring exclusivity), and on how precisely 'fully utilised' can be defined and verified.",
+      "direction": "Does too much of one thing and too little of another: it imposes a sharing and open-access obligation strong enough to depress investment incentives while leaving the triggering standard ('fully utilised') too vague to give licensees predictable rights."
+    },
+    {
+      "provision_anchor": "Section 8, paras 116, 126-131, pg. 36-39, and Section 8.5 para 145: feasibility studies scored against 'the stated objectives of the Authority and its obligations and mandates', with 'advantages that fulfil the Authority's prioritised objectives score high'; para 129 'Many of the advantages and disadvantages are qualitative or cannot reasonably or reliably be predicted.'",
+      "provision": "Decisions on whether to reallocate each frequency band to mobile use are to be made through feasibility studies that score options by how well they advance the regulator's own prioritised objectives, with many costs and benefits acknowledged to be qualitative and not reliably predictable.",
+      "method": "mechanism",
+      "claim": "A discretionary, self-referential scoring method in which options are ranked by fit with the regulator's prioritised objectives, rather than against transparent ex-ante decision rules, invites regulatory capture and inconsistent decisions across bands.",
+      "mechanism": "When the decision criterion is 'advances the Authority's objectives' and the weights are set case by case on qualitative grounds, the outcome is highly sensitive to which stakeholders shape the objective weighting, and well-resourced incumbents have both the means and the incentive to influence that weighting. The absence of published, band-invariant decision rules also makes decisions hard to predict or challenge, raising the compliance and planning cost for all licensees. Rules constrain this discretion and reduce capture rents; the drafted process leans toward discretion.",
+      "evidence": [
+        {
+          "citation": "Laffont, J-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics, 106(4), 1089-1127.",
+          "supports": "Formalises how discretionary regulatory decision processes create rents that interest groups compete to capture, and how procedural rules mitigate this."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An economist favouring flexible regulation would argue that spectrum bands differ so much in incumbency, device ecosystem, and international timing that rigid rules would be inefficient, and that expert discretion informed by consultation produces better-tailored outcomes than mechanical criteria. The competing view holds that transparency of reasoning through published feasibility studies is itself a sufficient discipline against capture without fixed weights.",
+      "direction": "Does too little: it commits to case-by-case qualitative scoring against the regulator's own objectives without publishing the ex-ante decision rules or weightings that would constrain discretion and limit capture."
+    }
+  ]
+}

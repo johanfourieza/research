@@ -1,0 +1,55 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "GN R.7020, para 1 and opening: 'intention to deem all performers in the performance of advertising, artistic and cultural activities as employees' for BCEA sections 7, 9-19, 20-25, 29, 31-35, 37-39, 41.",
+      "provision": "All persons performing advertising, artistic and cultural work would be legally classified as employees of the parties who engage them, triggering statutory obligations covering working hours, overtime, leave, written contracts, record-keeping, notice, termination and severance pay.",
+      "method": "incentives",
+      "claim": "Reclassifying performers as employees raises the fixed legal cost of engaging each performer, creating an incentive for engagers to substitute toward fewer, longer, or offshore engagements and away from short-form or spot work.",
+      "mechanism": "A deeming rule that attaches leave accrual, severance, notice and record-keeping duties to every performer engagement converts a variable transactional cost into a bundle of fixed statutory liabilities per relationship. Rational engagers respond at the margin by reducing the number of distinct engagements, consolidating work into a smaller number of performers, or relocating production to jurisdictions without the obligation. The direction and size of the response depend on the elasticity of demand for creative labour and the availability of substitutes, but the incentive to economise on the newly costly input is unambiguous.",
+      "evidence": [
+        {
+          "citation": "OECD (2019), 'The Future of Work: OECD Employment Outlook 2019', Chapter 4 on non-standard work and the employee/contractor boundary.",
+          "supports": "Documents that reclassification thresholds change firms' choices about how they organise and contract labour, generating avoidance and substitution at the classification margin."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists focused on worker protection would argue that the current contractor classification is itself a distortion permitting evasion of statutory floors, so raising the cost of engagement corrects rather than introduces a distortion; they would view reduced churn and formalisation as a benefit. The disagreement turns on whether the pre-policy allocation reflected genuine independent contracting or misclassification.",
+      "direction": "The blanket deeming does too much by applying full employee status uniformly to all engagements regardless of duration or genuine independence, rather than targeting only relationships exhibiting the supervision and integration indicia the notice itself invokes."
+    },
+    {
+      "provision_anchor": "GN R.7020 uses section 83(2) BCEA deeming power to define who counts as an 'employee'; para 2 (National Minimum Wage Act) and item 4 (LRA s198B(10)(a), fixed-term contracts exceeding 24 months).",
+      "provision": "The classification of performers as employees is established by ministerial deeming rather than by a case-by-case test, and simultaneously attaches minimum wage entitlements and fixed-term contract restrictions to creative engagements exceeding 24 months.",
+      "method": "mechanism",
+      "claim": "A deeming rule that is not conditioned on observable engagement characteristics is difficult to enforce at the boundary and invites disputes over which activities qualify as 'advertising, artistic and cultural' performance.",
+      "mechanism": "The categories 'advertising, artistic and cultural activities' and 'performer' are not defined in the notice, leaving the scope of the deemed employment relationship indeterminate. Where the trigger for costly obligations depends on an undefined activity label, parties will contest classification at the margin and structure engagements to fall outside the label, shifting enforcement effort into definitional litigation rather than substantive protection. The interaction with the fixed-term contract restriction adds a further margin at which engagers will terminate before 24 months to avoid indefinite-employment consequences.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Some would argue that broad, standard-like language is deliberate and appropriate because narrow rules are easily gamed, and that South African labour tribunals routinely resolve classification questions using the dominant-impression test, so residual ambiguity is manageable. The competing view is that adjudicative flexibility, not drafting precision, is the efficient design.",
+      "direction": "The notice does too little to specify the boundary of the covered class, leaving enforcement and compliance costs higher than a defined-scope rule would produce."
+    },
+    {
+      "provision_anchor": "GN R.7020 para 3 (Compensation for Occupational Injuries and Diseases Act No. 130 of 1993) and para 1 sections 20-25 ('application to occupational accidents or diseases').",
+      "provision": "Parties who engage performers would become liable as employers under the occupational injury and disease compensation regime, including the associated registration, assessment contributions and liability for workplace injuries to performers.",
+      "method": "fiscal",
+      "claim": "Extending occupational injury and disease liability to performer engagements creates contingent employer liabilities and compensation-fund exposure whose incidence and funding are not addressed in the notice.",
+      "mechanism": "Coverage under the compensation regime shifts the cost of performer injuries onto engagers as assessed employers and onto the state-administered compensation fund. Because performance in advertising and artistic work can involve elevated physical risk (stunts, physical performance), the expected claims cost per covered relationship is non-trivial and creates a contingent liability. Where many engagers are small or informal, the practical result may be under-registration, leaving the fund to absorb uncovered claims or leaving performers nominally covered but practically unprotected.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Insurance and public finance economists may argue that pooling performer injury risk in a compulsory scheme is efficient precisely because individual performers cannot self-insure and are risk-averse, so the contingent liability is a feature that internalises an externality rather than a defect. The disagreement is about whether the compensation fund is the efficient risk-bearer.",
+      "direction": "The notice does too little to specify how compensation-regime liabilities will be assessed, funded and enforced against typically transient engagers, leaving the contingent fiscal exposure unallocated."
+    },
+    {
+      "provision_anchor": "GN R.7020, recital: 'This intention arises from widespread evidence and stakeholder representations indicating that performers... often operate under conditions characteristic of employment relationships, including fixed working hours, supervision, and payment for services rendered.'",
+      "provision": "The justification for treating all covered performers as employees rests on a stated finding that performers often work under employment-like conditions of fixed hours, supervision and payment for services.",
+      "method": "identification",
+      "claim": "The stated evidentiary basis establishes that some performers resemble employees but does not identify what share do, so a blanket rule may misclassify genuinely independent performers who bear its costs without the underlying justification applying to them.",
+      "mechanism": "The recital relies on the word 'often', which describes a subset without quantifying it or distinguishing the covered population by degree of dependence. A deeming rule applied to the whole class transfers the compliance burden onto engagements that do not exhibit the supervision-and-integration features the finding invokes. Without evidence on the distribution of dependence across the population, the policy cannot demonstrate that its uniform reach is matched to the problem it identifies.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Labour economists would counter that the misclassification problem is precisely that dependent workers are papered as contractors, and that a default rule with an opt-out or rebuttal mechanism corrects the information asymmetry more cheaply than case-by-case adjudication; they would treat over-inclusion as a tolerable cost of closing an evasion channel. The disagreement is about the relative cost of false positives versus false negatives.",
+      "direction": "The rule does too much relative to the cited evidence by extending to the entire class on the basis of a finding stated to hold only 'often'."
+    }
+  ]
+}

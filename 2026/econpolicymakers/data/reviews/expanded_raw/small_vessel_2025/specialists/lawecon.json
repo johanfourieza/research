@@ -1,0 +1,74 @@
+{
+  "policy_id": "small_vessel_2025",
+  "subfield": "lawecon",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 56, p. 172: 'Where the commission by any person of an offence in terms of regulation 55(1) is due to the act or omission of some other person, that other person also commits the offence and may be charged with and convicted of the offence... whether or not proceedings are taken against the first-mentioned person.'",
+      "provision": "A person who by act or omission causes another person to commit a vessel-safety offence is himself guilty of that offence and may be convicted of it, regardless of whether the person who directly committed the offence is prosecuted. This liability applies across the full list of offences ranging from certification to equipment and manning failures.",
+      "method": "incentives",
+      "claim": "Extending criminal liability to any upstream party whose act or omission contributed to an offence, without a defined proximity or foreseeability limit, dilutes the deterrent precision of liability and can misallocate care incentives.",
+      "mechanism": "Efficient liability rules place the sanction on the least-cost avoider, the party best positioned to prevent the harm at lowest cost. A rule that reaches 'some other person' whose act or omission contributed, without limiting the causal chain, spreads liability across parties who may have had little control (suppliers, mechanics, prior owners, launch-site operators). This blunts the marginal incentive of the party in direct control while imposing expected liability on parties who cannot cheaply prevent the breach, producing over-deterrence for peripheral actors and under-deterrence at the point of control.",
+      "evidence": [
+        {
+          "citation": "Shavell, S. (1987). Economic Analysis of Accident Law. Harvard University Press.",
+          "supports": "Establishes that liability is most efficient when placed on the party who can prevent harm at least cost, and that diffuse liability weakens marginal deterrence."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A criminal-law scholar or public-safety specialist would argue that broad accessory liability is standard and necessary to reach principals who direct crew to breach rules, and that the due-diligence defence in Regulation 55(3) restores proportionality. The competing view is that the deterrence gain from catching hidden principals outweighs the diffusion cost, and that prosecutorial discretion, not the statute, disciplines reach.",
+      "direction": "Does too much: it extends the reach of criminal liability without a foreseeability or control limitation, so it captures parties beyond the least-cost avoider."
+    },
+    {
+      "provision_anchor": "Regulation 6(3), p. 136: certificate holder 'shall conform to these Regulations and any additional measures deemed appropriate by the Authority throughout the period of validity'; Regulation 5(3) same effect; Regulation 52(2), p. 170: Authority may 'after reasonable notice, alter or cancel any such exemption.'",
+      "provision": "A vessel holding a safety certificate must comply not only with the published requirements but also with any additional measures the maritime authority deems appropriate during the certificate's validity, and any exemption previously granted may be altered or cancelled after reasonable notice. Owners must maintain compliance with obligations that may change after the certificate is issued.",
+      "method": "strategic",
+      "claim": "Allowing the regulator to impose unspecified additional measures and to revoke exemptions during a certificate's term creates regulatory hold-up risk that discourages sunk, vessel-specific investment.",
+      "mechanism": "Owners make large, non-recoverable investments in hull, equipment and modifications to obtain a certificate. If the property right conferred by the certificate can be unilaterally augmented by 'additional measures deemed appropriate,' the owner faces the classic hold-up problem: once the investment is sunk, the regulator can extract further compliance spending the owner cannot avoid without abandoning the asset. Rational owners anticipate this and under-invest, delay upgrading, or shift to informal operation to avoid exposure to open-ended obligations.",
+      "evidence": [
+        {
+          "citation": "Williamson, O. E. (1985). The Economic Institutions of Capitalism. Free Press.",
+          "supports": "Analysis of hold-up and asset specificity: sunk, relationship-specific investment is deterred when the counterparty can later impose additional terms."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A safety regulator or administrative-law economist would argue that maritime risk is dynamic and that the ability to impose new measures mid-term is essential when latent defects emerge, and that 'reasonable notice' plus judicial review adequately constrains discretion. The competing view holds that the option value of regulatory flexibility exceeds the investment-chilling cost, particularly for life-safety hazards.",
+      "direction": "Does too much: it grants the regulator open-ended power to add obligations mid-certificate, providing too little certainty of the property right the certificate confers."
+    },
+    {
+      "provision_anchor": "Regulation 55(1)-(2), p. 172: enumerated contraventions are offences 'liable on conviction to a fine or to imprisonment for a period not exceeding 12 months'; combined with Regulation 4, 16, 17, 36 covering routine equipment and certification duties.",
+      "provision": "A wide range of routine compliance failures, including operating without a certificate, equipment shortfalls, and failure to display or produce documents, are criminal offences punishable by a fine or up to twelve months' imprisonment. The same maximum penalty applies across offences of very different severity.",
+      "method": "incentives",
+      "claim": "Applying a single criminal penalty ceiling across offences that range from trivial documentary lapses to operating an unseaworthy passenger vessel produces poorly graduated marginal deterrence.",
+      "mechanism": "Optimal enforcement theory holds that sanctions should rise with the harm and the gain from the violation, so that marginal deterrence discourages the more serious breach at the margin. A flat maximum of twelve months across heterogeneous offences flattens the sanction gradient: an offender facing the same ceiling for a minor documentary failure and for carrying passengers in excess has weakened incentive to substitute toward the less harmful breach when contemplating non-compliance. Where the probability of detection is low and the penalty uniform, deterrence of the high-harm conduct is under-supplied relative to the low-harm conduct.",
+      "evidence": [
+        {
+          "citation": "Becker, G. S. (1968). Crime and Punishment: An Economic Approach. Journal of Political Economy, 76(2), 169-217.",
+          "supports": "Foundational model that optimal sanctions vary with harm and detection probability, and that marginal deterrence requires graduated penalties."
+        },
+        {
+          "citation": "Stigler, G. J. (1970). The Optimum Enforcement of Laws. Journal of Political Economy, 78(3), 526-536.",
+          "supports": "Argues explicitly for graduated penalties so that offenders are deterred at the margin from committing the more serious of two offences."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A criminal-justice economist would note that the ceiling is a maximum, not a fixed penalty, and that sentencing discretion plus the due-diligence defence allow courts to graduate sanctions in practice. The competing view is that judicial discretion supplies the missing gradient, so statutory uniformity is not itself a deterrence defect.",
+      "direction": "Does too little to differentiate: a single penalty ceiling supplies too little sanction gradient across offences of widely differing harm."
+    },
+    {
+      "provision_anchor": "Regulation 45, p. 165 and Regulation 44, p. 165: Authority may delegate certification, inspection and competence-certification functions to a governing body, club or organisation, and may issue and cancel certificates of fitness; Regulation 45(1)(d),(f),(i),(k).",
+      "provision": "The maritime authority may delegate the power to inspect vessels, issue and cancel certificates of fitness, and issue certificates of competence to a governing body, club or affiliated organisation that also runs the sport or activity it certifies. These delegated agencies may charge for and perform the very inspections and examinations that qualify their own members.",
+      "method": "mechanism",
+      "claim": "Delegating safety certification and inspection to sport governing bodies and clubs that regulate their own members creates a self-certification structure vulnerable to regulatory capture and lax enforcement.",
+      "mechanism": "When the body issuing safety certificates is the same organisation whose members' interests lie in cheap, fast, permissive certification, the certifier's private incentives diverge from the social objective of accurate risk screening. The delegated agency internalises fee revenue and member goodwill but not the full accident externality, so it under-invests in stringency. Absent strong audit and liability exposure, the certificate's informational value degrades and the property right it represents becomes an unreliable signal of seaworthiness.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. & Tirole, J. (1991). The Politics of Government Decision-Making: A Theory of Regulatory Capture. Quarterly Journal of Economics, 106(4), 1089-1127.",
+          "supports": "Formal analysis of how regulators and delegated bodies aligned with the regulated interest under-enforce."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An industrial-organisation economist would counter that self-regulatory bodies possess superior local information and lower monitoring costs, and that the audit and revocation powers in Regulations 44(3) and 45(4) restore accountability. The competing view is that delegated certification is cheaper and better-informed and that reputational stakes of the governing body discipline stringency, so capture risk is second order.",
+      "direction": "Does too much delegation with too little structural separation: certification power is placed with bodies whose members it certifies, without independence safeguards proportionate to the capture risk."
+    }
+  ]
+}

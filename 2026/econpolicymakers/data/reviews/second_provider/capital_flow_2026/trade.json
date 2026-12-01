@@ -1,0 +1,109 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "trade",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 4(1)(d), 4(1)(f)–(g), pages 7–8, read with regulation 23(7), page 24: a person may not make a payment to a non-resident or provide specified cross-border financial assistance unless the transaction is below the determined threshold or permission is granted.",
+      "provision": "A person may make a payment to a non-resident, or provide financial assistance involving a non-resident or foreign-controlled entity, only when the transaction is below a ministerially determined threshold or written permission and any attached conditions have been satisfied.",
+      "method": "genequilibrium",
+      "claim": "Requiring prior permission for ordinary cross-border payments and financing can raise the cost of imported inputs and weaken South African firms’ participation in global value chains.",
+      "mechanism": "Importers, exporters and multinational suppliers routinely use payments, guarantees, intercompany credit and other financing across borders. Approval delays and uncertainty increase both the fixed cost of establishing a foreign supplier relationship and the working-capital cost of each shipment, potentially inducing firms to substitute more expensive domestic inputs or forgo production and export opportunities. Because imported intermediates can embody technology and specialised capabilities unavailable locally, the resulting protection extends beyond final-goods substitution and can reduce downstream productivity and export competitiveness.",
+      "evidence": [
+        {
+          "citation": "Amiti, Mary, and Jozef Konings. 2007. “Trade Liberalization, Intermediate Inputs, and Productivity: Evidence from Indonesia.” American Economic Review.",
+          "supports": "Firm-level evidence shows that access to lower-cost imported intermediate inputs produces substantial productivity gains, supporting the concern that measures which increase input-import costs can impair downstream performance."
+        },
+        {
+          "citation": "Goldberg, Pinelopi K., Amit K. Khandelwal, Nina Pavcnik, and Petia Topalova. 2010. “Imported Intermediate Inputs and Domestic Product Growth: Evidence from India.” Quarterly Journal of Economics.",
+          "supports": "The study links expanded access to imported inputs with the introduction of new domestic products, illustrating how restrictions on input sourcing can affect production capabilities as well as current trade volumes."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Macroeconomists may argue that permission requirements are necessary to prevent disguised capital flight and that broad exemptions could preserve routine trade. The trade concern is smaller if thresholds are high, approvals are automatic and rapid, and ordinary trade credit and multinational treasury operations receive clearly defined exemptions.",
+      "direction": "The provision subjects too broad a range of routine trade payments, guarantees and financing arrangements to discretionary ex ante control."
+    },
+    {
+      "provision_anchor": "Regulation 12(4)(a)(iii), pages 15–16, and regulation 13(1)–(3), page 16: permission is required where export payment exceeds six months, while unsold goods or unrepatriated proceeds after six months must be reported and may be ceded to the National Treasury.",
+      "provision": "An exporter needs permission to sell goods on payment terms exceeding six months and must report goods that remain unsold or proceeds that remain unrepatriated six months after shipment. The exporter may then be directed to cede the goods or the right to the proceeds for compensation based on their eventual realisation.",
+      "method": "incentives",
+      "claim": "A uniform six-month limit can restrict commercially efficient trade credit and consignment arrangements, particularly for products with long delivery, installation or acceptance cycles.",
+      "mechanism": "Payment terms allocate financing costs and non-payment risk between exporters and foreign buyers, and the efficient allocation varies with product characteristics, buyer reliability and destination-country institutions. A six-month permission boundary makes longer terms less attractive even when they are needed to win an order, while possible cession of goods or proceeds limits the exporter’s ability to renegotiate after delays. Foreign buyers may consequently switch to suppliers in countries able to offer more flexible credit, with a disproportionate effect on capital goods, customised products and entry into unfamiliar markets.",
+      "evidence": [
+        {
+          "citation": "Antràs, Pol, and C. Fritz Foley. 2015. “Poultry in Motion: A Study of International Trade Finance Practices.” Journal of Political Economy.",
+          "supports": "The study documents that international payment terms respond systematically to contractual enforcement, destination risk and the maturity of trading relationships."
+        },
+        {
+          "citation": "Amiti, Mary, and David E. Weinstein. 2011. “Exports and Financial Shocks.” Quarterly Journal of Economics.",
+          "supports": "The evidence shows that access to finance has a distinct effect on export performance, supporting the relevance of financing constraints to cross-border sales."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Enforcement and monetary specialists may view six months as a workable screening rule for false invoicing or delayed repatriation and may expect permissions to accommodate genuine contracts. The competing view is stronger where extensions are prompt and predictable, but weaker where exporters bear uncertain approval times or cannot readily amend terms after shipment.",
+      "direction": "The provision imposes too rigid a time limit on export settlement and too much exposure to intervention when legitimate transactions take longer than six months."
+    },
+    {
+      "provision_anchor": "Regulation 31(1), page 35, together with regulations 2, 3, 7, 8, 12, 14 and 17: the Minister may determine threshold amounts by later Gazette notices, but the draft supplies no levels, adjustment rule or transaction-specific calibration criteria.",
+      "provision": "The Minister may set transaction-value thresholds by later notice, and numerous controls on foreign exchange, crypto assets, exports, imports and capital issues become applicable when those thresholds are exceeded. No threshold values or criteria for setting and revising them are specified.",
+      "method": "identification",
+      "claim": "Leaving the thresholds unspecified prevents assessment of the regulations’ effective trade coverage and creates uncertainty about which firms and transactions will bear compliance costs.",
+      "mechanism": "The same legal control can be nearly immaterial at a high threshold or apply to routine shipments and payments at a low threshold. Value-based boundaries also create cliff effects: transactions just above a threshold incur approval or reporting costs while economically similar transactions just below it do not. Until the levels, indexation and aggregation rules are known, firms cannot reliably price contracts or choose shipment sizes, and the likely effects on market entry, concentration and trade volumes cannot be identified from the draft.",
+      "evidence": [
+        {
+          "citation": "Handley, Kyle, and Nuno Limão. 2017. “Policy Uncertainty, Trade, and Welfare: Theory and Evidence for China and the United States.” American Economic Review.",
+          "supports": "The paper shows that uncertainty about future trade-policy treatment can depress entry and trade even before adverse policy outcomes materialise."
+        },
+        {
+          "citation": "Melitz, Marc J. 2003. “The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity.” Econometrica.",
+          "supports": "The model establishes that fixed costs of serving foreign markets select firms into exporting, implying that compliance costs can alter the extensive margin and the composition of trading firms."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Regulatory economists may argue that setting thresholds administratively permits rapid adjustment to inflation, enforcement capacity and circumvention strategies. That flexibility has value, but it does not remove the trade economist’s concern that the draft alone cannot reveal incidence and that frequent or unpredictable revisions can change firms’ contracting and market-entry decisions.",
+      "direction": "The provision supplies too little ex ante calibration and predictability for thresholds that determine the practical reach of multiple trade and capital controls."
+    },
+    {
+      "provision_anchor": "Regulation 11(1)–(3), pages 14–15: the National Treasury may prescribe the currencies or payment manner for imports, exports or particular transactions, and other payment arrangements require permission.",
+      "provision": "The National Treasury may prescribe which currencies or payment methods must be used for imports, exports or particular cross-border transactions. A trader may use another currency or method only with permission and subject to any imposed conditions.",
+      "method": "mechanism",
+      "claim": "Prescribing settlement currencies can increase hedging and conversion costs and divert trade from otherwise efficient suppliers or buyers.",
+      "mechanism": "Exporters and importers choose invoicing currencies according to market convention, bargaining power, exchange-rate risk and access to hedging instruments. If the prescribed currency differs from the currency used by a supplier, buyer or global production network, one party must assume additional exchange risk or pay for another conversion. Smaller firms with limited hedging access are more likely to abandon the transaction, while larger firms may reroute invoicing or transactions through foreign affiliates.",
+      "evidence": [
+        {
+          "citation": "Gopinath, Gita, Emine Boz, Camila Casas, Federico J. Díez, Pierre-Olivier Gourinchas, and Mikkel Plagborg-Møller. 2020. “Dominant Currency Paradigm.” American Economic Review.",
+          "supports": "The paper documents the central role of dominant-currency pricing in international trade and explains why invoicing currency materially affects prices, quantities and exchange-rate transmission."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Monetary and enforcement economists may argue that prescribed currencies improve traceability, reduce settlement risk or support foreign-exchange management. The competing view carries more weight where prescriptions follow established invoicing practice and liquid hedging markets exist; costs are larger when transaction-specific commercial conventions are overridden.",
+      "direction": "The provision permits too much restriction of commercially chosen invoicing and settlement currencies without trade-specific limits on its use."
+    },
+    {
+      "provision_anchor": "Regulation 1, pages 1–5, definitions of “capital” and “export of goods or capital,” read with regulation 12(4)(c), page 16: capital includes intellectual-property rights and anything with monetary value, while any transaction directly or indirectly exporting capital requires permission.",
+      "provision": "A person needs permission for any transaction that directly or indirectly transfers capital or a right to capital to a non-resident. Capital includes registered and unregistered intellectual-property rights and broadly encompasses anything with monetary value.",
+      "method": "opportunity",
+      "claim": "The breadth of the capital-export rule may treat ordinary intellectual-property licensing, cross-border security interests and technology-sharing arrangements as controlled exports.",
+      "mechanism": "Licences, assignments and collateral rights are common means of combining South African skills or intellectual property with foreign finance, distribution and production assets. If these arrangements require discretionary permission because an incorporeal right moves to or benefits a non-resident, contracting becomes slower and less predictable. Firms may respond by keeping intellectual property and associated high-value functions in foreign affiliates from inception, vertically integrating instead of licensing, or declining smaller cross-border collaborations whose expected return cannot cover the approval cost.",
+      "evidence": [
+        {
+          "citation": "Nunn, Nathan. 2007. “Relationship-Specificity, Incomplete Contracts, and the Pattern of Trade.” Quarterly Journal of Economics.",
+          "supports": "The study shows that contracting institutions shape comparative advantage in goods requiring relationship-specific investments, supporting the relevance of added contractual frictions to trade patterns."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Capital-control specialists may contend that a broad definition is necessary because intellectual property and security interests can be used to shift value abroad without a physical shipment. The competing interpretation is that permissions and exemptions can distinguish avoidance from genuine licensing, although the economic cost then depends on how clearly and quickly that distinction is administered.",
+      "direction": "The provision defines controlled capital exports too broadly for transactions involving intellectual property, collateral and other ordinary components of cross-border production."
+    },
+    {
+      "provision_anchor": "Regulation 9(1), page 14: goods may not be consigned to, or diverted after dispatch toward, a destination different from the declared destination unless it is in the same monetary area or Treasury permission is obtained.",
+      "provision": "An exporter may not send goods to a destination other than the one declared before shipment, or accept instructions to divert goods after dispatch, unless the alternative destination lies in the same monetary area or permission has been granted.",
+      "method": "strategic",
+      "claim": "Restricting post-dispatch diversion can prevent exporters from reallocating goods efficiently when demand, logistics or counterparty conditions change.",
+      "mechanism": "International shipments may need to be redirected after a buyer defaults, a port closes, sanctions change, freight routes are disrupted or a better buyer emerges. Requiring permission adds delay precisely when cargo is in transit and storage, demurrage and spoilage costs are accumulating. Exporters may therefore accept lower prices at the declared destination, destroy value by returning goods, or avoid flexible hub-and-consignment models that allow products to be allocated after shipment.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that destination controls are needed to reconcile physical trade with foreign-exchange declarations and prevent sanctions evasion or proceeds from being concealed. The competing view is strongest when permissions can be obtained in real time; otherwise, the control sacrifices the option value of rerouting in volatile international markets.",
+      "direction": "The provision imposes too much rigidity on shipment destinations and allows too little automatic flexibility for documented commercial or logistical changes."
+    }
+  ]
+}

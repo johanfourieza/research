@@ -1,0 +1,260 @@
+{
+  "policy_id": "port_tariff_2025",
+  "policy_summary": "This discussion document reviews South Africa's multi-year port tariff methodology for 2027/28–2029/30, setting the rules by which the Ports Regulator determines the revenue the National Ports Authority (a monopoly landlord, currently a Transnet division) may recover from port users. It reaffirms a rate-of-return (revenue-requirement) approach over price-cap regulation, and specifies each building block: the regulatory asset base valuation (phasing pre-1990 assets to historical cost), WACC parameters (CAPM cost of equity, beta of 0.35, gearing, cost of debt, an in-house MRP calculation), depreciation, working capital, the tax allowance (equitable versus corporate tax rate pending corporatisation), operating expenditure oversight, clawbacks, an excessive-tariff-increase smoothing credit (ETIMC), and the WEGO efficiency incentive/penalty. The methodology reallocates costs and returns between port users (importers, exporters, terminal operators) and the state-owned Authority, and is being adapted to the imminent corporatisation of the NPA and the transition to a new Transport Economic Regulator.",
+  "panel": [
+    {
+      "subfield": "regulation",
+      "reason": "Core of the policy: choice of rate-of-return versus price-cap, WEGO incentive design, prudency tests, and rules-versus-discretion in tariff setting are classic regulatory-economics questions."
+    },
+    {
+      "subfield": "finance",
+      "reason": "WACC, CAPM cost of equity, beta, gearing, MRP proxy (J203-TRI), cost of debt, and credit-rating effects of corporatisation are financial-economics determinations central to the allowed return."
+    },
+    {
+      "subfield": "io",
+      "reason": "The NPA is a monopoly landlord with terminal operators seeking access; gold-plating, over-investment incentives, and the level competitive playing field for private entrants are market-structure concerns."
+    },
+    {
+      "subfield": "polecon",
+      "reason": "State capture, misappropriation risk, regulatory capture, commitment/credibility of the incorporation timeline, and information asymmetry between regulator and a much larger corporate parent are public-choice issues; likely to diverge from regulation on how much discretion to trust."
+    },
+    {
+      "subfield": "public",
+      "reason": "The equitable-versus-corporate tax rate mechanism, cross-subsidisation provisions, and incidence of tariffs on port users versus the fiscus are tax-incidence and public-economics questions."
+    },
+    {
+      "subfield": "procurement",
+      "reason": "Systematic CAPEX underspending (only 54% achieved), CWIP treatment, incomplete contracts with Transnet for group/head-office services, and hold-up in project delivery are contract-economics and buyer-side-of-state concerns."
+    },
+    {
+      "subfield": "trade",
+      "reason": "Port tariffs directly affect the competitiveness of importers and exporters and South Africa's position in global value chains; brings a divergent user-side view on tariff levels versus the sustainability focus of finance/regulation."
+    },
+    {
+      "subfield": "marketdesign",
+      "reason": "Pervasive information asymmetry between the regulator and a division of a larger group, clawback and WEGO KPI mechanisms, and incentive-compatible reporting are mechanism-design and asymmetric-information problems."
+    }
+  ],
+  "flags": [
+    {
+      "provision_anchor": "Section 4.1, pp. 12-14, choice of rate of return over price cap; Table 1 (p. 14) WEGO efficiency losses rising from -4.4% (2021/22) to -15.0% (2025/26); Section 5.5.4 Beta, p. 35; Section 5.10 WEGO formula, p. 42.",
+      "provision": "Port tariffs will continue to be set by allowing the port landlord to recover its incurred costs plus a regulated return on its asset base, with any over-recovery returned to users in the following period, rather than by a price cap under which the operator could retain efficiency savings. This cost-recovery approach is retained despite a monitored efficiency measure that has recorded worsening losses in every year since 2020/21 except the first.",
+      "subfields": [
+        "io",
+        "marketdesign",
+        "polecon",
+        "procurement",
+        "public",
+        "regulation",
+        "trade"
+      ],
+      "method": "incentives",
+      "claim": "Retaining cost-recovery regulation for a monopoly landlord preserves the Averch-Johnson incentive to inflate the asset base and weakens the incentive to reduce operating cost, because efficiency savings cannot be retained and returns rise with the size of the recognised capital base rather than with service delivered.",
+      "mechanism": "Under rate-of-return regulation the firm's allowed profit is a function of the regulatory asset base multiplied by the allowed return, so any increase in recognised capital raises allowed revenue while over-recovery is clawed back and efficiency savings are competed away, leaving the marginal return to cost-reduction effort near zero. This produces a documented bias toward over-capitalisation and gold-plating and blunts pressure to lower operating expenditure. The bolt-on efficiency mechanism caps its own effect at a small share of return on equity and has produced growing measured losses, indicating it has not substituted for the missing high-powered incentives, and the beta section frames a lower return as a device to increase capital delivery, which conflates capacity delivery with return-maximising capital expansion. Because port charges are a direct wedge in the delivered price of tradables and most trade is captive to these ports, this inefficiency is passed through into the traded-goods cost base rather than absorbed by the operator.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm Under Regulatory Constraint', American Economic Review 52(5): 1052-1069.",
+          "supports": "Establishes that rate-of-return regulation creates an incentive to over-invest in the rate base relative to the cost-minimising input mix."
+        },
+        {
+          "citation": "Joskow, P. (2014), 'Incentive Regulation in Theory and Practice', in Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press / NBER.",
+          "supports": "Reviews evidence that price-cap and incentive regulation deliver stronger cost-reduction incentives than cost-of-service regulation, while noting quality and information trade-offs."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Formalises the trade-off between low-powered cost-plus schemes and high-powered price caps under asymmetric information about the firm's cost."
+        },
+        {
+          "citation": "World Bank and IHS Markit, Container Port Performance Index (annual, 2021 onwards).",
+          "supports": "Independent benchmarking corroborates the persistent port inefficiency reported internally, indicating high real resource costs passed to traded-goods shippers."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "The policy argues, and some regulatory economists agree, that in a post-state-capture environment marked by prior misappropriation the intensive line-by-line cost oversight of rate-of-return regulation has independent value, that a low beta plus clawback reduces the firm's revenue risk, and that a price cap requires a credible efficiency benchmark that does not yet exist and could invite maintenance and safety underspending. The competing view is that the observed non-responsiveness may itself be an artefact of the incentive-poor regime, that the audit benefits could be retained under a hybrid or partial cap, and that the binding constraint is under-investment rather than over-capitalisation.",
+      "direction": "Does too little to reward cost efficiency and too much to protect capital-base recovery; the allowed return is tied to capital value rather than to service outcomes or an efficient cost frontier, and the efficiency mechanism's incentive cap is too small relative to the measured losses it is meant to correct."
+    },
+    {
+      "provision_anchor": "Section 5.1.1(d), pp. 20-21: 'The Regulator will retain the discretion to reduce the change to the RAB associated with the introduction of HC valuation' where 'The Board/governing body of the NPA requests a deviation from this methodology in order to ensure the good credit ratings of the Authority'; Section 5.1.3, p. 24 (HC varies between 0% and the determined cap on regulatory discretion); Section 5.6, p. 37.",
+      "provision": "The regulated port entity's board may request that a scheduled downward adjustment to the value of the assets on which it earns a return be softened or waived, on the grounds that the reduction would threaten the entity's credit rating, and the regulator retains discretion to grant this using credit-metric calculations supplied by the entity. The size of the adjustment in any year is left open between zero and a cap yet to be set, and the request and decision must be published.",
+      "subfields": [
+        "finance",
+        "marketdesign",
+        "polecon",
+        "procurement",
+        "regulation"
+      ],
+      "method": "strategic",
+      "claim": "A standing, entity-initiated discretionary escape valve triggered by self-generated credit-rating claims invites the regulated firm to invoke financing distress strategically to preserve a larger asset base, converting a rules-based transition into a repeated negotiation the firm has strong incentive and superior information to win, and creating a channel for capture and hold-up.",
+      "mechanism": "The entity earns a return on its asset base, holds private information about its own credit metrics and controls the modelling assumptions it submits, so it will invoke the deviation whenever the expected revenue gain exceeds the reputational cost of asking. Because the regulator cannot cheaply verify the counterfactual credit outcome and bears blame for any downgrade or sustainability failure, the discretion is asymmetric: the firm proposes, the regulator can only accept or bear the risk of refusal, and the open-ended range between zero and an undefined cap means the equilibrium adjustment is set by relative bargaining power rather than by the stated financial-capital-maintenance principle. This is a soft-budget-constraint and hold-up dynamic in which the party retaining upside profit socialises financing risk onto users. Publication of the deviation letter provides transparency but not verification, since the credit-rating counterfactual is technical and not independently observable.",
+      "evidence": [
+        {
+          "citation": "Kornai, Maskin and Roland (2003), 'Understanding the Soft Budget Constraint', Journal of Economic Literature 41(4).",
+          "supports": "Formalises how an entity anticipating that its overseer will accommodate its distress under-invests in efficiency and over-extracts resources, the core dynamic when tariffs are made contingent on protecting the entity's financial standing."
+        },
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+          "supports": "Establishes that regulated firms use their concentrated stake and informational advantage to shape discretionary regulatory decisions in their favour."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Formalises regulatory capture and information asymmetry, showing discretionary adjustments dependent on firm-supplied information are systematically exploited."
+        },
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4): 1089-1127.",
+          "supports": "Shows how information asymmetry and discretion create rents that a regulated firm can capture, and how rules constrain this relative to discretion."
+        },
+        {
+          "citation": "Williamson, O. (1985), The Economic Institutions of Capitalism, Free Press.",
+          "supports": "Develops the hold-up problem under incomplete contracts, where parties with relationship-specific stakes exploit contractual gaps ex post to appropriate quasi-rents."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A financial, corporate-finance, credit or macro-stability specialist would argue the discretion is prudent: a genuine ratings cliff during corporatisation raises the cost of debt for a monopoly infrastructure landlord, which ultimately feeds back into tariffs, so preserving rating headroom can lower long-run financing costs and is pro-user, and the publication requirement is a reasonable transparency safeguard. The competing view is that the flexibility is one-directional, invoked to raise rather than lower the asset base, lacks a pre-committed formula and an independent verification standard for the claimed credit threat, and so functions less as insurance than as a renegotiation lever at the point most exposed to capture.",
+      "direction": "Grants too much unstructured, entity-initiated discretion to depart from a rules-based asset-value reduction; it lacks an independent credit-assessment requirement and a pre-committed cap schedule, tilting the rules-versus-discretion balance toward discretion where it is most exploitable."
+    },
+    {
+      "provision_anchor": "Section 5.5.4 Beta, p. 35: 'The Regulator will thus continue to apply an asset beta of 0.35 over the period' and 'the preference of the Regulator is to maintain an asset beta of 0.35 post incorporation'; Section 5.5.5 Gearing, p. 36: gearing '(at least) 50%'.",
+      "provision": "The allowed return on the operator's equity is calculated using a fixed asset beta of 0.35 and a fixed 50% gearing assumption, justified by the clawback mechanism, the entity's state-owned monopoly status, an implied government guarantee and an interventionist regulator, and the regulator states it prefers to keep these parameters unchanged even after the entity is separated into a standalone company assessed on its own credit risk.",
+      "subfields": [
+        "finance",
+        "io",
+        "regulation"
+      ],
+      "method": "mechanism",
+      "claim": "Freezing the systematic-risk and gearing parameters across a corporate restructuring that the document itself says will change the entity's risk, beta, capital structure and tax position produces an allowed return that no longer corresponds to the firm's true cost of capital, and anchoring beta on regulatory and monopoly status embeds regulatory-derived assumptions into the return, creating circularity.",
+      "mechanism": "Beta measures non-diversifiable risk and is a function of underlying business and financial (leverage) risk, so incorporation, which changes debt structure, credit rating, tax position and implicit guarantee, mechanically shifts the covariance of the entity's cash flows with the market. Because the beta is justified partly by the regulatory regime that itself sets the return, the parameter is not independently identified. Fixing beta and gearing by administrative preference rather than re-estimating them after the risk profile changes breaks the mechanism linking the CAPM-based allowed return to actual capital cost: if the assumed risk is below true post-incorporation risk the entity cannot attract the capital needed to close the documented capital-expenditure gap; if above, users overpay for a de-risked monopoly.",
+      "evidence": [
+        {
+          "citation": "Sharpe (1964), 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', Journal of Finance 19(3); Hamada (1972), 'The Effect of the Firm's Capital Structure on the Systematic Risk of Common Stocks', Journal of Finance 27(2).",
+          "supports": "Establish that beta is a function of underlying business and financial (leverage) risk, so a change in capital structure and guarantee status mechanically changes the appropriate beta rather than leaving it fixed."
+        },
+        {
+          "citation": "Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, Section 5.5.4, p. 35, and Section 3.1, p. 6.",
+          "supports": "States the intention to retain an asset beta of 0.35 while simultaneously noting that incorporation changes beta, market risk premium and effective tax rate."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A regulatory economist emphasising predictability and stability (an explicit Directive 23 objective) would defend a fixed beta and gearing because re-estimating a non-traded monopoly's beta from thin comparators introduces estimation noise and contestation, and because heavy clawback and an implied sovereign guarantee genuinely lower systematic risk, so a stable but slightly wrong parameter may serve the tariff-stability objective better than a volatile correct one. The competing view is that a standalone corporatised entity assessed on its own credit will face different and likely higher risk, so freezing the beta pre-judges an empirical question the policy's own reasoning says should be re-estimated.",
+      "direction": "Does too little to update a key risk parameter in response to a structural change that the policy itself acknowledges will alter the entity's risk; it prioritises fixed values over measured risk, risking systematic mispricing of the return on equity in either direction."
+    },
+    {
+      "provision_anchor": "Section 5.6, pp. 37-38, Taxation: corporate-versus-equitable tax rate switch conditional on a 'detailed and credible plan for incorporation' and 'concurrence from the Department of Transport and National Treasury'; clawback and reversion to the equitable rate if incorporation does not occur; historical corporate-rate allowances reduced tax allowed by over R400m per year (p. 11, Figure 1).",
+      "provision": "The port authority may only have the higher standalone corporate tax rate built into its allowed revenue once it presents a credible incorporation plan for the tariff period and documented concurrence from named government departments; otherwise a lower group-based equitable rate applies, and if incorporation is claimed but does not occur the higher allowance is later reversed via clawback in the following period.",
+      "subfields": [
+        "marketdesign",
+        "polecon",
+        "public"
+      ],
+      "method": "strategic",
+      "claim": "Basing the allowed tax rate on the authority's own claims about a future incorporation date it partly controls creates a signalling and gaming problem, and mitigation by a lagged, admittedly-incomplete clawback transfers value to the entity during each period of delay because the higher allowance is collected upfront from users while correction is deferred and lacks a time-value penalty.",
+      "mechanism": "The authority has private information about, and some influence over, the timing of its own incorporation, while the higher tax allowance raises the revenue it may collect, so the informed party has an incentive to overstate the likelihood of the triggering event. Because incorporation deadlines have slipped repeatedly and a 'credible plan' is a weak commitment device, the entity and its principals face little cost from optimistic timelines while users finance the higher allowance in the interim and recover it only later and only in part. The clawback repays users in a later period without an interest or penalty component, so the time value of the over-recovered revenue accrues to the entity, and the policy itself records that several years of corporate-rate taxation occurred to the disadvantage of port users, an impact not fully mitigated by the clawback.",
+      "evidence": [
+        {
+          "citation": "Spence, M. (1973), 'Job Market Signaling', Quarterly Journal of Economics 87(3).",
+          "supports": "Establishes conditions under which an informed party sends signals about an unobserved state; costless or weakly-penalised signals are uninformative."
+        },
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3): 473-491.",
+          "supports": "Shows that decisions conditioned on promised future actions are subject to time-inconsistency, supporting the concern that a tax allowance tied to a discretionary, deferrable incorporation date will be exploited."
+        },
+        {
+          "citation": "Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, p. 11 and Figure 1, and p. 37.",
+          "supports": "Quantifies the divergence between corporate-rate and equitable-rate allowances at over R400m per year across four years and concedes incomplete correction by the clawback."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance, fiscal or corporate-finance economist would argue that required published concurrence from Treasury and Transport plus published deviation letters make the signal costly and observable enough to be credible, that the equitable rate is the conservative default protecting users on the downside, and that once incorporation is imminent the standalone corporate rate is the economically correct forward-looking basis anchored to audited outcomes via clawback. The competing view within information economics is that concurrence from related state entities is a weak commitment device when all parties share an interest in a favourable price path, and that the interim mispricing is transferred value rather than a small self-correcting cost.",
+      "direction": "Does too little to make the incorporation signal costly to the authority and to pre-commit against delay; the trigger relies on a soft 'credible plan' standard and a lagged clawback that lacks an interest or penalty component to deter optimistic over-claiming of the corporate-rate trigger."
+    },
+    {
+      "provision_anchor": "Section 5.6 Taxation, p. 38: 'Failure to [publish audited segmental financials] will result in the Regulator not providing for taxation in the revenue required calculation, and revenue required for tax will be deemed to be a part of the allowed return on equity'; equitable tax rate contingent on the parent group publishing segmental financials.",
+      "provision": "The tax allowance built into the tariff depends on the parent corporate group supplying audited segmental financial statements, and the equitable tax rate itself is derived from the parent group's cross-divisional profit and loss position; if the statements are not provided, no separate tax allowance is granted and the tax component is folded into the allowed return on equity.",
+      "subfields": [
+        "finance"
+      ],
+      "method": "incentives",
+      "claim": "Deriving the regulated entity's tax allowance from the parent group's consolidated tax position and conditioning it on parent disclosure creates a dependency on a third party whose incentives are not aligned with accurate, timely reporting.",
+      "mechanism": "The tax allowance is set by information the parent group controls and may have reason to present strategically, since the segmental allocation of profits and losses across divisions directly changes the rate attributed to ports. The penalty for non-disclosure, folding tax into the return on equity, is a blunt fallback whose revenue effect the entity can compare against the cost of disclosure, giving the group a lever over regulated tax revenue and blurring the boundary between the return on capital and a cost pass-through, undermining the transparency and comparability objectives the methodology relies on.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A public-finance or tax specialist would argue the equitable tax rate is the economically correct way to prevent the entity claiming a full-rate tax allowance while the group offsets losses and pays less, and that conditioning on audited disclosure is a reasonable enforcement tool that protects users from paying phantom tax. The competing view is that the mechanism leaves a key revenue component exposed to the parent's strategic disclosure and allocation decisions.",
+      "direction": "Does too little to insulate the regulated entity's allowed tax from a related party's reporting choices, leaving a key revenue component exposed to the parent's strategic disclosure and allocation decisions."
+    },
+    {
+      "provision_anchor": "Section 3.1, p. 9 (lack of independence and need to 'credibly commit to introducing competition to TPT' and enforce a level playing field); Section 4.2, p. 18 (head office costs and 'protection of customer information and behavioural change in the way staff interact with terminal operators seeking access to the port').",
+      "provision": "The regulated landlord and the incumbent terminal operator will remain subsidiaries of a common holding company while greater private-sector participation in terminals is introduced through leases and concessions, and the methodology relies on later cost reviews and information-protection commitments to secure a level competitive playing field for new terminal entrants.",
+      "subfields": [
+        "io"
+      ],
+      "method": "strategic",
+      "claim": "A landlord that shares a corporate group with the incumbent terminal operator has both the ability and incentive to favour the affiliate through access, information and cost allocation, so entrants face foreclosure risk that tariff methodology alone does not remedy.",
+      "mechanism": "When an essential-facility owner is vertically affiliated with a downstream competitor, it can raise rivals' costs or degrade access to protect the affiliate's rents, a standard foreclosure concern in vertically integrated bottleneck industries. The policy acknowledges that shared board and ownership undermine credible commitment to penalise the incumbent operator and to protect entrant information. Deferring the structural fix to a future head-office cost review and behavioural commitments leaves the entry-deterring incentive in place during the period when concessions are being awarded, which is when foreclosure is most consequential.",
+      "evidence": [
+        {
+          "citation": "Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Armstrong and Porter (eds.), Handbook of Industrial Organization, Vol. 3, North-Holland.",
+          "supports": "Formalises how a vertically integrated bottleneck owner has incentives to foreclose downstream rivals, and the limits of price regulation in preventing non-price discrimination."
+        },
+        {
+          "citation": "National Treasury / Presidency (2023), Freight Logistics Roadmap for South Africa, as quoted in the policy at p. 9.",
+          "supports": "Identifies lack of independence between the landlord and terminal operator within the same company as a driver of underperformance and a barrier to credible competitive commitment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists would argue that the tariff regulator's remit is confined to landlord tariffs and that competition and access disputes belong to the competition authority and the terminal concession contracts, so it is appropriate for this methodology to leave foreclosure to other instruments. The competing view is that cost-allocation and asset-base-inclusion decisions inside the tariff methodology directly affect entrants' effective access charges, so the methodology cannot be neutral on foreclosure.",
+      "direction": "Does too little to neutralise the vertical-affiliation foreclosure incentive during the concessioning period, relying on deferred reviews rather than structural or access safeguards inside the methodology."
+    },
+    {
+      "provision_anchor": "Section 5.7, p. 39, group cost pass-through: 'Where Transnet continues to service NPA, it should be at a reasonable market cost of which the NPA will be expected to compare to transactions of similar nature in the open market' with clawback reserved; and Annexure A financial information requirements.",
+      "provision": "A port authority that buys shared services such as head office, IT, strategy and consulting from its parent group may pass those charges through into the regulated tariff, provided it submits audited motivations and benchmarks the charges against comparable open-market transactions, with the regulator reserving a right to claw back amounts it finds unreasonable.",
+      "subfields": [
+        "procurement"
+      ],
+      "method": "mechanism",
+      "claim": "Recovering related-party service charges through the tariff, benchmarked only against loosely defined comparable market transactions, creates transfer-pricing scope for the group to load costs onto the regulated segment where they can be recovered from captive port users.",
+      "mechanism": "The regulated port sits inside a larger group and the price of internal services is not set by arm's-length competition, so when the regulated entity can recover such charges from a captive user base the group's optimal strategy is to allocate as much cost as defensible to the regulated segment, because those amounts are recoverable whereas costs borne elsewhere are not. Benchmarking against transactions of similar nature in the open market is weak discipline where genuinely comparable services are thin or bespoke, and the ex-post clawback places the burden and information asymmetry on the regulator. The document flags the group-structure problem for tax but leaves the symmetric problem for cost allocation to case-by-case audit.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press, chapters on cost allocation and regulated firms in conglomerates.",
+          "supports": "Analyses how a regulated firm within a multi-activity group has incentives to shift common costs onto the regulated activity, and the informational difficulty of verifying allocations."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Accounting and audit specialists would argue that externally audited allocation reports plus the clawback right are standard and adequate safeguards, and that requiring an in-house replacement of all group services could raise real costs by forgoing genuine scale economies, so shared-service provision is often genuinely cheaper than standalone provision. The procurement concern is narrower: the benchmark standard is vague and the verification burden falls on the regulator, so the design tilts toward over-recovery unless the comparability test is tightened.",
+      "direction": "Does too little to constrain related-party transfer pricing ex ante, relying on a vague market-comparability test and after-the-fact clawback rather than a defined allocation methodology."
+    },
+    {
+      "provision_anchor": "Section 5.1.4 RAB Depreciation, p. 26: 'the methodology is not prescriptive on the lifespan of assets in the Authority's Regulatory Asset Base thus granting the Authority the autonomy to determine the lifespan of capitalised assets'; Section 5.1.2(a) five-year threshold and TOC treatment.",
+      "provision": "The regulated port authority is permitted to set the assumed useful lives of its own capitalised assets, which determine the depreciation and return recovered through tariffs, with the methodology imposing no prescribed asset-life schedule.",
+      "subfields": [
+        "marketdesign"
+      ],
+      "method": "mechanism",
+      "claim": "Delegating determination of asset lives to the regulated firm hands a party with private information and a financial interest control over a parameter that directly inflates or shapes its allowed revenue, a textbook regulatory information-asymmetry failure.",
+      "mechanism": "Useful life directly drives annual depreciation and the profile of return on the trended asset base; the firm knows its true asset condition and the regulator does not. Because longer or strategically chosen lives can smooth or raise recovery, and the regulator cannot cheaply verify the true engineering life, the firm can select parameters that maximise recovered revenue subject to constraints elsewhere. The asset-base design criteria explicitly list minimising regulatory information asymmetry as a goal, yet this delegation moves in the opposite direction.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1993), A Theory of Incentives in Procurement and Regulation, MIT Press.",
+          "supports": "Shows that regulated firms exploit private information about cost and technology parameters, and that regulators must design mechanisms to constrain such parameters rather than delegate them."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An engineering-informed or accounting-oriented reviewer would argue the firm holds the only reliable information on true asset condition, so firm-determined lives are more accurate than a generic prescribed schedule, and that the clawback and prudency tests discipline abuse. The information-economics counter is that accuracy and incentive-compatibility differ: the firm's private information is useful only if the mechanism removes its incentive to shade the estimate.",
+      "direction": "Does too little to constrain a revenue-relevant parameter; the absence of any prescribed asset-life bands or independent verification requirement leaves too much discretion with the informed, interested party."
+    },
+    {
+      "provision_anchor": "Section 4.2, pp. 15-18, and Section 5.1.2(k), p. 23: inclusion of the NPA real estate business in required revenue to avoid cross-subsidisation, and inclusion of head office and consulting costs where they 'contribute to the supply of port services.'",
+      "provision": "Revenue earned by the port landlord's real estate business and certain head-office and consulting costs are folded into the pool that port tariffs must recover, on the reasoning that excluding real estate income would let port users cross-subsidise property activities, with tariffs set to recover this consolidated cost-and-revenue base.",
+      "subfields": [
+        "trade"
+      ],
+      "method": "incidence",
+      "claim": "Bundling non-cargo activities into the tariff base spreads costs across all port users regardless of trade exposure, and the incidence of any misallocation falls disproportionately on price-sensitive, thin-margin export commodities that determine marginal competitiveness in world markets.",
+      "mechanism": "Cargo dues and related charges are levied on throughput, so any cost loaded into required revenue is recovered per unit shipped irrespective of that unit's contribution to the non-cargo activity. Bulk mineral and agricultural exports, which compete at world prices with tight margins, bear the same per-tonne wedge as high-value activities, so the burden of any over-inclusion falls hardest where demand for trade is most price-elastic. This alters comparative advantage at the margin by taxing the most contestable export flows most heavily relative to their value.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A regulatory economist would defend the inclusion as the correct remedy against cross-subsidy, consistent with the directive to avoid subsidising property activities from port charges, and would note that netting real estate revenue against required revenue lowers, not raises, tariffs. The disagreement is about whether the allocation of joint costs across heterogeneous trade flows is neutral or distortionary.",
+      "direction": "Does too little to differentiate cost recovery by the trade elasticity of the cargo bearing it; consolidating activities into a single required-revenue pool spreads incidence indiscriminately across traded goods."
+    }
+  ],
+  "disagreements": []
+}

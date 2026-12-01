@@ -1,0 +1,62 @@
+{
+  "policy_id": "nhi_governance_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 8(1)-(3) and section 18(1), pp. 9, 18: dissolution 'if the Minister loses confidence in the ability of the Board'; removal inquiry initiated where 'the Minister has reasonable grounds to believe that the member should be removed'; combined with Minister's control over appointment (reg 7(1)-(2), p. 8) and CEO appointment/removal (regs 16-17, pp. 16-17).",
+      "provision": "The Minister appoints all board members from a panel the Minister also appoints, appoints and may remove the Chief Executive Officer, and may dissolve the entire board after an inquiry the Minister establishes on the ground of having lost confidence in the board. The same office holder therefore controls the entry, tenure, and exit of the governing body of a single-payer fund purchasing all publicly financed health care.",
+      "method": "strategic",
+      "claim": "Concentrating appointment, removal, and dissolution powers in a single political office weakens the board's ability to make credible long-horizon commitments independent of the executive, because members serve at the pleasure of the principal whose spending they are meant to discipline.",
+      "mechanism": "A board that can be dissolved or whose members can be removed when the appointing Minister 'loses confidence' faces an incentive to align decisions with the Minister's near-term preferences rather than with the fund's long-run solvency or with users. Independence of a purchasing and disbursing body is what makes its commitments to providers, to fiscal limits, and to benefit rules time-consistent; when the exit door is controlled by the political principal, those commitments are discounted by all counterparties. The result is a governance structure that does little to insulate a very large procurement flow from electoral and political-cycle pressure.",
+      "evidence": [
+        {
+          "citation": "Kydland, F. and Prescott, E. (1977), 'Rules Rather than Discretion: The Inconsistency of Optimal Plans', Journal of Political Economy 85(3).",
+          "supports": "Establishes that discretionary control by a political principal undermines the credibility of a body's commitments, the general mechanism applied here to board tenure controlled by the Minister."
+        },
+        {
+          "citation": "Alesina, A. and Tabellini, G. (2007), 'Bureaucrats or Politicians? Part I: A Single Policy Task', American Economic Review 97(1).",
+          "supports": "Analyses when tasks should be delegated to insulated agencies versus retained under political control, bearing on the loss of independence when tenure is politically contingent."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public administration specialists and some political economists argue that ministerial accountability for a fund spending public money is constitutionally required and that fully insulated boards create accountability gaps and their own capture risks. On that view the concern is that the regulation does too little to insulate, but a competing view holds that democratic control of a tax-financed fund is a feature, not a defect, and that the inquiry and Cabinet-approval steps are adequate checks.",
+      "direction": "Does too little to separate the powers of appointment, removal, and dissolution, concentrating all three in one political office and thereby reducing the board's commitment credibility."
+    },
+    {
+      "provision_anchor": "Regulation 4(2)(b) and Annexures 1.1-1.3 nominator diversity fields (6.9.3 'Organized labour', 6.9.4 'Health professional organisation', 6.9.6 'Representative business organisation'), pp. 6, 29, 31, 33; reg 2(1)(b)(i) identifying entities including 'Statutory Health Professions Councils, actuarial associations, South African Institute of Chartered Accountants', p. 5.",
+      "provision": "Nominations to the governing board and advisory committees are actively solicited from named organised stakeholder groups, including health professional associations, trade unions, employer bodies, and specified professional institutes, and nominators must classify themselves by stakeholder category. Members of the committees that recommend covered benefits and the prices paid for them are drawn through this stakeholder-nomination channel.",
+      "method": "incentives",
+      "claim": "Channelling nominations for the bodies that set covered benefits and provider prices through organised professional and provider associations creates a direct route for regulatory capture by the interests those bodies remunerate.",
+      "mechanism": "The Benefits Advisory Committee and Health Care Benefits Pricing Committee determine which services are funded and at what price, decisions that directly affect the incomes of health professionals, suppliers, and their associations. When nomination pipelines are populated by exactly those organised interests, concentrated beneficiaries with strong incentives to organise will predictably dominate the candidate pool relative to diffuse users who face high per-capita costs of participation. Over repeated benefit and pricing cycles this produces decisions skewed toward provider rents and covered-service expansion rather than toward cost containment for the diffuse taxpayer-user.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1).",
+          "supports": "Provides the foundational account of how regulated industries capture the bodies that set their terms, applying to provider-nominated benefit and pricing committees."
+        },
+        {
+          "citation": "Olson, M. (1965), The Logic of Collective Action, Harvard University Press.",
+          "supports": "Explains the asymmetry between concentrated organised interests and diffuse users that predicts provider dominance of stakeholder-nominated bodies."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists and deliberative-democracy scholars would respond that expert clinical and actuarial input is indispensable for competent benefit design and cannot be obtained without drawing on the professions, and that the skill-set requirements and public interviews mitigate capture. The competing view is that excluding provider expertise would degrade decision quality more than provider influence degrades neutrality, so some stakeholder sourcing is efficient.",
+      "direction": "Does too much to route pricing and benefit decisions through organised provider and professional interests, and too little to structurally counterweight diffuse-user representation on those specific committees."
+    },
+    {
+      "provision_anchor": "Regulation 5(1), p. 7: nomination committee 'comprising senior departmental officials from legal, finance, risk management, human resources, public entity oversight and one official representative each of National Treasury and Department of Planning, Monitoring and Evaluation'; reg 5(3)(d)-(f) due diligence and shortlisting conducted by the Director-General, pp. 7-8.",
+      "provision": "The committee that shortlists board candidates and conducts due diligence is composed entirely of serving officials of the sponsoring department and central government, with the departmental head performing verification and preparing the shortlists that reach the independent panel. No external or user-side member sits on this gatekeeping committee.",
+      "method": "mechanism",
+      "claim": "Placing the shortlisting gate entirely in the hands of departmental officials lets the executive determine the feasible set before the independent panel ever sees candidates, reducing the panel's screening to a choice among options pre-filtered by the interested party.",
+      "mechanism": "In sequential selection, the actor controlling the shortlist controls the outcome far more than the actor making the final pick, because options excluded at the gate are never recoverable. An entirely official gatekeeping committee has both the means and, given that the board is meant to constrain departmental spending, the incentive to filter out independent-minded candidates. The independent panel's public interviews then confer legitimacy on a set already narrowed by the party the board is meant to hold to account, so the design does little to prevent upstream steering.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4).",
+          "supports": "Formalises how control over agenda and information in a multi-stage regulatory selection process enables the interested principal to steer outcomes."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Administrative-capacity specialists would argue that due diligence on probity, tax status and criminal records is properly a government function requiring access to state records unavailable to outsiders, and that the retired-judge-chaired independent panel plus Cabinet approval provide the substantive check. On this view the official composition of the shortlisting committee reflects necessary information access rather than capture risk.",
+      "direction": "Does too little to introduce independent or user-side membership at the shortlisting gate, leaving the feasible candidate set under the control of the department the board is meant to oversee."
+    }
+  ]
+}

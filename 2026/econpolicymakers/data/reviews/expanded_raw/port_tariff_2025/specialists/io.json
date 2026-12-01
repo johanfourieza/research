@@ -1,0 +1,62 @@
+{
+  "policy_id": "port_tariff_2025",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Section 4.1, pp. 12-14, 'a move to price cap regulation is not supported'; and Table 1 (p. 14) showing weighted efficiency losses rising from -4.4% (2021/22) to -15.0% (2025/26).",
+      "provision": "The port landlord's tariffs will continue to be set by a rate-of-return method, under which the operator recovers its incurred costs plus an allowed return, with any over-recovery clawed back in the next period, rather than by a price cap that lets the operator retain efficiency savings. This is retained even though the monitored efficiency measure has recorded losses in every year since 2020/21 except the first.",
+      "method": "incentives",
+      "claim": "Retaining cost-recovery regulation for a monopoly landlord preserves the Averch-Johnson incentive to inflate the capital base and weakens any incentive to reduce operating cost, because efficiencies cannot be retained.",
+      "mechanism": "Under rate-of-return regulation the firm earns a return on its regulatory asset base and recovers costs, so it gains from a larger asset base and loses nothing durable from higher costs, since over-recovery is returned to users but efficiency savings are also competed away by clawback. This produces a documented bias toward over-capitalisation and slack cost control. The policy's own efficiency series showing worsening measured losses is consistent with the absence of a high-powered incentive, and the bolt-on efficiency mechanism has not reversed the trend.",
+      "evidence": [
+        {
+          "citation": "Averch, H. and Johnson, L. (1962), 'Behavior of the Firm under Regulatory Constraint', American Economic Review 52(5): 1052-1069.",
+          "supports": "Establishes that rate-of-return regulation creates an incentive to over-invest in the rate base relative to the cost-minimising input mix."
+        },
+        {
+          "citation": "Joskow, P. (2014), 'Incentive Regulation in Theory and Practice', in Rose (ed.), Economic Regulation and Its Reform, University of Chicago Press / NBER.",
+          "supports": "Reviews evidence that price-cap and incentive regulation deliver stronger cost-reduction incentives than cost-of-service regulation, while noting quality and information trade-offs."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "The policy argues, and some regulatory economists agree, that in a low-trust environment marked by prior misappropriation, and with a firm empirically unresponsive to incentives, the detailed cost oversight of rate-of-return regulation is more valuable than the theoretical efficiency of price caps, and that quality and maintenance underspending are real risks under caps. The competing view is that the observed underperformance is itself evidence that the low-powered scheme is failing and that some hybrid or partial cap would improve outcomes.",
+      "direction": "Does too little to reward cost efficiency and too much to protect capital-base recovery; the incentive strength is weaker than the persistent efficiency losses would warrant."
+    },
+    {
+      "provision_anchor": "Section 5.5.4 Beta, pp. 35, 'the existence of an interventionist regulatory regime ensuring future returns to a state-owned monopoly with no domestic competitors', and continued application of an asset beta of 0.35; Section 5.5.5 Gearing, p. 36.",
+      "provision": "The allowed cost of equity for the monopoly port landlord is calculated using a fixed asset beta of 0.35, justified by its status as a state-owned monopoly with no domestic competitors, an interventionist regulator, and an implied government guarantee, and is retained even after the entity is separated into a stand-alone company.",
+      "method": "mechanism",
+      "claim": "A fixed low beta anchored on the firm's monopoly and implied-guarantee status embeds regulatory-derived risk assumptions into the allowed return, creating circularity and mispricing risk if the firm's actual risk profile changes with corporatisation.",
+      "mechanism": "The allowed return is meant to reflect the systematic risk borne by capital providers, but here the beta is justified partly by the regulatory regime that itself sets the return, so the parameter is not independently identified. Corporatisation is stated to change beta, market risk premium, credit rating and effective tax rate, yet the Regulator states a preference to hold the beta at 0.35 regardless. If the assumed risk is below the true post-incorporation risk, the allowed return may be insufficient to attract the investment the policy says is critically underdelivered; if above, users overpay.",
+      "evidence": [
+        {
+          "citation": "Ports Regulator of South Africa (2025), Review of the Port Tariff Methodology, Section 5.5.4, p. 35, and Section 3.1, p. 6.",
+          "supports": "States the intention to retain asset beta of 0.35 while simultaneously noting that incorporation changes beta, market risk premium and effective tax rate."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Regulatory finance economists disagree about how much beta a regulated, clawback-protected monopoly should carry; a defensible view is that heavy clawback and an implied sovereign guarantee genuinely lower systematic risk, so a low fixed beta is appropriate and stability of the parameter aids the predictability objective. The competing view is that a stand-alone corporatised entity assessed on its own credit will face different, likely higher, risk, so freezing the beta pre-judges an empirical question.",
+      "direction": "Does too little to update the risk parameter to the post-incorporation entity; the beta is held fixed where the policy's own reasoning implies it should be re-estimated."
+    },
+    {
+      "provision_anchor": "Section 3.1, p. 9 (FLR quotation on lack of independence and need to 'credibly commit to introducing competition to TPT' and enforce a level playing field); Section 4.2, p. 18 (head office costs and 'protection of customer information and behavioural change in the way staff interact with terminal operators seeking access to the port').",
+      "provision": "The regulated landlord will remain a subsidiary of the same holding company as the incumbent terminal operator while greater private-sector participation in terminals is introduced through leases and concessions, and the methodology relies on later cost reviews and information-protection commitments to secure a level competitive playing field for new terminal entrants.",
+      "method": "strategic",
+      "claim": "A landlord that shares a corporate group with the incumbent terminal operator has both the ability and incentive to favour the affiliate through access, information and cost allocation, so entrants face foreclosure risk that tariff methodology alone does not remedy.",
+      "mechanism": "When an essential-facility owner is vertically affiliated with a downstream competitor, it can raise rivals' costs or degrade access to protect the affiliate's rents, a standard foreclosure concern in vertically integrated bottleneck industries. The policy acknowledges that shared board and ownership undermine credible commitment to penalise the incumbent operator and to protect entrant information. Deferring the structural fix to a future head-office cost review and behavioural commitments leaves the entry-deterring incentive in place during the period when concessions are being awarded, which is when foreclosure is most consequential.",
+      "evidence": [
+        {
+          "citation": "Rey, P. and Tirole, J. (2007), 'A Primer on Foreclosure', in Armstrong and Porter (eds.), Handbook of Industrial Organization, Vol. 3, North-Holland.",
+          "supports": "Formalises how a vertically integrated bottleneck owner has incentives to foreclose downstream rivals, and the limits of price regulation in preventing non-price discrimination."
+        },
+        {
+          "citation": "National Treasury / Presidency (2023), Freight Logistics Roadmap for South Africa, as quoted in the policy at p. 9.",
+          "supports": "Identifies lack of independence between the landlord and terminal operator within the same company as a driver of underperformance and a barrier to credible competitive commitment."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists would argue that the tariff regulator's remit is confined to landlord tariffs and that competition and access disputes belong to the competition authority and the terminal concession contracts, so it is appropriate for this methodology to leave foreclosure to other instruments. The competing view is that cost allocation and RAB inclusion decisions inside the tariff methodology directly affect entrants' effective access charges, so the methodology cannot be neutral on foreclosure.",
+      "direction": "Does too little to neutralise the vertical-affiliation foreclosure incentive during the concessioning period, relying on deferred reviews rather than structural or access safeguards inside the methodology."
+    }
+  ]
+}

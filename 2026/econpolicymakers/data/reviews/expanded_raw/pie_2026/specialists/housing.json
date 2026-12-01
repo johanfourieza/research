@@ -1,0 +1,65 @@
+{
+  "policy_id": "pie_2026",
+  "subfield": "housing",
+  "flags": [
+    {
+      "provision_anchor": "Clause 3, substituting section 4(14) of Act 19 of 1998, p. 14: \"if the court determines that the occupier is an unlawful occupier... the court may choose to grant an eviction order without requiring the municipality or any organ of state to provide alternative accommodation or land.\"",
+      "provision": "A court may grant an eviction order against people occupying land without permission without requiring any organ of state to provide alternative accommodation or land. This applies whenever the court has determined that the occupiers are unlawful occupiers.",
+      "method": "incentives",
+      "claim": "Permitting eviction without any obligation to secure alternative accommodation raises the probability that evicted households move directly into other informal settlements or hijacked buildings, relocating rather than reducing informal occupation.",
+      "mechanism": "Households facing eviction with no formal housing alternative and binding budget constraints will seek the next cheapest shelter option, which in a market with inelastic formal supply is another informal settlement or occupied structure. Eviction therefore changes the location of informal occupation without changing its aggregate quantity, because the underlying shortage of affordable formal units is unchanged. The behavioural response of displaced households is to re-occupy, so the provision can generate a churn of evictions and re-occupations rather than a durable reduction in unlawful occupation.",
+      "evidence": [
+        {
+          "citation": "Brueckner, J.K. and Selod, H. (2009), \"A Theory of Urban Squatting and Land-Tenure Formalization in Developing Countries,\" American Economic Journal: Economic Policy 1(1):28-51.",
+          "supports": "Models squatting as an equilibrium response to formal housing costs and shows eviction pressure reallocates rather than eliminates squatting absent expansion of affordable formal supply."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public-finance economist would counter that removing the automatic alternative-accommodation obligation relieves a genuine and large municipal fiscal burden and restores landowner property values and investment incentives, and that requiring the state to house every evictee is neither affordable nor a general-equilibrium solution to the supply shortage. The competing view holds that the fiscal saving and improved investment climate may over time expand supply more than the direct displacement harms.",
+      "direction": "The provision does too little to internalise the downstream displacement externality: it treats eviction as terminal for the housing system when the household's occupation demand persists and re-emerges elsewhere."
+    },
+    {
+      "provision_anchor": "Clause 2, substituting section 3(1)(b) of Act 19 of 1998, p. 9: \"incite, arrange, organise or permit any person to occupy land without the consent of the owner...\"; and section 3(1A) treating \"services connection fees\" and \"payment for any socio-economic infrastructure\" as prohibited consideration, p. 9.",
+      "provision": "It becomes a criminal offence, punishable by a fine up to R2 000 000 or two years' imprisonment, to arrange, organise or permit occupation of land without the owner's consent, and prohibited payments explicitly include fees collected for service connections and for socio-economic infrastructure within informal settlements.",
+      "method": "incentives",
+      "claim": "Criminalising the collection of service-connection and infrastructure fees within informal settlements can suppress the informal self-provision mechanisms through which such settlements currently obtain water, sanitation and electricity, degrading living conditions where the state does not fill the gap.",
+      "mechanism": "Informal settlements frequently finance shared infrastructure such as standpipes, drainage and electrical connections through pooled member contributions organised by settlement committees. Attaching criminal liability to the organisation and financing of occupation, including infrastructure payments, raises the expected cost of these coordinating activities and deters the intermediaries who currently provide them. Where the state does not substitute equivalent provision, the net effect is a reduction in basic-services investment in exactly the areas with the greatest deficits.",
+      "evidence": [
+        {
+          "citation": "Marx, B., Stoker, T. and Suri, T. (2013), \"The Economics of Slums in the Developing World,\" Journal of Economic Perspectives 27(4):187-210.",
+          "supports": "Documents how informal settlements self-organise service provision and how tenure insecurity and disruption suppress residents' investment in infrastructure and dwellings."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A law-and-economics or crime economist would argue the provision targets exploitative rent extraction by illegitimate intermediaries who profit from vulnerable occupiers, and that suppressing this predatory market is welfare-improving. The disagreement turns on whether the fee-collecting intermediary is chiefly a predator extracting rents or chiefly a coordinator supplying otherwise-absent public goods; the empirical mix is unknown and the drafting does not distinguish the two.",
+      "direction": "The provision draws the prohibition too broadly by sweeping in genuine infrastructure and service-connection financing alongside predatory occupation fees, doing too much to suppress a mechanism that has both exploitative and welfare-supporting variants."
+    },
+    {
+      "provision_anchor": "Clause 3, substituting section 4(10)(c) of Act 19 of 1998, p. 13: \"the order for eviction may not be executed unless the compensation has been paid or guaranteed to the satisfaction of the court\"; read with 4(10)(a)(iii) compensation for improvements and structures.",
+      "provision": "Where an eviction order includes compensation for improvements, structures, materials or standing crops erected by the occupiers, the eviction may not be carried out until that compensation has been paid or guaranteed to the court's satisfaction. This applies to any eviction order that incorporates a compensation component.",
+      "method": "strategic",
+      "claim": "Conditioning execution of eviction on prior payment of compensation for occupier-erected structures creates an incentive for occupiers to invest in visible improvements as a strategic device to raise the owner's cost of eviction.",
+      "mechanism": "When compensation for improvements is a precondition to eviction, the value an occupier adds to the land converts directly into a claim that delays or raises the cost of the owner recovering the land. Rational occupiers anticipating eviction risk therefore have a heightened incentive to erect compensable structures, since improvements now function as a bargaining and delay instrument rather than only as shelter. This dynamic can increase the durability and capital intensity of unlawful occupation and lengthen disputes, working against the Bill's stated aim of deterring occupation.",
+      "evidence": [
+        {
+          "citation": "Field, E. (2005), \"Property Rights and Investment in Urban Slums,\" Journal of the European Economic Association 3(2-3):279-290.",
+          "supports": "Shows that changes in tenure security and eviction risk materially alter squatter households' incentives to invest in fixed dwelling improvements."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A property-rights economist would defend the provision on the ground that uncompensated destruction of improvements is a taking that discourages efficient investment generally, and that requiring compensation aligns private and social costs of demolition. The competing view holds the strategic over-investment concern is second order relative to protecting legitimate expenditure by long-standing occupiers.",
+      "direction": "The provision does too much to protect occupier improvements in the sense that it converts every improvement into an eviction-delaying claim, without a mechanism to distinguish good-faith shelter investment from strategically timed improvements."
+    },
+    {
+      "provision_anchor": "Clause 3, substituting section 4(6) and deleting section 4(7) of Act 19 of 1998, p. 12; Memorandum para 3.8, p. 23, deleting the six-month distinction \"to comply with section 9 of the Constitution.\"",
+      "provision": "Courts must decide all eviction applications under a single just-and-equitable standard, and the previous distinction that gave stronger protection to people who had occupied land for more than six months is removed. The length of occupation becomes only one factor among several rather than a threshold triggering heightened protection.",
+      "method": "incidence",
+      "claim": "Removing the graduated protection tied to duration of occupation redistributes eviction risk toward long-established occupiers, whose relocation costs and settled tenure investments are largest.",
+      "mechanism": "Length of occupation proxies for the depth of a household's location-specific investment, social networks, and the sunk costs of establishing shelter, all of which raise the welfare loss from displacement. A rule that previously insulated long-term occupiers with a distinct standard concentrated protection where displacement costs were highest. Collapsing this into a single discretionary balancing test reallocates protection away from the most tenure-embedded households, altering the distributional incidence of eviction toward those with the greatest exposure to loss even if aggregate eviction frequency is unchanged.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A legal economist would argue the change improves horizontal equity and legal certainty by treating like occupiers alike under one standard, and that courts retain occupation period as an explicit factor, so the practical loss of protection for long-term occupiers may be small. The disagreement is over whether a bright-line duration threshold or a discretionary multi-factor test better matches protection to actual displacement cost.",
+      "direction": "The provision does too little to protect the subgroup with the highest relocation and tenure-investment costs by demoting occupation duration from a protective threshold to a discretionary factor."
+    }
+  ]
+}

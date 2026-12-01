@@ -1,0 +1,48 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "public",
+  "flags": [
+    {
+      "provision_anchor": "Section 3, page 1: 'The Compensation for Occupational Injuries and Diseases Act, 1993 (Act No. 130 of 1993)' extended to deemed performers.",
+      "provision": "All performers engaged in advertising, artistic, and cultural activities would be deemed employees for purposes of occupational injury and disease compensation, obliging engaging parties to register and contribute to the state compensation fund on their behalf.",
+      "method": "fiscal",
+      "claim": "Extending statutory injury-and-disease compensation coverage to a large, intermittent, and hard-to-verify performer population creates a contingent liability for the public compensation fund whose actuarial basis is not established in the notice.",
+      "mechanism": "The compensation fund is financed by employer levies calibrated to expected claim frequency and payroll. Deeming performers into coverage brings a population with irregular earnings, short engagements, and elevated physical-risk activities (stunts, live performance) into the risk pool without a corresponding contribution history or actuarial pricing. If levies collected from engaging parties do not match realised claims, the shortfall becomes a fiscal exposure for the fund and ultimately the fiscus.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A social-insurance economist might argue that pooling intermittent high-risk workers is precisely the market failure the fund exists to correct, and that adverse selection is limited because coverage is mandatory rather than voluntary. The disagreement turns on whether levy design can be made contribution-adequate for irregular engagements.",
+      "direction": "The provision does too little to specify the levy and contribution mechanism that would keep the extended coverage self-financing, leaving an unpriced contingent claim on the fund."
+    },
+    {
+      "provision_anchor": "Sections 1-4, pages 1-2: deeming performers as employees for BCEA working-time, leave, remuneration, minimum wage, injury compensation, and fixed-term contract provisions.",
+      "provision": "Parties who engage performers for advertising, artistic, and cultural work would bear the full statutory cost of employment, including minimum wage, paid leave, overtime, severance, and record-keeping obligations, for engagements previously treated as independent contracting.",
+      "method": "incidence",
+      "claim": "The statutory costs of employee status are nominally imposed on engaging parties but their economic incidence will fall substantially on performers through lower negotiated fees, fewer engagements, or a shift to informal arrangements.",
+      "mechanism": "Mandated benefits raise the total cost of engaging a performer. Where the demand for performer services is more elastic than supply, or where fees are individually negotiated, engaging parties pass part of the mandated cost back to performers via reduced gross fees or reduced hiring. The nominal legal incidence on the employer therefore diverges from the economic incidence, and the intended beneficiaries may capture less of the transferred value than the statutory design implies.",
+      "evidence": [
+        {
+          "citation": "Summers, L. (1989), 'Some Simple Economics of Mandated Benefits', American Economic Review Papers and Proceedings 79(2).",
+          "supports": "Shows that the cost of a mandated benefit is shifted toward workers via lower wages to the extent workers value the benefit, and reduces employment where wage adjustment is constrained."
+        },
+        {
+          "citation": "Gruber, J. (1994), 'The Incidence of Mandated Maternity Benefits', American Economic Review 84(3).",
+          "supports": "Provides empirical evidence that the cost of a mandated benefit is largely shifted to the wages of the affected group."
+        }
+      ],
+      "evidence_strength": "strong",
+      "disagreement": "A labour economist emphasising monopsony or bargaining-power asymmetries would argue that engaging entities capture rents from performers under current arrangements, so mandated protections may transfer value to performers with limited disemployment. The disagreement turns on the elasticity of performer supply and the degree of buyer market power in creative-sector labour markets.",
+      "direction": "The provision does too little to account for cost pass-through, so the realised distributional benefit to performers may be smaller than the nominal transfer, and part of the burden may land on the workers it targets."
+    },
+    {
+      "provision_anchor": "Preamble and Section 2, pages 1-2: deeming performers as employees for National Minimum Wage Act and structured working-time provisions in sectors 'often operate under conditions characteristic of employment relationships'.",
+      "provision": "Performers in advertising, artistic, and cultural activities would become subject to minimum wage, ordinary-hours, overtime, and rest-period rules, converting fee-for-project creative engagements into working-time-regulated employment relationships.",
+      "method": "incentives",
+      "claim": "Applying hours-based working-time and minimum wage rules to project-based creative work will induce reclassification, contract restructuring, or substitution away from formal engagement rather than the intended formalisation of existing relationships.",
+      "mechanism": "Creative output is frequently priced per project or per performance rather than per hour, and value is not linearly related to time worked. Imposing overtime, rest-period, and hourly-minimum obligations changes the relative cost of formal engagement and creates an incentive for engaging parties to restructure work to fall outside the deeming test, to relocate production, or to reduce engagement duration below thresholds. The behavioural response can shrink the formal creative labour market even as it raises protections for those who remain formally engaged.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Other economists would note that a deeming rule under section 83 is specifically designed to defeat reclassification by using substantive criteria rather than contractual labels, limiting avoidance. The disagreement concerns how effectively an administrative deeming test can be enforced against a highly mobile and heterogeneous production sector.",
+      "direction": "The provision may do too much by imposing hours-based regulation on output-priced work, generating avoidance and substitution rather than the intended coverage."
+    }
+  ]
+}

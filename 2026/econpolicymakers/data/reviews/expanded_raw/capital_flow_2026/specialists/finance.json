@@ -1,0 +1,54 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "finance",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 24(1)(a) (pp. 24-26) and 24(1)(c): National Treasury 'may, in the manner that the National Treasury or the authorised person deems fit, attach any money, crypto assets, or other property, including the right to payment of a credit balance in a bank account' on 'reasonable grounds' of suspected contravention, and may block accounts.",
+      "provision": "An administrative authority may attach or freeze any money, deposit balance, or other property, including a credit balance in a bank account, wherever held, on the basis of a reasonable suspicion of a contravention before any judicial finding. The affected party's recourse is subsequent administrative review.",
+      "method": "incentives",
+      "claim": "Discretionary pre-adjudication attachment and account-blocking powers over bank deposits raise the perceived expropriation risk of holding rand-denominated deposits and financial claims within the domestic banking system, weakening the deposit franchise that funds intermediation.",
+      "mechanism": "Bank intermediation rests on depositors treating claims on banks as safe and liquid. When an administrative body can freeze deposit balances on suspicion alone and only offers ex-post review, the option value of holding funds outside the reach of that power rises. Sophisticated holders respond by shifting balances to offshore accounts, non-deposit instruments, or informal channels, shrinking the stable deposit base and raising banks' funding costs, which is passed into the price and quantity of domestic credit.",
+      "evidence": [
+        {
+          "citation": "Alfaro, L., Kalemli-Ozcan, S., & Volosovych, V. (2014). 'Sovereigns, Upstream Capital Flows, and Global Imbalances.' Journal of the European Economic Association.",
+          "supports": "Documents how expropriation and institutional risk shape the direction and volume of capital flows and residents' willingness to hold domestic financial claims."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A financial stability specialist would counter that rapid attachment powers are a standard and necessary crisis-management tool to arrest disorderly outflows and enforcement evasion, and that the systemic benefit of credibly stopping capital flight can exceed the marginal deposit-franchise cost. The disagreement turns on how frequently and predictably the discretion is exercised.",
+      "direction": "Does too much: the breadth of pre-judicial attachment discretion over ordinary deposit balances exceeds what is needed for targeted enforcement and imposes a diffuse confidence cost on the deposit base."
+    },
+    {
+      "provision_anchor": "Regulation 4(1)(f) and 4(1)(g) (pp. 7-8): prohibition, absent permission, on providing 'financial assistance to any person resident in the Republic on the security, guarantee or undertaking furnished, directly or indirectly, by any person who is resident outside of the Republic, or who is an affected person', and on providing financial assistance to any non-resident or affected person. 'financial assistance' defined at Reg 1 (pp. 2-3) to include lending, credit, securities acquisition, leasing, factoring, suretyship and guarantees.",
+      "provision": "Providing credit, loans, leases, factoring, guarantees or suretyships is restricted where the security or guarantee behind the facility is furnished, directly or indirectly, by a non-resident, or where the borrower is a non-resident or a domestically operating entity that is 75 percent or more foreign-owned or foreign-controlled. Such transactions require prior official permission.",
+      "method": "opportunity",
+      "claim": "Requiring case-by-case permission for credit backed by foreign guarantees or extended to foreign-controlled domestic entities raises the transaction cost and delay of an important collateral and credit-allocation channel, biasing lending away from firms whose cheapest credit enhancement is a foreign parent guarantee.",
+      "mechanism": "Foreign parent guarantees and cross-border collateral are a normal mechanism by which subsidiaries of multinationals and exporters obtain domestic credit at lower cost than their standalone balance sheet would allow. Subjecting these arrangements to permission requirements inserts administrative delay and uncertainty into the credit decision, raising the effective cost of capital for the affected borrowers. Because the 75 percent threshold captures many operating firms, credit is reallocated toward domestically-collateralised borrowers of possibly lower productivity, distorting allocative efficiency independent of any change in aggregate credit.",
+      "evidence": [
+        {
+          "citation": "Forbes, K. J. (2007). 'One cost of the Chilean capital controls: increased financial constraints for smaller traded firms.' Journal of International Economics 71(2).",
+          "supports": "Finds capital controls increased financing constraints for firms, with effects falling unevenly across firm types, supporting the allocative-distortion concern."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "An open-economy macroeconomist may argue that foreign-guarantee-backed lending is precisely a channel for building up foreign-currency-linked liabilities and rollover risk, so restricting it reduces balance-sheet mismatch and systemic fragility. The tension is between static allocative efficiency and reducing crisis-amplifying leverage.",
+      "direction": "Does too much: a blanket permission requirement over an entire class of collateral arrangements is broader than a targeted mismatch limit and suppresses credit to a defined set of firms regardless of their systemic footprint."
+    },
+    {
+      "provision_anchor": "Regulations 2, 3, 4, 8, 10, 12, 15, 17 read with Reg 23(6)-(7) (pp. 5-8, 12-14, 17-20, 23-24): most cross-border transactions above a 'determined threshold' are prohibited except with permission or exemption 'in accordance with those conditions that the National Treasury or an authorised person may impose', with wide administrative discretion.",
+      "provision": "A very wide range of cross-border and domestic transactions in foreign currency, gold, crypto assets, securities and capital are prohibited above a threshold unless an official grants permission or an exemption on discretionary conditions. Authorisation to act as a dealer or service provider, and permission for individual transactions, rests on written official approval.",
+      "method": "mechanism",
+      "claim": "Concentrating discretionary gatekeeping over intermediation in a single administrative authority creates a market-design bottleneck that invites rent-seeking, uneven access, and incumbency advantage among authorised dealers, distorting competition in financial intermediation.",
+      "mechanism": "When lawful cross-border intermediation requires case-by-case administrative permission with conditions set at official discretion, the value of holding an authorised-dealer licence and of favourable rulings rises. This generates incentives to invest in influence rather than in service quality, and gives established authorised dealers a durable advantage over entrants who cannot secure equivalent access. The result is a less contestable intermediation market, higher spreads on foreign exchange and cross-border services, and credit allocation shaped by administrative relationships rather than borrower quality.",
+      "evidence": [
+        {
+          "citation": "Shleifer, A., & Vishny, R. W. (1993). 'Corruption.' Quarterly Journal of Economics 108(3).",
+          "supports": "Establishes that discretionary licensing and permission regimes create rents and rent-seeking, raising the deadweight cost of the controlled activity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Specialists in prudential regulation would note that gatekeeping through a limited set of accountable authorised institutions is how anti-money-laundering, know-your-customer and macroprudential objectives are actually enforced, and that fully contestable entry is incompatible with those objectives. The disagreement is about whether discretion is bounded by clear published rules or genuinely open-ended.",
+      "direction": "Does too much of discretion and too little of rule-based constraint: permission conditions are nowhere specified, so the framework maximises administrative latitude rather than predictability for intermediaries."
+    }
+  ]
+}

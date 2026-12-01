@@ -1,0 +1,65 @@
+{
+  "policy_id": "labour_law_2025",
+  "subfield": "polecon",
+  "flags": [
+    {
+      "provision_anchor": "Labour Relations Amendment Bill, Clause 3 amending section 32A(2) of Act 66 of 1995, pdf p.55: Minister may renew a bargaining council funding agreement 'for up to [12] 36 months' where satisfied failure to renew 'may undermine collective bargaining at sectoral level'.",
+      "provision": "The Minister may extend the funding agreements that finance bargaining councils from a maximum of twelve months to a maximum of thirty-six months, on application by any party to the council, where the Minister is satisfied that non-renewal might weaken sectoral collective bargaining.",
+      "method": "strategic",
+      "claim": "Tripling the maximum duration of council funding renewals reduces the frequency at which incumbent bargaining parties must justify continued extraction of funding levies, entrenching insider interests against periodic contestation.",
+      "mechanism": "Bargaining councils are jointly governed by established unions and employer associations whose funding levies are drawn from covered firms and workers, including non-parties bound by extension. A longer renewal cycle lowers the frequency of review points at which affected outsiders could challenge the levy, weakening the accountability that short renewal periods impose. The 'may undermine collective bargaining' test gives the Minister wide discretion aligned with the incumbents' interest in continuity, so the commitment device of frequent re-authorisation is diluted in favour of the parties who capture the council.",
+      "evidence": [
+        {
+          "citation": "Stigler, G. (1971), 'The Theory of Economic Regulation', Bell Journal of Economics and Management Science 2(1): 3-21.",
+          "supports": "Establishes that regulatory instruments tend to be operated for the benefit of the organised incumbents subject to them, which is the capture channel raised here."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist focused on collective bargaining stability would argue that longer funding horizons reduce administrative churn and protect sectoral wage-setting institutions that raise coverage and reduce inequality, so the provision does the right amount. The public choice concern is precisely that stability for insiders is not the same as accountability to the outsiders bound by extension.",
+      "direction": "Does too much of insulating incumbent council parties from periodic re-authorisation; the renewal ceiling is set too long relative to the contestability needed to check funding-levy capture."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill, Clause 8 inserting section 65A in Act 75 of 1997, pdf p.15-16: 'A labour inspector conducting an inspection ... must, upon arrival at the workplace, take immediate steps to ensure that they are accompanied during the inspection by at least one trade union representative.'",
+      "provision": "A labour inspector must, on arriving at any workplace, take immediate steps to be accompanied throughout the inspection by at least one trade union representative, who may participate in all consultations with inspectors and accompany them on all inspections.",
+      "method": "incentives",
+      "claim": "Mandating that a trade union representative accompany every state labour inspection embeds an interested party inside the enforcement process, creating scope for the inspection to serve union organising and rivalry objectives rather than neutral compliance.",
+      "mechanism": "An inspection is a public enforcement function whose credibility depends on the inspector's independence from the parties whose conduct is being assessed. Requiring a union representative to be present at all consultations gives an organisation with its own membership and bargaining interests privileged access to employer information and to the enforcement agenda. Where the union is a rival to non-union workers or to a minority union at the site, the accompaniment right can be used strategically to direct enforcement attention or to gather organising intelligence, distorting the allocation of scarce inspection effort toward outcomes that benefit the accompanying union.",
+      "evidence": [
+        {
+          "citation": "Laffont, J.-J. and Tirole, J. (1991), 'The Politics of Government Decision-Making: A Theory of Regulatory Capture', Quarterly Journal of Economics 106(4): 1089-1127.",
+          "supports": "Models how organised interest groups gain influence over regulatory agents through privileged access and information, the mechanism by which mandatory accompaniment could bias enforcement."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A labour economist would note that union presence can raise detection of genuine violations because worker representatives hold local information inspectors lack, and that the health-and-safety precedent cited in the memorandum has improved compliance; on this view the provision improves enforcement quality. The public choice concern is that a mandatory rather than optional presence hard-wires one interest group's participation regardless of whether it holds relevant information at that site.",
+      "direction": "Does too much: the requirement is mandatory ('must ... at least one') for all inspections rather than permitting worker representation where relevant, over-committing the enforcement process to a single organised interest."
+    },
+    {
+      "provision_anchor": "Employment Laws Amendment Bill, Clause 15 amending section 86 of Act 75 of 1997, pdf p.20; and Clause 13 inserting section 76A(5), pdf p.19-20: 'The Minister may make regulations specifying the purposes for which the CCMA may use fines paid by employers'; fines for underpayment set at twice/thrice the underpayment or monthly wage.",
+      "provision": "Employers who pay below the national minimum wage face fines of at least twice the underpayment or twice the monthly wage for a first offence and three times for repeat offences; the Minister may prescribe by regulation the purposes for which the enforcement body may use the fines it collects.",
+      "method": "incentives",
+      "claim": "Allowing the body that adjudicates and collects minimum-wage fines to retain and spend those fines for ministerially prescribed purposes creates a budgetary incentive for the enforcement body to maximise fine revenue rather than to calibrate penalties to deterrence.",
+      "mechanism": "When an enforcement agency can use the proceeds of the penalties it imposes, its own funding becomes a function of the volume and size of fines, which biases enforcement effort toward revenue-generating cases and toward the higher end of the penalty schedule. Because fines are pegged as multiples of underpayment or of the monthly wage rather than to a deterrence benchmark, and because subsection (5) also requires remittance to the employee, the residual retained by the agency under section 86(3) regulations is a direct claim on its budget. This is the classic self-financing-enforcer problem in which penalty design serves the collector's fiscal interest alongside compliance.",
+      "evidence": [
+        {
+          "citation": "Makowsky, M. and Stratmann, T. (2009), 'Political Economy at Any Speed: What Determines Traffic Citations?', American Economic Review 99(1): 509-527.",
+          "supports": "Finds that fiscal need of the enforcing jurisdiction raises the propensity to issue and escalate fines, evidencing revenue-driven distortion of penalty enforcement."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A public finance economist could argue that letting the CCMA use fines to fund enforcement solves an under-resourcing problem and internalises the cost of pursuing violators, improving deterrence where budgets are constrained. The public choice reply is that the same retention link is what generates over-enforcement and penalty inflation, and that separating collection from beneficiary use is the standard safeguard.",
+      "direction": "Does too little to sever the enforcement body's budget from the fines it levies; delegating the use of fines to ministerial regulation leaves the revenue-retention incentive unconstrained rather than ring-fencing proceeds from the collector."
+    },
+    {
+      "provision_anchor": "Labour Relations Amendment Bill, Clause 42 inserting section 209A in Act 66 of 1995, pdf p.79: no person performing a function under an employment law 'is liable for any damage or loss caused by the exercise or performance of, or failure to exercise or perform, that power or function, unless such exercise or failure is unlawful, grossly negligent or in bad faith.'",
+      "provision": "Persons and entities performing statutory functions under labour legislation, including the dispute-resolution body, its commissioners and appointed enforcement agents, are shielded from liability for loss caused by their acts or omissions unless these are unlawful, grossly negligent or in bad faith.",
+      "method": "incentives",
+      "claim": "A broad statutory immunity for enforcement and dispute-resolution bodies weakens the external accountability that constrains agency error and reduces the credibility of the state's commitment to correct maladministration.",
+      "mechanism": "Liability is one mechanism by which a public body internalises the cost of careless performance; removing it for all but gross negligence or bad faith lowers the expected cost of ordinary negligence to zero. This reduces the agency's incentive to invest in care and gives affected parties fewer levers to discipline poor decisions, shifting the residual risk onto workers and employers who rely on the body. Because the immunity covers both action and failure to act, it also weakens the incentive to perform mandated functions promptly.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "A law-and-economics or administrative-law specialist would argue that broad immunity is standard for public officials, that it prevents defensive over-caution and litigation that would paralyse enforcement, and that the gross-negligence carve-out preserves accountability for serious failures. The public choice concern is narrower: the accountability lost is precisely the marginal-care incentive for ordinary negligence, and the body's captured or self-interested decisions are hardest to prove as bad faith.",
+      "direction": "Does too much of insulating the agency from consequences; the liability threshold is set so high (gross negligence or bad faith) that ordinary-negligence accountability is removed entirely."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "policy_id": "energy_data_2026",
+  "subfield": "environ",
+  "flags": [
+    {
+      "provision_anchor": "Annexure B, 'SCHEDULE OF SECTORS AND DESCRIPTION OF DATA REQUIRED' and 'Types of data required' items 3-5 (p. 36); Annexure B energy carrier tables (e.g. p. 38) requiring 'Annual energy consumption per carrier' by facility.",
+      "provision": "Large industrial facilities in specified sub-sectors such as mining, iron and steel, cement, chemicals and pulp and paper must report annual energy consumption broken down by carrier (electricity, coal, natural gas, petroleum products) alongside physical output, but they face no charge, permit obligation or emissions cap tied to the reported quantities.",
+      "method": "incentives",
+      "claim": "The scheme collects the exact fuel-by-carrier data needed to price the carbon and local-pollution externalities of industrial energy use, yet attaches no price signal, so it changes measurement without changing the marginal incentive to abate.",
+      "mechanism": "An externality is corrected only when the emitter faces a price or quantity constraint at the margin; a reporting duty alone leaves the private marginal cost of fuel unchanged and therefore leaves emissions at the unregulated level. Because fuel-specific consumption maps directly to emissions, the data would support a tax or tradable-permit instrument, but as drafted the regulation stops at disclosure. The behavioural response is limited to whatever reputational or anticipated-regulation effect disclosure produces, which is weak relative to a direct price.",
+      "evidence": [
+        {
+          "citation": "Tomás Reyes, et al. — omitted; instead: Tietenberg, T. (1998), 'Disclosure Strategies for Pollution Control', Environmental and Resource Economics 11(3-4): 587-602.",
+          "supports": "Reviews evidence that mandatory disclosure programs (e.g. US Toxics Release Inventory) can produce some emission reductions but are weaker and less reliable than pricing or cap instruments, supporting the concern that disclosure without a price under-delivers abatement."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-economics and information-economics specialists would argue disclosure is a deliberate first step: building a verified emissions inventory is a precondition for later pricing, and mandatory reporting can itself trigger managerial energy-efficiency responses at low cost. On that view the absence of a price is appropriate sequencing rather than a design flaw, and separate instruments such as the carbon tax already supply the price signal.",
+      "direction": "The provision does too little on incentives: it gathers externality-relevant data but supplies no marginal price or quantity constraint, so abatement is left below the socially efficient level."
+    },
+    {
+      "provision_anchor": "Annexure B, 'DEADLINE SUBMISSION DATE' and 'Types of data required' (p. 36); questionnaires require per-facility, per-carrier consumption and physical output annually; DATA SUBMISSION MECHANISM via EEMS web portal (p. 36).",
+      "provision": "Every facility above the threshold in the covered sub-sectors must complete a separate detailed questionnaire per site each year, reporting energy by carrier and physical output, and submit it through an online portal within 60 days of financial year-end.",
+      "method": "opportunity",
+      "claim": "The compliance cost of detailed per-facility annual reporting is a real resource cost whose allocative justification depends on whether the resulting data are actually used to set efficient policy, which the regulation does not establish.",
+      "mechanism": "Mandatory data collection consumes scarce measurement, metering and administrative resources at both firms and the department. From an efficiency standpoint the value of the information equals its expected contribution to better abatement decisions minus the cost of collecting it; if the data feed no pricing, standard-setting or targeting decision, the compliance burden is a deadweight loss. The regulation specifies extensive carrier-level and activity-level detail without stating the decision the data will inform, so the marginal information value cannot be weighed against the marginal collection cost.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Statistical-agency and energy-planning economists would contend that a comprehensive national energy balance has broad option value for many future decisions that cannot be enumerated in advance, so demanding a named use ex ante understates the data's worth. They would also note per-facility burden is modest relative to industrial scale.",
+      "direction": "The provision risks doing too much data collection relative to specified use: it imposes recurring measurement cost without a stated decision that would make the information value exceed the compliance cost."
+    },
+    {
+      "provision_anchor": "Annexure C, 'REPORTING ON HOUSEHOLD APPLIANCE CONSUMPTION DATA', objective statement (p. 46): '...introduction of Minimum Energy Performance Standards (MEPS)... measure of success... determined by the total amount of energy savings...'; questionnaire fields including 'Annual energy use' and 'MSRP' (pp. 47-50).",
+      "provision": "Manufacturers and importers of listed household appliances must report each model's annual energy use, energy class, units sold into the market and suggested retail price, as data supporting the introduction of minimum energy performance standards for appliances.",
+      "method": "opportunity",
+      "claim": "Using minimum performance standards rather than a price on the underlying externality is a quantity-restriction approach whose cost-effectiveness depends on the dispersion of abatement costs across appliance types, which uniform standards ignore.",
+      "mechanism": "Minimum energy performance standards ban products below a threshold, which is a command-and-control instrument that equalises a technical characteristic rather than equalising marginal abatement cost across sources. When the marginal cost of efficiency improvement varies across manufacturers and appliance classes, a uniform standard achieves a given energy saving at higher total cost than a price instrument that lets low-cost abaters do more. The data collected, including retail price, would in principle allow assessment of these costs, but the stated instrument is a standard, so the cost-effectiveness loss relative to pricing is built in.",
+      "evidence": [
+        {
+          "citation": "Newell, R. G., Jaffe, A. B., Stavins, R. N. (1999), 'The Induced Innovation Hypothesis and Energy-Saving Technological Change', Quarterly Journal of Economics 114(3): 941-975.",
+          "supports": "Documents that appliance energy efficiency responds to prices and to standards, and analyses the relative roles of standards versus price signals, supporting the point that standards and prices have different cost-effectiveness properties."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Behavioural and energy-efficiency economists argue that consumers systematically undervalue future energy costs (the 'energy efficiency gap'), so appliance standards can be welfare-improving where a price alone would not shift purchases; on that view standards address an internality that pricing misses. The magnitude and existence of that gap remain contested.",
+      "direction": "The provision leans toward doing too much through uniform quantity standards and too little through pricing: it forgoes the cost-heterogeneity savings a price instrument would capture."
+    },
+    {
+      "provision_anchor": "Annexure B, 'WHO IS REQUIRED...': 'All legal entities that consume energy are required to develop an Energy Management Plan' and threshold reference to R 142 of 24 February 2012 (p. 36); Annexure D activity categories A-H (p. 51).",
+      "provision": "All legal entities that consume energy are nominally required to develop an energy management plan, while detailed reporting is triggered where a facility exceeds a threshold set in a separate 2012 regulation, and additional broad data categories may be requested from a wide range of entities.",
+      "method": "mechanism",
+      "claim": "The coverage rule combines a universal plan obligation with a facility threshold defined only by cross-reference, creating ambiguity that undermines the mechanism's ability to target the largest sources of energy externalities.",
+      "mechanism": "Efficient environmental regulation targets instruments at sources where the externality and abatement potential are largest, which requires a clearly defined coverage boundary. Stating that every energy-consuming entity must prepare a plan while locating the operative threshold in a separately referenced older regulation creates uncertainty over who is actually bound. This ambiguity raises enforcement and compliance costs and risks either over-inclusion of small low-externality entities or gaps at the boundary, either of which reduces the ratio of environmental benefit to administrative cost.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Regulatory-design economists may view the layered threshold as sensible reliance on an established parameter that avoids re-litigating coverage, and note that a universal plan duty with a reporting threshold is a common tiered design. On that view the cross-reference is administrative economy rather than a defect.",
+      "direction": "The provision does too little to define its coverage boundary precisely, leaving the targeting of reporting and plan obligations under-specified relative to where energy externalities concentrate."
+    }
+  ]
+}

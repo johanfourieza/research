@@ -1,0 +1,53 @@
+{
+  "policy_id": "renal_dialysis_2026",
+  "subfield": "labour",
+  "flags": [
+    {
+      "provision_anchor": "Regulation 10(4), page 8-9: \"the nephrology nurse specialist to patient ratio should be one for every five patients receiving haemodialysis\"; Regulation 10(3): \"A nephrology nurse specialist must be in charge of the nursing component of a dialysis facility\"; Regulation 10(5): \"at least one clinical technologist (in Nephrology) available for each renal dialysis facility.\"",
+      "provision": "Every dialysis facility must staff a nephrology nurse specialist for every five haemodialysis patients, place a nephrology nurse specialist in charge of nursing, and keep at least one clinical technologist in nephrology available at each facility. These specialist roles require registration or credentialing beyond that of a general registered nurse.",
+      "method": "genequilibrium",
+      "claim": "Mandating fixed ratios of scarce, narrowly credentialed nephrology specialists at every facility will bind against the fixed short-run supply of such workers, raising wages and idling dialysis capacity that cannot be lawfully staffed.",
+      "mechanism": "The pool of registered nephrology nurse specialists and nephrology clinical technologists is fixed in the short run because training and credentialing take years. A binding one-to-five ratio raises required headcount discontinuously; when the specialist pool cannot expand at the mandated pace, facilities bid against each other for the same workers, driving up wages and drawing specialists from underserved to well-funded locations. Capacity that exists physically but cannot meet the credential ratio must reduce throughput or close, so the constraint operates as a quantity restriction on treatment slots rather than solely a quality floor.",
+      "evidence": [
+        {
+          "citation": "Aiken, L.H., Clarke, S.P., Sloane, D.M., Sochalski, J., Silber, J.H. (2002), 'Hospital Nurse Staffing and Patient Mortality, Nurse Burnout, and Job Dissatisfaction', JAMA 288(16).",
+          "supports": "Documents that nurse-to-patient staffing is a binding operational constraint with measurable effects, establishing that fixed ratios materially change required labour inputs."
+        },
+        {
+          "citation": "Mark, B.A., Harless, D.W., Spetz, J. (2009), 'California's Minimum-Nurse-Staffing Legislation and Nurses' Wages', Health Affairs 28(2).",
+          "supports": "Finds that a legislated minimum nurse-staffing ratio raised nurse wages, consistent with binding ratios operating against a fixed short-run labour supply."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Health economists and clinical quality specialists would argue the ratio is a patient-safety floor whose benefits in reduced mortality and infection outweigh the wage and capacity costs, and that any observed capacity loss reflects the closure of unsafe units. They may also contend that ratios induce faster training pipeline investment over the medium term, mitigating the short-run scarcity.",
+      "direction": "The provision does too much by fixing a rigid credential-specific ratio uniformly across all facilities regardless of local specialist availability, rather than permitting graduated staffing or supervised task-shifting where the specialist supply is thin."
+    },
+    {
+      "provision_anchor": "Regulation 3(6), page 3: \"A facility may be licensed only if a nephrologist or group of nephrologists or where no nephrologist is available a specialist physician with experience in dialysis formally agrees to take responsibility for the care of the patients\"; Regulation 3(7), page 4; Regulation 10(1)-(2), page 8.",
+      "provision": "A dialysis facility may only be licensed if a nephrologist, or where none is available a specialist physician experienced in dialysis, formally agrees to take responsibility for its patients, and each patient must be assigned under such a physician's care. A nephrologist, or where unavailable a credentialed specialist physician, must be assigned to and in charge of each facility.",
+      "method": "incentives",
+      "claim": "Requiring a named nephrologist or dialysis-credentialed specialist to accept legal responsibility for every facility gives scarce specialists a gatekeeping position that raises the price of their assent and can foreclose facility entry where no such physician is willing to sign.",
+      "mechanism": "The provision converts a scarce specialist's signature into a necessary input for lawful operation, creating a bilateral bargaining position that specialists can price. Where nephrologists are concentrated in metropolitan and private settings, facilities in underserved areas may be unable to secure the required formal agreement at any feasible cost, blocking entry rather than merely raising cost. Specialists also face liability exposure from accepting responsibility, so their reservation price for signing includes a risk premium that further restricts supply of willing overseers.",
+      "evidence": [
+        {
+          "citation": "Kleiner, M.M., Marier, A., Park, K.W., Wing, C. (2016), 'Relaxing Occupational Licensing Requirements: Analyzing Wages and Prices for a Medical Service', Journal of Law and Economics 59(2).",
+          "supports": "Shows that occupational scope-of-practice restrictions requiring physician oversight raise the price of services and limit provision, illustrating the gatekeeping mechanism."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Clinical governance specialists would argue that named physician accountability is essential to patient safety and that dialysis without nephrologist oversight produces worse outcomes, so the entry cost is a justified quality mechanism. They would also note the regulation already relaxes to a specialist physician where no nephrologist is available, partially addressing scarcity.",
+      "direction": "The provision may do too little to define acceptable substitutes for nephrologist oversight (for example telemedicine supervision or shared responsibility across facilities), leaving the effective staffing constraint tighter than the safety objective requires in specialist-scarce regions."
+    },
+    {
+      "provision_anchor": "Regulation 4(4), page 5: \"The pre-existing dialysis facilities must apply for licences within twelve months\"; Regulation 3(6)-(7); Regulation 10; Regulation 7(2), page 6: \"If non-compliance threatens the safety of patients or staff, the license must be withdrawn with immediate effect.\"",
+      "provision": "Existing dialysis facilities must obtain a licence within twelve months, meeting all staffing, oversight and facility requirements, and a licence must be withdrawn immediately where non-compliance threatens patient or staff safety. Facilities cannot lawfully operate without meeting the specialist staffing and physician-oversight conditions.",
+      "method": "strategic",
+      "claim": "A fixed twelve-month compliance deadline combined with immediate withdrawal powers creates a synchronized demand spike for scarce specialist staff, giving those workers timing leverage and risking abrupt closures where staffing cannot be assembled in time.",
+      "mechanism": "Because all pre-existing facilities face the same deadline, demand for the required nephrology nurse specialists, clinical technologists and overseeing physicians spikes simultaneously rather than being spread over time. Specialists can anticipate this and time contract negotiations to extract higher compensation, and facilities unable to hire within the window face closure, which reduces total treatment capacity precisely when the staffing market is tightest. The dynamic interaction between a hard deadline and a slow-adjusting labour supply produces transitional capacity loss beyond the steady-state effect.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Implementation and health-systems specialists would argue that a deadline is necessary to prevent indefinite non-compliance and that provincial authorities retain discretion to extend timelines or grant corrective periods under the ninety-day remediation clause. They may view transitional friction as a one-time cost worth incurring for a safer standing configuration.",
+      "direction": "The provision does too much by imposing a single simultaneous deadline rather than phasing licensing by facility cohort or region, concentrating the labour-market demand shock and the associated closure risk into one period."
+    }
+  ]
+}

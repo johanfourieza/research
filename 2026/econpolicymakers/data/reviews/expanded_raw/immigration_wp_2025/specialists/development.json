@@ -1,0 +1,70 @@
+{
+  "policy_id": "immigration_wp_2025",
+  "subfield": "development",
+  "flags": [
+    {
+      "provision_anchor": "Section 1.1.4 and Section 3.4 (Executive Summary and Refugee Protection): \"legislative amendments will be made to enable the financial sector and the South African Revenue Service (SARS) to bank and tax all immigrants in the country without regard to immigration status\"; refugee reception offices \"located at ports of entry\" and processing \"virtually\".",
+      "provision": "The financial sector and the tax authority would be permitted to open accounts for and tax all immigrants regardless of immigration status, and asylum applications would be processed only at ports of entry or through virtual platforms rather than at inland offices. This aims to bring undocumented residents into formal financial and fiscal records.",
+      "method": "incentives",
+      "claim": "Requiring undocumented and irregular migrants to enter formal financial and tax records to obtain banking, while simultaneously tightening asylum access and enforcement, sets up conflicting incentives that may push economic activity further into informality rather than formalising it.",
+      "mechanism": "Migrants weigh the benefits of formal banking and tax registration against the risk that recorded identity and financial data expose them to enforcement, deportation or exclusion from future regularisation. When formalisation raises the probability of adverse enforcement action, the rational response for those with precarious status is to avoid the formal system and transact in cash and informal networks. The policy therefore may achieve the opposite of the stated grey-list and tax-base goals for exactly the population it targets.",
+      "evidence": [
+        {
+          "citation": "Kanbur, R. (2009). \"Conceptualising Informality: Regulation and Enforcement.\" Indian Journal of Labour Economics, 52(1).",
+          "supports": "Provides the framework that informality is a response to the interaction of regulation and the credibility and cost of enforcement; raising exposure without lowering enforcement risk drives evasion rather than compliance."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "A public-finance or open-macro economist could argue that separating civil and financial registration from immigration status is precisely the design that lowers the perceived enforcement risk, and that international experience with financial inclusion of migrants supports voluntary uptake. The disagreement turns on whether migrants believe the firewall between registration and enforcement is credible, which is an empirical and institutional-trust question the policy does not resolve.",
+      "direction": "The provision does too little to establish a credible separation between financial or tax registration and immigration enforcement, leaving the incentive to formalise weaker than the stated objective requires."
+    },
+    {
+      "provision_anchor": "Section 3.1.1 and 3.3.4.2: Points-Based System for citizenship and permanent residency assessing \"Skills and qualifications\", \"Economic contribution (investment)\", \"Social contribution\"; Citizenship Advisory Panel to \"determine the qualification criteria/score card\"; PBS adjustable \"without the need for Parliament to pass legislation for each modification\" (Section 3.3.3.3).",
+      "provision": "A points-based system administered by home affairs officials and an advisory panel would score applicants for residency and citizenship on skills, investment and social contribution, with scoring weights and thresholds adjustable administratively rather than through legislation. Individuals must achieve the prescribed score to qualify.",
+      "method": "mechanism",
+      "claim": "A discretionary, administratively adjustable points system depends heavily on state administrative capacity and clear criteria, and where that capacity is weak the mechanism can generate arbitrariness, backlogs and rent-seeking rather than the transparent, merit-based selection intended.",
+      "mechanism": "Points-based selection requires reliable verification of qualifications, investment claims and social contribution, plus consistent adjudication across officials. Where verification capacity is thin and criteria are set by discretionary scorecards outside legislative scrutiny, adjudication outcomes become opaque and vulnerable to inconsistency and corruption, particularly for high-value citizenship grants. The stated goal of predictability is undermined precisely by the flexibility and discretion built into the design.",
+      "evidence": [
+        {
+          "citation": "Papademetriou, D.G., and Hooper, K. (2019). Competing Approaches to Selecting Economic Immigrants: Points-Based vs. Demand-Driven Systems. Migration Policy Institute.",
+          "supports": "Documents that points systems require substantial administrative infrastructure and periodic recalibration to function, and that design and implementation capacity determine whether they select effectively."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Labour economists may hold that a well-designed points system dominates the existing years-of-residence rule for allocative efficiency, and that administrative discretion is a feature enabling responsiveness to labour-market needs. The competing view is that the efficiency gains of points systems are conditional on strong institutions, which is the binding constraint in a capacity-constrained administration with a documented visa backlog.",
+      "direction": "The provision does too much delegation of consequential eligibility criteria to administrative discretion and too little to specify verification capacity, criteria and safeguards, given documented backlog and administrative strain."
+    },
+    {
+      "provision_anchor": "Section 1.1.1 and 3.4.4: First Safe Country Principle; asylum ineligible if applicant \"transited through countries considered safe\"; success \"depends on South Africa having entered bilateral agreements on refugee matters\" and \"returns agreements with transit countries\".",
+      "provision": "Asylum seekers who passed through a designated safe country before arriving would be ineligible to claim protection, with implementation contingent on the country first concluding bilateral return agreements with transit and neighbouring states. In the absence of such agreements, applicants could be rejected without a receiving state to return them to.",
+      "method": "strategic",
+      "claim": "Making asylum ineligibility contingent on bilateral return agreements that do not yet exist creates a strategic gap in which claimants are excluded from protection but cannot lawfully be returned, producing a population of rejected but non-removable persons who fall into deeper informality and destitution.",
+      "mechanism": "The safe-country bar reduces the recognised caseload on paper, but removal requires a cooperating receiving state, and transit countries have weak incentives to accept returns without reciprocal concessions. If designation and rejection proceed faster than agreements are concluded, the result is a stock of persons denied status yet physically present and legally unremovable. Such persons lose access to documentation and formal work, deepening poverty and informal labour supply rather than reducing pressure on the system.",
+      "evidence": [
+        {
+          "citation": "European Commission (2021). The Dublin Regulation and its impact on asylum applications. Brussels: EU Commission.",
+          "supports": "The Dublin/first-safe-country experience shows that responsibility-allocation rules generate large populations of non-removable rejected applicants and secondary destitution where receiving-state cooperation is absent."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A specialist in international law or security may argue the principle is standard international practice and that the policy explicitly conditions implementation on agreements being in place, mitigating the gap. The development concern is that the policy signals rejection intent ahead of the enabling agreements, and the poverty and informality consequences fall on the excluded population regardless of the eventual legal architecture.",
+      "direction": "The provision does too little to sequence exclusion after removal capacity is secured, risking creation of a destitute non-removable population before the enabling bilateral framework exists."
+    },
+    {
+      "provision_anchor": "Section 3.4.7: Section 22 asylum-seeker visa to be issued \"in line with the applicant's needs\", replacing blanket rights, so that an applicant seeking employment gets a visa that \"enables the applicant to work and not do business and study\"; conditions \"subject to compliance with relevant legislation that regulate business, work and study visas\".",
+      "provision": "Asylum seekers awaiting a decision would receive a permit allowing only one designated activity (for example work but not business or study), rather than a permit conferring general rights to work, trade and study. The specific activity is fixed at issuance and tied to compliance with the ordinary business, work and study visa rules.",
+      "method": "incidence",
+      "claim": "Restricting asylum seekers to a single pre-designated economic activity during the often lengthy determination period narrows their means of self-support and falls hardest on the poorest claimants who rely on flexible informal livelihoods to survive.",
+      "mechanism": "Asylum determination in this system takes extended periods, during which claimants must support themselves. A permit that permits work but forbids self-employment or study removes the informal trading and micro-enterprise activity that is often the only accessible livelihood for those without formal job offers. The distributional incidence is regressive: those with the least access to formal employment lose the most, increasing destitution and reliance on informal survival strategies.",
+      "evidence": [
+        {
+          "citation": "Minister of Home Affairs v Watchenuka 2004 (4) SA 326 (SCA).",
+          "supports": "Establishes that the ability to work is often the only means of survival for asylum seekers and that dignity considerations weigh against blanket prohibitions, indicating the material stakes of restricting economic activity."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "A labour economist could argue that channelling claimants into a single declared activity improves labour-market matching and reduces abuse of the asylum route as a general work-authorisation shortcut. The development view emphasises that in a high-informality low-formal-employment context, self-employment is a primary survival margin, so narrowing it raises poverty for the marginally attached rather than improving allocation.",
+      "direction": "The provision does too much to constrain the livelihood options of asylum seekers during determination, given the length of that period and the limited formal-sector absorption available to them."
+    }
+  ]
+}

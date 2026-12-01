@@ -1,0 +1,95 @@
+{
+  "policy_id": "capital_flow_2026",
+  "subfield": "digital_network",
+  "flags": [
+    {
+      "provision_anchor": "Regulations 4(1)(d) and 23(7), pages 7–8 and 24; a person may not, without permission, \"make payment to, or in favour of, or on behalf of a person resident outside of the Republic\" where the amount is not below the determined threshold. Regulation 11(1)–(2), pages 14–15, permits prescribed currencies or payment methods for cross-border transactions.",
+      "provision": "A person making a payment to or for a non-resident must obtain permission or an exemption when the transaction is not below the ministerially determined threshold. Cross-border payments must also use any currency or payment method prescribed for the relevant transaction unless separate permission is granted.",
+      "method": "incidence",
+      "claim": "Transaction-level permission and payment-method controls may impose disproportionately high market-access costs on small digital exporters and users of foreign digital services.",
+      "mechanism": "Digital trade commonly involves recurring subscriptions, advertising receipts, app-store payouts and other transactions whose individual value may be modest relative to the fixed cost of documenting and routing them through an approval process. Those fixed costs bear more heavily on small firms and independent suppliers than on large platforms with established compliance systems. Because platforms exhibit scale economies and network effects, withdrawals, delayed entry or restricted functionality by a platform can amplify the initial compliance cost across many South African users and complementors.",
+      "evidence": [
+        {
+          "citation": "Lendle, Andreas, Marcelo Olarreaga, Simon Schropp and Pierre-Louis Vézina, 2016, \"There Goes Gravity: eBay and the Death of Distance,\" Economic Journal 126(591): 406–441.",
+          "supports": "The study finds that an online marketplace substantially reduces distance-related trade frictions, supporting the proposition that added cross-border payment frictions can erode an important channel through which platforms enable smaller firms to trade internationally."
+        },
+        {
+          "citation": "Goldfarb, Avi and Catherine Tucker, 2019, \"Digital Economics,\" Journal of Economic Literature 57(1): 3–43.",
+          "supports": "The review explains how low marginal costs, scale economies and network effects distinguish digital markets and can cause regulatory costs affecting a platform to propagate to users and complementary businesses."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Macroeconomists may argue that permission and payment-channel controls are necessary for effective capital-flow management and that exemptions can preserve ordinary digital commerce. The competing view is strongest if thresholds are high, approvals are rapid and predictable, and recurring platform payments can be handled under general rather than transaction-specific permissions.",
+      "direction": "The provisions impose too much transaction-level control over routine cross-border digital payments without distinguishing scalable digital-service flows from transactions presenting greater capital-flow risk."
+    },
+    {
+      "provision_anchor": "Regulation 1, pages 1–2, defines \"capital\" to include \"any intellectual property right, whether registered or unregistered\" and anything with monetary value. Regulation 1, page 2, includes assignment or transfer of capital rights to a non-resident within \"export of goods or capital.\" Regulation 12(4)(c), page 16, requires permission for any transaction directly or indirectly exporting capital.",
+      "provision": "A person must obtain permission before entering a transaction that directly or indirectly transfers capital or rights to capital outside South Africa. Capital expressly includes registered and unregistered intellectual-property rights and anything having monetary value or capable of disposal for monetary consideration.",
+      "method": "strategic",
+      "claim": "The broad treatment of intellectual property as exported capital may create an uncertain permission boundary around ordinary cross-border licensing, software development and participation in global digital ecosystems.",
+      "mechanism": "Digital firms routinely grant territorially extensive licences, contribute code, allocate intellectual-property rights within multinational groups and permit foreign platforms to use content or data without disposing of an asset in the conventional sense. If these arrangements can be characterised as direct or indirect exports of capital, firms face approval risk whenever they reorganise intangible rights or adopt foreign distribution channels. The resulting option value of waiting can reduce experimentation, complementary investment and entry into markets where network effects reward early participation.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "An intellectual-property or public-finance economist may contend that broad language is needed because intangible assets are easily shifted abroad and narrow legal categories invite avoidance. The competing view is that established permissions or administrative practice could distinguish routine licences from transfers of economically substantive ownership, although that distinction is not stated in the provision itself.",
+      "direction": "The definition and permission requirement cover too much intangible economic activity without specifying when a digital licence, data-related right or software arrangement constitutes an export of capital."
+    },
+    {
+      "provision_anchor": "Regulation 3(1)–(4), pages 6–7, restricts crypto-asset purchases, sales, borrowing and lending above a determined threshold to authorised crypto asset service providers and requires applicants to furnish requested information and documents. Regulation 3(3)(b)–(c) permits restrictions by purpose, counterparty or provider.",
+      "provision": "Crypto-asset transactions above a ministerially determined threshold must generally be conducted through a service provider separately authorised for capital import or export transactions. Each provider may undertake only expressly authorised activities and may be restricted by transaction purpose or counterparty.",
+      "method": "mechanism",
+      "claim": "Exclusive routing through specially authorised providers may concentrate liquidity and user data in a small number of intermediaries and weaken competitive pressure on prices, service quality and innovation.",
+      "mechanism": "Authorisation creates a fixed entry cost and makes access to customers contingent on an administrative appointment whose permitted activities may differ across providers. Trading platforms benefit from liquidity, data and user-network effects, so an initial authorisation advantage can attract further order flow and reinforce market concentration. If domestic liquidity becomes concentrated or segmented from foreign venues, spreads and execution quality can deteriorate even while compliance becomes easier to monitor.",
+      "evidence": [
+        {
+          "citation": "Rochet, Jean-Charles and Jean Tirole, 2003, \"Platform Competition in Two-Sided Markets,\" Journal of the European Economic Association 1(4): 990–1029.",
+          "supports": "The article establishes how participation externalities across platform sides shape concentration, pricing and entry, supporting the concern that restricted intermediary access can have effects beyond the direct authorisation cost."
+        },
+        {
+          "citation": "Makarov, Igor and Antoinette Schoar, 2020, \"Trading and Arbitrage in Cryptocurrency Markets,\" Journal of Financial Economics 135(2): 293–319.",
+          "supports": "The study documents substantial and persistent price differences and market segmentation across cryptocurrency exchanges and countries, supporting the relevance of liquidity access and cross-venue arbitrage to user outcomes."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Financial economists may argue that concentrating transactions in supervised intermediaries reduces fraud, improves traceability and creates sufficient trust to expand lawful adoption. Whether concentration costs dominate depends on the number of providers authorised, interoperability with foreign venues, portability of customer data and the predictability of authorisation decisions.",
+      "direction": "The provision does too much exclusive channeling through authorised intermediaries without establishing competitive access, interoperability or common authorisation conditions."
+    },
+    {
+      "provision_anchor": "Regulation 18(1)–(3), page 20, requires a South African branch or subsidiary of a foreign-controlled business to be treated as a separate resident person and subjects its manager or controller to the corresponding duties and obligations.",
+      "provision": "Every South African branch, subsidiary or business controlled from outside South Africa must be treated as a separate resident person for transactions involving the foreign-controlled enterprise. Its local manager or controller assumes the duties that would apply if the local operation were independent.",
+      "method": "incentives",
+      "claim": "Mandatory separation may raise the cost of locating digital infrastructure and personnel in South Africa relative to serving South African users remotely.",
+      "mechanism": "A digital platform may integrate software, cloud infrastructure, cybersecurity, data processing and intellectual property across entities rather than transact through operationally independent national units. Treating each local operation as separate brings a wider set of intragroup transfers and payments within the permission and reporting system, increasing the fixed cost of a local establishment. A foreign platform may respond by limiting local functions, contracting through an offshore entity or postponing local investment while continuing to serve users across the network.",
+      "evidence": [
+        {
+          "citation": "Goldfarb, Avi and Catherine Tucker, 2019, \"Digital Economics,\" Journal of Economic Literature 57(1): 3–43.",
+          "supports": "The review describes the low marginal costs, scale economies and geographic reach of digital technologies, supporting the mechanism by which firms can substitute remote provision for a costlier local organisational presence."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "International and public-finance economists may argue that separate treatment is necessary to prevent foreign control from circumventing resident obligations and to make intragroup capital flows observable. The competing effect will be smaller where general permissions cover routine intragroup digital services and compliance duties are proportionate to the local operation's scale.",
+      "direction": "The provision imposes too much organisational separation on integrated digital businesses without distinguishing routine operational transfers from transfers that materially alter South African capital exposure."
+    },
+    {
+      "provision_anchor": "Regulation 10(1)–(3), page 14, requires every person in the Republic to declare any foreign asset or crypto asset within 30 days after obtaining possession, control or disposal rights and prohibits disposal without permission. No transaction-value threshold appears in this regulation.",
+      "provision": "Every person in South Africa who obtains possession or control of any foreign asset or crypto asset, or becomes entitled to dispose of it, must make a written declaration within 30 days. A declared asset may not subsequently be sold, transferred or otherwise disposed of without permission and compliance with imposed conditions.",
+      "method": "opportunity",
+      "claim": "Universal declaration and disposal permission may consume compliance and supervisory resources on low-value digital holdings while discouraging experimentation with foreign digital products.",
+      "mechanism": "Foreign platforms can generate small balances, tokens, contractual claims and other digital rights for users without a conventional investment decision or physical location. Applying the same declaration and permission process to these holdings creates a fixed compliance cost unrelated to their value or capital-flow significance. Large volumes of low-value reports can also reduce the supervisory attention available for higher-risk transactions, while users may avoid otherwise productive digital services to eliminate uncertainty about classification and disposal.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Enforcement economists may argue that a universal declaration rule prevents deliberate fragmentation into low-value holdings and supplies data needed to detect linked transactions. The competing view is more persuasive where reporting is automated and definitions clearly exclude incidental platform rights, but neither qualification appears in the provision.",
+      "direction": "The provision requires too much undifferentiated reporting and disposal approval because it contains no stated materiality threshold or exclusion for incidental, low-value digital holdings."
+    },
+    {
+      "provision_anchor": "Regulation 20(1)–(3), pages 21–22, permits the National Treasury or an authorised person to order any person to furnish \"any information in any manner at such person's disposal\" deemed necessary and permits entry and search subject to the stated conditions.",
+      "provision": "The authorities may order any person to supply any information in that person's possession in whatever manner is required when the information is considered necessary for administering the regulations. Authorised officials may inspect books and documents on premises with consent, a warrant or specified reasonable grounds for urgent entry.",
+      "method": "mechanism",
+      "claim": "An information power without stated relevance, minimisation or data-handling limits may increase the expected cost of holding commercially sensitive platform and customer data in South Africa.",
+      "mechanism": "For a digital business, books and documents can include user-level datasets, transaction graphs, source materials and commercially sensitive information whose value depends on controlled access. Broad and unpredictable production obligations increase extraction, segregation, legal-review and security costs, especially where South African records form part of a global data architecture. The resulting exposure can induce firms to collect less data locally, separate South African systems or locate data-intensive functions elsewhere, reducing the productive use of data as an input.",
+      "evidence": [],
+      "evidence_strength": "theoretical",
+      "disagreement": "Regulatory economists may argue that broad information powers are necessary because digital transactions are difficult to observe and firms have an informational advantage over enforcement authorities. The competing view is that constitutional safeguards and case-specific orders may constrain requests in practice, although the economic effect depends on how necessity, scope, confidentiality and onward access are administered.",
+      "direction": "The provision grants too much open-ended access to information without stating economic materiality, data-minimisation, confidentiality or secure-handling constraints for commercially sensitive datasets."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "policy_id": "performers_2026",
+  "subfield": "io",
+  "flags": [
+    {
+      "provision_anchor": "Notice R.7020, item 1 (Sections 9 to 19, 20 to 25, 31 to 35, 37 to 41 of BCEA) and item 2 (National Minimum Wage Act), p.1: intention to deem 'all performers in the performance of advertising, artistic and cultural activities as employees' for working-time, leave, remuneration, termination, severance and minimum-wage provisions.",
+      "provision": "All performers in advertising, artistic and cultural activities would be treated as employees entitled to regulated working hours, leave, minimum wage, notice and severance, rather than as independent contractors engaging as businesses.",
+      "method": "incentives",
+      "claim": "Attaching the full set of employment obligations to every engagement raises the fixed and per-hire cost of contracting performers, which incentivises firms to reduce the number and shorten the length of engagements and to substitute toward non-covered inputs.",
+      "mechanism": "When the cost of engaging a category of labour rises through mandated hours limits, leave accrual, severance and minimum-wage floors, firms respond at the margin by demanding less of that labour or reorganising production to avoid the trigger. In creative sectors characterised by short, project-based engagements, the added per-engagement administrative and liability burden falls heaviest on marginal and lower-value productions. The likely behavioural responses are fewer formal engagements, greater use of foreign or automated production, and displacement of activity into informal arrangements that evade the deeming rule.",
+      "evidence": [
+        {
+          "citation": "Katz, L. and Krueger, A. (2019), 'The Rise and Nature of Alternative Work Arrangements in the United States, 1995-2015', ILR Review 72(2).",
+          "supports": "Documents the scale and growth of contingent and project-based work and firms' use of contractor classification to manage labour cost and flexibility, indicating margins along which firms respond to reclassification."
+        }
+      ],
+      "evidence_strength": "suggestive",
+      "disagreement": "Labour economists concerned with monopsony and worker misclassification would argue that if firms already exercise wage-setting power over atomised performers, mandated floors can raise pay and hours without proportionate employment loss, and may even expand participation. The disagreement turns on the degree of employer market power in these specific sectors, which is unmeasured here.",
+      "direction": "The provision does too much by attaching the entire employment-obligation bundle uniformly to all engagements regardless of duration or scale, rather than scaling obligations to the nature of the engagement."
+    },
+    {
+      "provision_anchor": "Notice R.7020, item 4 (p.2): deeming applies to Labour Relations Act section 198B(10)(a), 'Fixed-term contracts exceeding 24 months'.",
+      "provision": "Fixed-term engagements of performers that exceed 24 months would be subject to the statutory limits and consequences that apply to prolonged fixed-term employment, so that repeated or long engagements could convert into indefinite employment relationships.",
+      "method": "strategic",
+      "claim": "A hard 24-month threshold creates a bright-line contracting boundary that engagers will strategically avoid by structuring engagements to fall just short of it, distorting contract length and continuity of work.",
+      "mechanism": "When a legal consequence attaches at a fixed duration, the rational response of the party bearing the cost is to sequence engagements to stop short of the trigger and to churn performers rather than retain them across the boundary. This produces bunching of contract durations below the threshold and discourages the long-term relationships the rule is intended to protect. The dynamic effect is a reallocation toward shorter, repeatedly re-tendered engagements, which can reduce firm-specific investment in performers and raise search and matching frictions in the sector.",
+      "evidence": [
+        {
+          "citation": "Centeno, M., Machado, C. and Novo, A. (2009), 'Excess Turnover and Employment Growth: Firm and Match Heterogeneity', and the broader European fixed-term contract literature (e.g. Boeri, 2011, Handbook of Labor Economics ch. on institutions and dual labour markets).",
+          "supports": "Evidence from dual labour markets that threshold-based conversion rules generate bunching at contract-duration limits and elevated churn among temporary workers."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Some economists would note that pre-existing LRA thresholds already apply economy-wide, so extending them to performers introduces no novel distortion and merely closes an avoidance channel; on this view the bunching cost is already priced into the wider labour market and the marginal effect is small.",
+      "direction": "The provision does too little to accommodate the intrinsically project-based structure of creative work, applying a general fixed-term threshold that may misfit an industry where engagements are naturally episodic."
+    },
+    {
+      "provision_anchor": "Notice R.7020, preamble (p.1): 'deem all performers in the performance of advertising, artistic and cultural activities as employees'; scope defined only by activity category, with no size, revenue or turnover threshold and no definition of 'performer' or 'engager'.",
+      "provision": "The employee classification would apply uniformly to performers across advertising, artistic and cultural activities without distinguishing between large commercial producers and small or occasional engagers, and without a defined boundary for who counts as a performer or an engaging party.",
+      "method": "mechanism",
+      "claim": "Defining scope solely by activity category, with no size threshold and no clear definition of the covered parties, creates classification ambiguity and asymmetric compliance capacity that favours large incumbents over small entrants.",
+      "mechanism": "Compliance with working-time, record-keeping, payroll and severance obligations carries substantial fixed administrative costs that are proportionally heavier for small and occasional engagers than for large production houses. When the rule offers no de minimis threshold or clear definitional boundary, small community and independent producers face disproportionate cost and legal uncertainty, raising effective barriers to entry and tilting market structure toward larger incumbents that can amortise compliance. Ambiguity over who is a covered performer or engager also invites inconsistent enforcement, which itself becomes a competitive variable.",
+      "evidence": [
+        {
+          "citation": "Djankov, S., La Porta, R., Lopez-de-Silanes, F. and Shleifer, A. (2002), 'The Regulation of Entry', Quarterly Journal of Economics 117(1).",
+          "supports": "Shows that fixed regulatory compliance burdens raise entry barriers and correlate with more concentrated market structures and greater informality, with disproportionate impact on small entrants."
+        }
+      ],
+      "evidence_strength": "moderate",
+      "disagreement": "Public-enforcement and labour specialists would argue that carve-outs and size thresholds are precisely the loopholes through which misclassification proliferates, so a uniform rule is a feature rather than a defect; the competing view holds that the enforcement gains outweigh the entry-margin distortion.",
+      "direction": "The provision does too little to differentiate obligations by engager size or to define the covered parties, so it under-supplies the definitional and threshold structure needed to prevent a disproportionate burden on small entrants."
+    }
+  ]
+}

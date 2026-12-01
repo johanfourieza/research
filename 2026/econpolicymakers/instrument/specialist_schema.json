@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Specialist economist review (one subfield)",
+  "type": "object",
+  "required": ["policy_id", "subfield", "flags"],
+  "additionalProperties": false,
+  "properties": {
+    "policy_id": { "type": "string", "description": "Identifier linking to the sampling frame." },
+    "subfield": { "type": "string", "description": "The palette id of the specialist producing this review (e.g. 'labour', 'openmacro')." },
+    "flags": {
+      "type": "array",
+      "description": "The provision-anchored flags this specialist raises. May be empty if the subfield has little to say about this policy.",
+      "items": {
+        "type": "object",
+        "required": ["provision_anchor", "provision", "method", "claim", "mechanism", "evidence", "evidence_strength", "disagreement", "direction"],
+        "additionalProperties": false,
+        "properties": {
+          "provision_anchor": { "type": "string", "minLength": 3, "description": "Administrative audit trail: exact clause, section, regulation and page, with a short quotation where useful. Never shown to survey respondents." },
+          "provision": { "type": "string", "minLength": 80, "maxLength": 600, "description": "Respondent-facing description in one or two self-contained sentences. State who must or may do what, under which condition, without relying on a clause number or the policy title. Never write 'this provision'." },
+          "method": {
+            "type": "string",
+            "enum": ["incentives", "opportunity", "genequilibrium", "incidence", "identification", "strategic", "fiscal", "mechanism"],
+            "description": "The economic method that reveals the concern (see methods.md)."
+          },
+          "claim": { "type": "string", "minLength": 40, "maxLength": 350, "description": "The economic concern in one complete, self-contained sentence." },
+          "mechanism": { "type": "string", "minLength": 120, "maxLength": 1200, "description": "Why the concern follows: the economic reasoning, two to four complete sentences." },
+          "evidence": {
+            "type": "array",
+            "description": "Supporting citations, each verifiable. Empty only if evidence_strength is 'theoretical'.",
+            "items": {
+              "type": "object",
+              "required": ["citation", "supports"],
+              "additionalProperties": false,
+              "properties": {
+                "citation": { "type": "string", "description": "Authors, year, title, outlet — enough to verify." },
+                "supports": { "type": "string", "description": "What specifically in this work supports the flag." }
+              }
+            }
+          },
+          "evidence_strength": { "type": "string", "enum": ["strong", "moderate", "suggestive", "theoretical"] },
+          "disagreement": { "type": "string", "minLength": 80, "maxLength": 700, "description": "Where economists would reasonably disagree, and the competing view, including disagreement with other subfields." },
+          "direction": { "type": "string", "minLength": 50, "maxLength": 400, "description": "Whether the provision does too much or too little of something, concretely." }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "evidence_strength": { "const": "theoretical" } }, "required": ["evidence_strength"] },
+            "then": { "properties": { "evidence": { "maxItems": 0 } } },
+            "else": { "properties": { "evidence": { "minItems": 1 } } }
+          }
+        ]
+      }
+    }
+  }
+}
