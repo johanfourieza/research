@@ -1,14 +1,55 @@
-# Independent score reconstruction from the already-held Cricsheet delivery archive.
-# A seeded 12-match sample per competition, plus three archive-linked known anomalies.
-# A fourth requested target (Malaysia/Singapore 2023) lacks a unique archive link and is checked externally.
-# These checks validate counting fields, not bowling style or human role labels.
+# Reconstruct a seeded sample of scorecards from independent ball-by-ball records. Comparing
+# batting, bowling and team totals distinguishes counting conventions from transcription
+# errors.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - ../source_archive/raw/cricsheet/MANIFEST_matches.csv
+#   - ../source_archive/raw/cricsheet/all_json.zip
+#   - config/cricsheet_pilot_crosswalk.csv (optional)
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_odis.rds
+#   - data/corrected/source_sheffield.rds
+#   - data/corrected/source_t20is.rds
+#   - data/corrected/source_tests.rds
+#   - data/staging/source_county.rds
+#   - data/staging/source_odis.rds
+#   - data/staging/source_sheffield.rds
+#   - data/staging/source_t20is.rds
+#   - data/staging/source_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/corrected_cricsheet_ambiguous_match_links.csv
+#   - audit/execution/corrected_cricsheet_batting_comparison.csv
+#   - audit/execution/corrected_cricsheet_bowling_comparison.csv
+#   - audit/execution/corrected_cricsheet_linkage_coverage.csv
+#   - audit/execution/corrected_cricsheet_name_queries.csv
+#   - audit/execution/corrected_cricsheet_pilot_frame.csv
+#   - audit/execution/corrected_cricsheet_team_comparison.csv
+#   - audit/execution/cricsheet_ambiguous_match_links.csv
+#   - audit/execution/cricsheet_batting_comparison.csv
+#   - audit/execution/cricsheet_bowling_comparison.csv
+#   - audit/execution/cricsheet_linkage_coverage.csv
+#   - audit/execution/cricsheet_name_queries.csv
+#   - audit/execution/cricsheet_pilot_frame.csv
+#   - audit/execution/cricsheet_team_comparison.csv
+#   - sources/cricsheet/{cricsheet_id}.json
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: No elapsed timer is retained for this source-stage module; allow several minutes from local prepared inputs (estimate).
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 suppressPackageStartupMessages(library(jsonlite))
 corrected<-"--corrected"%in%commandArgs(TRUE)
 input_folder<-if(corrected)"data/corrected"else"data/staging"
 audit_prefix<-if(corrected)"corrected_"else""
 write_audit_original<-write_audit
+# Write the named comparison with a corrected_ prefix when using corrected inputs, keeping the
+# two input checks separate.
 write_audit<-function(x,name)write_audit_original(x,paste0(audit_prefix,name))
+# Convert source names to comparable uppercase tokens, removing punctuation and identity suffixes
+# before matching.
 canon <- function(s) {
   s <- sub(" \\{b.*", "",s)
   comma <- grepl(",",s)
@@ -23,6 +64,8 @@ source_dir <- file.path(revision_dir,"sources/cricsheet")
 dir.create(source_dir,recursive=TRUE,showWarnings=FALSE)
 crosswalk_file<-file.path(revision_dir,"config/cricsheet_pilot_crosswalk.csv")
 crosswalk<-if(file.exists(crosswalk_file))read_csv(crosswalk_file)else data.table()
+# Join independent names to source players within team and match, then use the scoped crosswalk
+# for unresolved links.
 resolve_names<-function(z,players,co,mid) {
  z<-merge(z,players,by=c("teams","canonical"),all.x=TRUE)
  if(nrow(crosswalk))for(k in which(is.na(z$player))) {
@@ -32,6 +75,8 @@ resolve_names<-function(z,players,co,mid) {
  z
 }
 frames<-list(); coverage<-list(); results<-list(); aliases<-list(); batting<-list(); bowling<-list(); ambiguous<-list()
+# Convert a missing delivery component to zero; otherwise return its recorded value for score
+# reconstruction.
 zero <- function(x) if(is.null(x))0 else x
 for(comp in names(types)) {
   x <- readRDS(file.path(revision_dir,input_folder,paste0("source_",comp,".rds")))

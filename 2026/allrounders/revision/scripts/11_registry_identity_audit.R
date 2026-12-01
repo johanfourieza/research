@@ -1,8 +1,53 @@
-# Broaden the identity audit to EVERY uniquely linked match in the local Cricsheet archive.
-# Registry identifiers provide an independent identity signal, not certified DOB/style metadata.
-# Conservative within-team name links only; collisions are queries, never automatic global renames.
+# Link uniquely matched scorecards to independent registry identifiers. Multiple source names
+# for one registry identity, or multiple registry identities for one source name, become
+# queries rather than automatic career merges.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - ../source_archive/raw/cricsheet/MANIFEST_matches.csv
+#   - ../source_archive/raw/cricsheet/all_json.zip
+#   - audit/execution/registry_appearances_county.csv
+#   - audit/execution/registry_appearances_odis.csv
+#   - audit/execution/registry_appearances_sheffield.csv
+#   - audit/execution/registry_appearances_t20is.csv
+#   - audit/execution/registry_appearances_tests.csv
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_odis.rds
+#   - data/corrected/source_sheffield.rds
+#   - data/corrected/source_t20is.rds
+#   - data/corrected/source_tests.rds
+#   - data/staging/registry_checkpoint_county.rds
+#   - data/staging/registry_checkpoint_odis.rds
+#   - data/staging/registry_checkpoint_sheffield.rds
+#   - data/staging/registry_checkpoint_t20is.rds
+#   - data/staging/registry_checkpoint_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/registry_appearances_county.csv
+#   - audit/execution/registry_appearances_odis.csv
+#   - audit/execution/registry_appearances_sheffield.csv
+#   - audit/execution/registry_appearances_t20is.csv
+#   - audit/execution/registry_appearances_tests.csv
+#   - audit/execution/registry_collision_queries.csv
+#   - audit/execution/registry_identity_coverage.csv
+#   - audit/execution/registry_identity_edges.csv
+#   - audit/execution/registry_split_queries.csv
+#   - audit/execution/registry_unresolved_names.csv
+#   - data/staging/registry_checkpoint_county.rds
+#   - data/staging/registry_checkpoint_odis.rds
+#   - data/staging/registry_checkpoint_sheffield.rds
+#   - data/staging/registry_checkpoint_t20is.rds
+#   - data/staging/registry_checkpoint_tests.rds
+#   - sources/cricsheet/{cricsheet_id}.json (stream-reading fallback)
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: No elapsed timer is retained; a cold pass over all linked archive headers can take tens of minutes. --resume reuses verified caches.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 setDTthreads(1) # Many small joins; parallel dispatch costs more than these joins.
+# Convert source names to comparable uppercase tokens, removing punctuation and identity suffixes
+# before matching.
 canon<-function(s) {
  s<-gsub(" *\\([^)]*\\)","",sub(" \\{b.*","",s))
  comma<-grepl(",",s);s[comma]<-sub("^([^,]+), (.*)$","\\2 \\1",s[comma])
@@ -10,6 +55,8 @@ canon<-function(s) {
 }
 manifest<-read_csv(file.path(book_data,"raw/cricsheet/MANIFEST_matches.csv"))[gender=="male" & date<=as.IDate("2025-12-31")]
 archive<-file.path(book_data,"raw/cricsheet/all_json.zip")
+# Read one match JSON header from the independent archive and return its registry metadata,
+# extracting the file if streaming fails.
 read_info<-function(id) {
  con<-unz(archive,paste0(id,".json"),open="r");on.exit(close(con))
  lines<-character()

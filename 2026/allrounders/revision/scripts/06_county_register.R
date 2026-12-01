@@ -1,10 +1,31 @@
-# Independently reconcile the disputed 1994-99 county membership using public
-# Cricinfo championship scorecard indices. Cache source pages for reproducibility.
+# Reconstruct the 1994-1999 County Championship fixture register from archived scorecard
+# indices. Match dates and unordered team pairs to the provider records so competition
+# membership does not depend on a misleading source label.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - data/staging/source_county.rds
+#   - scripts/revision_common.R
+#   - https://i.imgci.com/db/ARCHIVE/{year}/ENG_LOCAL/CC/ (year = 1994, 1995, 1996, 1997, 1998, 1999)
+#   - sources/county_indices/{index}.html (cached root and /R{number}/ links; index is the URL after the host, with non-alphanumeric characters replaced by underscores)
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/county_independent_scorecard_register.csv
+#   - audit/execution/county_index_downloads.csv
+#   - audit/execution/county_index_links.csv
+#   - audit/execution/county_membership_reconciliation.csv
+#   - sources/county_indices/{index}.html (same exact URL-to-filename rule as the inputs)
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute with cached index pages; uncached requests depend on network response time.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 suppressPackageStartupMessages(library(xml2))
 cache <- file.path(revision_dir,"sources/county_indices")
 dir.create(cache,recursive=TRUE,showWarnings=FALSE)
 requests<-list();links<-list()
+# Read or cache one scorecard index URL and return its hyperlinks with their source URL for
+# fixture matching.
 read_index <- function(url) {
   filename <- paste0(gsub("[^a-zA-Z0-9]","_",sub("https://i.imgci.com/","",url)),".html")
   dest<-file.path(cache,filename)

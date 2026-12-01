@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Baseline chronological forecast errors}\label{tab:extendedforecastbaseline}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+Competition & Outcome & \shortstack{Training\\mean} & Exposure & \shortstack{Workload\\role} & \shortstack{Traditional\\averages} & \shortstack{Batting\\share} & \shortstack{Separate\\outputs} \\
+\midrule
+Tests & Runs/year & 236.4 & 170.2 & 170.1 & 170.9 & 167.0 & 167.4 \\
+Tests & Wickets/year & 11.5 & 7.5 & 7.7 & 7.7 & 7.7 & 7.6 \\
+ODIs & Runs/year & 199.0 & 163.5 & 168.7 & 172.2 & 171.5 & 182.0 \\
+ODIs & Wickets/year & 6.3 & 5.3 & 5.1 & 5.1 & 5.5 & 5.5 \\
+T20Is & Runs/year & 115.5 & 99.3 & 99.1 & 97.8 & 97.1 & 100.2 \\
+T20Is & Wickets/year & 5.3 & 4.4 & 4.4 & 4.4 & 4.8 & 4.3 \\
+County first-class & Runs/year & 297.0 & 248.7 & 255.3 & 255.8 & 267.2 & 274.4 \\
+County first-class & Wickets/year & 15.8 & 10.9 & 11.5 & 11.5 & 11.6 & 12.4 \\
+Sheffield Shield & Runs/year & 181.5 & 147.6 & 147.6 & 149.2 & 147.0 & 149.0 \\
+Sheffield Shield & Wickets/year & 9.3 & 6.5 & 6.5 & 6.5 & 6.5 & 6.5 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Root mean squared errors. Mean is the training mean. Other specifications include the four common exposure predictors. Average models have separate batting- and bowling-average missing flags. Share and RCA predictions coincide.\end{tablenotes}
+\end{threeparttable}
+\end{table}

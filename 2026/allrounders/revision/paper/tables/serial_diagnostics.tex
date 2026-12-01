@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Within-player serial association}\label{tab:extendedserial}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrr}
+\toprule
+Competition & Discipline & Players & Median lag one & Mean lag one & Median VIF \\
+\midrule
+Tests & y\_bat &  677 & 0.001 & -0.005 & 1.001 \\
+Tests & y\_bowl &  677 & 0.033 & 0.045 & 1.067 \\
+ODIs & y\_bat &  585 & 0.010 & 0.024 & 1.019 \\
+ODIs & y\_bowl &  585 & 0.062 & 0.065 & 1.131 \\
+T20Is & y\_bat &  354 & 0.023 & 0.037 & 1.046 \\
+T20Is & y\_bowl &  354 & 0.068 & 0.063 & 1.144 \\
+County first-class & y\_bat & 1734 & 0.025 & 0.018 & 1.051 \\
+County first-class & y\_bowl & 1734 & 0.055 & 0.056 & 1.116 \\
+Sheffield Shield & y\_bat &  639 & -0.008 & -0.002 & 0.984 \\
+Sheffield Shield & y\_bowl &  639 & 0.045 & 0.051 & 1.091 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Lag-one correlations require at least five appearances and nonzero variance in both lagged series. The finite-career AR(1) variance-inflation diagnostic truncates correlations to [-0.95,0.95]. It is not a fitted covariance correction.\end{tablenotes}
+\end{threeparttable}
+\end{table}

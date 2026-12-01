@@ -1,0 +1,54 @@
+\begin{table}[htbp]
+\centering
+\caption{Paired changes in held-out forecast error}\label{tab:extendedforecastinference}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lllrrr}
+\toprule
+Competition & Outcome & Model & Change & 95\% interval & Holm p \\
+\midrule
+Tests & Runs/year & Workload role & -0.07 & [-1.05, 0.75] & 1.000 \\
+Tests & Runs/year & Traditional averages & 0.42 & [-3.59, 3.81] & 1.000 \\
+Tests & Runs/year & Batting share & -1.85 & [-3.33, -0.57] & 0.008 \\
+Tests & Runs/year & Separate outputs & -1.64 & [-3.34, -0.15] & 0.135 \\
+Tests & Wickets/year & Workload role & 2.05 & [0.87, 3.22] & 0.014 \\
+Tests & Wickets/year & Traditional averages & 1.91 & [0.83, 2.99] & 0.014 \\
+Tests & Wickets/year & Batting share & 1.85 & [-1.02, 4.85] & 0.394 \\
+Tests & Wickets/year & Separate outputs & 1.35 & [-2.59, 4.71] & 0.448 \\
+ODIs & Runs/year & Workload role & 3.16 & [-0.80, 7.18] & 0.100 \\
+ODIs & Runs/year & Traditional averages & 5.32 & [0.68, 10.39] & 0.064 \\
+ODIs & Runs/year & Batting share & 4.87 & [0.79, 9.69] & 0.064 \\
+ODIs & Runs/year & Separate outputs & 11.28 & [5.23, 17.50] & 0.006 \\
+ODIs & Wickets/year & Workload role & -2.32 & [-3.58, -0.60] & 0.040 \\
+ODIs & Wickets/year & Traditional averages & -2.48 & [-4.10, -0.24] & 0.061 \\
+ODIs & Wickets/year & Batting share & 3.75 & [-0.46, 9.46] & 0.187 \\
+ODIs & Wickets/year & Separate outputs & 4.02 & [-1.31, 10.92] & 0.187 \\
+T20Is & Runs/year & Workload role & -0.16 & [-6.06, 7.65] & 1.000 \\
+T20Is & Runs/year & Traditional averages & -1.48 & [-6.57, 4.90] & 1.000 \\
+T20Is & Runs/year & Batting share & -2.18 & [-6.89, 3.96] & 1.000 \\
+T20Is & Runs/year & Separate outputs & 0.89 & [-4.50, 5.59] & 1.000 \\
+T20Is & Wickets/year & Workload role & 2.14 & [-4.34, 6.04] & 1.000 \\
+T20Is & Wickets/year & Traditional averages & 1.59 & [-4.72, 5.43] & 1.000 \\
+T20Is & Wickets/year & Batting share & 10.92 & [-4.27, 24.50] & 0.832 \\
+T20Is & Wickets/year & Separate outputs & -1.85 & [-9.59, 7.15] & 1.000 \\
+County first-class & Runs/year & Workload role & 2.68 & [-2.85, 7.06] & 0.597 \\
+County first-class & Runs/year & Traditional averages & 2.86 & [-2.85, 7.46] & 0.597 \\
+County first-class & Runs/year & Batting share & 7.43 & [2.34, 11.49] & 0.028 \\
+County first-class & Runs/year & Separate outputs & 10.33 & [5.07, 14.61] & 0.002 \\
+County first-class & Wickets/year & Workload role & 5.29 & [-1.91, 12.07] & 0.324 \\
+County first-class & Wickets/year & Traditional averages & 5.14 & [-2.42, 12.08] & 0.324 \\
+County first-class & Wickets/year & Batting share & 6.65 & [-1.38, 14.41] & 0.324 \\
+County first-class & Wickets/year & Separate outputs & 13.64 & [3.16, 23.28] & 0.032 \\
+Sheffield Shield & Runs/year & Workload role & 0.02 & [-0.64, 0.90] & 1.000 \\
+Sheffield Shield & Runs/year & Traditional averages & 1.13 & [0.26, 2.48] & 0.068 \\
+Sheffield Shield & Runs/year & Batting share & -0.37 & [-2.52, 1.26] & 1.000 \\
+Sheffield Shield & Runs/year & Separate outputs & 0.99 & [-1.38, 3.41] & 1.000 \\
+Sheffield Shield & Wickets/year & Workload role & -0.44 & [-1.83, 1.19] & 1.000 \\
+Sheffield Shield & Wickets/year & Traditional averages & -0.55 & [-2.05, 1.06] & 1.000 \\
+Sheffield Shield & Wickets/year & Batting share & 0.02 & [-2.53, 2.67] & 1.000 \\
+Sheffield Shield & Wickets/year & Separate outputs & -0.67 & [-2.81, 1.66] & 1.000 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Percentage RMSE change relative to exposure alone; negative favours the added predictors. Intervals use 2,000 entry-team resamples of paired errors. Two-sided null-centred bootstrap p-values concern squared-error differences; Holm adjustment is within format, outcome and split across four distinct competing specifications.\end{tablenotes}
+\end{threeparttable}
+\end{table}

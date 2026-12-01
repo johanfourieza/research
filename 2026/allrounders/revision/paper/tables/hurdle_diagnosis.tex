@@ -1,0 +1,34 @@
+\begin{table}[htbp]
+\centering
+\caption{Hurdle integration and conditional-mean sensitivity}\label{tab:extendedhurdle}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrr}
+\toprule
+Competition & Variant & Count & Expected \\
+\midrule
+Tests & Lognormal: Monte Carlo &  3 & 5.139 \\
+Tests & Lognormal: quadrature &  3 & 5.145 \\
+Tests & Signed lognormal &  3 & 5.145 \\
+Tests & Empirical smearing &  0 & 2.374 \\
+ODIs & Lognormal: Monte Carlo & 14 & 16.991 \\
+ODIs & Lognormal: quadrature & 14 & 17.027 \\
+ODIs & Signed lognormal & 14 & 17.027 \\
+ODIs & Empirical smearing &  6 & 10.724 \\
+T20Is & Lognormal: Monte Carlo & 24 & 32.484 \\
+T20Is & Lognormal: quadrature & 25 & 32.689 \\
+T20Is & Signed lognormal & 25 & 32.689 \\
+T20Is & Empirical smearing & 18 & 23.653 \\
+County first-class & Lognormal: Monte Carlo & 19 & 23.627 \\
+County first-class & Lognormal: quadrature & 19 & 23.581 \\
+County first-class & Signed lognormal & 19 & 23.581 \\
+County first-class & Empirical smearing &  8 & 13.186 \\
+Sheffield Shield & Lognormal: Monte Carlo &  4 & 6.084 \\
+Sheffield Shield & Lognormal: quadrature &  4 & 6.100 \\
+Sheffield Shield & Signed lognormal &  4 & 6.100 \\
+Sheffield Shield & Empirical smearing &  2 & 3.459 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Eligible players at median specialist floors. Lognormal rows use a lognormal residual mean, with Monte Carlo or deterministic quadrature integration. Signed lognormal retains negative synthetic outputs. Empirical smearing uses the pooled empirical residual mean and deterministic quadrature. Count is the number classified and Expected sums joint probabilities. Empirical smearing enters the marginal-model comparison.\end{tablenotes}
+\end{threeparttable}
+\end{table}

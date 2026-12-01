@@ -19,8 +19,8 @@ teams,player1_of_match_team,character,excluded unless documented below,Not used 
 teams,player1_of_match,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,player2_of_match_team,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,player2_of_match,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
-teams,player3_of_match_team,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
-teams,player3_of_match,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
+teams,playeclassification_of_match_team,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
+teams,playeclassification_of_match,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,player4_of_match_team,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,player4_of_match,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,toss_winner,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
@@ -107,8 +107,8 @@ batting_noshow,player,integer,audit only,"Separate non-batting/absent records; n
 batting_noshow,batter,character,audit only,"Separate non-batting/absent records; numeric listed slot, identity and reason. These are not zero-run batting innings.",Keep outside innings and modal batting-position denominators; use to inspect all-out completeness
 batting_noshow,how,character,audit only,"Separate non-batting/absent records; numeric listed slot, identity and reason. These are not zero-run batting innings.",Keep outside innings and modal batting-position denominators; use to inspect all-out completeness
 teams,umpire4,logical,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
-teams,player3_of_match_team,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
-teams,player3_of_match,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
+teams,playeclassification_of_match_team,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
+teams,playeclassification_of_match,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,player4_of_match_team,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,player4_of_match,character,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns
 teams,reduced_balls,integer,excluded unless documented below,Not used in revised analytical inputs; retained unchanged in source staging,No claim of field-level accuracy for unused columns

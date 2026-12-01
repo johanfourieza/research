@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Test simulation: missed count}\label{tab:extendedsimmissedcount}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Blocks & Gaussian & Hetero. & Mild t & Stress & Zeros \\
+\midrule
+Discipline-specific prior & 3.12 (0.23) & 2.00 (0.18) & 2.32 (0.16) & 2.76 (0.20) & 4.34 (0.29) & 2.78 (0.22) \\
+Gaussian baseline & 3.08 (0.24) & 2.04 (0.18) & 2.36 (0.16) & 2.80 (0.21) & 4.72 (0.30) & 2.78 (0.21) \\
+Grid NPMLE prior & 3.04 (0.27) & 2.28 (0.20) & 2.44 (0.18) & 3.26 (0.26) & 5.72 (0.34) & 3.08 (0.28) \\
+Paired block 10 & 2.78 (0.22) & 1.70 (0.19) & 2.24 (0.18) & 2.58 (0.20) & 3.28 (0.23) & 2.48 (0.22) \\
+Paired block 3 & 2.90 (0.23) & 1.80 (0.18) & 2.14 (0.16) & 2.70 (0.18) & 3.16 (0.24) & 2.52 (0.21) \\
+Paired block 5 & 2.84 (0.23) & 1.80 (0.19) & 2.00 (0.15) & 2.62 (0.19) & 3.32 (0.23) & 2.44 (0.21) \\
+Two-part hurdle & 3.98 (0.26) & 2.20 (0.19) & 3.42 (0.21) & 3.64 (0.23) & 4.04 (0.29) & 3.60 (0.27) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Mean across 50 common replications, with Monte Carlo SE in parentheses; cutoff 0.5. Zeros denotes added zero inflation, Stress the squared-t multiplier, Hetero. empirical heteroscedastic resampling, Blocks circular block resampling, and Mild t the positive mean-one t5 multiplier. Bootstrap bias concerns stability sums. Gaussian refers to residuals, not random effects.\end{tablenotes}
+\end{threeparttable}
+\end{table}

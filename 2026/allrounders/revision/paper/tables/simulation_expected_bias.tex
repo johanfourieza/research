@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Test simulation: expected bias}\label{tab:extendedsimexpectedbias}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Blocks & Gaussian & Hetero. & Mild t & Stress & Zeros \\
+\midrule
+Discipline-specific prior & 2.41 (0.27) & 2.64 (0.25) & 3.43 (0.25) & 3.86 (0.30) & 96.89 (3.33) & 7.07 (0.34) \\
+Gaussian baseline & 1.54 (0.27) & 2.16 (0.25) & 2.53 (0.24) & 2.73 (0.29) & 54.97 (1.14) & 5.00 (0.35) \\
+Grid NPMLE prior & 1.46 (0.50) & 2.08 (0.42) & 2.54 (0.49) & 1.77 (0.48) & 4.57 (0.80) & 4.24 (0.75) \\
+Paired block 10 & 1.77 (0.27) & 2.24 (0.30) & 2.73 (0.29) & 2.66 (0.32) & 19.92 (0.50) & 4.75 (0.36) \\
+Paired block 3 & 1.90 (0.27) & 2.67 (0.27) & 3.02 (0.26) & 3.20 (0.30) & 20.63 (0.44) & 5.22 (0.34) \\
+Paired block 5 & 1.88 (0.27) & 2.57 (0.25) & 3.09 (0.26) & 3.07 (0.29) & 20.31 (0.46) & 5.15 (0.34) \\
+Two-part hurdle & 0.67 (0.28) & 1.85 (0.25) & 1.85 (0.26) & 1.91 (0.31) & 25.93 (0.61) & 3.12 (0.30) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Mean across 50 common replications, with Monte Carlo SE in parentheses; cutoff 0.5. Zeros denotes added zero inflation, Stress the squared-t multiplier, Hetero. empirical heteroscedastic resampling, Blocks circular block resampling, and Mild t the positive mean-one t5 multiplier. Bootstrap bias concerns stability sums. Gaussian refers to residuals, not random effects.\end{tablenotes}
+\end{threeparttable}
+\end{table}

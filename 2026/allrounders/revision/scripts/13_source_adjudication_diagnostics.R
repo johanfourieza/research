@@ -1,3 +1,23 @@
+# Record independently documented miscounted overs in the scorecard sample. These exceptions
+# explain differences between nominal over lengths and actual legal-ball counts without
+# treating every discrepancy as an error.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - scripts/revision_common.R
+#   - sources/cricsheet/64013.json
+#   - sources/cricsheet/573007.json
+#   - sources/cricsheet/1153693.json
+#   - sources/cricsheet/1272379.json
+#   - sources/cricsheet/1233450.json
+#   - sources/cricsheet/1444511.json
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/cricsheet_miscounted_over_adjudications.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 setDTthreads(1)
 rows<-list()

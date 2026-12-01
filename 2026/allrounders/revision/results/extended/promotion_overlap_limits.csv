@@ -1,0 +1,13 @@
+comp,reference_role,covariate,lower,upper
+county,Batting role,past_matches,13,79
+county,Batting role,bat_rate,22.0833333333333,63.31475
+county,Batting role,wicket_rate,0,0.666666666666667
+county,Bowling role,past_matches,15,80
+county,Bowling role,bat_rate,2.26086956521739,28.2610248447205
+county,Bowling role,wicket_rate,1.5115503875969,3.8
+sheffield,Batting role,past_matches,12,43
+sheffield,Batting role,bat_rate,35.7210317460318,76.7218487394958
+sheffield,Batting role,wicket_rate,0,0.947763157894736
+sheffield,Bowling role,past_matches,10,38
+sheffield,Bowling role,bat_rate,2.5,34.3516129032258
+sheffield,Bowling role,wicket_rate,1.97820512820513,4.4

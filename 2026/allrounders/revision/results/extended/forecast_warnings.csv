@@ -1,0 +1,6 @@
+warning,count
+future_bat_annual | continuous | shoving 'interior' knots matching boundary knots to inside,114
+future_bowl_annual | continuous | shoving 'interior' knots matching boundary knots to inside,114
+future_dual | continuous | shoving 'interior' knots matching boundary knots to inside,111
+"future_bat_annual | traditional | prediction from rank-deficient fit; attr(*, ""non-estim"") has doubtful cases",403
+"future_bowl_annual | traditional | prediction from rank-deficient fit; attr(*, ""non-estim"") has doubtful cases",403

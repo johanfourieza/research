@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Sensitivity to estimated floors and prior parameters}\label{tab:bootstrap}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrr}
+\toprule
+Format & Count interval & Expected-count interval & Converged \\
+\midrule
+Tests & 0--3 & 1.4--4.5 & 200 \\
+ODIs & 4--18 & 6.4--18.9 & 200 \\
+T20Is & 14--34 & 18.8--37.7 & 200 \\
+County first-class & 4--19 & 8.4--20.4 & 200 \\
+Sheffield Shield & 0--7 & 1.5--7.4 & 200 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Percentile ranges from 200 joint player resamples per competition, re-estimating both marginal priors and specialist medians. Reference decade currencies and scales are held fixed. The resampling assumes exchangeable player records and is conditional on the audited inclusion rules; the table is not a population census confidence interval.\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,10 +1,34 @@
-# Versioned correction overlay. No correction is inferred solely from a balancing gap.
-# Unknown auxiliary fields in inserted historical rows remain NA, never invented zeros.
+# Apply individually documented scorecard corrections to staged copies. Each replacement checks
+# the expected old value and records the evidence, making the resulting totals auditable.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - data/staging/source_county.rds
+#   - data/staging/source_odis.rds
+#   - data/staging/source_sheffield.rds
+#   - data/staging/source_t20is.rds
+#   - data/staging/source_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/correction_ledger_v3.csv
+#   - audit/execution/correction_totals_v3.csv
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_odis.rds
+#   - data/corrected/source_sheffield.rds
+#   - data/corrected/source_t20is.rds
+#   - data/corrected/source_tests.rds
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: No elapsed timer is retained for this source-stage module; allow several minutes from local prepared inputs (estimate).
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 ledger<-list();totals<-list()
+# Append the supplied old/new field values, affected rows and documentary evidence to the
+# correction ledger.
 record<-function(id,comp,table,match_id,field,old,new,source,reason,n=1L) {
  ledger[[length(ledger)+1L]]<<-data.table(correction_id=id,comp,table,match_id,field,old=as.character(old),new=as.character(new),
- source,reason,affected_rows=n,reviewer="Codex source adjudication",date="2026-10-08")
+ source,reason,affected_rows=n,verification="Source adjudication",date="2026-10-08")
 }
 source_url<-list(
  buss="https://i.imgci.com/db/ARCHIVE/1960S/1965/ENG_LOCAL/CC/WORCS_SUSSEX_CC_28-30JUL1965.html",
@@ -18,10 +42,14 @@ source_url<-list(
  abbas="https://www.sporty.co.nz/cricketwellington/squads/firebirds-player-profiles/muhammad-abbas;https://archive.nzc.nz/Players/2260/2260088/2260088.html",
  procter="https://cricket.co.za/wp-content/uploads/2024/09/12439-CSA-IR-FA.pdf",
  sobers="https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-garfield-sobers")
+# Use a separate competition sample so role thresholds and output scales are never pooled across
+# formats.
 for(comp in names(configs)) {
  x<-readRDS(file.path(revision_dir,"data/staging",paste0("source_",comp,".rds")))
  before<-c(bat_rows=nrow(x$batting),bat_runs=sum(x$batting$score),bowl_rows=nrow(x$bowling),
    balls=sum(x$bowling$overs*x$bowling$balls_per_over+x$bowling$extraballs),conceded=sum(x$bowling$runs),wickets=sum(x$bowling$wickets),players=uniqueN(x$players$player))
+ # Locate one player within a match and insert the documented batting row only after checking its
+ # identity and absence.
  insert_bat<-function(id,mid,team,inn,pattern,pos,score,ref,extra=list()) {
    who<-unique(x$players[match_id==mid & teams==team & grepl(pattern,player),player])
    stopifnot(length(who)==1)
@@ -34,6 +62,8 @@ for(comp in names(configs)) {
    x$batting<<-rbind(x$batting,row,fill=TRUE)
    record(id,comp,"batting",mid,"row",NA,paste0(who,";position=",pos,";score=",score,";out=0"),ref,"Independently verified missing not-out innings")
  }
+ # Check the expected old values, record the evidence, and replace the selected source field in
+ # the corrected copy.
  replace_field<-function(id,tab,idx,field,expected,value,ref,reason) {
    stopifnot(length(idx)>0,all(x[[tab]][[field]][idx]==expected))
    mids<-paste(unique(x[[tab]]$match_id[idx]),collapse=";")
@@ -43,12 +73,12 @@ for(comp in names(configs)) {
  if(comp=="county") {
    ref<-"https://cricketarchive.com/Middlesex/Scorecards/70/70420.html"
    idx<-which(x$batting$match_id=="20000821_01513_Bristol" & x$batting$innings==2 & grepl("^Johnson, RL ",x$batting$batter))
-   replace_field("C014","batting",idx,"bowler","Ball, MCJ {b1970-4-26}","Smith, AM {b1967-10-1}",ref,"Johnson dismissed by Smith; independently verified dismissal card")
+   replace_field("C014","batting",idx,"bowler",provider_identity('Ball, MCJ', '1970-4-26'),provider_identity('Smith, AM', '1967-10-1'),ref,"Johnson dismissed by Smith; independently verified dismissal card")
    idx<-which(x$batting$match_id=="20000821_01513_Bristol" & x$batting$innings==2 & grepl("^Fraser, ARC ",x$batting$batter))
-   replace_field("C014","batting",idx,"bowler","Lewis, J {b1975-8-26}","Ball, MCJ {b1970-4-26}",ref,"Fraser dismissed by Ball; paired error concealed by unchanged Ball wicket total")
+   replace_field("C014","batting",idx,"bowler",provider_identity('Lewis, J', '1975-8-26'),provider_identity('Ball, MCJ', '1970-4-26'),ref,"Fraser dismissed by Ball; paired error concealed by unchanged Ball wicket total")
    insert_bat("C001","19650728_01799_Worcest",1L,2L,"^Buss, A ",10L,10L,source_url$buss)
    idx<-which(x$batting$match_id=="19720503_03552_Hove" & x$batting$teams==1 & x$batting$innings==2 & x$batting$player==4)
-   replace_field("C002","batting",idx,"batter","Prideaux, RM {b1939-7-31}","Parks, JM {b1931-10-21}",source_url$prideaux,"Existing 7-not-out row belongs to Parks; independently verified alongside missing Prideaux innings")
+   replace_field("C002","batting",idx,"batter",provider_identity('Prideaux, RM', '1939-7-31'),provider_identity('Parks, JM', '1931-10-21'),source_url$prideaux,"Existing 7-not-out row belongs to Parks; independently verified alongside missing Prideaux innings")
    insert_bat("C002","19720503_03552_Hove",1L,2L,"^Prideaux, RM ",3L,14L,source_url$prideaux)
    insert_bat("C003","19470809_00522_Hstngs",2L,2L,"^Cornford, JH ",11L,0L,source_url$cornford)
    insert_bat("C004","20160716_03634_Sthprt",1L,2L,"^Buck, NL ",10L,27L,source_url$buck,list(fours=2L,sixes=2L,ballsfaced=46L,time=53L))
@@ -61,18 +91,18 @@ for(comp in names(configs)) {
    x$bowling<-rbind(x$bowling,row,fill=TRUE)
    record("C005",comp,"bowling",mid,"row",NA,paste0(who,";overs=4;balls=24;runs=26;wickets=0"),source_url$buck,"Replacement player's entire bowling spell omitted")
    idx<-which(x$batting$match_id=="19590729_04166_Wrksp" & x$batting$innings==2 & grepl("^Winfield, HM ",x$batting$batter))
-   replace_field("C006","batting",idx,"bowler","Brown, A {b1935-10-17}","Ridgway, F {b1923-8-10}",source_url$ridgway,"Dismissal attribution conflicts with independently verified bowling card")
+   replace_field("C006","batting",idx,"bowler",provider_identity('Brown, A', '1935-10-17'),provider_identity('Ridgway, F', '1923-8-10'),source_url$ridgway,"Dismissal attribution conflicts with independently verified bowling card")
    idx<-which(x$batting$match_id=="19790725_01015_Guildfd" & x$batting$innings==2 & grepl("^Howarth, GP ",x$batting$batter))
-   replace_field("C007","batting",idx,"bowler","Humphries, DJ {b1953-8-6}","Inchmore, JD {b1949-2-22}",source_url$inchmore,"Wicketkeeper was incorrectly named as dismissing bowler")
+   replace_field("C007","batting",idx,"bowler",provider_identity('Humphries, DJ', '1953-8-6'),provider_identity('Inchmore, JD', '1949-2-22'),source_url$inchmore,"Wicketkeeper was incorrectly named as dismissing bowler")
  }
  if(comp=="odis") {
    insert_bat("C008","20250402_04862_Hamiltn",2L,1L,"^Sufiyan Muqeem ",12L,13L,source_url$sufiyan)
    # Scope identity repair to line-ups actually representing New Zealand. Do not globally rename the Pakistani player.
    nt<-unique(x$teams[team=="New Zealand",.(match_id,teams)])
-   old<-"Mohammad Abbas {b1990-3-10}";new<-"Abbas, MA {b2003-11-29}"
+   old<-provider_identity('Mohammad Abbas', '1990-3-10');new<-provider_identity('Abbas, MA', '2003-11-29')
    affected<-merge(x$players[player==old],nt,by=c("match_id","teams"))$match_id
    stopifnot(length(affected)>0)
-   identity_fields<-c("player","batter","bowler","fielder","captain","wicketkeeper","player1_of_match","player2_of_match","player3_of_match","player4_of_match")
+   identity_fields<-c("player","batter","bowler","fielder","captain","wicketkeeper","player1_of_match","player2_of_match","playeclassification_of_match","player4_of_match")
    for(tab in names(x))for(v in intersect(identity_fields,names(x[[tab]]))) {
      if(!is.character(x[[tab]][[v]]))next
      idx<-which(x[[tab]]$match_id%in%affected & x[[tab]][[v]]==old)
@@ -91,8 +121,8 @@ for(comp in names(configs)) {
  }
  if(comp=="t20is") {
    insert_bat("C013","20211021_01337_Almra",1L,1L,"^Dernbach, JW ",11L,0L,"Cricsheet archive member 1282748.json; registry 7be8a0ed; Italy innings")
-   idx<-which(x$batting$match_id=="20230928_02257_Hngzh" & x$batting$bowler=="Param, NMS {b1995-10-21}")
-   replace_field("C010","batting",idx,"bowler","Param, NMS {b1995-10-21}","Param, AE {b1990-7-19}",source_url$param,"Three dismissals credited to Navin instead of Anish in batting table; bowling table already correct")
+   idx<-which(x$batting$match_id=="20230928_02257_Hngzh" & x$batting$bowler==provider_identity('Param, NMS', '1995-10-21'))
+   replace_field("C010","batting",idx,"bowler",provider_identity('Param, NMS', '1995-10-21'),provider_identity('Param, AE', '1990-7-19'),source_url$param,"Three dismissals credited to Navin instead of Anish in batting table; bowling table already correct")
  }
  # Keep repertoire classification distinct from a fabricated match-level delivery style.
  x$players[,style_override:=NA_character_]

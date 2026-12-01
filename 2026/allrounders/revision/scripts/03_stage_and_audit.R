@@ -1,12 +1,81 @@
-# Stage A: immutable-source inventory and exhaustive semantic checks, no model fitting.
+# Stage the five scorecard collections and test whether line-ups, innings totals and dismissal
+# credits agree. Keep questionable identities and accounting discrepancies visible before
+# constructing any output measure.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - ../data/raw/daft/county/countycricket_batting.csv
+#   - ../data/raw/daft/county/countycricket_batting_noshow.csv
+#   - ../data/raw/daft/county/countycricket_bowling.csv
+#   - ../data/raw/daft/county/countycricket_older1_batting.csv
+#   - ../data/raw/daft/county/countycricket_older1_batting_noshow.csv
+#   - ../data/raw/daft/county/countycricket_older1_bowling.csv
+#   - ../data/raw/daft/county/countycricket_older1_players.csv
+#   - ../data/raw/daft/county/countycricket_older1_teams.csv
+#   - ../data/raw/daft/county/countycricket_older_batting.csv
+#   - ../data/raw/daft/county/countycricket_older_batting_noshow.csv
+#   - ../data/raw/daft/county/countycricket_older_bowling.csv
+#   - ../data/raw/daft/county/countycricket_older_players.csv
+#   - ../data/raw/daft/county/countycricket_older_teams.csv
+#   - ../data/raw/daft/county/countycricket_players.csv
+#   - ../data/raw/daft/county/countycricket_teams.csv
+#   - ../data/raw/daft/international/oneday/oneday_batting.csv
+#   - ../data/raw/daft/international/oneday/oneday_batting_noshow.csv
+#   - ../data/raw/daft/international/oneday/oneday_bowling.csv
+#   - ../data/raw/daft/international/oneday/oneday_players.csv
+#   - ../data/raw/daft/international/oneday/oneday_teams.csv
+#   - ../data/raw/daft/international/t20/t20_batting.csv
+#   - ../data/raw/daft/international/t20/t20_batting_noshow.csv
+#   - ../data/raw/daft/international/t20/t20_bowling.csv
+#   - ../data/raw/daft/international/t20/t20_players.csv
+#   - ../data/raw/daft/international/t20/t20_teams.csv
+#   - ../data/raw/daft/international/test/test_batting.csv
+#   - ../data/raw/daft/international/test/test_batting_noshow.csv
+#   - ../data/raw/daft/international/test/test_bowling.csv
+#   - ../data/raw/daft/international/test/test_players.csv
+#   - ../data/raw/daft/international/test/test_teams.csv
+#   - ../data/raw/daft/sheffield/sheffieldshield_batting.csv
+#   - ../data/raw/daft/sheffield/sheffieldshield_batting_noshow.csv
+#   - ../data/raw/daft/sheffield/sheffieldshield_bowling.csv
+#   - ../data/raw/daft/sheffield/sheffieldshield_players.csv
+#   - ../data/raw/daft/sheffield/sheffieldshield_teams.csv
+#   - ../source_archive/raw/daft/dd.csv
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/match_membership_register.csv
+#   - audit/execution/player_competition_register.csv
+#   - audit/execution/raw_field_inventory.csv
+#   - audit/execution/stage_a_checks.csv
+#   - audit/execution/stage_a_issues.csv
+#   - audit/execution/test_debut_linkage_controls.csv
+#   - data/staging/metadata_county.csv
+#   - data/staging/metadata_odis.csv
+#   - data/staging/metadata_sheffield.csv
+#   - data/staging/metadata_t20is.csv
+#   - data/staging/metadata_tests.csv
+#   - data/staging/source_county.rds
+#   - data/staging/source_odis.rds
+#   - data/staging/source_sheffield.rds
+#   - data/staging/source_t20is.rds
+#   - data/staging/source_tests.rds
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: No elapsed timer is retained for this source-stage module; allow several minutes from local prepared inputs (estimate).
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 dictionary <- list(); checks <- list(); issues <- list(); match_register <- list(); player_register <- list()
+# Append a labelled diagnostic count to the current collection; the caller supplies the
+# competition, check and count.
 add <- function(comp, check, n, note="") checks[[length(checks)+1L]] <<- data.table(comp,check,n,note)
+# Append nonempty suspect records with their competition and issue type; return no estimated
+# quantity.
 issue <- function(comp, type, z) {
   if (nrow(z)) issues[[length(issues)+1L]] <<- cbind(comp=comp, issue=type, z)
 }
 dd <- read_csv(file.path(book_data,"raw/daft/dd.csv"))
 tab_map <- c(teams="teams", players="play", batting="bat", bowling="bowl", batting_noshow="bat_noshow")
+# Reconstruct and validate each competition independently before combining any diagnostic totals.
 for (comp in names(configs)) {
   x <- read_comp(comp)
   for (tab in names(x)) {

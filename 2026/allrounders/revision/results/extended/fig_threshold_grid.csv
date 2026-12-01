@@ -1,0 +1,1081 @@
+comp,activity,innings_min,balls_min,position,floor_quantile,probability_cutoff,eligible,independent,percent
+tests,All observed,15,1500,actual_modal_position,0.5,0.3,802,5,0.623441396508728
+tests,All observed,15,1500,actual_modal_position,0.5,0.5,802,3,0.374064837905237
+tests,All observed,15,1500,actual_modal_position,0.5,0.7,802,1,0.124688279301746
+tests,All observed,15,1500,actual_modal_position,0.75,0.3,802,0,0
+tests,All observed,15,1500,actual_modal_position,0.75,0.5,802,0,0
+tests,All observed,15,1500,actual_modal_position,0.75,0.7,802,0,0
+tests,All observed,15,1500,nominal_modal_position,0.5,0.3,802,5,0.623441396508728
+tests,All observed,15,1500,nominal_modal_position,0.5,0.5,802,3,0.374064837905237
+tests,All observed,15,1500,nominal_modal_position,0.5,0.7,802,0,0
+tests,All observed,15,1500,nominal_modal_position,0.75,0.3,802,0,0
+tests,All observed,15,1500,nominal_modal_position,0.75,0.5,802,0,0
+tests,All observed,15,1500,nominal_modal_position,0.75,0.7,802,0,0
+tests,All observed,15,2000,actual_modal_position,0.5,0.3,802,4,0.498753117206983
+tests,All observed,15,2000,actual_modal_position,0.5,0.5,802,3,0.374064837905237
+tests,All observed,15,2000,actual_modal_position,0.5,0.7,802,0,0
+tests,All observed,15,2000,actual_modal_position,0.75,0.3,802,0,0
+tests,All observed,15,2000,actual_modal_position,0.75,0.5,802,0,0
+tests,All observed,15,2000,actual_modal_position,0.75,0.7,802,0,0
+tests,All observed,15,2000,nominal_modal_position,0.5,0.3,802,4,0.498753117206983
+tests,All observed,15,2000,nominal_modal_position,0.5,0.5,802,3,0.374064837905237
+tests,All observed,15,2000,nominal_modal_position,0.5,0.7,802,0,0
+tests,All observed,15,2000,nominal_modal_position,0.75,0.3,802,0,0
+tests,All observed,15,2000,nominal_modal_position,0.75,0.5,802,0,0
+tests,All observed,15,2000,nominal_modal_position,0.75,0.7,802,0,0
+tests,All observed,15,2500,actual_modal_position,0.5,0.3,802,4,0.498753117206983
+tests,All observed,15,2500,actual_modal_position,0.5,0.5,802,1,0.124688279301746
+tests,All observed,15,2500,actual_modal_position,0.5,0.7,802,0,0
+tests,All observed,15,2500,actual_modal_position,0.75,0.3,802,0,0
+tests,All observed,15,2500,actual_modal_position,0.75,0.5,802,0,0
+tests,All observed,15,2500,actual_modal_position,0.75,0.7,802,0,0
+tests,All observed,15,2500,nominal_modal_position,0.5,0.3,802,4,0.498753117206983
+tests,All observed,15,2500,nominal_modal_position,0.5,0.5,802,1,0.124688279301746
+tests,All observed,15,2500,nominal_modal_position,0.5,0.7,802,0,0
+tests,All observed,15,2500,nominal_modal_position,0.75,0.3,802,0,0
+tests,All observed,15,2500,nominal_modal_position,0.75,0.5,802,0,0
+tests,All observed,15,2500,nominal_modal_position,0.75,0.7,802,0,0
+tests,All observed,20,1500,actual_modal_position,0.5,0.3,677,2,0.295420974889217
+tests,All observed,20,1500,actual_modal_position,0.5,0.5,677,1,0.147710487444609
+tests,All observed,20,1500,actual_modal_position,0.5,0.7,677,0,0
+tests,All observed,20,1500,actual_modal_position,0.75,0.3,677,0,0
+tests,All observed,20,1500,actual_modal_position,0.75,0.5,677,0,0
+tests,All observed,20,1500,actual_modal_position,0.75,0.7,677,0,0
+tests,All observed,20,1500,nominal_modal_position,0.5,0.3,677,2,0.295420974889217
+tests,All observed,20,1500,nominal_modal_position,0.5,0.5,677,1,0.147710487444609
+tests,All observed,20,1500,nominal_modal_position,0.5,0.7,677,0,0
+tests,All observed,20,1500,nominal_modal_position,0.75,0.3,677,0,0
+tests,All observed,20,1500,nominal_modal_position,0.75,0.5,677,0,0
+tests,All observed,20,1500,nominal_modal_position,0.75,0.7,677,0,0
+tests,All observed,20,2000,actual_modal_position,0.5,0.3,677,3,0.443131462333826
+tests,All observed,20,2000,actual_modal_position,0.5,0.5,677,1,0.147710487444609
+tests,All observed,20,2000,actual_modal_position,0.5,0.7,677,0,0
+tests,All observed,20,2000,actual_modal_position,0.75,0.3,677,0,0
+tests,All observed,20,2000,actual_modal_position,0.75,0.5,677,0,0
+tests,All observed,20,2000,actual_modal_position,0.75,0.7,677,0,0
+tests,All observed,20,2000,nominal_modal_position,0.5,0.3,677,3,0.443131462333826
+tests,All observed,20,2000,nominal_modal_position,0.5,0.5,677,1,0.147710487444609
+tests,All observed,20,2000,nominal_modal_position,0.5,0.7,677,0,0
+tests,All observed,20,2000,nominal_modal_position,0.75,0.3,677,0,0
+tests,All observed,20,2000,nominal_modal_position,0.75,0.5,677,0,0
+tests,All observed,20,2000,nominal_modal_position,0.75,0.7,677,0,0
+tests,All observed,20,2500,actual_modal_position,0.5,0.3,677,3,0.443131462333826
+tests,All observed,20,2500,actual_modal_position,0.5,0.5,677,0,0
+tests,All observed,20,2500,actual_modal_position,0.5,0.7,677,0,0
+tests,All observed,20,2500,actual_modal_position,0.75,0.3,677,0,0
+tests,All observed,20,2500,actual_modal_position,0.75,0.5,677,0,0
+tests,All observed,20,2500,actual_modal_position,0.75,0.7,677,0,0
+tests,All observed,20,2500,nominal_modal_position,0.5,0.3,677,3,0.443131462333826
+tests,All observed,20,2500,nominal_modal_position,0.5,0.5,677,0,0
+tests,All observed,20,2500,nominal_modal_position,0.5,0.7,677,0,0
+tests,All observed,20,2500,nominal_modal_position,0.75,0.3,677,0,0
+tests,All observed,20,2500,nominal_modal_position,0.75,0.5,677,0,0
+tests,All observed,20,2500,nominal_modal_position,0.75,0.7,677,0,0
+tests,All observed,25,1500,actual_modal_position,0.5,0.3,588,1,0.170068027210884
+tests,All observed,25,1500,actual_modal_position,0.5,0.5,588,1,0.170068027210884
+tests,All observed,25,1500,actual_modal_position,0.5,0.7,588,0,0
+tests,All observed,25,1500,actual_modal_position,0.75,0.3,588,0,0
+tests,All observed,25,1500,actual_modal_position,0.75,0.5,588,0,0
+tests,All observed,25,1500,actual_modal_position,0.75,0.7,588,0,0
+tests,All observed,25,1500,nominal_modal_position,0.5,0.3,588,1,0.170068027210884
+tests,All observed,25,1500,nominal_modal_position,0.5,0.5,588,1,0.170068027210884
+tests,All observed,25,1500,nominal_modal_position,0.5,0.7,588,0,0
+tests,All observed,25,1500,nominal_modal_position,0.75,0.3,588,0,0
+tests,All observed,25,1500,nominal_modal_position,0.75,0.5,588,0,0
+tests,All observed,25,1500,nominal_modal_position,0.75,0.7,588,0,0
+tests,All observed,25,2000,actual_modal_position,0.5,0.3,588,1,0.170068027210884
+tests,All observed,25,2000,actual_modal_position,0.5,0.5,588,1,0.170068027210884
+tests,All observed,25,2000,actual_modal_position,0.5,0.7,588,0,0
+tests,All observed,25,2000,actual_modal_position,0.75,0.3,588,0,0
+tests,All observed,25,2000,actual_modal_position,0.75,0.5,588,0,0
+tests,All observed,25,2000,actual_modal_position,0.75,0.7,588,0,0
+tests,All observed,25,2000,nominal_modal_position,0.5,0.3,588,1,0.170068027210884
+tests,All observed,25,2000,nominal_modal_position,0.5,0.5,588,1,0.170068027210884
+tests,All observed,25,2000,nominal_modal_position,0.5,0.7,588,0,0
+tests,All observed,25,2000,nominal_modal_position,0.75,0.3,588,0,0
+tests,All observed,25,2000,nominal_modal_position,0.75,0.5,588,0,0
+tests,All observed,25,2000,nominal_modal_position,0.75,0.7,588,0,0
+tests,All observed,25,2500,actual_modal_position,0.5,0.3,588,1,0.170068027210884
+tests,All observed,25,2500,actual_modal_position,0.5,0.5,588,0,0
+tests,All observed,25,2500,actual_modal_position,0.5,0.7,588,0,0
+tests,All observed,25,2500,actual_modal_position,0.75,0.3,588,0,0
+tests,All observed,25,2500,actual_modal_position,0.75,0.5,588,0,0
+tests,All observed,25,2500,actual_modal_position,0.75,0.7,588,0,0
+tests,All observed,25,2500,nominal_modal_position,0.5,0.3,588,1,0.170068027210884
+tests,All observed,25,2500,nominal_modal_position,0.5,0.5,588,0,0
+tests,All observed,25,2500,nominal_modal_position,0.5,0.7,588,0,0
+tests,All observed,25,2500,nominal_modal_position,0.75,0.3,588,0,0
+tests,All observed,25,2500,nominal_modal_position,0.75,0.5,588,0,0
+tests,All observed,25,2500,nominal_modal_position,0.75,0.7,588,0,0
+tests,Absent in 2025,15,1500,actual_modal_position,0.5,0.3,718,5,0.696378830083566
+tests,Absent in 2025,15,1500,actual_modal_position,0.5,0.5,718,3,0.417827298050139
+tests,Absent in 2025,15,1500,actual_modal_position,0.5,0.7,718,1,0.139275766016713
+tests,Absent in 2025,15,1500,actual_modal_position,0.75,0.3,718,0,0
+tests,Absent in 2025,15,1500,actual_modal_position,0.75,0.5,718,0,0
+tests,Absent in 2025,15,1500,actual_modal_position,0.75,0.7,718,0,0
+tests,Absent in 2025,15,1500,nominal_modal_position,0.5,0.3,718,5,0.696378830083566
+tests,Absent in 2025,15,1500,nominal_modal_position,0.5,0.5,718,3,0.417827298050139
+tests,Absent in 2025,15,1500,nominal_modal_position,0.5,0.7,718,1,0.139275766016713
+tests,Absent in 2025,15,1500,nominal_modal_position,0.75,0.3,718,0,0
+tests,Absent in 2025,15,1500,nominal_modal_position,0.75,0.5,718,0,0
+tests,Absent in 2025,15,1500,nominal_modal_position,0.75,0.7,718,0,0
+tests,Absent in 2025,15,2000,actual_modal_position,0.5,0.3,718,4,0.557103064066852
+tests,Absent in 2025,15,2000,actual_modal_position,0.5,0.5,718,3,0.417827298050139
+tests,Absent in 2025,15,2000,actual_modal_position,0.5,0.7,718,0,0
+tests,Absent in 2025,15,2000,actual_modal_position,0.75,0.3,718,0,0
+tests,Absent in 2025,15,2000,actual_modal_position,0.75,0.5,718,0,0
+tests,Absent in 2025,15,2000,actual_modal_position,0.75,0.7,718,0,0
+tests,Absent in 2025,15,2000,nominal_modal_position,0.5,0.3,718,4,0.557103064066852
+tests,Absent in 2025,15,2000,nominal_modal_position,0.5,0.5,718,3,0.417827298050139
+tests,Absent in 2025,15,2000,nominal_modal_position,0.5,0.7,718,0,0
+tests,Absent in 2025,15,2000,nominal_modal_position,0.75,0.3,718,0,0
+tests,Absent in 2025,15,2000,nominal_modal_position,0.75,0.5,718,0,0
+tests,Absent in 2025,15,2000,nominal_modal_position,0.75,0.7,718,0,0
+tests,Absent in 2025,15,2500,actual_modal_position,0.5,0.3,718,4,0.557103064066852
+tests,Absent in 2025,15,2500,actual_modal_position,0.5,0.5,718,3,0.417827298050139
+tests,Absent in 2025,15,2500,actual_modal_position,0.5,0.7,718,0,0
+tests,Absent in 2025,15,2500,actual_modal_position,0.75,0.3,718,0,0
+tests,Absent in 2025,15,2500,actual_modal_position,0.75,0.5,718,0,0
+tests,Absent in 2025,15,2500,actual_modal_position,0.75,0.7,718,0,0
+tests,Absent in 2025,15,2500,nominal_modal_position,0.5,0.3,718,4,0.557103064066852
+tests,Absent in 2025,15,2500,nominal_modal_position,0.5,0.5,718,3,0.417827298050139
+tests,Absent in 2025,15,2500,nominal_modal_position,0.5,0.7,718,0,0
+tests,Absent in 2025,15,2500,nominal_modal_position,0.75,0.3,718,0,0
+tests,Absent in 2025,15,2500,nominal_modal_position,0.75,0.5,718,0,0
+tests,Absent in 2025,15,2500,nominal_modal_position,0.75,0.7,718,0,0
+tests,Absent in 2025,20,1500,actual_modal_position,0.5,0.3,607,5,0.823723228995058
+tests,Absent in 2025,20,1500,actual_modal_position,0.5,0.5,607,1,0.164744645799012
+tests,Absent in 2025,20,1500,actual_modal_position,0.5,0.7,607,1,0.164744645799012
+tests,Absent in 2025,20,1500,actual_modal_position,0.75,0.3,607,0,0
+tests,Absent in 2025,20,1500,actual_modal_position,0.75,0.5,607,0,0
+tests,Absent in 2025,20,1500,actual_modal_position,0.75,0.7,607,0,0
+tests,Absent in 2025,20,1500,nominal_modal_position,0.5,0.3,607,5,0.823723228995058
+tests,Absent in 2025,20,1500,nominal_modal_position,0.5,0.5,607,1,0.164744645799012
+tests,Absent in 2025,20,1500,nominal_modal_position,0.5,0.7,607,1,0.164744645799012
+tests,Absent in 2025,20,1500,nominal_modal_position,0.75,0.3,607,0,0
+tests,Absent in 2025,20,1500,nominal_modal_position,0.75,0.5,607,0,0
+tests,Absent in 2025,20,1500,nominal_modal_position,0.75,0.7,607,0,0
+tests,Absent in 2025,20,2000,actual_modal_position,0.5,0.3,607,4,0.658978583196046
+tests,Absent in 2025,20,2000,actual_modal_position,0.5,0.5,607,1,0.164744645799012
+tests,Absent in 2025,20,2000,actual_modal_position,0.5,0.7,607,0,0
+tests,Absent in 2025,20,2000,actual_modal_position,0.75,0.3,607,0,0
+tests,Absent in 2025,20,2000,actual_modal_position,0.75,0.5,607,0,0
+tests,Absent in 2025,20,2000,actual_modal_position,0.75,0.7,607,0,0
+tests,Absent in 2025,20,2000,nominal_modal_position,0.5,0.3,607,4,0.658978583196046
+tests,Absent in 2025,20,2000,nominal_modal_position,0.5,0.5,607,1,0.164744645799012
+tests,Absent in 2025,20,2000,nominal_modal_position,0.5,0.7,607,0,0
+tests,Absent in 2025,20,2000,nominal_modal_position,0.75,0.3,607,0,0
+tests,Absent in 2025,20,2000,nominal_modal_position,0.75,0.5,607,0,0
+tests,Absent in 2025,20,2000,nominal_modal_position,0.75,0.7,607,0,0
+tests,Absent in 2025,20,2500,actual_modal_position,0.5,0.3,607,4,0.658978583196046
+tests,Absent in 2025,20,2500,actual_modal_position,0.5,0.5,607,1,0.164744645799012
+tests,Absent in 2025,20,2500,actual_modal_position,0.5,0.7,607,0,0
+tests,Absent in 2025,20,2500,actual_modal_position,0.75,0.3,607,0,0
+tests,Absent in 2025,20,2500,actual_modal_position,0.75,0.5,607,0,0
+tests,Absent in 2025,20,2500,actual_modal_position,0.75,0.7,607,0,0
+tests,Absent in 2025,20,2500,nominal_modal_position,0.5,0.3,607,4,0.658978583196046
+tests,Absent in 2025,20,2500,nominal_modal_position,0.5,0.5,607,1,0.164744645799012
+tests,Absent in 2025,20,2500,nominal_modal_position,0.5,0.7,607,0,0
+tests,Absent in 2025,20,2500,nominal_modal_position,0.75,0.3,607,0,0
+tests,Absent in 2025,20,2500,nominal_modal_position,0.75,0.5,607,0,0
+tests,Absent in 2025,20,2500,nominal_modal_position,0.75,0.7,607,0,0
+tests,Absent in 2025,25,1500,actual_modal_position,0.5,0.3,531,4,0.753295668549906
+tests,Absent in 2025,25,1500,actual_modal_position,0.5,0.5,531,1,0.188323917137476
+tests,Absent in 2025,25,1500,actual_modal_position,0.5,0.7,531,0,0
+tests,Absent in 2025,25,1500,actual_modal_position,0.75,0.3,531,0,0
+tests,Absent in 2025,25,1500,actual_modal_position,0.75,0.5,531,0,0
+tests,Absent in 2025,25,1500,actual_modal_position,0.75,0.7,531,0,0
+tests,Absent in 2025,25,1500,nominal_modal_position,0.5,0.3,531,4,0.753295668549906
+tests,Absent in 2025,25,1500,nominal_modal_position,0.5,0.5,531,1,0.188323917137476
+tests,Absent in 2025,25,1500,nominal_modal_position,0.5,0.7,531,0,0
+tests,Absent in 2025,25,1500,nominal_modal_position,0.75,0.3,531,0,0
+tests,Absent in 2025,25,1500,nominal_modal_position,0.75,0.5,531,0,0
+tests,Absent in 2025,25,1500,nominal_modal_position,0.75,0.7,531,0,0
+tests,Absent in 2025,25,2000,actual_modal_position,0.5,0.3,531,2,0.376647834274953
+tests,Absent in 2025,25,2000,actual_modal_position,0.5,0.5,531,1,0.188323917137476
+tests,Absent in 2025,25,2000,actual_modal_position,0.5,0.7,531,0,0
+tests,Absent in 2025,25,2000,actual_modal_position,0.75,0.3,531,0,0
+tests,Absent in 2025,25,2000,actual_modal_position,0.75,0.5,531,0,0
+tests,Absent in 2025,25,2000,actual_modal_position,0.75,0.7,531,0,0
+tests,Absent in 2025,25,2000,nominal_modal_position,0.5,0.3,531,2,0.376647834274953
+tests,Absent in 2025,25,2000,nominal_modal_position,0.5,0.5,531,1,0.188323917137476
+tests,Absent in 2025,25,2000,nominal_modal_position,0.5,0.7,531,0,0
+tests,Absent in 2025,25,2000,nominal_modal_position,0.75,0.3,531,0,0
+tests,Absent in 2025,25,2000,nominal_modal_position,0.75,0.5,531,0,0
+tests,Absent in 2025,25,2000,nominal_modal_position,0.75,0.7,531,0,0
+tests,Absent in 2025,25,2500,actual_modal_position,0.5,0.3,531,3,0.564971751412429
+tests,Absent in 2025,25,2500,actual_modal_position,0.5,0.5,531,0,0
+tests,Absent in 2025,25,2500,actual_modal_position,0.5,0.7,531,0,0
+tests,Absent in 2025,25,2500,actual_modal_position,0.75,0.3,531,0,0
+tests,Absent in 2025,25,2500,actual_modal_position,0.75,0.5,531,0,0
+tests,Absent in 2025,25,2500,actual_modal_position,0.75,0.7,531,0,0
+tests,Absent in 2025,25,2500,nominal_modal_position,0.5,0.3,531,3,0.564971751412429
+tests,Absent in 2025,25,2500,nominal_modal_position,0.5,0.5,531,0,0
+tests,Absent in 2025,25,2500,nominal_modal_position,0.5,0.7,531,0,0
+tests,Absent in 2025,25,2500,nominal_modal_position,0.75,0.3,531,0,0
+tests,Absent in 2025,25,2500,nominal_modal_position,0.75,0.5,531,0,0
+tests,Absent in 2025,25,2500,nominal_modal_position,0.75,0.7,531,0,0
+odis,All observed,15,750,actual_modal_position,0.5,0.3,689,19,2.75761973875181
+odis,All observed,15,750,actual_modal_position,0.5,0.5,689,13,1.88679245283019
+odis,All observed,15,750,actual_modal_position,0.5,0.7,689,8,1.1611030478955
+odis,All observed,15,750,actual_modal_position,0.75,0.3,689,0,0
+odis,All observed,15,750,actual_modal_position,0.75,0.5,689,0,0
+odis,All observed,15,750,actual_modal_position,0.75,0.7,689,0,0
+odis,All observed,15,750,nominal_modal_position,0.5,0.3,689,19,2.75761973875181
+odis,All observed,15,750,nominal_modal_position,0.5,0.5,689,12,1.74165457184325
+odis,All observed,15,750,nominal_modal_position,0.5,0.7,689,8,1.1611030478955
+odis,All observed,15,750,nominal_modal_position,0.75,0.3,689,0,0
+odis,All observed,15,750,nominal_modal_position,0.75,0.5,689,0,0
+odis,All observed,15,750,nominal_modal_position,0.75,0.7,689,0,0
+odis,All observed,15,1000,actual_modal_position,0.5,0.3,689,17,2.46734397677794
+odis,All observed,15,1000,actual_modal_position,0.5,0.5,689,12,1.74165457184325
+odis,All observed,15,1000,actual_modal_position,0.5,0.7,689,6,0.870827285921626
+odis,All observed,15,1000,actual_modal_position,0.75,0.3,689,1,0.145137880986938
+odis,All observed,15,1000,actual_modal_position,0.75,0.5,689,0,0
+odis,All observed,15,1000,actual_modal_position,0.75,0.7,689,0,0
+odis,All observed,15,1000,nominal_modal_position,0.5,0.3,689,17,2.46734397677794
+odis,All observed,15,1000,nominal_modal_position,0.5,0.5,689,12,1.74165457184325
+odis,All observed,15,1000,nominal_modal_position,0.5,0.7,689,6,0.870827285921626
+odis,All observed,15,1000,nominal_modal_position,0.75,0.3,689,1,0.145137880986938
+odis,All observed,15,1000,nominal_modal_position,0.75,0.5,689,0,0
+odis,All observed,15,1000,nominal_modal_position,0.75,0.7,689,0,0
+odis,All observed,15,1250,actual_modal_position,0.5,0.3,689,17,2.46734397677794
+odis,All observed,15,1250,actual_modal_position,0.5,0.5,689,10,1.45137880986938
+odis,All observed,15,1250,actual_modal_position,0.5,0.7,689,5,0.725689404934688
+odis,All observed,15,1250,actual_modal_position,0.75,0.3,689,1,0.145137880986938
+odis,All observed,15,1250,actual_modal_position,0.75,0.5,689,0,0
+odis,All observed,15,1250,actual_modal_position,0.75,0.7,689,0,0
+odis,All observed,15,1250,nominal_modal_position,0.5,0.3,689,16,2.322206095791
+odis,All observed,15,1250,nominal_modal_position,0.5,0.5,689,10,1.45137880986938
+odis,All observed,15,1250,nominal_modal_position,0.5,0.7,689,5,0.725689404934688
+odis,All observed,15,1250,nominal_modal_position,0.75,0.3,689,1,0.145137880986938
+odis,All observed,15,1250,nominal_modal_position,0.75,0.5,689,0,0
+odis,All observed,15,1250,nominal_modal_position,0.75,0.7,689,0,0
+odis,All observed,20,750,actual_modal_position,0.5,0.3,585,17,2.90598290598291
+odis,All observed,20,750,actual_modal_position,0.5,0.5,585,12,2.05128205128205
+odis,All observed,20,750,actual_modal_position,0.5,0.7,585,7,1.1965811965812
+odis,All observed,20,750,actual_modal_position,0.75,0.3,585,0,0
+odis,All observed,20,750,actual_modal_position,0.75,0.5,585,0,0
+odis,All observed,20,750,actual_modal_position,0.75,0.7,585,0,0
+odis,All observed,20,750,nominal_modal_position,0.5,0.3,585,17,2.90598290598291
+odis,All observed,20,750,nominal_modal_position,0.5,0.5,585,12,2.05128205128205
+odis,All observed,20,750,nominal_modal_position,0.5,0.7,585,7,1.1965811965812
+odis,All observed,20,750,nominal_modal_position,0.75,0.3,585,0,0
+odis,All observed,20,750,nominal_modal_position,0.75,0.5,585,0,0
+odis,All observed,20,750,nominal_modal_position,0.75,0.7,585,0,0
+odis,All observed,20,1000,actual_modal_position,0.5,0.3,585,15,2.56410256410256
+odis,All observed,20,1000,actual_modal_position,0.5,0.5,585,10,1.70940170940171
+odis,All observed,20,1000,actual_modal_position,0.5,0.7,585,6,1.02564102564103
+odis,All observed,20,1000,actual_modal_position,0.75,0.3,585,0,0
+odis,All observed,20,1000,actual_modal_position,0.75,0.5,585,0,0
+odis,All observed,20,1000,actual_modal_position,0.75,0.7,585,0,0
+odis,All observed,20,1000,nominal_modal_position,0.5,0.3,585,15,2.56410256410256
+odis,All observed,20,1000,nominal_modal_position,0.5,0.5,585,10,1.70940170940171
+odis,All observed,20,1000,nominal_modal_position,0.5,0.7,585,6,1.02564102564103
+odis,All observed,20,1000,nominal_modal_position,0.75,0.3,585,0,0
+odis,All observed,20,1000,nominal_modal_position,0.75,0.5,585,0,0
+odis,All observed,20,1000,nominal_modal_position,0.75,0.7,585,0,0
+odis,All observed,20,1250,actual_modal_position,0.5,0.3,585,14,2.39316239316239
+odis,All observed,20,1250,actual_modal_position,0.5,0.5,585,8,1.36752136752137
+odis,All observed,20,1250,actual_modal_position,0.5,0.7,585,5,0.854700854700855
+odis,All observed,20,1250,actual_modal_position,0.75,0.3,585,0,0
+odis,All observed,20,1250,actual_modal_position,0.75,0.5,585,0,0
+odis,All observed,20,1250,actual_modal_position,0.75,0.7,585,0,0
+odis,All observed,20,1250,nominal_modal_position,0.5,0.3,585,14,2.39316239316239
+odis,All observed,20,1250,nominal_modal_position,0.5,0.5,585,8,1.36752136752137
+odis,All observed,20,1250,nominal_modal_position,0.5,0.7,585,5,0.854700854700855
+odis,All observed,20,1250,nominal_modal_position,0.75,0.3,585,0,0
+odis,All observed,20,1250,nominal_modal_position,0.75,0.5,585,0,0
+odis,All observed,20,1250,nominal_modal_position,0.75,0.7,585,0,0
+odis,All observed,25,750,actual_modal_position,0.5,0.3,518,12,2.31660231660232
+odis,All observed,25,750,actual_modal_position,0.5,0.5,518,8,1.54440154440154
+odis,All observed,25,750,actual_modal_position,0.5,0.7,518,5,0.965250965250965
+odis,All observed,25,750,actual_modal_position,0.75,0.3,518,0,0
+odis,All observed,25,750,actual_modal_position,0.75,0.5,518,0,0
+odis,All observed,25,750,actual_modal_position,0.75,0.7,518,0,0
+odis,All observed,25,750,nominal_modal_position,0.5,0.3,518,12,2.31660231660232
+odis,All observed,25,750,nominal_modal_position,0.5,0.5,518,8,1.54440154440154
+odis,All observed,25,750,nominal_modal_position,0.5,0.7,518,5,0.965250965250965
+odis,All observed,25,750,nominal_modal_position,0.75,0.3,518,0,0
+odis,All observed,25,750,nominal_modal_position,0.75,0.5,518,0,0
+odis,All observed,25,750,nominal_modal_position,0.75,0.7,518,0,0
+odis,All observed,25,1000,actual_modal_position,0.5,0.3,518,12,2.31660231660232
+odis,All observed,25,1000,actual_modal_position,0.5,0.5,518,6,1.15830115830116
+odis,All observed,25,1000,actual_modal_position,0.5,0.7,518,5,0.965250965250965
+odis,All observed,25,1000,actual_modal_position,0.75,0.3,518,0,0
+odis,All observed,25,1000,actual_modal_position,0.75,0.5,518,0,0
+odis,All observed,25,1000,actual_modal_position,0.75,0.7,518,0,0
+odis,All observed,25,1000,nominal_modal_position,0.5,0.3,518,12,2.31660231660232
+odis,All observed,25,1000,nominal_modal_position,0.5,0.5,518,6,1.15830115830116
+odis,All observed,25,1000,nominal_modal_position,0.5,0.7,518,5,0.965250965250965
+odis,All observed,25,1000,nominal_modal_position,0.75,0.3,518,0,0
+odis,All observed,25,1000,nominal_modal_position,0.75,0.5,518,0,0
+odis,All observed,25,1000,nominal_modal_position,0.75,0.7,518,0,0
+odis,All observed,25,1250,actual_modal_position,0.5,0.3,518,12,2.31660231660232
+odis,All observed,25,1250,actual_modal_position,0.5,0.5,518,6,1.15830115830116
+odis,All observed,25,1250,actual_modal_position,0.5,0.7,518,4,0.772200772200772
+odis,All observed,25,1250,actual_modal_position,0.75,0.3,518,0,0
+odis,All observed,25,1250,actual_modal_position,0.75,0.5,518,0,0
+odis,All observed,25,1250,actual_modal_position,0.75,0.7,518,0,0
+odis,All observed,25,1250,nominal_modal_position,0.5,0.3,518,12,2.31660231660232
+odis,All observed,25,1250,nominal_modal_position,0.5,0.5,518,6,1.15830115830116
+odis,All observed,25,1250,nominal_modal_position,0.5,0.7,518,4,0.772200772200772
+odis,All observed,25,1250,nominal_modal_position,0.75,0.3,518,0,0
+odis,All observed,25,1250,nominal_modal_position,0.75,0.5,518,0,0
+odis,All observed,25,1250,nominal_modal_position,0.75,0.7,518,0,0
+odis,Absent in 2025,15,750,actual_modal_position,0.5,0.3,566,14,2.47349823321555
+odis,Absent in 2025,15,750,actual_modal_position,0.5,0.5,566,8,1.41342756183746
+odis,Absent in 2025,15,750,actual_modal_position,0.5,0.7,566,4,0.706713780918728
+odis,Absent in 2025,15,750,actual_modal_position,0.75,0.3,566,1,0.176678445229682
+odis,Absent in 2025,15,750,actual_modal_position,0.75,0.5,566,0,0
+odis,Absent in 2025,15,750,actual_modal_position,0.75,0.7,566,0,0
+odis,Absent in 2025,15,750,nominal_modal_position,0.5,0.3,566,14,2.47349823321555
+odis,Absent in 2025,15,750,nominal_modal_position,0.5,0.5,566,8,1.41342756183746
+odis,Absent in 2025,15,750,nominal_modal_position,0.5,0.7,566,4,0.706713780918728
+odis,Absent in 2025,15,750,nominal_modal_position,0.75,0.3,566,1,0.176678445229682
+odis,Absent in 2025,15,750,nominal_modal_position,0.75,0.5,566,0,0
+odis,Absent in 2025,15,750,nominal_modal_position,0.75,0.7,566,0,0
+odis,Absent in 2025,15,1000,actual_modal_position,0.5,0.3,566,13,2.29681978798587
+odis,Absent in 2025,15,1000,actual_modal_position,0.5,0.5,566,8,1.41342756183746
+odis,Absent in 2025,15,1000,actual_modal_position,0.5,0.7,566,3,0.530035335689046
+odis,Absent in 2025,15,1000,actual_modal_position,0.75,0.3,566,1,0.176678445229682
+odis,Absent in 2025,15,1000,actual_modal_position,0.75,0.5,566,0,0
+odis,Absent in 2025,15,1000,actual_modal_position,0.75,0.7,566,0,0
+odis,Absent in 2025,15,1000,nominal_modal_position,0.5,0.3,566,13,2.29681978798587
+odis,Absent in 2025,15,1000,nominal_modal_position,0.5,0.5,566,7,1.23674911660777
+odis,Absent in 2025,15,1000,nominal_modal_position,0.5,0.7,566,3,0.530035335689046
+odis,Absent in 2025,15,1000,nominal_modal_position,0.75,0.3,566,1,0.176678445229682
+odis,Absent in 2025,15,1000,nominal_modal_position,0.75,0.5,566,0,0
+odis,Absent in 2025,15,1000,nominal_modal_position,0.75,0.7,566,0,0
+odis,Absent in 2025,15,1250,actual_modal_position,0.5,0.3,566,12,2.12014134275618
+odis,Absent in 2025,15,1250,actual_modal_position,0.5,0.5,566,6,1.06007067137809
+odis,Absent in 2025,15,1250,actual_modal_position,0.5,0.7,566,3,0.530035335689046
+odis,Absent in 2025,15,1250,actual_modal_position,0.75,0.3,566,3,0.530035335689046
+odis,Absent in 2025,15,1250,actual_modal_position,0.75,0.5,566,1,0.176678445229682
+odis,Absent in 2025,15,1250,actual_modal_position,0.75,0.7,566,0,0
+odis,Absent in 2025,15,1250,nominal_modal_position,0.5,0.3,566,12,2.12014134275618
+odis,Absent in 2025,15,1250,nominal_modal_position,0.5,0.5,566,6,1.06007067137809
+odis,Absent in 2025,15,1250,nominal_modal_position,0.5,0.7,566,3,0.530035335689046
+odis,Absent in 2025,15,1250,nominal_modal_position,0.75,0.3,566,3,0.530035335689046
+odis,Absent in 2025,15,1250,nominal_modal_position,0.75,0.5,566,1,0.176678445229682
+odis,Absent in 2025,15,1250,nominal_modal_position,0.75,0.7,566,0,0
+odis,Absent in 2025,20,750,actual_modal_position,0.5,0.3,477,11,2.30607966457023
+odis,Absent in 2025,20,750,actual_modal_position,0.5,0.5,477,5,1.0482180293501
+odis,Absent in 2025,20,750,actual_modal_position,0.5,0.7,477,3,0.628930817610063
+odis,Absent in 2025,20,750,actual_modal_position,0.75,0.3,477,0,0
+odis,Absent in 2025,20,750,actual_modal_position,0.75,0.5,477,0,0
+odis,Absent in 2025,20,750,actual_modal_position,0.75,0.7,477,0,0
+odis,Absent in 2025,20,750,nominal_modal_position,0.5,0.3,477,11,2.30607966457023
+odis,Absent in 2025,20,750,nominal_modal_position,0.5,0.5,477,5,1.0482180293501
+odis,Absent in 2025,20,750,nominal_modal_position,0.5,0.7,477,3,0.628930817610063
+odis,Absent in 2025,20,750,nominal_modal_position,0.75,0.3,477,0,0
+odis,Absent in 2025,20,750,nominal_modal_position,0.75,0.5,477,0,0
+odis,Absent in 2025,20,750,nominal_modal_position,0.75,0.7,477,0,0
+odis,Absent in 2025,20,1000,actual_modal_position,0.5,0.3,477,11,2.30607966457023
+odis,Absent in 2025,20,1000,actual_modal_position,0.5,0.5,477,7,1.46750524109015
+odis,Absent in 2025,20,1000,actual_modal_position,0.5,0.7,477,3,0.628930817610063
+odis,Absent in 2025,20,1000,actual_modal_position,0.75,0.3,477,0,0
+odis,Absent in 2025,20,1000,actual_modal_position,0.75,0.5,477,0,0
+odis,Absent in 2025,20,1000,actual_modal_position,0.75,0.7,477,0,0
+odis,Absent in 2025,20,1000,nominal_modal_position,0.5,0.3,477,11,2.30607966457023
+odis,Absent in 2025,20,1000,nominal_modal_position,0.5,0.5,477,5,1.0482180293501
+odis,Absent in 2025,20,1000,nominal_modal_position,0.5,0.7,477,3,0.628930817610063
+odis,Absent in 2025,20,1000,nominal_modal_position,0.75,0.3,477,0,0
+odis,Absent in 2025,20,1000,nominal_modal_position,0.75,0.5,477,0,0
+odis,Absent in 2025,20,1000,nominal_modal_position,0.75,0.7,477,0,0
+odis,Absent in 2025,20,1250,actual_modal_position,0.5,0.3,477,10,2.09643605870021
+odis,Absent in 2025,20,1250,actual_modal_position,0.5,0.5,477,6,1.25786163522013
+odis,Absent in 2025,20,1250,actual_modal_position,0.5,0.7,477,3,0.628930817610063
+odis,Absent in 2025,20,1250,actual_modal_position,0.75,0.3,477,0,0
+odis,Absent in 2025,20,1250,actual_modal_position,0.75,0.5,477,0,0
+odis,Absent in 2025,20,1250,actual_modal_position,0.75,0.7,477,0,0
+odis,Absent in 2025,20,1250,nominal_modal_position,0.5,0.3,477,10,2.09643605870021
+odis,Absent in 2025,20,1250,nominal_modal_position,0.5,0.5,477,6,1.25786163522013
+odis,Absent in 2025,20,1250,nominal_modal_position,0.5,0.7,477,3,0.628930817610063
+odis,Absent in 2025,20,1250,nominal_modal_position,0.75,0.3,477,0,0
+odis,Absent in 2025,20,1250,nominal_modal_position,0.75,0.5,477,0,0
+odis,Absent in 2025,20,1250,nominal_modal_position,0.75,0.7,477,0,0
+odis,Absent in 2025,25,750,actual_modal_position,0.5,0.3,421,9,2.13776722090261
+odis,Absent in 2025,25,750,actual_modal_position,0.5,0.5,421,4,0.950118764845606
+odis,Absent in 2025,25,750,actual_modal_position,0.5,0.7,421,3,0.712589073634204
+odis,Absent in 2025,25,750,actual_modal_position,0.75,0.3,421,0,0
+odis,Absent in 2025,25,750,actual_modal_position,0.75,0.5,421,0,0
+odis,Absent in 2025,25,750,actual_modal_position,0.75,0.7,421,0,0
+odis,Absent in 2025,25,750,nominal_modal_position,0.5,0.3,421,9,2.13776722090261
+odis,Absent in 2025,25,750,nominal_modal_position,0.5,0.5,421,4,0.950118764845606
+odis,Absent in 2025,25,750,nominal_modal_position,0.5,0.7,421,3,0.712589073634204
+odis,Absent in 2025,25,750,nominal_modal_position,0.75,0.3,421,0,0
+odis,Absent in 2025,25,750,nominal_modal_position,0.75,0.5,421,0,0
+odis,Absent in 2025,25,750,nominal_modal_position,0.75,0.7,421,0,0
+odis,Absent in 2025,25,1000,actual_modal_position,0.5,0.3,421,9,2.13776722090261
+odis,Absent in 2025,25,1000,actual_modal_position,0.5,0.5,421,4,0.950118764845606
+odis,Absent in 2025,25,1000,actual_modal_position,0.5,0.7,421,3,0.712589073634204
+odis,Absent in 2025,25,1000,actual_modal_position,0.75,0.3,421,0,0
+odis,Absent in 2025,25,1000,actual_modal_position,0.75,0.5,421,0,0
+odis,Absent in 2025,25,1000,actual_modal_position,0.75,0.7,421,0,0
+odis,Absent in 2025,25,1000,nominal_modal_position,0.5,0.3,421,9,2.13776722090261
+odis,Absent in 2025,25,1000,nominal_modal_position,0.5,0.5,421,4,0.950118764845606
+odis,Absent in 2025,25,1000,nominal_modal_position,0.5,0.7,421,3,0.712589073634204
+odis,Absent in 2025,25,1000,nominal_modal_position,0.75,0.3,421,0,0
+odis,Absent in 2025,25,1000,nominal_modal_position,0.75,0.5,421,0,0
+odis,Absent in 2025,25,1000,nominal_modal_position,0.75,0.7,421,0,0
+odis,Absent in 2025,25,1250,actual_modal_position,0.5,0.3,421,8,1.90023752969121
+odis,Absent in 2025,25,1250,actual_modal_position,0.5,0.5,421,3,0.712589073634204
+odis,Absent in 2025,25,1250,actual_modal_position,0.5,0.7,421,3,0.712589073634204
+odis,Absent in 2025,25,1250,actual_modal_position,0.75,0.3,421,0,0
+odis,Absent in 2025,25,1250,actual_modal_position,0.75,0.5,421,0,0
+odis,Absent in 2025,25,1250,actual_modal_position,0.75,0.7,421,0,0
+odis,Absent in 2025,25,1250,nominal_modal_position,0.5,0.3,421,8,1.90023752969121
+odis,Absent in 2025,25,1250,nominal_modal_position,0.5,0.5,421,3,0.712589073634204
+odis,Absent in 2025,25,1250,nominal_modal_position,0.5,0.7,421,3,0.712589073634204
+odis,Absent in 2025,25,1250,nominal_modal_position,0.75,0.3,421,0,0
+odis,Absent in 2025,25,1250,nominal_modal_position,0.75,0.5,421,0,0
+odis,Absent in 2025,25,1250,nominal_modal_position,0.75,0.7,421,0,0
+t20is,All observed,15,375,actual_modal_position,0.5,0.3,473,35,7.39957716701903
+t20is,All observed,15,375,actual_modal_position,0.5,0.5,473,26,5.49682875264271
+t20is,All observed,15,375,actual_modal_position,0.5,0.7,473,16,3.38266384778013
+t20is,All observed,15,375,actual_modal_position,0.75,0.3,473,5,1.05708245243129
+t20is,All observed,15,375,actual_modal_position,0.75,0.5,473,2,0.422832980972516
+t20is,All observed,15,375,actual_modal_position,0.75,0.7,473,1,0.211416490486258
+t20is,All observed,15,375,nominal_modal_position,0.5,0.3,473,35,7.39957716701903
+t20is,All observed,15,375,nominal_modal_position,0.5,0.5,473,26,5.49682875264271
+t20is,All observed,15,375,nominal_modal_position,0.5,0.7,473,16,3.38266384778013
+t20is,All observed,15,375,nominal_modal_position,0.75,0.3,473,5,1.05708245243129
+t20is,All observed,15,375,nominal_modal_position,0.75,0.5,473,2,0.422832980972516
+t20is,All observed,15,375,nominal_modal_position,0.75,0.7,473,1,0.211416490486258
+t20is,All observed,15,500,actual_modal_position,0.5,0.3,449,40,8.9086859688196
+t20is,All observed,15,500,actual_modal_position,0.5,0.5,449,27,6.01336302895323
+t20is,All observed,15,500,actual_modal_position,0.5,0.7,449,18,4.00890868596882
+t20is,All observed,15,500,actual_modal_position,0.75,0.3,449,7,1.55902004454343
+t20is,All observed,15,500,actual_modal_position,0.75,0.5,449,2,0.44543429844098
+t20is,All observed,15,500,actual_modal_position,0.75,0.7,449,1,0.22271714922049
+t20is,All observed,15,500,nominal_modal_position,0.5,0.3,449,36,8.01781737193764
+t20is,All observed,15,500,nominal_modal_position,0.5,0.5,449,26,5.79064587973274
+t20is,All observed,15,500,nominal_modal_position,0.5,0.7,449,18,4.00890868596882
+t20is,All observed,15,500,nominal_modal_position,0.75,0.3,449,7,1.55902004454343
+t20is,All observed,15,500,nominal_modal_position,0.75,0.5,449,2,0.44543429844098
+t20is,All observed,15,500,nominal_modal_position,0.75,0.7,449,1,0.22271714922049
+t20is,All observed,15,625,actual_modal_position,0.5,0.3,449,38,8.46325167037862
+t20is,All observed,15,625,actual_modal_position,0.5,0.5,449,28,6.23608017817372
+t20is,All observed,15,625,actual_modal_position,0.5,0.7,449,17,3.78619153674833
+t20is,All observed,15,625,actual_modal_position,0.75,0.3,449,4,0.89086859688196
+t20is,All observed,15,625,actual_modal_position,0.75,0.5,449,2,0.44543429844098
+t20is,All observed,15,625,actual_modal_position,0.75,0.7,449,1,0.22271714922049
+t20is,All observed,15,625,nominal_modal_position,0.5,0.3,449,39,8.68596881959911
+t20is,All observed,15,625,nominal_modal_position,0.5,0.5,449,27,6.01336302895323
+t20is,All observed,15,625,nominal_modal_position,0.5,0.7,449,18,4.00890868596882
+t20is,All observed,15,625,nominal_modal_position,0.75,0.3,449,7,1.55902004454343
+t20is,All observed,15,625,nominal_modal_position,0.75,0.5,449,2,0.44543429844098
+t20is,All observed,15,625,nominal_modal_position,0.75,0.7,449,1,0.22271714922049
+t20is,All observed,20,375,actual_modal_position,0.5,0.3,371,29,7.8167115902965
+t20is,All observed,20,375,actual_modal_position,0.5,0.5,371,21,5.66037735849057
+t20is,All observed,20,375,actual_modal_position,0.5,0.7,371,14,3.77358490566038
+t20is,All observed,20,375,actual_modal_position,0.75,0.3,371,3,0.808625336927224
+t20is,All observed,20,375,actual_modal_position,0.75,0.5,371,2,0.539083557951483
+t20is,All observed,20,375,actual_modal_position,0.75,0.7,371,1,0.269541778975741
+t20is,All observed,20,375,nominal_modal_position,0.5,0.3,371,29,7.8167115902965
+t20is,All observed,20,375,nominal_modal_position,0.5,0.5,371,21,5.66037735849057
+t20is,All observed,20,375,nominal_modal_position,0.5,0.7,371,14,3.77358490566038
+t20is,All observed,20,375,nominal_modal_position,0.75,0.3,371,3,0.808625336927224
+t20is,All observed,20,375,nominal_modal_position,0.75,0.5,371,2,0.539083557951483
+t20is,All observed,20,375,nominal_modal_position,0.75,0.7,371,1,0.269541778975741
+t20is,All observed,20,500,actual_modal_position,0.5,0.3,354,31,8.75706214689266
+t20is,All observed,20,500,actual_modal_position,0.5,0.5,354,22,6.21468926553672
+t20is,All observed,20,500,actual_modal_position,0.5,0.7,354,15,4.23728813559322
+t20is,All observed,20,500,actual_modal_position,0.75,0.3,354,5,1.41242937853107
+t20is,All observed,20,500,actual_modal_position,0.75,0.5,354,2,0.564971751412429
+t20is,All observed,20,500,actual_modal_position,0.75,0.7,354,1,0.282485875706215
+t20is,All observed,20,500,nominal_modal_position,0.5,0.3,354,31,8.75706214689266
+t20is,All observed,20,500,nominal_modal_position,0.5,0.5,354,22,6.21468926553672
+t20is,All observed,20,500,nominal_modal_position,0.5,0.7,354,15,4.23728813559322
+t20is,All observed,20,500,nominal_modal_position,0.75,0.3,354,5,1.41242937853107
+t20is,All observed,20,500,nominal_modal_position,0.75,0.5,354,2,0.564971751412429
+t20is,All observed,20,500,nominal_modal_position,0.75,0.7,354,1,0.282485875706215
+t20is,All observed,20,625,actual_modal_position,0.5,0.3,354,34,9.6045197740113
+t20is,All observed,20,625,actual_modal_position,0.5,0.5,354,22,6.21468926553672
+t20is,All observed,20,625,actual_modal_position,0.5,0.7,354,14,3.95480225988701
+t20is,All observed,20,625,actual_modal_position,0.75,0.3,354,4,1.12994350282486
+t20is,All observed,20,625,actual_modal_position,0.75,0.5,354,2,0.564971751412429
+t20is,All observed,20,625,actual_modal_position,0.75,0.7,354,1,0.282485875706215
+t20is,All observed,20,625,nominal_modal_position,0.5,0.3,354,33,9.32203389830508
+t20is,All observed,20,625,nominal_modal_position,0.5,0.5,354,22,6.21468926553672
+t20is,All observed,20,625,nominal_modal_position,0.5,0.7,354,15,4.23728813559322
+t20is,All observed,20,625,nominal_modal_position,0.75,0.3,354,4,1.12994350282486
+t20is,All observed,20,625,nominal_modal_position,0.75,0.5,354,2,0.564971751412429
+t20is,All observed,20,625,nominal_modal_position,0.75,0.7,354,1,0.282485875706215
+t20is,All observed,25,375,actual_modal_position,0.5,0.3,295,26,8.8135593220339
+t20is,All observed,25,375,actual_modal_position,0.5,0.5,295,19,6.4406779661017
+t20is,All observed,25,375,actual_modal_position,0.5,0.7,295,11,3.72881355932203
+t20is,All observed,25,375,actual_modal_position,0.75,0.3,295,3,1.01694915254237
+t20is,All observed,25,375,actual_modal_position,0.75,0.5,295,2,0.677966101694915
+t20is,All observed,25,375,actual_modal_position,0.75,0.7,295,1,0.338983050847458
+t20is,All observed,25,375,nominal_modal_position,0.5,0.3,295,25,8.47457627118644
+t20is,All observed,25,375,nominal_modal_position,0.5,0.5,295,19,6.4406779661017
+t20is,All observed,25,375,nominal_modal_position,0.5,0.7,295,11,3.72881355932203
+t20is,All observed,25,375,nominal_modal_position,0.75,0.3,295,5,1.69491525423729
+t20is,All observed,25,375,nominal_modal_position,0.75,0.5,295,2,0.677966101694915
+t20is,All observed,25,375,nominal_modal_position,0.75,0.7,295,1,0.338983050847458
+t20is,All observed,25,500,actual_modal_position,0.5,0.3,284,27,9.50704225352113
+t20is,All observed,25,500,actual_modal_position,0.5,0.5,284,21,7.3943661971831
+t20is,All observed,25,500,actual_modal_position,0.5,0.7,284,14,4.92957746478873
+t20is,All observed,25,500,actual_modal_position,0.75,0.3,284,5,1.76056338028169
+t20is,All observed,25,500,actual_modal_position,0.75,0.5,284,2,0.704225352112676
+t20is,All observed,25,500,actual_modal_position,0.75,0.7,284,1,0.352112676056338
+t20is,All observed,25,500,nominal_modal_position,0.5,0.3,284,27,9.50704225352113
+t20is,All observed,25,500,nominal_modal_position,0.5,0.5,284,19,6.69014084507042
+t20is,All observed,25,500,nominal_modal_position,0.5,0.7,284,14,4.92957746478873
+t20is,All observed,25,500,nominal_modal_position,0.75,0.3,284,5,1.76056338028169
+t20is,All observed,25,500,nominal_modal_position,0.75,0.5,284,2,0.704225352112676
+t20is,All observed,25,500,nominal_modal_position,0.75,0.7,284,1,0.352112676056338
+t20is,All observed,25,625,actual_modal_position,0.5,0.3,284,29,10.2112676056338
+t20is,All observed,25,625,actual_modal_position,0.5,0.5,284,21,7.3943661971831
+t20is,All observed,25,625,actual_modal_position,0.5,0.7,284,14,4.92957746478873
+t20is,All observed,25,625,actual_modal_position,0.75,0.3,284,3,1.05633802816901
+t20is,All observed,25,625,actual_modal_position,0.75,0.5,284,2,0.704225352112676
+t20is,All observed,25,625,actual_modal_position,0.75,0.7,284,1,0.352112676056338
+t20is,All observed,25,625,nominal_modal_position,0.5,0.3,284,29,10.2112676056338
+t20is,All observed,25,625,nominal_modal_position,0.5,0.5,284,21,7.3943661971831
+t20is,All observed,25,625,nominal_modal_position,0.5,0.7,284,14,4.92957746478873
+t20is,All observed,25,625,nominal_modal_position,0.75,0.3,284,4,1.40845070422535
+t20is,All observed,25,625,nominal_modal_position,0.75,0.5,284,2,0.704225352112676
+t20is,All observed,25,625,nominal_modal_position,0.75,0.7,284,1,0.352112676056338
+t20is,Absent in 2025,15,375,actual_modal_position,0.5,0.3,174,16,9.19540229885057
+t20is,Absent in 2025,15,375,actual_modal_position,0.5,0.5,174,10,5.74712643678161
+t20is,Absent in 2025,15,375,actual_modal_position,0.5,0.7,174,7,4.02298850574713
+t20is,Absent in 2025,15,375,actual_modal_position,0.75,0.3,174,3,1.72413793103448
+t20is,Absent in 2025,15,375,actual_modal_position,0.75,0.5,174,0,0
+t20is,Absent in 2025,15,375,actual_modal_position,0.75,0.7,174,0,0
+t20is,Absent in 2025,15,375,nominal_modal_position,0.5,0.3,174,16,9.19540229885057
+t20is,Absent in 2025,15,375,nominal_modal_position,0.5,0.5,174,10,5.74712643678161
+t20is,Absent in 2025,15,375,nominal_modal_position,0.5,0.7,174,8,4.59770114942529
+t20is,Absent in 2025,15,375,nominal_modal_position,0.75,0.3,174,3,1.72413793103448
+t20is,Absent in 2025,15,375,nominal_modal_position,0.75,0.5,174,0,0
+t20is,Absent in 2025,15,375,nominal_modal_position,0.75,0.7,174,0,0
+t20is,Absent in 2025,15,500,actual_modal_position,0.5,0.3,165,15,9.09090909090909
+t20is,Absent in 2025,15,500,actual_modal_position,0.5,0.5,165,12,7.27272727272727
+t20is,Absent in 2025,15,500,actual_modal_position,0.5,0.7,165,8,4.84848484848485
+t20is,Absent in 2025,15,500,actual_modal_position,0.75,0.3,165,3,1.81818181818182
+t20is,Absent in 2025,15,500,actual_modal_position,0.75,0.5,165,0,0
+t20is,Absent in 2025,15,500,actual_modal_position,0.75,0.7,165,0,0
+t20is,Absent in 2025,15,500,nominal_modal_position,0.5,0.3,165,17,10.3030303030303
+t20is,Absent in 2025,15,500,nominal_modal_position,0.5,0.5,165,12,7.27272727272727
+t20is,Absent in 2025,15,500,nominal_modal_position,0.5,0.7,165,7,4.24242424242424
+t20is,Absent in 2025,15,500,nominal_modal_position,0.75,0.3,165,3,1.81818181818182
+t20is,Absent in 2025,15,500,nominal_modal_position,0.75,0.5,165,0,0
+t20is,Absent in 2025,15,500,nominal_modal_position,0.75,0.7,165,0,0
+t20is,Absent in 2025,15,625,actual_modal_position,0.5,0.3,165,15,9.09090909090909
+t20is,Absent in 2025,15,625,actual_modal_position,0.5,0.5,165,13,7.87878787878788
+t20is,Absent in 2025,15,625,actual_modal_position,0.5,0.7,165,6,3.63636363636364
+t20is,Absent in 2025,15,625,actual_modal_position,0.75,0.3,165,2,1.21212121212121
+t20is,Absent in 2025,15,625,actual_modal_position,0.75,0.5,165,0,0
+t20is,Absent in 2025,15,625,actual_modal_position,0.75,0.7,165,0,0
+t20is,Absent in 2025,15,625,nominal_modal_position,0.5,0.3,165,15,9.09090909090909
+t20is,Absent in 2025,15,625,nominal_modal_position,0.5,0.5,165,13,7.87878787878788
+t20is,Absent in 2025,15,625,nominal_modal_position,0.5,0.7,165,7,4.24242424242424
+t20is,Absent in 2025,15,625,nominal_modal_position,0.75,0.3,165,2,1.21212121212121
+t20is,Absent in 2025,15,625,nominal_modal_position,0.75,0.5,165,0,0
+t20is,Absent in 2025,15,625,nominal_modal_position,0.75,0.7,165,0,0
+t20is,Absent in 2025,20,375,actual_modal_position,0.5,0.3,128,13,10.15625
+t20is,Absent in 2025,20,375,actual_modal_position,0.5,0.5,128,8,6.25
+t20is,Absent in 2025,20,375,actual_modal_position,0.5,0.7,128,7,5.46875
+t20is,Absent in 2025,20,375,actual_modal_position,0.75,0.3,128,3,2.34375
+t20is,Absent in 2025,20,375,actual_modal_position,0.75,0.5,128,1,0.78125
+t20is,Absent in 2025,20,375,actual_modal_position,0.75,0.7,128,0,0
+t20is,Absent in 2025,20,375,nominal_modal_position,0.5,0.3,128,13,10.15625
+t20is,Absent in 2025,20,375,nominal_modal_position,0.5,0.5,128,8,6.25
+t20is,Absent in 2025,20,375,nominal_modal_position,0.5,0.7,128,7,5.46875
+t20is,Absent in 2025,20,375,nominal_modal_position,0.75,0.3,128,3,2.34375
+t20is,Absent in 2025,20,375,nominal_modal_position,0.75,0.5,128,0,0
+t20is,Absent in 2025,20,375,nominal_modal_position,0.75,0.7,128,0,0
+t20is,Absent in 2025,20,500,actual_modal_position,0.5,0.3,123,14,11.3821138211382
+t20is,Absent in 2025,20,500,actual_modal_position,0.5,0.5,123,9,7.31707317073171
+t20is,Absent in 2025,20,500,actual_modal_position,0.5,0.7,123,7,5.69105691056911
+t20is,Absent in 2025,20,500,actual_modal_position,0.75,0.3,123,3,2.4390243902439
+t20is,Absent in 2025,20,500,actual_modal_position,0.75,0.5,123,0,0
+t20is,Absent in 2025,20,500,actual_modal_position,0.75,0.7,123,0,0
+t20is,Absent in 2025,20,500,nominal_modal_position,0.5,0.3,123,13,10.5691056910569
+t20is,Absent in 2025,20,500,nominal_modal_position,0.5,0.5,123,9,7.31707317073171
+t20is,Absent in 2025,20,500,nominal_modal_position,0.5,0.7,123,7,5.69105691056911
+t20is,Absent in 2025,20,500,nominal_modal_position,0.75,0.3,123,3,2.4390243902439
+t20is,Absent in 2025,20,500,nominal_modal_position,0.75,0.5,123,0,0
+t20is,Absent in 2025,20,500,nominal_modal_position,0.75,0.7,123,0,0
+t20is,Absent in 2025,20,625,actual_modal_position,0.5,0.3,123,14,11.3821138211382
+t20is,Absent in 2025,20,625,actual_modal_position,0.5,0.5,123,10,8.13008130081301
+t20is,Absent in 2025,20,625,actual_modal_position,0.5,0.7,123,5,4.0650406504065
+t20is,Absent in 2025,20,625,actual_modal_position,0.75,0.3,123,2,1.6260162601626
+t20is,Absent in 2025,20,625,actual_modal_position,0.75,0.5,123,0,0
+t20is,Absent in 2025,20,625,actual_modal_position,0.75,0.7,123,0,0
+t20is,Absent in 2025,20,625,nominal_modal_position,0.5,0.3,123,14,11.3821138211382
+t20is,Absent in 2025,20,625,nominal_modal_position,0.5,0.5,123,9,7.31707317073171
+t20is,Absent in 2025,20,625,nominal_modal_position,0.5,0.7,123,5,4.0650406504065
+t20is,Absent in 2025,20,625,nominal_modal_position,0.75,0.3,123,2,1.6260162601626
+t20is,Absent in 2025,20,625,nominal_modal_position,0.75,0.5,123,0,0
+t20is,Absent in 2025,20,625,nominal_modal_position,0.75,0.7,123,0,0
+t20is,Absent in 2025,25,375,actual_modal_position,0.5,0.3,97,10,10.3092783505155
+t20is,Absent in 2025,25,375,actual_modal_position,0.5,0.5,97,7,7.21649484536083
+t20is,Absent in 2025,25,375,actual_modal_position,0.5,0.7,97,6,6.18556701030928
+t20is,Absent in 2025,25,375,actual_modal_position,0.75,0.3,97,3,3.09278350515464
+t20is,Absent in 2025,25,375,actual_modal_position,0.75,0.5,97,0,0
+t20is,Absent in 2025,25,375,actual_modal_position,0.75,0.7,97,0,0
+t20is,Absent in 2025,25,375,nominal_modal_position,0.5,0.3,97,10,10.3092783505155
+t20is,Absent in 2025,25,375,nominal_modal_position,0.5,0.5,97,7,7.21649484536083
+t20is,Absent in 2025,25,375,nominal_modal_position,0.5,0.7,97,5,5.15463917525773
+t20is,Absent in 2025,25,375,nominal_modal_position,0.75,0.3,97,3,3.09278350515464
+t20is,Absent in 2025,25,375,nominal_modal_position,0.75,0.5,97,0,0
+t20is,Absent in 2025,25,375,nominal_modal_position,0.75,0.7,97,0,0
+t20is,Absent in 2025,25,500,actual_modal_position,0.5,0.3,94,9,9.57446808510638
+t20is,Absent in 2025,25,500,actual_modal_position,0.5,0.5,94,7,7.4468085106383
+t20is,Absent in 2025,25,500,actual_modal_position,0.5,0.7,94,4,4.25531914893617
+t20is,Absent in 2025,25,500,actual_modal_position,0.75,0.3,94,3,3.19148936170213
+t20is,Absent in 2025,25,500,actual_modal_position,0.75,0.5,94,0,0
+t20is,Absent in 2025,25,500,actual_modal_position,0.75,0.7,94,0,0
+t20is,Absent in 2025,25,500,nominal_modal_position,0.5,0.3,94,10,10.6382978723404
+t20is,Absent in 2025,25,500,nominal_modal_position,0.5,0.5,94,7,7.4468085106383
+t20is,Absent in 2025,25,500,nominal_modal_position,0.5,0.7,94,4,4.25531914893617
+t20is,Absent in 2025,25,500,nominal_modal_position,0.75,0.3,94,3,3.19148936170213
+t20is,Absent in 2025,25,500,nominal_modal_position,0.75,0.5,94,0,0
+t20is,Absent in 2025,25,500,nominal_modal_position,0.75,0.7,94,0,0
+t20is,Absent in 2025,25,625,actual_modal_position,0.5,0.3,94,11,11.7021276595745
+t20is,Absent in 2025,25,625,actual_modal_position,0.5,0.5,94,8,8.51063829787234
+t20is,Absent in 2025,25,625,actual_modal_position,0.5,0.7,94,4,4.25531914893617
+t20is,Absent in 2025,25,625,actual_modal_position,0.75,0.3,94,2,2.12765957446809
+t20is,Absent in 2025,25,625,actual_modal_position,0.75,0.5,94,0,0
+t20is,Absent in 2025,25,625,actual_modal_position,0.75,0.7,94,0,0
+t20is,Absent in 2025,25,625,nominal_modal_position,0.5,0.3,94,11,11.7021276595745
+t20is,Absent in 2025,25,625,nominal_modal_position,0.5,0.5,94,8,8.51063829787234
+t20is,Absent in 2025,25,625,nominal_modal_position,0.5,0.7,94,4,4.25531914893617
+t20is,Absent in 2025,25,625,nominal_modal_position,0.75,0.3,94,2,2.12765957446809
+t20is,Absent in 2025,25,625,nominal_modal_position,0.75,0.5,94,0,0
+t20is,Absent in 2025,25,625,nominal_modal_position,0.75,0.7,94,0,0
+county,All observed,15,1500,actual_modal_position,0.5,0.3,1842,20,1.085776330076
+county,All observed,15,1500,actual_modal_position,0.5,0.5,1842,14,0.760043431053203
+county,All observed,15,1500,actual_modal_position,0.5,0.7,1842,10,0.542888165038002
+county,All observed,15,1500,actual_modal_position,0.75,0.3,1842,4,0.217155266015201
+county,All observed,15,1500,actual_modal_position,0.75,0.5,1842,3,0.162866449511401
+county,All observed,15,1500,actual_modal_position,0.75,0.7,1842,2,0.1085776330076
+county,All observed,15,1500,nominal_modal_position,0.5,0.3,1842,20,1.085776330076
+county,All observed,15,1500,nominal_modal_position,0.5,0.5,1842,15,0.814332247557003
+county,All observed,15,1500,nominal_modal_position,0.5,0.7,1842,10,0.542888165038002
+county,All observed,15,1500,nominal_modal_position,0.75,0.3,1842,4,0.217155266015201
+county,All observed,15,1500,nominal_modal_position,0.75,0.5,1842,3,0.162866449511401
+county,All observed,15,1500,nominal_modal_position,0.75,0.7,1842,2,0.1085776330076
+county,All observed,15,2000,actual_modal_position,0.5,0.3,1842,19,1.0314875135722
+county,All observed,15,2000,actual_modal_position,0.5,0.5,1842,14,0.760043431053203
+county,All observed,15,2000,actual_modal_position,0.5,0.7,1842,9,0.488599348534202
+county,All observed,15,2000,actual_modal_position,0.75,0.3,1842,4,0.217155266015201
+county,All observed,15,2000,actual_modal_position,0.75,0.5,1842,3,0.162866449511401
+county,All observed,15,2000,actual_modal_position,0.75,0.7,1842,2,0.1085776330076
+county,All observed,15,2000,nominal_modal_position,0.5,0.3,1842,19,1.0314875135722
+county,All observed,15,2000,nominal_modal_position,0.5,0.5,1842,14,0.760043431053203
+county,All observed,15,2000,nominal_modal_position,0.5,0.7,1842,9,0.488599348534202
+county,All observed,15,2000,nominal_modal_position,0.75,0.3,1842,4,0.217155266015201
+county,All observed,15,2000,nominal_modal_position,0.75,0.5,1842,3,0.162866449511401
+county,All observed,15,2000,nominal_modal_position,0.75,0.7,1842,2,0.1085776330076
+county,All observed,15,2500,actual_modal_position,0.5,0.3,1842,19,1.0314875135722
+county,All observed,15,2500,actual_modal_position,0.5,0.5,1842,14,0.760043431053203
+county,All observed,15,2500,actual_modal_position,0.5,0.7,1842,8,0.434310532030402
+county,All observed,15,2500,actual_modal_position,0.75,0.3,1842,3,0.162866449511401
+county,All observed,15,2500,actual_modal_position,0.75,0.5,1842,2,0.1085776330076
+county,All observed,15,2500,actual_modal_position,0.75,0.7,1842,2,0.1085776330076
+county,All observed,15,2500,nominal_modal_position,0.5,0.3,1842,19,1.0314875135722
+county,All observed,15,2500,nominal_modal_position,0.5,0.5,1842,13,0.705754614549403
+county,All observed,15,2500,nominal_modal_position,0.5,0.7,1842,8,0.434310532030402
+county,All observed,15,2500,nominal_modal_position,0.75,0.3,1842,3,0.162866449511401
+county,All observed,15,2500,nominal_modal_position,0.75,0.5,1842,2,0.1085776330076
+county,All observed,15,2500,nominal_modal_position,0.75,0.7,1842,2,0.1085776330076
+county,All observed,20,1500,actual_modal_position,0.5,0.3,1734,18,1.03806228373702
+county,All observed,20,1500,actual_modal_position,0.5,0.5,1734,10,0.576701268742791
+county,All observed,20,1500,actual_modal_position,0.5,0.7,1734,8,0.461361014994233
+county,All observed,20,1500,actual_modal_position,0.75,0.3,1734,3,0.173010380622837
+county,All observed,20,1500,actual_modal_position,0.75,0.5,1734,3,0.173010380622837
+county,All observed,20,1500,actual_modal_position,0.75,0.7,1734,2,0.115340253748558
+county,All observed,20,1500,nominal_modal_position,0.5,0.3,1734,18,1.03806228373702
+county,All observed,20,1500,nominal_modal_position,0.5,0.5,1734,11,0.63437139561707
+county,All observed,20,1500,nominal_modal_position,0.5,0.7,1734,8,0.461361014994233
+county,All observed,20,1500,nominal_modal_position,0.75,0.3,1734,3,0.173010380622837
+county,All observed,20,1500,nominal_modal_position,0.75,0.5,1734,2,0.115340253748558
+county,All observed,20,1500,nominal_modal_position,0.75,0.7,1734,2,0.115340253748558
+county,All observed,20,2000,actual_modal_position,0.5,0.3,1734,17,0.980392156862745
+county,All observed,20,2000,actual_modal_position,0.5,0.5,1734,10,0.576701268742791
+county,All observed,20,2000,actual_modal_position,0.5,0.7,1734,8,0.461361014994233
+county,All observed,20,2000,actual_modal_position,0.75,0.3,1734,3,0.173010380622837
+county,All observed,20,2000,actual_modal_position,0.75,0.5,1734,2,0.115340253748558
+county,All observed,20,2000,actual_modal_position,0.75,0.7,1734,2,0.115340253748558
+county,All observed,20,2000,nominal_modal_position,0.5,0.3,1734,17,0.980392156862745
+county,All observed,20,2000,nominal_modal_position,0.5,0.5,1734,10,0.576701268742791
+county,All observed,20,2000,nominal_modal_position,0.5,0.7,1734,8,0.461361014994233
+county,All observed,20,2000,nominal_modal_position,0.75,0.3,1734,3,0.173010380622837
+county,All observed,20,2000,nominal_modal_position,0.75,0.5,1734,2,0.115340253748558
+county,All observed,20,2000,nominal_modal_position,0.75,0.7,1734,2,0.115340253748558
+county,All observed,20,2500,actual_modal_position,0.5,0.3,1734,17,0.980392156862745
+county,All observed,20,2500,actual_modal_position,0.5,0.5,1734,10,0.576701268742791
+county,All observed,20,2500,actual_modal_position,0.5,0.7,1734,8,0.461361014994233
+county,All observed,20,2500,actual_modal_position,0.75,0.3,1734,3,0.173010380622837
+county,All observed,20,2500,actual_modal_position,0.75,0.5,1734,2,0.115340253748558
+county,All observed,20,2500,actual_modal_position,0.75,0.7,1734,2,0.115340253748558
+county,All observed,20,2500,nominal_modal_position,0.5,0.3,1734,17,0.980392156862745
+county,All observed,20,2500,nominal_modal_position,0.5,0.5,1734,10,0.576701268742791
+county,All observed,20,2500,nominal_modal_position,0.5,0.7,1734,8,0.461361014994233
+county,All observed,20,2500,nominal_modal_position,0.75,0.3,1734,3,0.173010380622837
+county,All observed,20,2500,nominal_modal_position,0.75,0.5,1734,2,0.115340253748558
+county,All observed,20,2500,nominal_modal_position,0.75,0.7,1734,2,0.115340253748558
+county,All observed,25,1500,actual_modal_position,0.5,0.3,1638,16,0.976800976800977
+county,All observed,25,1500,actual_modal_position,0.5,0.5,1638,10,0.610500610500611
+county,All observed,25,1500,actual_modal_position,0.5,0.7,1638,8,0.488400488400488
+county,All observed,25,1500,actual_modal_position,0.75,0.3,1638,3,0.183150183150183
+county,All observed,25,1500,actual_modal_position,0.75,0.5,1638,2,0.122100122100122
+county,All observed,25,1500,actual_modal_position,0.75,0.7,1638,2,0.122100122100122
+county,All observed,25,1500,nominal_modal_position,0.5,0.3,1638,16,0.976800976800977
+county,All observed,25,1500,nominal_modal_position,0.5,0.5,1638,11,0.671550671550672
+county,All observed,25,1500,nominal_modal_position,0.5,0.7,1638,8,0.488400488400488
+county,All observed,25,1500,nominal_modal_position,0.75,0.3,1638,3,0.183150183150183
+county,All observed,25,1500,nominal_modal_position,0.75,0.5,1638,2,0.122100122100122
+county,All observed,25,1500,nominal_modal_position,0.75,0.7,1638,2,0.122100122100122
+county,All observed,25,2000,actual_modal_position,0.5,0.3,1638,15,0.915750915750916
+county,All observed,25,2000,actual_modal_position,0.5,0.5,1638,10,0.610500610500611
+county,All observed,25,2000,actual_modal_position,0.5,0.7,1638,8,0.488400488400488
+county,All observed,25,2000,actual_modal_position,0.75,0.3,1638,3,0.183150183150183
+county,All observed,25,2000,actual_modal_position,0.75,0.5,1638,2,0.122100122100122
+county,All observed,25,2000,actual_modal_position,0.75,0.7,1638,2,0.122100122100122
+county,All observed,25,2000,nominal_modal_position,0.5,0.3,1638,15,0.915750915750916
+county,All observed,25,2000,nominal_modal_position,0.5,0.5,1638,10,0.610500610500611
+county,All observed,25,2000,nominal_modal_position,0.5,0.7,1638,8,0.488400488400488
+county,All observed,25,2000,nominal_modal_position,0.75,0.3,1638,3,0.183150183150183
+county,All observed,25,2000,nominal_modal_position,0.75,0.5,1638,2,0.122100122100122
+county,All observed,25,2000,nominal_modal_position,0.75,0.7,1638,2,0.122100122100122
+county,All observed,25,2500,actual_modal_position,0.5,0.3,1638,14,0.854700854700855
+county,All observed,25,2500,actual_modal_position,0.5,0.5,1638,10,0.610500610500611
+county,All observed,25,2500,actual_modal_position,0.5,0.7,1638,6,0.366300366300366
+county,All observed,25,2500,actual_modal_position,0.75,0.3,1638,2,0.122100122100122
+county,All observed,25,2500,actual_modal_position,0.75,0.5,1638,2,0.122100122100122
+county,All observed,25,2500,actual_modal_position,0.75,0.7,1638,2,0.122100122100122
+county,All observed,25,2500,nominal_modal_position,0.5,0.3,1638,15,0.915750915750916
+county,All observed,25,2500,nominal_modal_position,0.5,0.5,1638,10,0.610500610500611
+county,All observed,25,2500,nominal_modal_position,0.5,0.7,1638,7,0.427350427350427
+county,All observed,25,2500,nominal_modal_position,0.75,0.3,1638,2,0.122100122100122
+county,All observed,25,2500,nominal_modal_position,0.75,0.5,1638,2,0.122100122100122
+county,All observed,25,2500,nominal_modal_position,0.75,0.7,1638,2,0.122100122100122
+county,Absent in 2025,15,1500,actual_modal_position,0.5,0.3,1647,20,1.21432908318154
+county,Absent in 2025,15,1500,actual_modal_position,0.5,0.5,1647,15,0.910746812386157
+county,Absent in 2025,15,1500,actual_modal_position,0.5,0.7,1647,10,0.607164541590771
+county,Absent in 2025,15,1500,actual_modal_position,0.75,0.3,1647,4,0.242865816636308
+county,Absent in 2025,15,1500,actual_modal_position,0.75,0.5,1647,3,0.182149362477231
+county,Absent in 2025,15,1500,actual_modal_position,0.75,0.7,1647,3,0.182149362477231
+county,Absent in 2025,15,1500,nominal_modal_position,0.5,0.3,1647,19,1.15361262902247
+county,Absent in 2025,15,1500,nominal_modal_position,0.5,0.5,1647,16,0.971463266545234
+county,Absent in 2025,15,1500,nominal_modal_position,0.5,0.7,1647,9,0.546448087431694
+county,Absent in 2025,15,1500,nominal_modal_position,0.75,0.3,1647,4,0.242865816636308
+county,Absent in 2025,15,1500,nominal_modal_position,0.75,0.5,1647,3,0.182149362477231
+county,Absent in 2025,15,1500,nominal_modal_position,0.75,0.7,1647,3,0.182149362477231
+county,Absent in 2025,15,2000,actual_modal_position,0.5,0.3,1647,18,1.09289617486339
+county,Absent in 2025,15,2000,actual_modal_position,0.5,0.5,1647,13,0.789313904068002
+county,Absent in 2025,15,2000,actual_modal_position,0.5,0.7,1647,8,0.485731633272617
+county,Absent in 2025,15,2000,actual_modal_position,0.75,0.3,1647,4,0.242865816636308
+county,Absent in 2025,15,2000,actual_modal_position,0.75,0.5,1647,3,0.182149362477231
+county,Absent in 2025,15,2000,actual_modal_position,0.75,0.7,1647,2,0.121432908318154
+county,Absent in 2025,15,2000,nominal_modal_position,0.5,0.3,1647,19,1.15361262902247
+county,Absent in 2025,15,2000,nominal_modal_position,0.5,0.5,1647,13,0.789313904068002
+county,Absent in 2025,15,2000,nominal_modal_position,0.5,0.7,1647,9,0.546448087431694
+county,Absent in 2025,15,2000,nominal_modal_position,0.75,0.3,1647,4,0.242865816636308
+county,Absent in 2025,15,2000,nominal_modal_position,0.75,0.5,1647,3,0.182149362477231
+county,Absent in 2025,15,2000,nominal_modal_position,0.75,0.7,1647,2,0.121432908318154
+county,Absent in 2025,15,2500,actual_modal_position,0.5,0.3,1647,18,1.09289617486339
+county,Absent in 2025,15,2500,actual_modal_position,0.5,0.5,1647,13,0.789313904068002
+county,Absent in 2025,15,2500,actual_modal_position,0.5,0.7,1647,8,0.485731633272617
+county,Absent in 2025,15,2500,actual_modal_position,0.75,0.3,1647,4,0.242865816636308
+county,Absent in 2025,15,2500,actual_modal_position,0.75,0.5,1647,3,0.182149362477231
+county,Absent in 2025,15,2500,actual_modal_position,0.75,0.7,1647,2,0.121432908318154
+county,Absent in 2025,15,2500,nominal_modal_position,0.5,0.3,1647,18,1.09289617486339
+county,Absent in 2025,15,2500,nominal_modal_position,0.5,0.5,1647,13,0.789313904068002
+county,Absent in 2025,15,2500,nominal_modal_position,0.5,0.7,1647,8,0.485731633272617
+county,Absent in 2025,15,2500,nominal_modal_position,0.75,0.3,1647,4,0.242865816636308
+county,Absent in 2025,15,2500,nominal_modal_position,0.75,0.5,1647,3,0.182149362477231
+county,Absent in 2025,15,2500,nominal_modal_position,0.75,0.7,1647,2,0.121432908318154
+county,Absent in 2025,20,1500,actual_modal_position,0.5,0.3,1550,17,1.09677419354839
+county,Absent in 2025,20,1500,actual_modal_position,0.5,0.5,1550,13,0.838709677419355
+county,Absent in 2025,20,1500,actual_modal_position,0.5,0.7,1550,9,0.580645161290323
+county,Absent in 2025,20,1500,actual_modal_position,0.75,0.3,1550,4,0.258064516129032
+county,Absent in 2025,20,1500,actual_modal_position,0.75,0.5,1550,3,0.193548387096774
+county,Absent in 2025,20,1500,actual_modal_position,0.75,0.7,1550,2,0.129032258064516
+county,Absent in 2025,20,1500,nominal_modal_position,0.5,0.3,1550,17,1.09677419354839
+county,Absent in 2025,20,1500,nominal_modal_position,0.5,0.5,1550,14,0.903225806451613
+county,Absent in 2025,20,1500,nominal_modal_position,0.5,0.7,1550,9,0.580645161290323
+county,Absent in 2025,20,1500,nominal_modal_position,0.75,0.3,1550,4,0.258064516129032
+county,Absent in 2025,20,1500,nominal_modal_position,0.75,0.5,1550,3,0.193548387096774
+county,Absent in 2025,20,1500,nominal_modal_position,0.75,0.7,1550,2,0.129032258064516
+county,Absent in 2025,20,2000,actual_modal_position,0.5,0.3,1550,16,1.03225806451613
+county,Absent in 2025,20,2000,actual_modal_position,0.5,0.5,1550,12,0.774193548387097
+county,Absent in 2025,20,2000,actual_modal_position,0.5,0.7,1550,8,0.516129032258065
+county,Absent in 2025,20,2000,actual_modal_position,0.75,0.3,1550,4,0.258064516129032
+county,Absent in 2025,20,2000,actual_modal_position,0.75,0.5,1550,3,0.193548387096774
+county,Absent in 2025,20,2000,actual_modal_position,0.75,0.7,1550,2,0.129032258064516
+county,Absent in 2025,20,2000,nominal_modal_position,0.5,0.3,1550,17,1.09677419354839
+county,Absent in 2025,20,2000,nominal_modal_position,0.5,0.5,1550,12,0.774193548387097
+county,Absent in 2025,20,2000,nominal_modal_position,0.5,0.7,1550,8,0.516129032258065
+county,Absent in 2025,20,2000,nominal_modal_position,0.75,0.3,1550,4,0.258064516129032
+county,Absent in 2025,20,2000,nominal_modal_position,0.75,0.5,1550,3,0.193548387096774
+county,Absent in 2025,20,2000,nominal_modal_position,0.75,0.7,1550,2,0.129032258064516
+county,Absent in 2025,20,2500,actual_modal_position,0.5,0.3,1550,16,1.03225806451613
+county,Absent in 2025,20,2500,actual_modal_position,0.5,0.5,1550,12,0.774193548387097
+county,Absent in 2025,20,2500,actual_modal_position,0.5,0.7,1550,8,0.516129032258065
+county,Absent in 2025,20,2500,actual_modal_position,0.75,0.3,1550,3,0.193548387096774
+county,Absent in 2025,20,2500,actual_modal_position,0.75,0.5,1550,2,0.129032258064516
+county,Absent in 2025,20,2500,actual_modal_position,0.75,0.7,1550,2,0.129032258064516
+county,Absent in 2025,20,2500,nominal_modal_position,0.5,0.3,1550,16,1.03225806451613
+county,Absent in 2025,20,2500,nominal_modal_position,0.5,0.5,1550,12,0.774193548387097
+county,Absent in 2025,20,2500,nominal_modal_position,0.5,0.7,1550,8,0.516129032258065
+county,Absent in 2025,20,2500,nominal_modal_position,0.75,0.3,1550,3,0.193548387096774
+county,Absent in 2025,20,2500,nominal_modal_position,0.75,0.5,1550,2,0.129032258064516
+county,Absent in 2025,20,2500,nominal_modal_position,0.75,0.7,1550,2,0.129032258064516
+county,Absent in 2025,25,1500,actual_modal_position,0.5,0.3,1465,16,1.09215017064846
+county,Absent in 2025,25,1500,actual_modal_position,0.5,0.5,1465,10,0.68259385665529
+county,Absent in 2025,25,1500,actual_modal_position,0.5,0.7,1465,8,0.546075085324232
+county,Absent in 2025,25,1500,actual_modal_position,0.75,0.3,1465,3,0.204778156996587
+county,Absent in 2025,25,1500,actual_modal_position,0.75,0.5,1465,3,0.204778156996587
+county,Absent in 2025,25,1500,actual_modal_position,0.75,0.7,1465,2,0.136518771331058
+county,Absent in 2025,25,1500,nominal_modal_position,0.5,0.3,1465,16,1.09215017064846
+county,Absent in 2025,25,1500,nominal_modal_position,0.5,0.5,1465,10,0.68259385665529
+county,Absent in 2025,25,1500,nominal_modal_position,0.5,0.7,1465,8,0.546075085324232
+county,Absent in 2025,25,1500,nominal_modal_position,0.75,0.3,1465,3,0.204778156996587
+county,Absent in 2025,25,1500,nominal_modal_position,0.75,0.5,1465,3,0.204778156996587
+county,Absent in 2025,25,1500,nominal_modal_position,0.75,0.7,1465,2,0.136518771331058
+county,Absent in 2025,25,2000,actual_modal_position,0.5,0.3,1465,15,1.02389078498294
+county,Absent in 2025,25,2000,actual_modal_position,0.5,0.5,1465,9,0.614334470989761
+county,Absent in 2025,25,2000,actual_modal_position,0.5,0.7,1465,8,0.546075085324232
+county,Absent in 2025,25,2000,actual_modal_position,0.75,0.3,1465,3,0.204778156996587
+county,Absent in 2025,25,2000,actual_modal_position,0.75,0.5,1465,2,0.136518771331058
+county,Absent in 2025,25,2000,actual_modal_position,0.75,0.7,1465,2,0.136518771331058
+county,Absent in 2025,25,2000,nominal_modal_position,0.5,0.3,1465,15,1.02389078498294
+county,Absent in 2025,25,2000,nominal_modal_position,0.5,0.5,1465,9,0.614334470989761
+county,Absent in 2025,25,2000,nominal_modal_position,0.5,0.7,1465,8,0.546075085324232
+county,Absent in 2025,25,2000,nominal_modal_position,0.75,0.3,1465,3,0.204778156996587
+county,Absent in 2025,25,2000,nominal_modal_position,0.75,0.5,1465,2,0.136518771331058
+county,Absent in 2025,25,2000,nominal_modal_position,0.75,0.7,1465,2,0.136518771331058
+county,Absent in 2025,25,2500,actual_modal_position,0.5,0.3,1465,15,1.02389078498294
+county,Absent in 2025,25,2500,actual_modal_position,0.5,0.5,1465,9,0.614334470989761
+county,Absent in 2025,25,2500,actual_modal_position,0.5,0.7,1465,8,0.546075085324232
+county,Absent in 2025,25,2500,actual_modal_position,0.75,0.3,1465,3,0.204778156996587
+county,Absent in 2025,25,2500,actual_modal_position,0.75,0.5,1465,2,0.136518771331058
+county,Absent in 2025,25,2500,actual_modal_position,0.75,0.7,1465,2,0.136518771331058
+county,Absent in 2025,25,2500,nominal_modal_position,0.5,0.3,1465,15,1.02389078498294
+county,Absent in 2025,25,2500,nominal_modal_position,0.5,0.5,1465,9,0.614334470989761
+county,Absent in 2025,25,2500,nominal_modal_position,0.5,0.7,1465,8,0.546075085324232
+county,Absent in 2025,25,2500,nominal_modal_position,0.75,0.3,1465,3,0.204778156996587
+county,Absent in 2025,25,2500,nominal_modal_position,0.75,0.5,1465,2,0.136518771331058
+county,Absent in 2025,25,2500,nominal_modal_position,0.75,0.7,1465,2,0.136518771331058
+sheffield,All observed,15,1500,actual_modal_position,0.5,0.3,722,4,0.554016620498615
+sheffield,All observed,15,1500,actual_modal_position,0.5,0.5,722,3,0.415512465373961
+sheffield,All observed,15,1500,actual_modal_position,0.5,0.7,722,3,0.415512465373961
+sheffield,All observed,15,1500,actual_modal_position,0.75,0.3,722,2,0.277008310249308
+sheffield,All observed,15,1500,actual_modal_position,0.75,0.5,722,2,0.277008310249308
+sheffield,All observed,15,1500,actual_modal_position,0.75,0.7,722,1,0.138504155124654
+sheffield,All observed,15,1500,nominal_modal_position,0.5,0.3,722,4,0.554016620498615
+sheffield,All observed,15,1500,nominal_modal_position,0.5,0.5,722,3,0.415512465373961
+sheffield,All observed,15,1500,nominal_modal_position,0.5,0.7,722,3,0.415512465373961
+sheffield,All observed,15,1500,nominal_modal_position,0.75,0.3,722,2,0.277008310249308
+sheffield,All observed,15,1500,nominal_modal_position,0.75,0.5,722,2,0.277008310249308
+sheffield,All observed,15,1500,nominal_modal_position,0.75,0.7,722,1,0.138504155124654
+sheffield,All observed,15,2000,actual_modal_position,0.5,0.3,722,4,0.554016620498615
+sheffield,All observed,15,2000,actual_modal_position,0.5,0.5,722,4,0.554016620498615
+sheffield,All observed,15,2000,actual_modal_position,0.5,0.7,722,3,0.415512465373961
+sheffield,All observed,15,2000,actual_modal_position,0.75,0.3,722,2,0.277008310249308
+sheffield,All observed,15,2000,actual_modal_position,0.75,0.5,722,2,0.277008310249308
+sheffield,All observed,15,2000,actual_modal_position,0.75,0.7,722,1,0.138504155124654
+sheffield,All observed,15,2000,nominal_modal_position,0.5,0.3,722,4,0.554016620498615
+sheffield,All observed,15,2000,nominal_modal_position,0.5,0.5,722,3,0.415512465373961
+sheffield,All observed,15,2000,nominal_modal_position,0.5,0.7,722,3,0.415512465373961
+sheffield,All observed,15,2000,nominal_modal_position,0.75,0.3,722,2,0.277008310249308
+sheffield,All observed,15,2000,nominal_modal_position,0.75,0.5,722,2,0.277008310249308
+sheffield,All observed,15,2000,nominal_modal_position,0.75,0.7,722,1,0.138504155124654
+sheffield,All observed,15,2500,actual_modal_position,0.5,0.3,722,4,0.554016620498615
+sheffield,All observed,15,2500,actual_modal_position,0.5,0.5,722,4,0.554016620498615
+sheffield,All observed,15,2500,actual_modal_position,0.5,0.7,722,3,0.415512465373961
+sheffield,All observed,15,2500,actual_modal_position,0.75,0.3,722,2,0.277008310249308
+sheffield,All observed,15,2500,actual_modal_position,0.75,0.5,722,2,0.277008310249308
+sheffield,All observed,15,2500,actual_modal_position,0.75,0.7,722,1,0.138504155124654
+sheffield,All observed,15,2500,nominal_modal_position,0.5,0.3,722,4,0.554016620498615
+sheffield,All observed,15,2500,nominal_modal_position,0.5,0.5,722,4,0.554016620498615
+sheffield,All observed,15,2500,nominal_modal_position,0.5,0.7,722,3,0.415512465373961
+sheffield,All observed,15,2500,nominal_modal_position,0.75,0.3,722,2,0.277008310249308
+sheffield,All observed,15,2500,nominal_modal_position,0.75,0.5,722,2,0.277008310249308
+sheffield,All observed,15,2500,nominal_modal_position,0.75,0.7,722,1,0.138504155124654
+sheffield,All observed,20,1500,actual_modal_position,0.5,0.3,639,4,0.625978090766823
+sheffield,All observed,20,1500,actual_modal_position,0.5,0.5,639,3,0.469483568075117
+sheffield,All observed,20,1500,actual_modal_position,0.5,0.7,639,3,0.469483568075117
+sheffield,All observed,20,1500,actual_modal_position,0.75,0.3,639,2,0.312989045383412
+sheffield,All observed,20,1500,actual_modal_position,0.75,0.5,639,1,0.156494522691706
+sheffield,All observed,20,1500,actual_modal_position,0.75,0.7,639,1,0.156494522691706
+sheffield,All observed,20,1500,nominal_modal_position,0.5,0.3,639,4,0.625978090766823
+sheffield,All observed,20,1500,nominal_modal_position,0.5,0.5,639,3,0.469483568075117
+sheffield,All observed,20,1500,nominal_modal_position,0.5,0.7,639,3,0.469483568075117
+sheffield,All observed,20,1500,nominal_modal_position,0.75,0.3,639,2,0.312989045383412
+sheffield,All observed,20,1500,nominal_modal_position,0.75,0.5,639,1,0.156494522691706
+sheffield,All observed,20,1500,nominal_modal_position,0.75,0.7,639,1,0.156494522691706
+sheffield,All observed,20,2000,actual_modal_position,0.5,0.3,639,4,0.625978090766823
+sheffield,All observed,20,2000,actual_modal_position,0.5,0.5,639,3,0.469483568075117
+sheffield,All observed,20,2000,actual_modal_position,0.5,0.7,639,3,0.469483568075117
+sheffield,All observed,20,2000,actual_modal_position,0.75,0.3,639,2,0.312989045383412
+sheffield,All observed,20,2000,actual_modal_position,0.75,0.5,639,1,0.156494522691706
+sheffield,All observed,20,2000,actual_modal_position,0.75,0.7,639,1,0.156494522691706
+sheffield,All observed,20,2000,nominal_modal_position,0.5,0.3,639,4,0.625978090766823
+sheffield,All observed,20,2000,nominal_modal_position,0.5,0.5,639,3,0.469483568075117
+sheffield,All observed,20,2000,nominal_modal_position,0.5,0.7,639,3,0.469483568075117
+sheffield,All observed,20,2000,nominal_modal_position,0.75,0.3,639,2,0.312989045383412
+sheffield,All observed,20,2000,nominal_modal_position,0.75,0.5,639,1,0.156494522691706
+sheffield,All observed,20,2000,nominal_modal_position,0.75,0.7,639,1,0.156494522691706
+sheffield,All observed,20,2500,actual_modal_position,0.5,0.3,639,4,0.625978090766823
+sheffield,All observed,20,2500,actual_modal_position,0.5,0.5,639,3,0.469483568075117
+sheffield,All observed,20,2500,actual_modal_position,0.5,0.7,639,3,0.469483568075117
+sheffield,All observed,20,2500,actual_modal_position,0.75,0.3,639,2,0.312989045383412
+sheffield,All observed,20,2500,actual_modal_position,0.75,0.5,639,1,0.156494522691706
+sheffield,All observed,20,2500,actual_modal_position,0.75,0.7,639,1,0.156494522691706
+sheffield,All observed,20,2500,nominal_modal_position,0.5,0.3,639,4,0.625978090766823
+sheffield,All observed,20,2500,nominal_modal_position,0.5,0.5,639,3,0.469483568075117
+sheffield,All observed,20,2500,nominal_modal_position,0.5,0.7,639,3,0.469483568075117
+sheffield,All observed,20,2500,nominal_modal_position,0.75,0.3,639,2,0.312989045383412
+sheffield,All observed,20,2500,nominal_modal_position,0.75,0.5,639,1,0.156494522691706
+sheffield,All observed,20,2500,nominal_modal_position,0.75,0.7,639,1,0.156494522691706
+sheffield,All observed,25,1500,actual_modal_position,0.5,0.3,578,3,0.519031141868512
+sheffield,All observed,25,1500,actual_modal_position,0.5,0.5,578,3,0.519031141868512
+sheffield,All observed,25,1500,actual_modal_position,0.5,0.7,578,3,0.519031141868512
+sheffield,All observed,25,1500,actual_modal_position,0.75,0.3,578,2,0.346020761245675
+sheffield,All observed,25,1500,actual_modal_position,0.75,0.5,578,1,0.173010380622837
+sheffield,All observed,25,1500,actual_modal_position,0.75,0.7,578,1,0.173010380622837
+sheffield,All observed,25,1500,nominal_modal_position,0.5,0.3,578,3,0.519031141868512
+sheffield,All observed,25,1500,nominal_modal_position,0.5,0.5,578,3,0.519031141868512
+sheffield,All observed,25,1500,nominal_modal_position,0.5,0.7,578,3,0.519031141868512
+sheffield,All observed,25,1500,nominal_modal_position,0.75,0.3,578,2,0.346020761245675
+sheffield,All observed,25,1500,nominal_modal_position,0.75,0.5,578,1,0.173010380622837
+sheffield,All observed,25,1500,nominal_modal_position,0.75,0.7,578,1,0.173010380622837
+sheffield,All observed,25,2000,actual_modal_position,0.5,0.3,578,3,0.519031141868512
+sheffield,All observed,25,2000,actual_modal_position,0.5,0.5,578,3,0.519031141868512
+sheffield,All observed,25,2000,actual_modal_position,0.5,0.7,578,3,0.519031141868512
+sheffield,All observed,25,2000,actual_modal_position,0.75,0.3,578,2,0.346020761245675
+sheffield,All observed,25,2000,actual_modal_position,0.75,0.5,578,1,0.173010380622837
+sheffield,All observed,25,2000,actual_modal_position,0.75,0.7,578,1,0.173010380622837
+sheffield,All observed,25,2000,nominal_modal_position,0.5,0.3,578,3,0.519031141868512
+sheffield,All observed,25,2000,nominal_modal_position,0.5,0.5,578,3,0.519031141868512
+sheffield,All observed,25,2000,nominal_modal_position,0.5,0.7,578,3,0.519031141868512
+sheffield,All observed,25,2000,nominal_modal_position,0.75,0.3,578,2,0.346020761245675
+sheffield,All observed,25,2000,nominal_modal_position,0.75,0.5,578,1,0.173010380622837
+sheffield,All observed,25,2000,nominal_modal_position,0.75,0.7,578,1,0.173010380622837
+sheffield,All observed,25,2500,actual_modal_position,0.5,0.3,578,3,0.519031141868512
+sheffield,All observed,25,2500,actual_modal_position,0.5,0.5,578,3,0.519031141868512
+sheffield,All observed,25,2500,actual_modal_position,0.5,0.7,578,3,0.519031141868512
+sheffield,All observed,25,2500,actual_modal_position,0.75,0.3,578,2,0.346020761245675
+sheffield,All observed,25,2500,actual_modal_position,0.75,0.5,578,1,0.173010380622837
+sheffield,All observed,25,2500,actual_modal_position,0.75,0.7,578,1,0.173010380622837
+sheffield,All observed,25,2500,nominal_modal_position,0.5,0.3,578,3,0.519031141868512
+sheffield,All observed,25,2500,nominal_modal_position,0.5,0.5,578,3,0.519031141868512
+sheffield,All observed,25,2500,nominal_modal_position,0.5,0.7,578,3,0.519031141868512
+sheffield,All observed,25,2500,nominal_modal_position,0.75,0.3,578,2,0.346020761245675
+sheffield,All observed,25,2500,nominal_modal_position,0.75,0.5,578,1,0.173010380622837
+sheffield,All observed,25,2500,nominal_modal_position,0.75,0.7,578,1,0.173010380622837
+sheffield,Absent in 2025,15,1500,actual_modal_position,0.5,0.3,660,4,0.606060606060606
+sheffield,Absent in 2025,15,1500,actual_modal_position,0.5,0.5,660,4,0.606060606060606
+sheffield,Absent in 2025,15,1500,actual_modal_position,0.5,0.7,660,3,0.454545454545455
+sheffield,Absent in 2025,15,1500,actual_modal_position,0.75,0.3,660,2,0.303030303030303
+sheffield,Absent in 2025,15,1500,actual_modal_position,0.75,0.5,660,2,0.303030303030303
+sheffield,Absent in 2025,15,1500,actual_modal_position,0.75,0.7,660,1,0.151515151515152
+sheffield,Absent in 2025,15,1500,nominal_modal_position,0.5,0.3,660,4,0.606060606060606
+sheffield,Absent in 2025,15,1500,nominal_modal_position,0.5,0.5,660,4,0.606060606060606
+sheffield,Absent in 2025,15,1500,nominal_modal_position,0.5,0.7,660,3,0.454545454545455
+sheffield,Absent in 2025,15,1500,nominal_modal_position,0.75,0.3,660,2,0.303030303030303
+sheffield,Absent in 2025,15,1500,nominal_modal_position,0.75,0.5,660,2,0.303030303030303
+sheffield,Absent in 2025,15,1500,nominal_modal_position,0.75,0.7,660,1,0.151515151515152
+sheffield,Absent in 2025,15,2000,actual_modal_position,0.5,0.3,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2000,actual_modal_position,0.5,0.5,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2000,actual_modal_position,0.5,0.7,660,3,0.454545454545455
+sheffield,Absent in 2025,15,2000,actual_modal_position,0.75,0.3,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2000,actual_modal_position,0.75,0.5,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2000,actual_modal_position,0.75,0.7,660,1,0.151515151515152
+sheffield,Absent in 2025,15,2000,nominal_modal_position,0.5,0.3,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2000,nominal_modal_position,0.5,0.5,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2000,nominal_modal_position,0.5,0.7,660,3,0.454545454545455
+sheffield,Absent in 2025,15,2000,nominal_modal_position,0.75,0.3,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2000,nominal_modal_position,0.75,0.5,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2000,nominal_modal_position,0.75,0.7,660,1,0.151515151515152
+sheffield,Absent in 2025,15,2500,actual_modal_position,0.5,0.3,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2500,actual_modal_position,0.5,0.5,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2500,actual_modal_position,0.5,0.7,660,3,0.454545454545455
+sheffield,Absent in 2025,15,2500,actual_modal_position,0.75,0.3,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2500,actual_modal_position,0.75,0.5,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2500,actual_modal_position,0.75,0.7,660,1,0.151515151515152
+sheffield,Absent in 2025,15,2500,nominal_modal_position,0.5,0.3,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2500,nominal_modal_position,0.5,0.5,660,4,0.606060606060606
+sheffield,Absent in 2025,15,2500,nominal_modal_position,0.5,0.7,660,3,0.454545454545455
+sheffield,Absent in 2025,15,2500,nominal_modal_position,0.75,0.3,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2500,nominal_modal_position,0.75,0.5,660,2,0.303030303030303
+sheffield,Absent in 2025,15,2500,nominal_modal_position,0.75,0.7,660,1,0.151515151515152
+sheffield,Absent in 2025,20,1500,actual_modal_position,0.5,0.3,583,4,0.686106346483705
+sheffield,Absent in 2025,20,1500,actual_modal_position,0.5,0.5,583,3,0.514579759862779
+sheffield,Absent in 2025,20,1500,actual_modal_position,0.5,0.7,583,3,0.514579759862779
+sheffield,Absent in 2025,20,1500,actual_modal_position,0.75,0.3,583,2,0.343053173241852
+sheffield,Absent in 2025,20,1500,actual_modal_position,0.75,0.5,583,1,0.171526586620926
+sheffield,Absent in 2025,20,1500,actual_modal_position,0.75,0.7,583,1,0.171526586620926
+sheffield,Absent in 2025,20,1500,nominal_modal_position,0.5,0.3,583,4,0.686106346483705
+sheffield,Absent in 2025,20,1500,nominal_modal_position,0.5,0.5,583,3,0.514579759862779
+sheffield,Absent in 2025,20,1500,nominal_modal_position,0.5,0.7,583,3,0.514579759862779
+sheffield,Absent in 2025,20,1500,nominal_modal_position,0.75,0.3,583,2,0.343053173241852
+sheffield,Absent in 2025,20,1500,nominal_modal_position,0.75,0.5,583,1,0.171526586620926
+sheffield,Absent in 2025,20,1500,nominal_modal_position,0.75,0.7,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2000,actual_modal_position,0.5,0.3,583,4,0.686106346483705
+sheffield,Absent in 2025,20,2000,actual_modal_position,0.5,0.5,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2000,actual_modal_position,0.5,0.7,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2000,actual_modal_position,0.75,0.3,583,2,0.343053173241852
+sheffield,Absent in 2025,20,2000,actual_modal_position,0.75,0.5,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2000,actual_modal_position,0.75,0.7,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2000,nominal_modal_position,0.5,0.3,583,4,0.686106346483705
+sheffield,Absent in 2025,20,2000,nominal_modal_position,0.5,0.5,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2000,nominal_modal_position,0.5,0.7,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2000,nominal_modal_position,0.75,0.3,583,2,0.343053173241852
+sheffield,Absent in 2025,20,2000,nominal_modal_position,0.75,0.5,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2000,nominal_modal_position,0.75,0.7,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2500,actual_modal_position,0.5,0.3,583,4,0.686106346483705
+sheffield,Absent in 2025,20,2500,actual_modal_position,0.5,0.5,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2500,actual_modal_position,0.5,0.7,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2500,actual_modal_position,0.75,0.3,583,2,0.343053173241852
+sheffield,Absent in 2025,20,2500,actual_modal_position,0.75,0.5,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2500,actual_modal_position,0.75,0.7,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2500,nominal_modal_position,0.5,0.3,583,4,0.686106346483705
+sheffield,Absent in 2025,20,2500,nominal_modal_position,0.5,0.5,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2500,nominal_modal_position,0.5,0.7,583,3,0.514579759862779
+sheffield,Absent in 2025,20,2500,nominal_modal_position,0.75,0.3,583,2,0.343053173241852
+sheffield,Absent in 2025,20,2500,nominal_modal_position,0.75,0.5,583,1,0.171526586620926
+sheffield,Absent in 2025,20,2500,nominal_modal_position,0.75,0.7,583,1,0.171526586620926
+sheffield,Absent in 2025,25,1500,actual_modal_position,0.5,0.3,526,3,0.570342205323194
+sheffield,Absent in 2025,25,1500,actual_modal_position,0.5,0.5,526,3,0.570342205323194
+sheffield,Absent in 2025,25,1500,actual_modal_position,0.5,0.7,526,3,0.570342205323194
+sheffield,Absent in 2025,25,1500,actual_modal_position,0.75,0.3,526,2,0.380228136882129
+sheffield,Absent in 2025,25,1500,actual_modal_position,0.75,0.5,526,1,0.190114068441065
+sheffield,Absent in 2025,25,1500,actual_modal_position,0.75,0.7,526,1,0.190114068441065
+sheffield,Absent in 2025,25,1500,nominal_modal_position,0.5,0.3,526,3,0.570342205323194
+sheffield,Absent in 2025,25,1500,nominal_modal_position,0.5,0.5,526,3,0.570342205323194
+sheffield,Absent in 2025,25,1500,nominal_modal_position,0.5,0.7,526,3,0.570342205323194
+sheffield,Absent in 2025,25,1500,nominal_modal_position,0.75,0.3,526,2,0.380228136882129
+sheffield,Absent in 2025,25,1500,nominal_modal_position,0.75,0.5,526,1,0.190114068441065
+sheffield,Absent in 2025,25,1500,nominal_modal_position,0.75,0.7,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2000,actual_modal_position,0.5,0.3,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2000,actual_modal_position,0.5,0.5,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2000,actual_modal_position,0.5,0.7,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2000,actual_modal_position,0.75,0.3,526,2,0.380228136882129
+sheffield,Absent in 2025,25,2000,actual_modal_position,0.75,0.5,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2000,actual_modal_position,0.75,0.7,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2000,nominal_modal_position,0.5,0.3,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2000,nominal_modal_position,0.5,0.5,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2000,nominal_modal_position,0.5,0.7,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2000,nominal_modal_position,0.75,0.3,526,2,0.380228136882129
+sheffield,Absent in 2025,25,2000,nominal_modal_position,0.75,0.5,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2000,nominal_modal_position,0.75,0.7,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2500,actual_modal_position,0.5,0.3,526,4,0.760456273764259
+sheffield,Absent in 2025,25,2500,actual_modal_position,0.5,0.5,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2500,actual_modal_position,0.5,0.7,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2500,actual_modal_position,0.75,0.3,526,2,0.380228136882129
+sheffield,Absent in 2025,25,2500,actual_modal_position,0.75,0.5,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2500,actual_modal_position,0.75,0.7,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2500,nominal_modal_position,0.5,0.3,526,4,0.760456273764259
+sheffield,Absent in 2025,25,2500,nominal_modal_position,0.5,0.5,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2500,nominal_modal_position,0.5,0.7,526,3,0.570342205323194
+sheffield,Absent in 2025,25,2500,nominal_modal_position,0.75,0.3,526,2,0.380228136882129
+sheffield,Absent in 2025,25,2500,nominal_modal_position,0.75,0.5,526,1,0.190114068441065
+sheffield,Absent in 2025,25,2500,nominal_modal_position,0.75,0.7,526,1,0.190114068441065

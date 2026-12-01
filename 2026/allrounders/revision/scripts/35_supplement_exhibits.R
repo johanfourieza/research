@@ -1,5 +1,31 @@
+# Render supplementary output-distribution and alternative-definition tables. Separate careers
+# with no bowling from those whose signed containment is nonpositive before clipping the
+# composition basket.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - data/analysis/analysis_county.rds
+#   - data/analysis/analysis_odis.rds
+#   - data/analysis/analysis_sheffield.rds
+#   - data/analysis/analysis_t20is.rds
+#   - data/analysis/analysis_tests.rds
+#   - results/alternative_definition_outputs.csv
+#   - results/output_distributions.csv
+#   - scripts/analysis_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - paper/tables/alternative_definitions.tex
+#   - paper/tables/signed_distribution.tex
+#   - paper/tables/zero_mass.tex
+# Run order: Sourced by the analytical or rendering module named in the code; no independent estimation stage.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'analysis_common.R'))
+# Read the named baseline result CSV from results/ and return its data table; the name excludes
+# the extension.
 read_result<-function(n)read_csv(file.path(results_dir,paste0(n,'.csv')))
+# Format input numbers at the requested display precision without changing the stored estimates.
 fmt<-function(x,d=1)formatC(x,format='f',digits=d,big.mark=',')
 z<-read_result('alternative_definition_outputs')
 z[,Definition:=fcase(definition=='actual_output_role','Workload',definition=='traditional_label','Average gap',default='Sadekar')]

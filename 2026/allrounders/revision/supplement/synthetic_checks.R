@@ -1,6 +1,20 @@
-# Standalone mathematical and timing counterexamples; no licensed inputs.
+# Test clipping, output composition, probability bounds and survival timing on small
+# constructed examples. Compare the vectorised competing-risk bootstrap with scalar
+# calculations to catch denominator and event-order mistakes.
+# Paper exhibits: Synthetic checks of clipping, composition, dependence and event-time/bootstrap identities.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - supplement/../scripts/promotion_helpers.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - Console assertions only; no files are written.
+# Run order: run_replication.R aggregate; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
+# Clipping match outputs before aggregation differs from clipping career totals; the composition
+# definition uses the latter.
 stopifnot(sum(pmax(c(10,-9),0))==10,pmax(sum(c(10,-9)),0)==1)
-# With a white-ball pool batting share .9, a pure batter falls in the legacy band.
 S<-.9;share<-1;rca<-share/S;symmetric<-(rca-1)/(rca+1)
 stopifnot(abs(symmetric)<=.25,share>=.6*S,share<=min(1,(5/3)*S))
 # A specialist-relative joint probability is not identified by marginal probabilities.
@@ -26,6 +40,8 @@ suppressPackageStartupMessages(library(survival))
 # the new one. Exercise the actual counting-process representation as well.
 u <- history_update(as.Date('2000-01-04'), as.Date('2000-01-01'))
 intervals <- Surv(c(0,u), c(u,5), c(0,1))
+# Return the interval containing a queried event time under the open-left, closed-right survival
+# convention.
 state_at <- function(t) which(intervals[,1] < t & t <= intervals[,2])
 stopifnot(state_at(3)==1L, state_at(4)==2L, u==3.5)
 # At fixed beta=0, coxph.detail reports the actual risk-set mean. A second
@@ -44,6 +60,8 @@ suppressPackageStartupMessages(library(data.table))
 d <- data.table(entry_cluster=c('a','a','b','b','b'),
                 follow=c(1,3,1,2,3),status=c(1,0,2,1,0),
                 role=c('All-round role','Batting role','All-round role','All-round role','Batting role'))
+# Return competing-risk cumulative incidence from one small synthetic sample using explicit
+# scalar risk-set updates.
 scalar <- function(z) {
   if (!nrow(z)) return(NA_real_)
   S<-1; F<-0

@@ -1,11 +1,30 @@
+# Plot each evaluable Test career's posterior mean output against the two specialist floors.
+# Label selected careers and retain the label coordinates so the display can be checked.
+# Paper exhibits: Main Figure 2
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - data/analysis/dual_tests.rds
+#   - results/dual_counts.csv
+#   - scripts/analysis_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - paper/figures/test_output_map.pdf
+#   - paper/figures/test_output_map.png
+#   - results/test_output_map_labels.csv
+# Run order: run_replication.R licensed; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'analysis_common.R'))
 suppressPackageStartupMessages({library(ggplot2);library(ggrepel)})
 # Figure 2: Test players' shrunken mean outputs against the median specialist
-# floors, with five well-known all-rounders labelled. Moved here from
-# 31_make_exhibits.R so the figure can be redrawn without rebuilding the tables.
+# floors, with five selected all-rounders labelled.
 set.seed(2412)
+# Read the named baseline result CSV from results/ and return its data table; the name excludes
+# the extension.
 read_result<-function(n)read_csv(file.path(results_dir,paste0(n,'.csv')))
 theme_set(theme_minimal(base_size=16)+theme(text=element_text(family='Times New Roman',face='plain',colour='#333333'),panel.grid.minor=element_blank(),panel.grid.major.x=element_blank(),legend.position='bottom',legend.title=element_blank(),strip.text=element_text(face='plain'),plot.title=element_text(face='plain')))
+# Save the supplied plot to paired PDF and 300-dpi PNG files at the requested dimensions.
 saveplot<-function(plot,name,width=9,height=5){ggsave(file.path(revision_dir,'paper/figures',paste0(name,'.pdf')),plot,width=width,height=height,device=cairo_pdf);ggsave(file.path(revision_dir,'paper/figures',paste0(name,'.png')),plot,width=width,height=height,dpi=300)}
 
 d<-read_result('dual_counts')

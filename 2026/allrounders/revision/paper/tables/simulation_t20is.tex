@@ -1,0 +1,56 @@
+\begin{table}[htbp]
+\centering
+\caption{Alternative-model calibration: T20Is}\label{tab:extendedsimt20is}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrr}
+\toprule
+Scenario & Model & N & Bias & MCSE \\
+\midrule
+Gaussian & Gaussian baseline & 30 & 1.38 & 0.66 \\
+Gaussian & Discipline-specific prior & 30 & 3.29 & 0.67 \\
+Gaussian & Paired block 3 & 30 & 2.85 & 0.78 \\
+Gaussian & Paired block 5 & 30 & 2.37 & 0.80 \\
+Gaussian & Paired block 10 & 30 & 2.34 & 0.82 \\
+Gaussian & Two-part hurdle & 30 & 0.25 & 0.65 \\
+Zero-inflated & Gaussian baseline & 30 & 3.84 & 0.72 \\
+Zero-inflated & Discipline-specific prior & 30 & 8.05 & 0.73 \\
+Zero-inflated & Paired block 3 & 30 & 4.23 & 0.63 \\
+Zero-inflated & Paired block 5 & 30 & 4.16 & 0.66 \\
+Zero-inflated & Paired block 10 & 30 & 4.38 & 0.70 \\
+Zero-inflated & Two-part hurdle & 30 & -4.22 & 0.69 \\
+Zero-inflated & Grid NPMLE prior & 30 & -1.97 & 1.15 \\
+Gaussian & Grid NPMLE prior & 30 & -3.42 & 1.55 \\
+Squared-t stress & Gaussian baseline & 30 & 21.58 & 1.08 \\
+Squared-t stress & Discipline-specific prior & 30 & 41.91 & 1.31 \\
+Squared-t stress & Grid NPMLE prior & 30 & -28.76 & 0.66 \\
+Squared-t stress & Paired block 3 & 30 & 10.27 & 0.78 \\
+Squared-t stress & Paired block 5 & 30 & 10.37 & 0.74 \\
+Squared-t stress & Paired block 10 & 30 & 10.04 & 0.72 \\
+Squared-t stress & Two-part hurdle & 30 & -26.85 & 0.57 \\
+Heteroscedastic & Gaussian baseline & 30 & 1.83 & 0.78 \\
+Heteroscedastic & Discipline-specific prior & 30 & 4.95 & 0.77 \\
+Heteroscedastic & Grid NPMLE prior & 30 & 0.94 & 1.16 \\
+Heteroscedastic & Paired block 3 & 30 & 2.51 & 0.81 \\
+Heteroscedastic & Paired block 5 & 30 & 2.16 & 0.75 \\
+Heteroscedastic & Paired block 10 & 30 & 2.34 & 0.78 \\
+Heteroscedastic & Two-part hurdle & 30 & -0.79 & 0.80 \\
+Block-resampled & Gaussian baseline & 30 & 3.08 & 0.56 \\
+Block-resampled & Discipline-specific prior & 30 & 6.17 & 0.56 \\
+Block-resampled & Grid NPMLE prior & 30 & -0.30 & 1.28 \\
+Block-resampled & Paired block 3 & 30 & 3.31 & 0.49 \\
+Block-resampled & Paired block 5 & 30 & 3.35 & 0.53 \\
+Block-resampled & Paired block 10 & 30 & 2.70 & 0.58 \\
+Block-resampled & Two-part hurdle & 30 & 0.21 & 0.58 \\
+Mild-t5 & Gaussian baseline & 30 & 1.70 & 0.67 \\
+Mild-t5 & Discipline-specific prior & 30 & 5.20 & 0.67 \\
+Mild-t5 & Paired block 3 & 30 & 2.23 & 0.56 \\
+Mild-t5 & Paired block 5 & 30 & 2.12 & 0.68 \\
+Mild-t5 & Paired block 10 & 30 & 2.25 & 0.67 \\
+Mild-t5 & Two-part hurdle & 30 & -2.42 & 0.69 \\
+Mild-t5 & Grid NPMLE prior & 30 & -3.35 & 0.72 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Thirty common replications per model and scenario, conditional on observed career lengths, roles and era composition. Priors and specialist floors are re-estimated in each replication. N counts replications. Bias is the estimated expected count minus the true count; bootstrap entries instead use selection-stability sums. MCSE is the standard deviation of replicate bias divided by the square root of N.\end{tablenotes}
+\end{threeparttable}
+\end{table}

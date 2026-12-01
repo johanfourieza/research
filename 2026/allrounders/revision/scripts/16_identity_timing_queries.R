@@ -1,5 +1,22 @@
-# Additional deterministic identity screen. Genuine changes of national side are
-# possible; same-day appearances for different national sides need record review.
+# Find apparent national-team appearances on the same day or implausibly close dates. These
+# timing checks flag possible identity collisions that ordinary name matching would miss.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_odis.rds
+#   - data/corrected/source_sheffield.rds
+#   - data/corrected/source_t20is.rds
+#   - data/corrected/source_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/same_day_national_identity_queries.csv
+#   - audit/execution/short_interval_national_identity_queries.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 setDTthreads(1)
 z<-rbindlist(lapply(c("tests","odis","t20is"),function(co) {

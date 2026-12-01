@@ -1,3 +1,24 @@
+# Reconcile first-Test entrants with domestic histories and inspect alternative transition
+# restrictions. The resulting coverage counts show which links support the descriptive
+# promotion comparisons.
+# Paper exhibits: Appendix Table A26
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/data_gate.json
+#   - data/analysis/player_match_county.rds
+#   - data/analysis/player_match_sheffield.rds
+#   - data/analysis/player_match_tests.rds
+#   - data/analysis/promotion.rds
+#   - scripts/analysis_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/final_test_debut_linkage.csv
+#   - results/promotion_additional_sensitivity.csv
+#   - results/test_debut_linkage_summary.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'analysis_common.R'))
 require_data_gate('domestic-to-Test observed transitions')
 t<-readRDS(file.path(revision_dir,'data/analysis/player_match_tests.rds'))

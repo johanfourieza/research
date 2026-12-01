@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Random split-career predictive calibration}\label{tab:extendedsplit}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrr}
+\toprule
+Competition & Discipline & Brier & Intercept & Slope \\
+\midrule
+Tests & Runs/match & 0.076 & -0.17 & 1.05 \\
+Tests & Wickets/match & 0.140 & -0.07 & 0.47 \\
+ODIs & Runs/match & 0.050 & -0.25 & 1.00 \\
+ODIs & Containment/match & 0.134 & -0.03 & 0.77 \\
+T20Is & Runs/match & 0.070 & -0.22 & 1.04 \\
+T20Is & Containment/match & 0.171 & 0.12 & 0.72 \\
+County first-class & Runs/match & 0.053 & -0.21 & 1.09 \\
+County first-class & Wickets/match & 0.103 & -0.08 & 0.57 \\
+Sheffield Shield & Runs/match & 0.072 & -0.29 & 1.01 \\
+Sheffield Shield & Wickets/match & 0.141 & -0.03 & 0.46 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item 200 random splits. Probabilities predict the held-out half-career mean exceeding the training-half specialist median, including held-out sampling variance. Full-career roles, eligibility and era scales are fixed. Split variation is conditional on these records; it is not independent-player sampling uncertainty or direct validation of latent ability.\end{tablenotes}
+\end{threeparttable}
+\end{table}

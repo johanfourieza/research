@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Future dual-output Brier scores with shared exposure predictors}\label{tab:extendedbrier}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Competition & \shortstack{Training\\mean} & Exposure & \shortstack{Workload\\role} & \shortstack{Traditional\\averages} & \shortstack{Batting\\share} & \shortstack{Separate\\outputs} \\
+\midrule
+Tests & 0.061 & 0.050 & 0.049 & 0.049 & 0.032 & 0.036 \\
+ODIs & 0.021 & 0.023 & 0.023 & 0.023 & 0.025 & 0.034 \\
+County first-class & 0.005 & 0.004 & 0.004 & 0.003 & 0.004 & 0.004 \\
+Sheffield Shield & 0.029 & 0.027 & 0.022 & 0.024 & 0.023 & 0.023 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Training-only target floors and ridge penalty one. T20I specialist training pools are too small. All slopes except the intercept are standardised and penalised.\end{tablenotes}
+\end{threeparttable}
+\end{table}

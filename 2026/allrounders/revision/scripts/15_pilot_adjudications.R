@@ -1,3 +1,21 @@
+# Classify discrepancies between corrected scorecards and independent delivery records. Known
+# over-counting conventions are distinguished from unresolved differences before the analysis
+# sample is admitted.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - audit/execution/corrected_cricsheet_batting_comparison.csv
+#   - audit/execution/corrected_cricsheet_bowling_comparison.csv
+#   - audit/execution/corrected_cricsheet_team_comparison.csv
+#   - audit/execution/cricsheet_miscounted_over_adjudications.csv
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/cricsheet_pilot_adjudications.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 z<-rbindlist(lapply(c("batting","bowling"),function(tab) {
  q<-read_csv(file.path(revision_dir,"audit/execution",paste0("corrected_cricsheet_",tab,"_comparison.csv")))[status!="agree"]

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Predictive checks for a constant player-output model}\label{tab:calibration}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Format & Outcome & Players & 95\% coverage & RMSE \\
+\midrule
+Tests & Runs & 108 & 91.7 & 13.73 \\
+Tests & Wickets & 108 & 88.0 & 0.63 \\
+ODIs & Runs & 255 & 84.7 & 7.90 \\
+ODIs & Wickets & 255 & 85.1 & 0.35 \\
+T20Is & Runs &  59 & 94.9 & 4.93 \\
+T20Is & Wickets &  59 & 91.5 & 0.23 \\
+County first-class & Runs & 261 & 82.8 & 12.86 \\
+County first-class & Wickets & 261 & 81.6 & 0.65 \\
+Sheffield Shield & Runs &  99 & 93.9 & 13.24 \\
+Sheffield Shield & Wickets &  99 & 84.8 & 0.74 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Training-only Gaussian random-intercept priors use native output in first-30-match histories. Coverage concerns later per-match means, conditional on subsequent play and its observed exposure. It checks transport across career stages, not the calibration of unobserved ability. Undercoverage cautions against literal interpretations of the retrospective posterior classifications.\end{tablenotes}
+\end{threeparttable}
+\end{table}

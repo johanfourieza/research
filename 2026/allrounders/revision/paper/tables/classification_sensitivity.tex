@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Joint-benchmark counts under alternative workload rules, floors and variances}\label{tab:classification_sensitivity}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Specification & Tests & ODIs & T20Is & County first-class & Sheffield Shield \\
+\midrule
+Baseline & 1 (154) & 10 (195) & 22 (176) & 10 (518) & 3 (174) \\
+Participation intensity & 1 (147) & 10 (147) & 22 (135) & 10 (397) & 3 (166) \\
+Ball intensity & 1 (115) & 9 (90) & 24 (79) & 10 (290) & 3 (141) \\
+Posterior-mean floors & 3 (154) & 14 (195) & 25 (176) & 13 (518) & 4 (174) \\
+Player-specific variance, $\nu$=5 & 0 (154) & 8 (195) & 21 (176) & 9 (518) & 3 (174) \\
+Player-specific variance, $\nu$=20 & 0 (154) & 9 (195) & 21 (176) & 9 (518) & 3 (174) \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Entries are the number of evaluable players whose joint probability of exceeding both median specialist floors is at least one half under posterior independence; dual-role counts are in parentheses. Participation intensity also requires an innings at seven or higher in at least half of all appearances for a batting role, and bowling in at least half of all appearances for a bowling role. Ball intensity requires the ball minimum to be reached at an average of at least one-thirtieth of the minimum per appearance (66.7 balls in the long formats). Both rebuild the specialist pools and floors. Posterior-mean floors take the median of the specialists' shrunken rather than observed career means. Player-specific variance replaces the common residual variance with each player's own variance shrunk towards it with $\nu$ prior degrees of freedom.\end{tablenotes}
+\end{threeparttable}
+\end{table}

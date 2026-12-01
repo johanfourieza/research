@@ -1,0 +1,25 @@
+comp,reference_role,role,covariate,time_retained,events_before,events_after
+county,Batting role,All-round role,past_matches,0.901436033328947,18,16
+county,Batting role,All-round role,bat_rate,0.830573770742619,18,15
+county,Batting role,All-round role,wicket_rate,0.126388068652981,18,2
+county,Batting role,Batting role,past_matches,0.92504671658113,67,56
+county,Batting role,Batting role,bat_rate,0.882938052260452,67,51
+county,Batting role,Batting role,wicket_rate,0.945381815046378,67,64
+county,Bowling role,All-round role,past_matches,0.909685651600505,18,16
+county,Bowling role,All-round role,bat_rate,0.325492728034932,18,3
+county,Bowling role,All-round role,wicket_rate,0.428557877375667,18,13
+county,Bowling role,Bowling role,past_matches,0.912427854003887,75,64
+county,Bowling role,Bowling role,bat_rate,0.894432894586425,75,66
+county,Bowling role,Bowling role,wicket_rate,0.900209226711897,75,65
+sheffield,Batting role,All-round role,past_matches,0.895998293742835,20,19
+sheffield,Batting role,All-round role,bat_rate,0.716032596621255,20,14
+sheffield,Batting role,All-round role,wicket_rate,0.161863375012219,20,1
+sheffield,Batting role,Batting role,past_matches,0.886005509575796,70,60
+sheffield,Batting role,Batting role,bat_rate,0.891065348558024,70,48
+sheffield,Batting role,Batting role,wicket_rate,0.942280177640045,70,62
+sheffield,Bowling role,All-round role,past_matches,0.888693380255405,20,19
+sheffield,Bowling role,All-round role,bat_rate,0.211771397086921,20,4
+sheffield,Bowling role,All-round role,wicket_rate,0.413767362499667,20,12
+sheffield,Bowling role,Bowling role,past_matches,0.922211558877235,81,74
+sheffield,Bowling role,Bowling role,bat_rate,0.897278016051637,81,79
+sheffield,Bowling role,Bowling role,wicket_rate,0.873251518111172,81,59

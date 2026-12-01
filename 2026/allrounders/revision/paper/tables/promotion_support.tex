@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Support-restricted adjusted refit: diagnostic only}\label{tab:extendedsupport}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Sample & Intervals & Events & Dual events & HR & 95\% CI \\
+\midrule
+All intervals & 126368 & 463 & 38 & 0.70 & [0.44, 1.11] \\
+Batting-role support & 111199 & 365 &  1 & 0.49 & [0.07, 3.67] \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item The batting-role box trims BOTH batting and dual histories; bowling and insufficient-role intervals are retained. Intervals here are model-based, not the entry-team jackknife. One retained dual-role event cannot sustain a useful adjusted role comparison.\end{tablenotes}
+\end{threeparttable}
+\end{table}

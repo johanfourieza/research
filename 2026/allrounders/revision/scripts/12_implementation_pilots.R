@@ -1,13 +1,53 @@
-# Implementation validation only. The user declined independent human role labels.
-# No new empirical accuracy claim, fitted replacement rates, regressions or substantive estimates.
+# Select reproducible career examples and recompute their workload rules independently. Check
+# modal batting position, empty innings and additive output identities to distinguish an
+# implementation check from a judgement about a player role.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - audit/execution/corrected_innings_accounting.csv
+#   - data/corrected/careers_county.csv
+#   - data/corrected/careers_odis.csv
+#   - data/corrected/careers_sheffield.csv
+#   - data/corrected/careers_t20is.csv
+#   - data/corrected/careers_tests.csv
+#   - data/corrected/player_match_county.rds
+#   - data/corrected/player_match_odis.rds
+#   - data/corrected/player_match_sheffield.rds
+#   - data/corrected/player_match_t20is.rds
+#   - data/corrected/player_match_tests.rds
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_odis.rds
+#   - data/corrected/source_sheffield.rds
+#   - data/corrected/source_t20is.rds
+#   - data/corrected/source_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/additive_identity_checks.csv
+#   - audit/execution/empty_innings_slot_checks.csv
+#   - audit/execution/implementation_pilot_frame.csv
+#   - audit/execution/implementation_pilot_results.csv
+#   - config/implementation_pilot_county.csv
+#   - config/implementation_pilot_odis.csv
+#   - config/implementation_pilot_sheffield.csv
+#   - config/implementation_pilot_t20is.csv
+#   - config/implementation_pilot_tests.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 frames<-list();results<-list();identities<-list();empty<-list()
+# Return the modal observed batting position with the specified median-distance tie break;
+# missing positions are excluded.
 independent_mode<-function(v) {
  v<-sort(v[!is.na(v)]);if(!length(v))return(NA_integer_)
  distinct<-unique(v);counts<-vapply(distinct,function(a)sum(v==a),integer(1))
  best<-distinct[counts==max(counts)];distance<-abs(best-stats::median(v))
  min(best[distance==min(distance)])
 }
+# Apply the same analysis to each competition, retaining its own population and specialist
+# reference groups.
 for(co in names(configs)) {
  x<-readRDS(file.path(revision_dir,"data/corrected",paste0("source_",co,".rds")))
  pm<-readRDS(file.path(revision_dir,"data/corrected",paste0("player_match_",co,".rds")))
@@ -38,7 +78,6 @@ for(co in names(configs)) {
   results[[length(results)+1L]]<-data.table(comp=co,player=who,field=names(raw),direct=unname(raw),rebuilt=as.numeric(reconstructed),agree=equal,
     direct_workload_role=role,rebuilt_workload_role=role_rebuilt,validation="independent_code_path_only",human_role_label=NA_character_)
  }
- # Empty source innings slots are structural when team_batted is false. Retain anomalous played-zero slots for review.
  ac<-read_csv(file.path(revision_dir,"audit/execution/corrected_innings_accounting.csv"))[comp==co & empty_zero_record==TRUE]
  empty[[co]]<-ac[,.(records=.N),by=.(comp,team_batted,declared,wickets,runs)]
  if(co%in%c("odis","t20is"))for(ref in c(4,5,6)) {

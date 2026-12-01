@@ -1,0 +1,6 @@
+comp,classified,near_cutoff,count_below_mc_band,count_above_mc_band,expected_mcse,maximum_quadrature_error
+tests,0,0,0,0,0,8.6248971298275e-09
+odis,6,0,6,6,0,4.71247498134986e-07
+t20is,18,0,18,18,0,3.84343632947592e-07
+county,8,0,8,8,0,7.85139055825557e-07
+sheffield,2,0,2,2,0,3.33372536243104e-07

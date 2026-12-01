@@ -1,0 +1,31 @@
+comp,model,column,prior_mean,baseline_prior_mean,prior_players,iterations,em_delta,em_converged,signed,participation_converged,participation_pdHess,conditional_converged,no_positive_records,detail,draws,participation_boundary,scenario,replicate,variant,elapsed_seconds,negative_records,smear,lognormal_smear,integration,nodes,points,kkt
+tests,Discipline-specific prior,y_bat,0.979616510733093,0.932146550660299,1217,,,,,,,,,"",,,,,,,,,,,,,
+tests,Discipline-specific prior,y_bowl,2.11660140351714,1.11819875232966,667,,,,,,,,,"",,,,,,,,,,,,,
+tests,Grid NPMLE prior,bat,,,,760,0.00129169565147542,TRUE,,,,,,,,,,,,,,,,,,2561,7.62731877657075e-09
+tests,Grid NPMLE prior,bowl,,,,910,0.00144106242618261,TRUE,,,,,,,,,,,,,,,,,,2561,1.14005960227814e-09
+tests,Two-part hurdle,y_bat,,,,,,,FALSE,TRUE,TRUE,TRUE,84,positive lognormal sigma2 1.0787 smear 1.506107,0,FALSE,Observed,0,Smearing correction,2.61,0,1.50610747246994,1.71485642013649,quadrature,64,,
+tests,Two-part hurdle,y_bowl,,,,,,,FALSE,TRUE,TRUE,TRUE,1308,positive lognormal sigma2 0.41993 smear 1.205688,0,FALSE,Observed,0,Smearing correction,2.61,0,1.20568828238763,1.23363796110022,quadrature,64,,
+odis,Discipline-specific prior,y_bat,1.00192649893982,0.906333294674532,1038,,,,,,,,,"",,,,,,,,,,,,,
+odis,Discipline-specific prior,y_bowl,1.95542635502848,1.07237559260812,661,,,,,,,,,"",,,,,,,,,,,,,
+odis,Grid NPMLE prior,bat,,,,380,0.001523547362689,TRUE,,,,,,,,,,,,,,,,,,641,9.09724362507802e-09
+odis,Grid NPMLE prior,bowl,,,,460,3.28829814281312e-06,TRUE,,,,,,,,,,,,,,,,,,641,8.90398865749376e-14
+odis,Two-part hurdle,y_bat,,,,,,,FALSE,TRUE,TRUE,TRUE,192,positive lognormal sigma2 1.2905 smear 1.645959,0,FALSE,Observed,0,Smearing correction,29.8,0,1.64595916741447,1.90647721256593,quadrature,64,,
+odis,Two-part hurdle,y_bowl,,,,,,,TRUE,TRUE,TRUE,TRUE,824,conditional t df 5,0,FALSE,Observed,0,Smearing correction,29.8,24646,,,quadrature,64,,
+t20is,Discipline-specific prior,y_bat,1.32369065419721,1.15022205434736,899,,,,,,,,,"",,,,,,,,,,,,,
+t20is,Discipline-specific prior,y_bowl,2.41409346294002,1.18749240978575,456,,,,,,,,,"",,,,,,,,,,,,,
+t20is,Grid NPMLE prior,bat,,,,500,0.0065478654771038,TRUE,,,,,,,,,,,,,,,,,,641,5.10702591327572e-15
+t20is,Grid NPMLE prior,bowl,,,,380,1.37119059596263e-11,TRUE,,,,,,,,,,,,,,,,,,641,2.34690711309327e-10
+t20is,Two-part hurdle,y_bat,,,,,,,FALSE,TRUE,TRUE,TRUE,499,positive lognormal sigma2 1.209 smear 1.600727,0,FALSE,Observed,0,Smearing correction,29.96,0,1.60072695927749,1.83035161683284,quadrature,64,,
+t20is,Two-part hurdle,y_bowl,,,,,,,TRUE,TRUE,TRUE,TRUE,1434,conditional t df 5,0,FALSE,Observed,0,Smearing correction,29.96,18308,,,quadrature,64,,
+county,Discipline-specific prior,y_bat,0.899538033625459,0.890353905349673,2667,,,,,,,,,"",,,,,,,,,,,,,
+county,Discipline-specific prior,y_bowl,1.76693098285848,1.02734948298961,1506,,,,,,,,,"",,,,,,,,,,,,,
+county,Grid NPMLE prior,bat,,,,720,0.000512469296927658,TRUE,,,,,,,,,,,,,,,,,,641,4.6926720287388e-09
+county,Grid NPMLE prior,bowl,,,,920,1.53346392147808e-05,TRUE,,,,,,,,,,,,,,,,,,641,2.15138840076179e-09
+county,Two-part hurdle,y_bat,,,,,,,FALSE,TRUE,TRUE,TRUE,102,positive lognormal sigma2 1.1304 smear 1.544218,0,FALSE,Observed,0,Smearing correction,12.25,0,1.5442178604567,1.75982286335535,quadrature,64,,
+county,Two-part hurdle,y_bowl,,,,,,,FALSE,TRUE,TRUE,TRUE,1155,positive lognormal sigma2 0.43595 smear 1.227488,0,FALSE,Observed,0,Smearing correction,12.25,0,1.22748837879998,1.24355619220076,quadrature,64,,
+sheffield,Discipline-specific prior,y_bat,0.958768991719273,0.93275266873418,1080,,,,,,,,,"",,,,,,,,,,,,,
+sheffield,Discipline-specific prior,y_bowl,2.02925774632317,1.09937399863492,588,,,,,,,,,"",,,,,,,,,,,,,
+sheffield,Grid NPMLE prior,bat,,,,390,1.04533867404666e-05,TRUE,,,,,,,,,,,,,,,,,,641,1.94644300677282e-12
+sheffield,Grid NPMLE prior,bowl,,,,630,1.71107433449488e-06,TRUE,,,,,,,,,,,,,,,,,,641,4.84057238736568e-14
+sheffield,Two-part hurdle,y_bat,,,,,,,FALSE,TRUE,TRUE,TRUE,37,positive lognormal sigma2 1.0763 smear 1.502361,0,FALSE,Observed,0,Smearing correction,8.97,0,1.50236140227652,1.71283110159548,quadrature,64,,
+sheffield,Two-part hurdle,y_bowl,,,,,,,FALSE,TRUE,TRUE,TRUE,869,positive lognormal sigma2 0.40894 smear 1.203217,0,FALSE,Observed,0,Smearing correction,8.97,0,1.20321737267397,1.22687177781253,quadrature,64,,

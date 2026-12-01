@@ -1,0 +1,339 @@
+comp,variant,stratum,players
+tests,Stratified,"1870:[0,25)",3
+tests,Stratified,"1870:[25,50)",1
+tests,Stratified,"1880:[0,25)",11
+tests,Stratified,"1880:[25,50)",2
+tests,Stratified,"1890:[0,25)",9
+tests,Stratified,"1890:[25,50)",5
+tests,Stratified,"1890:[50,100)",1
+tests,Stratified,"1900:[0,25)",9
+tests,Stratified,"1900:[25,50)",5
+tests,Stratified,"1900:[50,100)",2
+tests,Stratified,"1910:[0,25)",4
+tests,Stratified,"1910:[25,50)",1
+tests,Stratified,"1920:[0,25)",18
+tests,Stratified,"1920:[25,50)",6
+tests,Stratified,"1920:[50,100)",1
+tests,Stratified,"1930:[0,25)",5
+tests,Stratified,"1930:[25,50)",9
+tests,Stratified,"1930:[50,100)",1
+tests,Stratified,"1940:[0,25)",12
+tests,Stratified,"1940:[25,50)",12
+tests,Stratified,"1940:[50,100)",7
+tests,Stratified,"1950:[0,25)",16
+tests,Stratified,"1950:[25,50)",22
+tests,Stratified,"1950:[50,100)",12
+tests,Stratified,"1960:[0,25)",13
+tests,Stratified,"1960:[100,200)",2
+tests,Stratified,"1960:[25,50)",30
+tests,Stratified,"1960:[50,100)",13
+tests,Stratified,"1970:[0,25)",13
+tests,Stratified,"1970:[100,200)",6
+tests,Stratified,"1970:[25,50)",21
+tests,Stratified,"1970:[50,100)",19
+tests,Stratified,"1980:[0,25)",17
+tests,Stratified,"1980:[100,200)",5
+tests,Stratified,"1980:[200,Inf)",1
+tests,Stratified,"1980:[25,50)",23
+tests,Stratified,"1980:[50,100)",9
+tests,Stratified,"1990:[0,25)",29
+tests,Stratified,"1990:[100,200)",16
+tests,Stratified,"1990:[25,50)",35
+tests,Stratified,"1990:[50,100)",21
+tests,Stratified,"2000:[0,25)",35
+tests,Stratified,"2000:[100,200)",11
+tests,Stratified,"2000:[25,50)",34
+tests,Stratified,"2000:[50,100)",25
+tests,Stratified,"2010:[0,25)",46
+tests,Stratified,"2010:[100,200)",8
+tests,Stratified,"2010:[25,50)",21
+tests,Stratified,"2010:[50,100)",26
+tests,Stratified,"2020:[0,25)",21
+tests,Stratified,"2020:[25,50)",3
+tests,Unstratified,All,677
+tests,Within dual workload,"1870:[25,50)",1
+tests,Within dual workload,"1880:[0,25)",5
+tests,Within dual workload,"1880:[25,50)",1
+tests,Within dual workload,"1890:[0,25)",2
+tests,Within dual workload,"1890:[25,50)",2
+tests,Within dual workload,"1890:[50,100)",1
+tests,Within dual workload,"1900:[0,25)",1
+tests,Within dual workload,"1900:[25,50)",3
+tests,Within dual workload,"1900:[50,100)",2
+tests,Within dual workload,"1910:[0,25)",2
+tests,Within dual workload,"1910:[25,50)",1
+tests,Within dual workload,"1920:[0,25)",2
+tests,Within dual workload,"1920:[25,50)",1
+tests,Within dual workload,"1920:[50,100)",1
+tests,Within dual workload,"1930:[0,25)",2
+tests,Within dual workload,"1930:[25,50)",3
+tests,Within dual workload,"1930:[50,100)",1
+tests,Within dual workload,"1940:[0,25)",2
+tests,Within dual workload,"1940:[25,50)",4
+tests,Within dual workload,"1940:[50,100)",5
+tests,Within dual workload,"1950:[0,25)",2
+tests,Within dual workload,"1950:[25,50)",7
+tests,Within dual workload,"1950:[50,100)",8
+tests,Within dual workload,"1960:[0,25)",3
+tests,Within dual workload,"1960:[25,50)",9
+tests,Within dual workload,"1960:[50,100)",6
+tests,Within dual workload,"1970:[0,25)",1
+tests,Within dual workload,"1970:[100,200)",5
+tests,Within dual workload,"1970:[25,50)",2
+tests,Within dual workload,"1970:[50,100)",7
+tests,Within dual workload,"1980:[0,25)",2
+tests,Within dual workload,"1980:[100,200)",2
+tests,Within dual workload,"1980:[200,Inf)",1
+tests,Within dual workload,"1980:[25,50)",3
+tests,Within dual workload,"1980:[50,100)",4
+tests,Within dual workload,"1990:[0,25)",2
+tests,Within dual workload,"1990:[100,200)",4
+tests,Within dual workload,"1990:[25,50)",7
+tests,Within dual workload,"1990:[50,100)",8
+tests,Within dual workload,"2000:[100,200)",4
+tests,Within dual workload,"2000:[25,50)",5
+tests,Within dual workload,"2000:[50,100)",6
+tests,Within dual workload,"2010:[0,25)",3
+tests,Within dual workload,"2010:[100,200)",4
+tests,Within dual workload,"2010:[25,50)",2
+tests,Within dual workload,"2010:[50,100)",4
+tests,Within dual workload,"2020:[25,50)",1
+odis,Stratified,"1970:[0,25)",1
+odis,Stratified,"1970:[100,200)",8
+odis,Stratified,"1970:[200,Inf)",2
+odis,Stratified,"1970:[25,50)",4
+odis,Stratified,"1970:[50,100)",13
+odis,Stratified,"1980:[100,200)",17
+odis,Stratified,"1980:[200,Inf)",13
+odis,Stratified,"1980:[25,50)",12
+odis,Stratified,"1980:[50,100)",27
+odis,Stratified,"1990:[100,200)",35
+odis,Stratified,"1990:[200,Inf)",24
+odis,Stratified,"1990:[25,50)",28
+odis,Stratified,"1990:[50,100)",43
+odis,Stratified,"2000:[100,200)",42
+odis,Stratified,"2000:[200,Inf)",17
+odis,Stratified,"2000:[25,50)",38
+odis,Stratified,"2000:[50,100)",69
+odis,Stratified,"2010:[100,200)",24
+odis,Stratified,"2010:[25,50)",55
+odis,Stratified,"2010:[50,100)",78
+odis,Stratified,"2020:[0,25)",1
+odis,Stratified,"2020:[25,50)",28
+odis,Stratified,"2020:[50,100)",6
+odis,Unstratified,All,585
+odis,Within dual workload,"1970:[100,200)",6
+odis,Within dual workload,"1970:[200,Inf)",2
+odis,Within dual workload,"1970:[25,50)",2
+odis,Within dual workload,"1970:[50,100)",5
+odis,Within dual workload,"1980:[100,200)",8
+odis,Within dual workload,"1980:[200,Inf)",8
+odis,Within dual workload,"1980:[25,50)",3
+odis,Within dual workload,"1980:[50,100)",5
+odis,Within dual workload,"1990:[100,200)",15
+odis,Within dual workload,"1990:[200,Inf)",14
+odis,Within dual workload,"1990:[25,50)",9
+odis,Within dual workload,"1990:[50,100)",10
+odis,Within dual workload,"2000:[100,200)",17
+odis,Within dual workload,"2000:[200,Inf)",11
+odis,Within dual workload,"2000:[25,50)",11
+odis,Within dual workload,"2000:[50,100)",13
+odis,Within dual workload,"2010:[100,200)",9
+odis,Within dual workload,"2010:[25,50)",14
+odis,Within dual workload,"2010:[50,100)",23
+odis,Within dual workload,"2020:[25,50)",10
+t20is,Stratified,"2000:[100,200)",10
+t20is,Stratified,"2000:[25,50)",13
+t20is,Stratified,"2000:[50,100)",25
+t20is,Stratified,"2010:[0,25)",2
+t20is,Stratified,"2010:[100,200)",18
+t20is,Stratified,"2010:[25,50)",68
+t20is,Stratified,"2010:[50,100)",89
+t20is,Stratified,"2020:[0,25)",5
+t20is,Stratified,"2020:[100,200)",1
+t20is,Stratified,"2020:[25,50)",75
+t20is,Stratified,"2020:[50,100)",48
+t20is,Unstratified,All,354
+t20is,Within dual workload,"2000:[100,200)",8
+t20is,Within dual workload,"2000:[25,50)",4
+t20is,Within dual workload,"2000:[50,100)",13
+t20is,Within dual workload,"2010:[100,200)",14
+t20is,Within dual workload,"2010:[25,50)",36
+t20is,Within dual workload,"2010:[50,100)",45
+t20is,Within dual workload,"2020:[0,25)",1
+t20is,Within dual workload,"2020:[25,50)",33
+t20is,Within dual workload,"2020:[50,100)",22
+county,Stratified,"1940:[0,25)",18
+county,Stratified,"1940:[100,200)",49
+county,Stratified,"1940:[200,Inf)",80
+county,Stratified,"1940:[25,50)",41
+county,Stratified,"1940:[50,100)",37
+county,Stratified,"1950:[0,25)",19
+county,Stratified,"1950:[100,200)",43
+county,Stratified,"1950:[200,Inf)",76
+county,Stratified,"1950:[25,50)",33
+county,Stratified,"1950:[50,100)",32
+county,Stratified,"1960:[0,25)",6
+county,Stratified,"1960:[100,200)",45
+county,Stratified,"1960:[200,Inf)",65
+county,Stratified,"1960:[25,50)",21
+county,Stratified,"1960:[50,100)",25
+county,Stratified,"1970:[0,25)",13
+county,Stratified,"1970:[100,200)",48
+county,Stratified,"1970:[200,Inf)",51
+county,Stratified,"1970:[25,50)",30
+county,Stratified,"1970:[50,100)",34
+county,Stratified,"1980:[0,25)",18
+county,Stratified,"1980:[100,200)",66
+county,Stratified,"1980:[200,Inf)",53
+county,Stratified,"1980:[25,50)",31
+county,Stratified,"1980:[50,100)",51
+county,Stratified,"1990:[0,25)",48
+county,Stratified,"1990:[100,200)",57
+county,Stratified,"1990:[200,Inf)",24
+county,Stratified,"1990:[25,50)",45
+county,Stratified,"1990:[50,100)",55
+county,Stratified,"2000:[0,25)",32
+county,Stratified,"2000:[100,200)",68
+county,Stratified,"2000:[200,Inf)",13
+county,Stratified,"2000:[25,50)",58
+county,Stratified,"2000:[50,100)",74
+county,Stratified,"2010:[0,25)",46
+county,Stratified,"2010:[100,200)",36
+county,Stratified,"2010:[25,50)",63
+county,Stratified,"2010:[50,100)",75
+county,Stratified,"2020:[0,25)",21
+county,Stratified,"2020:[25,50)",27
+county,Stratified,"2020:[50,100)",7
+county,Unstratified,All,1734
+county,Within dual workload,"1940:[0,25)",2
+county,Within dual workload,"1940:[100,200)",19
+county,Within dual workload,"1940:[200,Inf)",45
+county,Within dual workload,"1940:[25,50)",9
+county,Within dual workload,"1940:[50,100)",15
+county,Within dual workload,"1950:[0,25)",1
+county,Within dual workload,"1950:[100,200)",18
+county,Within dual workload,"1950:[200,Inf)",38
+county,Within dual workload,"1950:[25,50)",3
+county,Within dual workload,"1950:[50,100)",5
+county,Within dual workload,"1960:[100,200)",12
+county,Within dual workload,"1960:[200,Inf)",30
+county,Within dual workload,"1960:[25,50)",4
+county,Within dual workload,"1960:[50,100)",5
+county,Within dual workload,"1970:[100,200)",16
+county,Within dual workload,"1970:[200,Inf)",32
+county,Within dual workload,"1970:[25,50)",6
+county,Within dual workload,"1970:[50,100)",11
+county,Within dual workload,"1980:[100,200)",21
+county,Within dual workload,"1980:[200,Inf)",21
+county,Within dual workload,"1980:[25,50)",4
+county,Within dual workload,"1980:[50,100)",15
+county,Within dual workload,"1990:[0,25)",7
+county,Within dual workload,"1990:[100,200)",19
+county,Within dual workload,"1990:[200,Inf)",11
+county,Within dual workload,"1990:[25,50)",11
+county,Within dual workload,"1990:[50,100)",12
+county,Within dual workload,"2000:[0,25)",2
+county,Within dual workload,"2000:[100,200)",30
+county,Within dual workload,"2000:[200,Inf)",9
+county,Within dual workload,"2000:[25,50)",6
+county,Within dual workload,"2000:[50,100)",16
+county,Within dual workload,"2010:[0,25)",3
+county,Within dual workload,"2010:[100,200)",16
+county,Within dual workload,"2010:[25,50)",13
+county,Within dual workload,"2010:[50,100)",21
+county,Within dual workload,"2020:[0,25)",2
+county,Within dual workload,"2020:[25,50)",5
+county,Within dual workload,"2020:[50,100)",3
+sheffield,Stratified,"1890:[0,25)",11
+sheffield,Stratified,"1890:[25,50)",17
+sheffield,Stratified,"1890:[50,100)",4
+sheffield,Stratified,"1900:[0,25)",11
+sheffield,Stratified,"1900:[25,50)",6
+sheffield,Stratified,"1900:[50,100)",1
+sheffield,Stratified,"1910:[0,25)",5
+sheffield,Stratified,"1910:[25,50)",7
+sheffield,Stratified,"1910:[50,100)",4
+sheffield,Stratified,"1920:[0,25)",20
+sheffield,Stratified,"1920:[25,50)",14
+sheffield,Stratified,"1920:[50,100)",3
+sheffield,Stratified,"1930:[0,25)",18
+sheffield,Stratified,"1930:[25,50)",9
+sheffield,Stratified,"1930:[50,100)",5
+sheffield,Stratified,"1940:[0,25)",17
+sheffield,Stratified,"1940:[100,200)",1
+sheffield,Stratified,"1940:[25,50)",10
+sheffield,Stratified,"1940:[50,100)",8
+sheffield,Stratified,"1950:[0,25)",15
+sheffield,Stratified,"1950:[100,200)",1
+sheffield,Stratified,"1950:[25,50)",28
+sheffield,Stratified,"1950:[50,100)",9
+sheffield,Stratified,"1960:[0,25)",17
+sheffield,Stratified,"1960:[100,200)",2
+sheffield,Stratified,"1960:[25,50)",17
+sheffield,Stratified,"1960:[50,100)",20
+sheffield,Stratified,"1970:[0,25)",7
+sheffield,Stratified,"1970:[100,200)",8
+sheffield,Stratified,"1970:[25,50)",25
+sheffield,Stratified,"1970:[50,100)",14
+sheffield,Stratified,"1980:[0,25)",15
+sheffield,Stratified,"1980:[100,200)",7
+sheffield,Stratified,"1980:[25,50)",25
+sheffield,Stratified,"1980:[50,100)",27
+sheffield,Stratified,"1990:[0,25)",18
+sheffield,Stratified,"1990:[100,200)",11
+sheffield,Stratified,"1990:[25,50)",20
+sheffield,Stratified,"1990:[50,100)",26
+sheffield,Stratified,"2000:[0,25)",8
+sheffield,Stratified,"2000:[100,200)",6
+sheffield,Stratified,"2000:[25,50)",30
+sheffield,Stratified,"2000:[50,100)",25
+sheffield,Stratified,"2010:[0,25)",18
+sheffield,Stratified,"2010:[25,50)",30
+sheffield,Stratified,"2010:[50,100)",26
+sheffield,Stratified,"2020:[0,25)",6
+sheffield,Stratified,"2020:[25,50)",7
+sheffield,Unstratified,All,639
+sheffield,Within dual workload,"1890:[0,25)",1
+sheffield,Within dual workload,"1890:[25,50)",7
+sheffield,Within dual workload,"1890:[50,100)",4
+sheffield,Within dual workload,"1900:[0,25)",2
+sheffield,Within dual workload,"1900:[25,50)",2
+sheffield,Within dual workload,"1910:[0,25)",1
+sheffield,Within dual workload,"1910:[25,50)",3
+sheffield,Within dual workload,"1910:[50,100)",2
+sheffield,Within dual workload,"1920:[0,25)",6
+sheffield,Within dual workload,"1920:[25,50)",5
+sheffield,Within dual workload,"1920:[50,100)",1
+sheffield,Within dual workload,"1930:[0,25)",5
+sheffield,Within dual workload,"1930:[25,50)",1
+sheffield,Within dual workload,"1930:[50,100)",3
+sheffield,Within dual workload,"1940:[0,25)",4
+sheffield,Within dual workload,"1940:[100,200)",1
+sheffield,Within dual workload,"1940:[25,50)",3
+sheffield,Within dual workload,"1940:[50,100)",3
+sheffield,Within dual workload,"1950:[100,200)",1
+sheffield,Within dual workload,"1950:[25,50)",6
+sheffield,Within dual workload,"1950:[50,100)",5
+sheffield,Within dual workload,"1960:[0,25)",3
+sheffield,Within dual workload,"1960:[100,200)",2
+sheffield,Within dual workload,"1960:[25,50)",4
+sheffield,Within dual workload,"1960:[50,100)",11
+sheffield,Within dual workload,"1970:[0,25)",1
+sheffield,Within dual workload,"1970:[100,200)",4
+sheffield,Within dual workload,"1970:[25,50)",6
+sheffield,Within dual workload,"1970:[50,100)",3
+sheffield,Within dual workload,"1980:[0,25)",2
+sheffield,Within dual workload,"1980:[100,200)",6
+sheffield,Within dual workload,"1980:[25,50)",4
+sheffield,Within dual workload,"1980:[50,100)",9
+sheffield,Within dual workload,"1990:[0,25)",3
+sheffield,Within dual workload,"1990:[100,200)",6
+sheffield,Within dual workload,"1990:[25,50)",2
+sheffield,Within dual workload,"1990:[50,100)",7
+sheffield,Within dual workload,"2000:[100,200)",5
+sheffield,Within dual workload,"2000:[25,50)",4
+sheffield,Within dual workload,"2000:[50,100)",9
+sheffield,Within dual workload,"2010:[0,25)",2
+sheffield,Within dual workload,"2010:[25,50)",8
+sheffield,Within dual workload,"2010:[50,100)",7

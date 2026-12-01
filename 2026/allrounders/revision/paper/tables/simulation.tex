@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Known-truth simulation: Test baseline on the common samples}\label{tab:extendedsimulation}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrr}
+\toprule
+Scenario & Quantity & Replications & Estimate & MCSE \\
+\midrule
+Gaussian & False classifications & 50 & 1.74 & 0.20 \\
+Zero-inflated & False classifications & 50 & 2.84 & 0.27 \\
+Squared-t stress & False classifications & 50 & 4.82 & 0.33 \\
+Heteroscedastic & False classifications & 50 & 2.34 & 0.22 \\
+Block-resampled & False classifications & 50 & 2.04 & 0.18 \\
+Mild-t5 & False classifications & 50 & 2.60 & 0.22 \\
+Gaussian & Missed classifications & 50 & 2.04 & 0.18 \\
+Zero-inflated & Missed classifications & 50 & 2.78 & 0.21 \\
+Squared-t stress & Missed classifications & 50 & 4.72 & 0.30 \\
+Heteroscedastic & Missed classifications & 50 & 2.36 & 0.16 \\
+Block-resampled & Missed classifications & 50 & 3.08 & 0.24 \\
+Mild-t5 & Missed classifications & 50 & 2.80 & 0.21 \\
+Gaussian & Expected-count bias & 50 & 2.16 & 0.25 \\
+Zero-inflated & Expected-count bias & 50 & 5.00 & 0.35 \\
+Squared-t stress & Expected-count bias & 50 & 54.97 & 1.14 \\
+Heteroscedastic & Expected-count bias & 50 & 2.53 & 0.24 \\
+Block-resampled & Expected-count bias & 50 & 1.54 & 0.27 \\
+Mild-t5 & Expected-count bias & 50 & 2.73 & 0.29 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Fifty replications per scenario, shared by all models. True means, career lengths, roles and era composition are conditioned on the observed player records. The squared-t multiplier is a severe stress test. Mild-t5 is a positive, mean-one truncated t5 multiplier without squaring. MCSE is the replicate SD divided by the square root of replications.\end{tablenotes}
+\end{threeparttable}
+\end{table}

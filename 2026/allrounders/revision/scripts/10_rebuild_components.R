@@ -1,5 +1,51 @@
-# Provisional corrected inputs. This is an auditable reconstruction, not permission
-# to estimate substantive models. Analysis scripts must check data_gate.json.
+# Rebuild one record per player appearance from corrected innings and line-ups. Preserve zero
+# participation and unresolved accounting flags so workload and per-match output use the same
+# denominator.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - audit/execution/corrected_cricsheet_batting_comparison.csv
+#   - audit/execution/corrected_cricsheet_bowling_comparison.csv
+#   - audit/execution/cricsheet_pilot_adjudications.csv
+#   - audit/execution/registry_appearances_county.csv
+#   - audit/execution/registry_appearances_odis.csv
+#   - audit/execution/registry_appearances_sheffield.csv
+#   - audit/execution/registry_appearances_t20is.csv
+#   - audit/execution/registry_appearances_tests.csv
+#   - audit/execution/registry_collision_queries.csv
+#   - audit/execution/registry_split_queries.csv
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_odis.rds
+#   - data/corrected/source_sheffield.rds
+#   - data/corrected/source_t20is.rds
+#   - data/corrected/source_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/corrected_innings_accounting.csv
+#   - audit/execution/expanded_identity_queries.csv
+#   - audit/execution/rebuilt_component_checks.csv
+#   - config/data_gate.json
+#   - data/corrected/careers_county.csv
+#   - data/corrected/careers_odis.csv
+#   - data/corrected/careers_sheffield.csv
+#   - data/corrected/careers_t20is.csv
+#   - data/corrected/careers_tests.csv
+#   - data/corrected/player_id_crosswalk.csv
+#   - data/corrected/player_match_county.csv
+#   - data/corrected/player_match_county.rds
+#   - data/corrected/player_match_odis.csv
+#   - data/corrected/player_match_odis.rds
+#   - data/corrected/player_match_sheffield.csv
+#   - data/corrected/player_match_sheffield.rds
+#   - data/corrected/player_match_t20is.csv
+#   - data/corrected/player_match_t20is.rds
+#   - data/corrected/player_match_tests.csv
+#   - data/corrected/player_match_tests.rds
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: No elapsed timer is retained for this source-stage module; allow several minutes from local prepared inputs (estimate).
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 setDTthreads(2)
 pilot_queries<-rbindlist(lapply(c("batting","bowling"),function(kind) {
@@ -13,7 +59,11 @@ if(file.exists(split_path))registry_keys<-unique(c(registry_keys,unlist(strsplit
 adjudication_path<-file.path(revision_dir,"audit/execution/cricsheet_pilot_adjudications.csv")
 open_pilot_queries<-if(file.exists(adjudication_path))read_csv(adjudication_path)[decision=="open",.(comp,match_id)]else pilot_queries
 checks<-list(); accounting<-list(); identities<-list(); crosswalk<-list(); deltas<-list()
+# Append a labelled diagnostic count to the current collection; the caller supplies the
+# competition, check and count.
 add<-function(comp,check,n,note="")checks[[length(checks)+1L]]<<-data.table(comp,check,n,note)
+# Use a separate competition sample so role thresholds and output scales are never pooled across
+# formats.
 for(comp in names(configs)) {
  x<-readRDS(file.path(revision_dir,"data/corrected",paste0("source_",comp,".rds")))
  t<-x$teams;p<-x$players;b<-x$batting;w<-x$bowling;ns<-x$batting_noshow
@@ -107,7 +157,6 @@ for(comp in names(configs)) {
  careers<-merge(careers,positions,by="player",all.x=TRUE)
  for(v in c("bat_runs","innings_batted","dismissals","wickets","legal_balls","runs_conceded"))stopifnot(sum(careers[[v]])==sum(pm[[v]]))
  stopifnot(sum(pm$bat_runs)==sum(b$score),sum(pm$legal_balls)==sum(w$legal_balls),sum(pm$wickets)==sum(w$wickets))
- # Cross-national keys are review candidates, not automatically false matches: legitimate switches exist.
  if(comp%in%c("tests","odis","t20is")) {
    nc<-pm[,.(n_teams=uniqueN(team),teams=paste(sort(unique(team)),collapse=";"),first_date=min(start_date),last_date=max(start_date)),by=player][n_teams>1]
    if(nrow(nc))identities[[paste0(comp,"_nations")]]<-cbind(comp,issue="multiple_national_sides",nc)

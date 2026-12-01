@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Forecast error with and without exposure predictors}\label{tab:forecast_exposure}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lllrrrrr}
+\toprule
+Split & Competition & Outcome & Role & Best other & X only & Role + X & Best other + X \\
+\midrule
+2010 & Tests & Runs/year & 207.6 & 185.8 & 170.2 & 170.1 & 167.0 \\
+2010 & Tests & Wickets/year & 8.2 & 8.2 & 7.5 & 7.7 & 7.6 \\
+2010 & ODIs & Runs/year & 183.3 & 183.6 & 163.5 & 168.7 & 171.5 \\
+2010 & ODIs & Wickets/year & 5.2 & 5.2 & 5.3 & 5.1 & 5.1 \\
+2019 & T20Is & Runs/year & 102.9 & 101.6 & 99.3 & 99.1 & 97.1 \\
+2019 & T20Is & Wickets/year & 4.6 & 4.3 & 4.4 & 4.4 & 4.3 \\
+2010 & County first-class & Runs/year & 292.1 & 294.0 & 248.7 & 255.3 & 255.8 \\
+2010 & County first-class & Wickets/year & 14.5 & 14.5 & 10.9 & 11.5 & 11.5 \\
+2010 & Sheffield Shield & Runs/year & 146.3 & 144.6 & 147.6 & 147.6 & 147.0 \\
+2010 & Sheffield Shield & Wickets/year & 7.0 & 6.8 & 6.5 & 6.5 & 6.5 \\
+2000 & Tests & Runs/year & 248.9 & 232.0 & 189.5 & 188.9 & 186.7 \\
+2000 & Tests & Wickets/year & 8.6 & 8.3 & 7.4 & 7.4 & 7.3 \\
+2000 & ODIs & Runs/year & 180.3 & 176.9 & 168.1 & 169.6 & 169.4 \\
+2000 & ODIs & Wickets/year & 6.0 & 5.9 & 5.8 & 5.8 & 5.7 \\
+2000 & County first-class & Runs/year & 290.5 & 292.1 & 281.8 & 271.6 & 271.6 \\
+2000 & County first-class & Wickets/year & 15.8 & 15.9 & 11.4 & 12.4 & 12.4 \\
+2000 & Sheffield Shield & Runs/year & 168.8 & 167.9 & 161.3 & 160.1 & 159.7 \\
+2000 & Sheffield Shield & Wickets/year & 7.0 & 6.8 & 6.8 & 6.8 & 6.7 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Root mean squared errors on the later cohort. Best other is the lowest error among the average-gap, share, RCA and separate-input models. X only is a model with the exposure terms alone. Other columns marked X add them to the stated predictors. The exposure terms are log days from debut to the 30th appearance, appearances in the preceding 365 days, and early runs and wickets per year (denominator at least one year). The baseline split matches Table~5 of the main text; the alternative split moves the training/test boundary to 2000. T20Is began too recently for an earlier split.\end{tablenotes}
+\end{threeparttable}
+\end{table}

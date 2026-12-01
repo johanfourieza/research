@@ -1,3 +1,25 @@
+# Assemble domestic entry and first-Test dates and flag boundary entries, simultaneous starts
+# and deaths requiring verification. These checks determine which histories can enter the
+# descriptive transition analysis.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/data_gate.json
+#   - data/analysis/player_match_county.rds
+#   - data/analysis/player_match_sheffield.rds
+#   - data/analysis/player_match_tests.rds
+#   - data/corrected/source_county.rds
+#   - data/corrected/source_sheffield.rds
+#   - scripts/analysis_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - audit/execution/promotion_boundary_entries.csv
+#   - audit/execution/promotion_death_queries.csv
+#   - audit/execution/promotion_entry_ties.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'analysis_common.R'))
 require_data_gate('domestic-to-Test observed transitions')
 dd<-rbindlist(lapply(c('county','sheffield'),function(co){z<-readRDS(file.path(revision_dir,'data/analysis',paste0('player_match_',co,'.rds')));z[,comp:=co];z}),fill=TRUE)

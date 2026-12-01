@@ -1,0 +1,137 @@
+column,signed,participation_converged,participation_pdHess,participation_boundary,conditional_converged,no_positive_records,detail,draws,comp,scenario,replicate,variant,elapsed_seconds,negative_records,smear,lognormal_smear,integration,nodes
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,84,positive lognormal sigma2 1.0787 smear 1.714856,1000,tests,Observed,0,Lognormal MC,7.75,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1308,positive lognormal sigma2 0.41993 smear 1.233638,1000,tests,Observed,0,Lognormal MC,7.75,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,84,positive lognormal sigma2 1.0787 smear 1.714856,0,tests,Observed,0,Lognormal quadrature,2.81,0,1.71485642013649,1.71485642013649,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1308,positive lognormal sigma2 0.41993 smear 1.233638,0,tests,Observed,0,Lognormal quadrature,2.81,0,1.23363796110022,1.23363796110022,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,84,positive lognormal sigma2 1.0787 smear 1.714856,0,tests,Observed,0,Signed correction,2.55,0,1.71485642013649,1.71485642013649,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1308,positive lognormal sigma2 0.41993 smear 1.233638,0,tests,Observed,0,Signed correction,2.55,0,1.23363796110022,1.23363796110022,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,84,positive lognormal sigma2 1.0787 smear 1.506107,0,tests,Observed,0,Smearing correction,2.61,0,1.50610747246994,1.71485642013649,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1308,positive lognormal sigma2 0.41993 smear 1.205688,0,tests,Observed,0,Smearing correction,2.61,0,1.20568828238763,1.23363796110022,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,244,positive lognormal sigma2 0.78129 smear 1.477931,250,tests,Gaussian,1,Lognormal MC,2.75,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,221,positive lognormal sigma2 0.80003 smear 1.491851,250,tests,Gaussian,1,Lognormal MC,2.75,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,244,positive lognormal sigma2 0.78129 smear 1.477931,0,tests,Gaussian,1,Lognormal quadrature,2.44,11863,1.47793076418195,1.47793076418195,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,221,positive lognormal sigma2 0.80003 smear 1.491851,0,tests,Gaussian,1,Lognormal quadrature,2.44,17495,1.49185075063969,1.49185075063969,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,1,Signed correction,15.16,11863,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,1,Signed correction,15.16,17495,,,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,1,Smearing correction,15.28,11863,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,1,Smearing correction,15.28,17495,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,117,positive lognormal sigma2 6.4168 smear 24.74009,250,tests,Heavy-tailed,1,Lognormal MC,3.08,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1393,positive lognormal sigma2 5.6692 smear 17.0234,250,tests,Heavy-tailed,1,Lognormal MC,3.08,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,117,positive lognormal sigma2 6.4168 smear 24.74009,0,tests,Heavy-tailed,1,Lognormal quadrature,2.65,0,24.7400889657563,24.7400889657563,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1393,positive lognormal sigma2 5.6692 smear 17.0234,0,tests,Heavy-tailed,1,Lognormal quadrature,2.65,0,17.0234005517042,17.0234005517042,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,117,positive lognormal sigma2 6.4168 smear 24.74009,0,tests,Heavy-tailed,1,Signed correction,2.69,0,24.7400889657563,24.7400889657563,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1393,positive lognormal sigma2 5.6692 smear 17.0234,0,tests,Heavy-tailed,1,Signed correction,2.69,0,17.0234005517042,17.0234005517042,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,117,positive lognormal sigma2 6.4168 smear 7.107081,0,tests,Heavy-tailed,1,Smearing correction,2.7,0,7.1070812287582,24.7400889657563,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1393,positive lognormal sigma2 5.6692 smear 5.637996,0,tests,Heavy-tailed,1,Smearing correction,2.7,0,5.6379957914164,17.0234005517042,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,234,positive lognormal sigma2 0.80706 smear 1.497101,250,tests,Gaussian,2,Lognormal MC,3.44000000000001,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,233,positive lognormal sigma2 0.80032 smear 1.492061,250,tests,Gaussian,2,Lognormal MC,3.44000000000001,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,234,positive lognormal sigma2 0.80706 smear 1.497101,0,tests,Gaussian,2,Lognormal quadrature,2.51000000000001,11900,1.49710059267534,1.49710059267534,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,233,positive lognormal sigma2 0.80032 smear 1.492061,0,tests,Gaussian,2,Lognormal quadrature,2.51000000000001,17498,1.49206088180442,1.49206088180442,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,2,Signed correction,16.35,11900,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,2,Signed correction,16.35,17498,,,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,2,Smearing correction,15.35,11900,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,2,Smearing correction,15.35,17498,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.5377 smear 26.28112,250,tests,Heavy-tailed,2,Lognormal MC,2.92,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.8661 smear 18.7853,250,tests,Heavy-tailed,2,Lognormal MC,2.92,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.5377 smear 26.28112,0,tests,Heavy-tailed,2,Lognormal quadrature,2.38999999999999,0,26.2811154217,26.2811154217,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.8661 smear 18.7853,0,tests,Heavy-tailed,2,Lognormal quadrature,2.38999999999999,0,18.7852977956149,18.7852977956149,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.5377 smear 26.28112,0,tests,Heavy-tailed,2,Signed correction,2.47000000000001,0,26.2811154217,26.2811154217,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.8661 smear 18.7853,0,tests,Heavy-tailed,2,Signed correction,2.47000000000001,0,18.7852977956149,18.7852977956149,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.5377 smear 7.349244,0,tests,Heavy-tailed,2,Smearing correction,2.39999999999999,0,7.34924427131756,26.2811154217,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.8661 smear 5.893457,0,tests,Heavy-tailed,2,Smearing correction,2.39999999999999,0,5.89345706483648,18.7852977956149,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,256,positive lognormal sigma2 0.78853 smear 1.483291,250,tests,Gaussian,3,Lognormal MC,3.09999999999999,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,224,positive lognormal sigma2 0.79838 smear 1.490617,250,tests,Gaussian,3,Lognormal MC,3.09999999999999,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,256,positive lognormal sigma2 0.78853 smear 1.483291,0,tests,Gaussian,3,Lognormal quadrature,2.38,11826,1.48329095339641,1.48329095339641,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,224,positive lognormal sigma2 0.79838 smear 1.490617,0,tests,Gaussian,3,Lognormal quadrature,2.38,17462,1.49061702257718,1.49061702257718,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,3,Signed correction,15.09,11826,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,3,Signed correction,15.09,17462,,,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,3,Smearing correction,15.16,11826,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,3,Smearing correction,15.16,17462,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,111,positive lognormal sigma2 6.5467 smear 26.39962,250,tests,Heavy-tailed,3,Lognormal MC,2.59999999999999,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1395,positive lognormal sigma2 5.6991 smear 17.28021,250,tests,Heavy-tailed,3,Lognormal MC,2.59999999999999,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,111,positive lognormal sigma2 6.5467 smear 26.39962,0,tests,Heavy-tailed,3,Lognormal quadrature,2.53,0,26.3996216216789,26.3996216216789,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1395,positive lognormal sigma2 5.6991 smear 17.28021,0,tests,Heavy-tailed,3,Lognormal quadrature,2.53,0,17.2802078799444,17.2802078799444,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,111,positive lognormal sigma2 6.5467 smear 26.39962,0,tests,Heavy-tailed,3,Signed correction,2.31999999999999,0,26.3996216216789,26.3996216216789,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1395,positive lognormal sigma2 5.6991 smear 17.28021,0,tests,Heavy-tailed,3,Signed correction,2.31999999999999,0,17.2802078799444,17.2802078799444,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,111,positive lognormal sigma2 6.5467 smear 7.023372,0,tests,Heavy-tailed,3,Smearing correction,2.25999999999999,0,7.02337175764149,26.3996216216789,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1395,positive lognormal sigma2 5.6991 smear 5.684095,0,tests,Heavy-tailed,3,Smearing correction,2.25999999999999,0,5.68409466477194,17.2802078799444,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,248,positive lognormal sigma2 0.80343 smear 1.494382,250,tests,Gaussian,4,Lognormal MC,2.86999999999998,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,241,positive lognormal sigma2 0.81235 smear 1.501067,250,tests,Gaussian,4,Lognormal MC,2.86999999999998,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,248,positive lognormal sigma2 0.80343 smear 1.494382,0,tests,Gaussian,4,Lognormal quadrature,2.20000000000002,12067,1.49438166298341,1.49438166298341,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,241,positive lognormal sigma2 0.81235 smear 1.501067,0,tests,Gaussian,4,Lognormal quadrature,2.20000000000002,17726,1.50106668767146,1.50106668767146,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,4,Signed correction,14.91,12067,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,4,Signed correction,14.91,17726,,,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,4,Smearing correction,14.62,12067,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,4,Smearing correction,14.62,17726,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.3122 smear 23.47835,250,tests,Heavy-tailed,4,Lognormal MC,3.19,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.7419 smear 17.65356,250,tests,Heavy-tailed,4,Lognormal MC,3.19,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.3122 smear 23.47835,0,tests,Heavy-tailed,4,Lognormal quadrature,2.42000000000002,0,23.4783453919913,23.4783453919913,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.7419 smear 17.65356,0,tests,Heavy-tailed,4,Lognormal quadrature,2.42000000000002,0,17.6535597842032,17.6535597842032,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.3122 smear 23.47835,0,tests,Heavy-tailed,4,Signed correction,2.31999999999999,0,23.4783453919913,23.4783453919913,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.7419 smear 17.65356,0,tests,Heavy-tailed,4,Signed correction,2.31999999999999,0,17.6535597842032,17.6535597842032,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,113,positive lognormal sigma2 6.3122 smear 7.132005,0,tests,Heavy-tailed,4,Smearing correction,2.22999999999999,0,7.13200468969647,23.4783453919913,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.7419 smear 5.579938,0,tests,Heavy-tailed,4,Smearing correction,2.22999999999999,0,5.57993750896283,17.6535597842032,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,267,positive lognormal sigma2 0.81053 smear 1.499696,250,tests,Gaussian,5,Lognormal MC,2.94,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,255,positive lognormal sigma2 0.77907 smear 1.476295,250,tests,Gaussian,5,Lognormal MC,2.94,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,267,positive lognormal sigma2 0.81053 smear 1.499696,0,tests,Gaussian,5,Lognormal quadrature,2.55000000000001,11762,1.4996962797206,1.4996962797206,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,255,positive lognormal sigma2 0.77907 smear 1.476295,0,tests,Gaussian,5,Lognormal quadrature,2.55000000000001,17478,1.47629512193748,1.47629512193748,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,5,Signed correction,14.65,11762,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,5,Signed correction,14.65,17478,,,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,5,Smearing correction,15.72,11762,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,5,Smearing correction,15.72,17478,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 6.5369 smear 26.27066,250,tests,Heavy-tailed,5,Lognormal MC,2.81,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.6808 smear 17.12268,250,tests,Heavy-tailed,5,Lognormal MC,2.81,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 6.5369 smear 26.27066,0,tests,Heavy-tailed,5,Lognormal quadrature,2.82000000000002,0,26.2706585958613,26.2706585958613,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.6808 smear 17.12268,0,tests,Heavy-tailed,5,Lognormal quadrature,2.82000000000002,0,17.1226801145359,17.1226801145359,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 6.5369 smear 26.27066,0,tests,Heavy-tailed,5,Signed correction,2.34,0,26.2706585958613,26.2706585958613,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.6808 smear 17.12268,0,tests,Heavy-tailed,5,Signed correction,2.34,0,17.1226801145359,17.1226801145359,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 6.5369 smear 7.141433,0,tests,Heavy-tailed,5,Smearing correction,2.51999999999998,0,7.1414327000892,26.2706585958613,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1390,positive lognormal sigma2 5.6808 smear 5.810862,0,tests,Heavy-tailed,5,Smearing correction,2.51999999999998,0,5.81086162951108,17.1226801145359,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,232,positive lognormal sigma2 0.79007 smear 1.484434,250,tests,Gaussian,6,Lognormal MC,2.96999999999997,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,253,positive lognormal sigma2 0.82713 smear 1.512203,250,tests,Gaussian,6,Lognormal MC,2.96999999999997,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,232,positive lognormal sigma2 0.79007 smear 1.484434,0,tests,Gaussian,6,Lognormal quadrature,2.37,11665,1.48443356715088,1.48443356715088,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,253,positive lognormal sigma2 0.82713 smear 1.512203,0,tests,Gaussian,6,Lognormal quadrature,2.37,17551,1.51220261713783,1.51220261713783,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,6,Signed correction,41.23,11665,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,6,Signed correction,41.23,17551,,,quadrature,64
+y_bat,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,6,Smearing correction,47.58,11665,,,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,TRUE,TRUE,0,conditional t df 5,0,tests,Gaussian,6,Smearing correction,47.58,17551,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,107,positive lognormal sigma2 6.4297 smear 24.8994,250,tests,Heavy-tailed,6,Lognormal MC,13.1,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1396,positive lognormal sigma2 5.7783 smear 17.97845,250,tests,Heavy-tailed,6,Lognormal MC,13.1,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,107,positive lognormal sigma2 6.4297 smear 24.8994,0,tests,Heavy-tailed,6,Lognormal quadrature,10.13,0,24.8994016310725,24.8994016310725,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1396,positive lognormal sigma2 5.7783 smear 17.97845,0,tests,Heavy-tailed,6,Lognormal quadrature,10.13,0,17.9784488806055,17.9784488806055,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,107,positive lognormal sigma2 6.4297 smear 24.8994,0,tests,Heavy-tailed,6,Signed correction,11.7,0,24.8994016310725,24.8994016310725,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1396,positive lognormal sigma2 5.7783 smear 17.97845,0,tests,Heavy-tailed,6,Signed correction,11.7,0,17.9784488806055,17.9784488806055,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,107,positive lognormal sigma2 6.4297 smear 7.108139,0,tests,Heavy-tailed,6,Smearing correction,9.81999999999999,0,7.10813888608612,24.8994016310725,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1396,positive lognormal sigma2 5.7783 smear 5.889899,0,tests,Heavy-tailed,6,Smearing correction,9.81999999999999,0,5.88989882674861,17.9784488806055,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,192,positive lognormal sigma2 1.2905 smear 1.906477,1000,odis,Observed,0,Lognormal MC,55.67,,,,"",
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,824,conditional t df 5,1000,odis,Observed,0,Lognormal MC,55.67,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,192,positive lognormal sigma2 1.2905 smear 1.906477,0,odis,Observed,0,Lognormal quadrature,32,0,1.90647721256593,1.90647721256593,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,824,conditional t df 5,0,odis,Observed,0,Lognormal quadrature,32,24646,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,192,positive lognormal sigma2 1.2905 smear 1.906477,0,odis,Observed,0,Signed correction,32.72,0,1.90647721256593,1.90647721256593,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,824,conditional t df 5,0,odis,Observed,0,Signed correction,32.72,24646,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,192,positive lognormal sigma2 1.2905 smear 1.645959,0,odis,Observed,0,Smearing correction,29.8,0,1.64595916741447,1.90647721256593,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,824,conditional t df 5,0,odis,Observed,0,Smearing correction,29.8,24646,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,499,positive lognormal sigma2 1.209 smear 1.830352,1000,t20is,Observed,0,Lognormal MC,51.13,,,,"",
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,1434,conditional t df 5,1000,t20is,Observed,0,Lognormal MC,51.13,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,499,positive lognormal sigma2 1.209 smear 1.830352,0,t20is,Observed,0,Lognormal quadrature,32.97,0,1.83035161683284,1.83035161683284,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,1434,conditional t df 5,0,t20is,Observed,0,Lognormal quadrature,32.97,18308,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,499,positive lognormal sigma2 1.209 smear 1.830352,0,t20is,Observed,0,Signed correction,31.42,0,1.83035161683284,1.83035161683284,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,1434,conditional t df 5,0,t20is,Observed,0,Signed correction,31.42,18308,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,499,positive lognormal sigma2 1.209 smear 1.600727,0,t20is,Observed,0,Smearing correction,29.96,0,1.60072695927749,1.83035161683284,quadrature,64
+y_bowl,TRUE,TRUE,TRUE,FALSE,TRUE,1434,conditional t df 5,0,t20is,Observed,0,Smearing correction,29.96,18308,,,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 1.1304 smear 1.759823,1000,county,Observed,0,Lognormal MC,39.64,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1155,positive lognormal sigma2 0.43595 smear 1.243556,1000,county,Observed,0,Lognormal MC,39.64,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 1.1304 smear 1.759823,0,county,Observed,0,Lognormal quadrature,11.33,0,1.75982286335535,1.75982286335535,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1155,positive lognormal sigma2 0.43595 smear 1.243556,0,county,Observed,0,Lognormal quadrature,11.33,0,1.24355619220076,1.24355619220076,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 1.1304 smear 1.759823,0,county,Observed,0,Signed correction,10.71,0,1.75982286335535,1.75982286335535,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1155,positive lognormal sigma2 0.43595 smear 1.243556,0,county,Observed,0,Signed correction,10.71,0,1.24355619220076,1.24355619220076,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,102,positive lognormal sigma2 1.1304 smear 1.544218,0,county,Observed,0,Smearing correction,12.25,0,1.5442178604567,1.75982286335535,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,1155,positive lognormal sigma2 0.43595 smear 1.227488,0,county,Observed,0,Smearing correction,12.25,0,1.22748837879998,1.24355619220076,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,37,positive lognormal sigma2 1.0763 smear 1.712831,1000,sheffield,Observed,0,Lognormal MC,32.35,,,,"",
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,869,positive lognormal sigma2 0.40894 smear 1.226872,1000,sheffield,Observed,0,Lognormal MC,32.35,,,,"",
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,37,positive lognormal sigma2 1.0763 smear 1.712831,0,sheffield,Observed,0,Lognormal quadrature,8.58,0,1.71283110159548,1.71283110159548,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,869,positive lognormal sigma2 0.40894 smear 1.226872,0,sheffield,Observed,0,Lognormal quadrature,8.58,0,1.22687177781253,1.22687177781253,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,37,positive lognormal sigma2 1.0763 smear 1.712831,0,sheffield,Observed,0,Signed correction,9.08,0,1.71283110159548,1.71283110159548,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,869,positive lognormal sigma2 0.40894 smear 1.226872,0,sheffield,Observed,0,Signed correction,9.08,0,1.22687177781253,1.22687177781253,quadrature,64
+y_bat,FALSE,TRUE,TRUE,FALSE,TRUE,37,positive lognormal sigma2 1.0763 smear 1.502361,0,sheffield,Observed,0,Smearing correction,8.97,0,1.50236140227652,1.71283110159548,quadrature,64
+y_bowl,FALSE,TRUE,TRUE,FALSE,TRUE,869,positive lognormal sigma2 0.40894 smear 1.203217,0,sheffield,Observed,0,Smearing correction,8.97,0,1.20321737267397,1.22687177781253,quadrature,64

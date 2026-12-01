@@ -1,0 +1,11 @@
+comp,target,n,target_events,other_debuts,measure,estimate,lower,upper,clusters,method,evaluated_resamples,valid_resamples,valid_probability,seed
+county,England,636,35,9,Batting role,0.0558277875051506,0.0363985842238678,0.0759359409637167,18,Monte Carlo multinomial entry-team bootstrap,20000,20000,1,2412
+county,England,70,9,2,All-round role,0.13008658008658,0.0454545454545455,0.225806451612903,18,Monte Carlo multinomial entry-team bootstrap,20000,20000,1,2412
+county,England,388,34,5,Bowling role,0.0889132081927078,0.0599932981784752,0.121323682426504,18,Monte Carlo multinomial entry-team bootstrap,20000,20000,1,2412
+county,England,1798,31,11,Insufficient/other,0.0176521132361664,0.0104975003163868,0.0251859051839716,18,Monte Carlo multinomial entry-team bootstrap,20000,20000,1,2412
+county,England,,,,difference,0.0742587925814296,-0.0172449315002847,0.173620696985281,18,Monte Carlo multinomial entry-team bootstrap,20000,20000,1,2412
+sheffield,Australia,227,44,0,Batting role,0.197631499434118,0.139075891735642,0.265311120438162,6,Exact multinomial entry-team bootstrap,462,462,1,
+sheffield,Australia,20,7,0,All-round role,0.35,0.111111111111111,0.555555555555556,6,Exact multinomial entry-team bootstrap,462,462,1,
+sheffield,Australia,164,34,1,Bowling role,0.211739466148135,0.137463343108504,0.26516652936085,6,Exact multinomial entry-team bootstrap,462,462,1,
+sheffield,Australia,1620,65,2,Insufficient/other,0.0407501894633217,0.0256233518595677,0.0541853753716047,6,Exact multinomial entry-team bootstrap,462,462,1,
+sheffield,Australia,,,,difference,0.152368500565882,-0.0279647806245309,0.297962799180862,6,Exact multinomial entry-team bootstrap,462,462,1,

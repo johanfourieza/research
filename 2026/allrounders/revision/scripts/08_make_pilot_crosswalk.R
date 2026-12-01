@@ -1,8 +1,30 @@
-# Conservative name reconciliation within a uniquely linked match and team.
-# This links records for the count-field pilot; it does not certify birthdates.
+# Resolve spelling and initial differences in the independent scorecard sample. Links remain
+# specific to competition, match and team so a similar name cannot merge unrelated careers.
+# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paths below are relative to revision/; ../ is the package root.
+# Inputs (including sourced code; optional/resume inputs are marked):
+#   - audit/execution/cricsheet_name_queries.csv
+#   - config/cricsheet_pilot_crosswalk.csv
+#   - data/staging/source_county.rds
+#   - data/staging/source_odis.rds
+#   - data/staging/source_sheffield.rds
+#   - data/staging/source_t20is.rds
+#   - data/staging/source_tests.rds
+#   - scripts/revision_common.R
+# Outputs (private intermediate records are produced only in licensed execution):
+#   - config/cricsheet_pilot_crosswalk.csv
+# Run order: run_replication.R source; position and arguments are fixed in config/run_order.csv.
+# Run time: Under a minute from prepared inputs.
+# Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
+# Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
+
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
 q<-read_csv(file.path(revision_dir,"audit/execution/cricsheet_name_queries.csv"))
+# Normalise name text to uppercase letters for conservative matching; return one token per input
+# name.
 clean<-function(z) toupper(gsub("[^A-Za-z]","",iconv(z,to="ASCII//TRANSLIT")))
+# Remove identity suffixes and parenthetical annotations from names before comparing their
+# spelling.
 bare<-function(z)trimws(gsub(" *\\([^)]*\\)","",sub(" \\{b.*","",z)))
 # Explicit variants checked against the two team lists. Different identities remain open.
 aliases<-c("Sameer Patel"="Patel, SAS", "Sarfaraj Patel"="Patel, SAH", "H Singh"="Harmanjot Singh", "Z Khan"="Zaheer Khan", "DPMD Jayawardene"="Jayawardena, DPMD", "HAPW Jayawardene"="Jayawardane, HAPW",
@@ -16,6 +38,8 @@ aliases<-c("Sameer Patel"="Patel, SAS", "Sarfaraj Patel"="Patel, SAH", "H Singh"
  "B Kumar"="Bhuvneshwar Kumar", "A Dananjaya"="Perera, MKPAD", "PWH de Silva"="Hasaranga, W",
  "B Akhilesh Reddy"="Bodugum, AR", "H Lin Aung"="Htet Lin Aung", "Thuya Aung"="Thuya Aung, Y")
 rows<-list()
+# Apply the same analysis to each competition, retaining its own population and specialist
+# reference groups.
 for(co in names(configs)) {
  x<-readRDS(file.path(revision_dir,"data/staging",paste0("source_",co,".rds")))
  for(j in which(q$comp==co)) {

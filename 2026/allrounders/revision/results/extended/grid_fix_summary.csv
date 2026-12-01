@@ -1,0 +1,31 @@
+comp,activity,balls_min,cells,changed_denominator,changed_independent,old_eligible_min,old_eligible_max,new_eligible_min,new_eligible_max,old_count_min,old_count_max,new_count_min,new_count_max
+county,Absent in 2025,1500,36,0,0,1465,1647,1465,1647,2,20,2,20
+county,Absent in 2025,2000,36,0,0,1465,1647,1465,1647,2,19,2,19
+county,Absent in 2025,2500,36,0,0,1465,1647,1465,1647,2,18,2,18
+county,All observed,1500,36,0,0,1638,1842,1638,1842,2,20,2,20
+county,All observed,2000,36,0,0,1638,1842,1638,1842,2,19,2,19
+county,All observed,2500,36,0,0,1638,1842,1638,1842,2,19,2,19
+odis,Absent in 2025,750,36,0,0,421,566,421,566,0,14,0,14
+odis,Absent in 2025,1000,36,0,0,421,566,421,566,0,13,0,13
+odis,Absent in 2025,1250,36,0,0,421,566,421,566,0,12,0,12
+odis,All observed,750,36,0,0,518,689,518,689,0,19,0,19
+odis,All observed,1000,36,0,0,518,689,518,689,0,17,0,17
+odis,All observed,1250,36,0,0,518,689,518,689,0,17,0,17
+sheffield,Absent in 2025,1500,36,0,0,526,660,526,660,1,4,1,4
+sheffield,Absent in 2025,2000,36,0,0,526,660,526,660,1,4,1,4
+sheffield,Absent in 2025,2500,36,0,0,526,660,526,660,1,4,1,4
+sheffield,All observed,1500,36,0,0,578,722,578,722,1,4,1,4
+sheffield,All observed,2000,36,0,0,578,722,578,722,1,4,1,4
+sheffield,All observed,2500,36,0,0,578,722,578,722,1,4,1,4
+t20is,Absent in 2025,375,36,36,0,94,165,97,174,0,16,0,16
+t20is,Absent in 2025,500,36,0,0,94,165,94,165,0,17,0,17
+t20is,Absent in 2025,625,36,0,0,94,165,94,165,0,15,0,15
+t20is,All observed,375,36,36,0,284,449,295,473,1,35,1,35
+t20is,All observed,500,36,0,0,284,449,284,449,1,40,1,40
+t20is,All observed,625,36,0,0,284,449,284,449,1,39,1,39
+tests,Absent in 2025,1500,36,0,0,531,718,531,718,0,5,0,5
+tests,Absent in 2025,2000,36,0,0,531,718,531,718,0,4,0,4
+tests,Absent in 2025,2500,36,0,0,531,718,531,718,0,4,0,4
+tests,All observed,1500,36,0,0,588,802,588,802,0,5,0,5
+tests,All observed,2000,36,0,0,588,802,588,802,0,4,0,4
+tests,All observed,2500,36,0,0,588,802,588,802,0,4,0,4
