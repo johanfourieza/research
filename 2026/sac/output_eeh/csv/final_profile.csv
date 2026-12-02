@@ -1,0 +1,217 @@
+panel,measure,g,value,unit,n,column
+A,All spells,1,489,count,,Other 1y
+A,First dated spells,1,473,count,,Other 1y
+A,"All spells, Jun-Dec 1902",1,34,count,,Other 1y
+A,"First spells, Jun-Dec 1902",1,34,count,,Other 1y
+A,All spells,2,7789,count,,Other 3y
+A,First dated spells,2,7710,count,,Other 3y
+A,"All spells, Jun-Dec 1902",2,898,count,,Other 3y
+A,"First spells, Jun-Dec 1902",2,897,count,,Other 3y
+A,All spells,3,196,count,,Afrikaner 1y
+A,First dated spells,3,196,count,,Afrikaner 1y
+A,"All spells, Jun-Dec 1902",3,188,count,,Afrikaner 1y
+A,"First spells, Jun-Dec 1902",3,188,count,,Afrikaner 1y
+A,All spells,4,150,count,,Afrikaner 3y
+A,First dated spells,4,146,count,,Afrikaner 3y
+A,"All spells, Jun-Dec 1902",4,73,count,,Afrikaner 3y
+A,"First spells, Jun-Dec 1902",4,73,count,,Afrikaner 3y
+B,Jun-Nov 1902,1,7.188160676532769,percent,473,Other 1y
+B,Jun-Nov 1902,2,11.491569390402075,percent,7710,Other 3y
+B,Jun-Nov 1902,3,95.91836734693877,percent,196,Afrikaner 1y
+B,Jun-Nov 1902,4,49.31506849315068,percent,146,Afrikaner 3y
+B,Signed: Pretoria,1,35.45150501672241,percent,299,Other 1y
+B,Signed: Pretoria,2,24.797518524900912,percent,5803,Other 3y
+B,Signed: Pretoria,3,32.6530612244898,percent,147,Afrikaner 1y
+B,Signed: Pretoria,4,25.6,percent,125,Afrikaner 3y
+B,Signed: Heidelberg,1,12.37458193979933,percent,299,Other 1y
+B,Signed: Heidelberg,2,24.59072893331036,percent,5803,Other 3y
+B,Signed: Heidelberg,3,27.89115646258503,percent,147,Afrikaner 1y
+B,Signed: Heidelberg,4,8,percent,125,Afrikaner 3y
+B,Signed: Potchefstroom,1,22.40802675585284,percent,299,Other 1y
+B,Signed: Potchefstroom,2,16.37084266758573,percent,5803,Other 3y
+B,Signed: Potchefstroom,3,17.006802721088434,percent,147,Afrikaner 1y
+B,Signed: Potchefstroom,4,14.399999999999999,percent,125,Afrikaner 3y
+B,Signed: Krugersdorp,1,17.725752508361204,percent,299,Other 1y
+B,Signed: Krugersdorp,2,3.5843529209029814,percent,5803,Other 3y
+B,Signed: Krugersdorp,3,0.6802721088435374,percent,147,Afrikaner 1y
+B,Signed: Krugersdorp,4,1.6,percent,125,Afrikaner 3y
+B,Signing area: South Africa,1,63.213530655391125,percent,473,Other 1y
+B,Signing area: South Africa,2,73.09987029831387,percent,7710,Other 3y
+B,Signing area: South Africa,3,73.9795918367347,percent,196,Afrikaner 1y
+B,Signing area: South Africa,4,79.45205479452055,percent,146,Afrikaner 3y
+B,Signing area: Overseas,1,0,percent,473,Other 1y
+B,Signing area: Overseas,2,0.10376134889753567,percent,7710,Other 3y
+B,Signing area: Overseas,3,0,percent,196,Afrikaner 1y
+B,Signing area: Overseas,4,0,percent,146,Afrikaner 3y
+B,Signing area: Unreviewed,1,0,percent,473,Other 1y
+B,Signing area: Unreviewed,2,0,percent,7710,Other 3y
+B,Signing area: Unreviewed,3,0,percent,196,Afrikaner 1y
+B,Signing area: Unreviewed,4,0,percent,146,Afrikaner 3y
+B,Signing area: Missing,1,36.78646934460888,percent,473,Other 1y
+B,Signing area: Missing,2,24.734111543450066,percent,7710,Other 3y
+B,Signing area: Missing,3,25,percent,196,Afrikaner 1y
+B,Signing area: Missing,4,14.383561643835616,percent,146,Afrikaner 3y
+B,"Southern African origin, known origin",1,11.11111111111111,percent,468,Other 1y
+B,"Southern African origin, known origin",2,1.9607843137254901,percent,7701,Other 3y
+B,"Southern African origin, known origin",3,100,percent,189,Afrikaner 1y
+B,"Southern African origin, known origin",4,100,percent,144,Afrikaner 3y
+B,Origin unclassified,1,1.0570824524312896,percent,473,Other 1y
+B,Origin unclassified,2,0.11673151750972763,percent,7710,Other 3y
+B,Origin unclassified,3,3.571428571428571,percent,196,Afrikaner 1y
+B,Origin unclassified,4,1.36986301369863,percent,146,Afrikaner 3y
+B,"Origin England, country recorded",1,53.63247863247863,percent,468,Other 1y
+B,"Origin England, country recorded",2,60.90118166471888,percent,7701,Other 3y
+B,"Origin England, country recorded",3,0,percent,189,Afrikaner 1y
+B,"Origin England, country recorded",4,0,percent,144,Afrikaner 3y
+C,Rank: Trooper,1,80.6941431670282,percent,461,Other 1y
+C,Rank: Trooper,2,86.47508568415502,percent,7586,Other 3y
+C,Rank: Trooper,3,100,percent,158,Afrikaner 1y
+C,Rank: Trooper,4,66.42857142857143,percent,140,Afrikaner 3y
+C,Rank: Constable,1,0,percent,461,Other 1y
+C,Rank: Constable,2,12.668072765620881,percent,7586,Other 3y
+C,Rank: Constable,3,0,percent,158,Afrikaner 1y
+C,Rank: Constable,4,31.428571428571427,percent,140,Afrikaner 3y
+C,Rank: NCO,1,17.787418655097614,percent,461,Other 1y
+C,Rank: NCO,2,0.34273662008963884,percent,7586,Other 3y
+C,Rank: NCO,3,0,percent,158,Afrikaner 1y
+C,Rank: NCO,4,2.142857142857143,percent,140,Afrikaner 3y
+C,Rank: Specialist,1,1.5184381778741864,percent,461,Other 1y
+C,Rank: Specialist,2,0.5141049301344582,percent,7586,Other 3y
+C,Rank: Specialist,3,0,percent,158,Afrikaner 1y
+C,Rank: Specialist,4,0,percent,140,Afrikaner 3y
+C,3/c Trooper,1,72.23427331887203,percent,461,Other 1y
+C,3/c Trooper,2,85.81597679936725,percent,7586,Other 3y
+C,3/c Trooper,3,91.77215189873418,percent,158,Afrikaner 1y
+C,3/c Trooper,4,66.42857142857143,percent,140,Afrikaner 3y
+C,Short-form recording pattern,1,92.16101694915254,percent,472,Other 1y
+C,Short-form recording pattern,2,13.212199870214148,percent,7705,Other 3y
+C,Short-form recording pattern,3,100,percent,195,Afrikaner 1y
+C,Short-form recording pattern,4,82.1917808219178,percent,146,Afrikaner 3y
+C,Previous army service,1,96.7741935483871,percent,403,Other 1y
+C,Previous army service,2,47.36912393162393,percent,7488,Other 3y
+C,Previous army service,3,65.46762589928058,percent,139,Afrikaner 1y
+C,Previous army service,4,37.5,percent,112,Afrikaner 3y
+C,Present campaign service,1,,percent,0,Other 1y
+C,Present campaign service,2,52.52808988764045,percent,712,Other 3y
+C,Present campaign service,3,,percent,0,Afrikaner 1y
+C,Present campaign service,4,68.42105263157895,percent,19,Afrikaner 3y
+C,Current army membership,1,69.21182266009852,percent,406,Other 1y
+C,Current army membership,2,11.86620653039554,percent,7534,Other 3y
+C,Current army membership,3,2.7777777777777777,percent,144,Afrikaner 1y
+C,Current army membership,4,5.357142857142857,percent,112,Afrikaner 3y
+C,Calling class 1,1,10.629067245119305,percent,461,Other 1y
+C,Calling class 1,2,11.826835310992307,percent,7669,Other 3y
+C,Calling class 1,3,72.68041237113401,percent,194,Afrikaner 1y
+C,Calling class 1,4,53.14685314685315,percent,143,Afrikaner 3y
+C,Calling class 2,1,67.02819956616052,percent,461,Other 1y
+C,Calling class 2,2,62.472291041856835,percent,7669,Other 3y
+C,Calling class 2,3,26.804123711340207,percent,194,Afrikaner 1y
+C,Calling class 2,4,35.66433566433567,percent,143,Afrikaner 3y
+C,Calling class 3,1,22.342733188720175,percent,461,Other 1y
+C,Calling class 3,2,25.700873647150868,percent,7669,Other 3y
+C,Calling class 3,3,0.5154639175257731,percent,194,Afrikaner 1y
+C,Calling class 3,4,11.188811188811188,percent,143,Afrikaner 3y
+C,Farmer,1,10.629067245119305,percent,461,Other 1y
+C,Farmer,2,11.826835310992307,percent,7669,Other 3y
+C,Farmer,3,72.68041237113401,percent,194,Afrikaner 1y
+C,Farmer,4,53.14685314685315,percent,143,Afrikaner 3y
+C,Age,1,26.584183673469386,years,98,Other 1y
+C,Age,2,23.829756008071914,years,7268,Other 3y
+C,Age,3,23.597560975609756,years,82,Afrikaner 1y
+C,Age,4,23.619791666666668,years,80,Afrikaner 3y
+C,Married,1,16.13588110403397,percent,471,Other 1y
+C,Married,2,4.32074737251849,percent,7707,Other 3y
+C,Married,3,18.367346938775512,percent,196,Afrikaner 1y
+C,Married,4,21.232876712328768,percent,146,Afrikaner 3y
+C,Height,1,174.1357489224138,cm,464,Other 1y
+C,Height,2,173.3080070334804,cm,7706,Other 3y
+C,Height,3,174.45789473684212,cm,171,Afrikaner 1y
+C,Height,4,175.42874125874127,cm,143,Afrikaner 3y
+C,Weight,1,69.21234119767442,kg,215,Other 1y
+C,Weight,2,66.79673393853444,kg,7492,Other 3y
+C,Weight,3,71.55784869281045,kg,153,Afrikaner 1y
+C,Weight,4,70.62555514492753,kg,138,Afrikaner 3y
+C,"Dutch mention, language recorded",1,12.121212121212121,percent,33,Other 1y
+C,"Dutch mention, language recorded",2,5.210360832459949,percent,6679,Other 3y
+C,"Dutch mention, language recorded",3,,percent,0,Afrikaner 1y
+C,"Dutch mention, language recorded",4,100,percent,26,Afrikaner 3y
+C,Daily wage,1,4.935381355932203,shillings,472,Other 1y
+C,Daily wage,2,5.032632671597249,shillings,7707,Other 3y
+C,Daily wage,3,4.051020408163265,shillings,196,Afrikaner 1y
+C,Daily wage,4,5.106896551724138,shillings,145,Afrikaner 3y
+C,Month-term modal rate,1,4.927659574468085,shillings,470,Other 1y
+C,Month-term modal rate,2,5.029770398235828,shillings,7709,Other 3y
+C,Month-term modal rate,3,4.030927835051546,shillings,194,Afrikaner 1y
+C,Month-term modal rate,4,5.103448275862069,shillings,145,Afrikaner 3y
+C,Title-year leave-one-out wage,1,5.000500147216657,shillings,468,Other 1y
+C,Title-year leave-one-out wage,2,5.022146648312622,shillings,7706,Other 3y
+C,Title-year leave-one-out wage,3,4.817695199110261,shillings,196,Afrikaner 1y
+C,Title-year leave-one-out wage,4,5.100413878341331,shillings,145,Afrikaner 3y
+D,Median recorded tenure,1,365,days,306,Other 1y
+D,Median recorded tenure,2,601,days,6076,Other 3y
+D,Median recorded tenure,3,240,days,165,Afrikaner 1y
+D,Median recorded tenure,4,323,days,131,Afrikaner 3y
+D,Time expired,1,60.85526315789473,percent,304,Other 1y
+D,Time expired,2,20.13808975834292,percent,6083,Other 3y
+D,Time expired,3,28.313253012048197,percent,166,Afrikaner 1y
+D,Time expired,4,12.213740458015266,percent,131,Afrikaner 3y
+D,Dismissed by day 180,1,1.3114754098360655,percent,305,Other 1y
+D,Dismissed by day 180,2,1.5930366234192805,percent,6089,Other 3y
+D,Dismissed by day 180,3,12.048192771084338,percent,166,Afrikaner 1y
+D,Dismissed by day 180,4,6.870229007633588,percent,131,Afrikaner 3y
+D,Deserted by day 180,1,0.32786885245901637,percent,305,Other 1y
+D,Deserted by day 180,2,0.21360499507065397,percent,6086,Other 3y
+D,Deserted by day 180,3,0,percent,166,Afrikaner 1y
+D,Deserted by day 180,4,0.7633587786259541,percent,131,Afrikaner 3y
+D,Voluntary exit,1,11.18421052631579,percent,304,Other 1y
+D,Voluntary exit,2,45.076442544796976,percent,6083,Other 3y
+D,Voluntary exit,3,37.34939759036144,percent,166,Afrikaner 1y
+D,Voluntary exit,4,51.14503816793893,percent,131,Afrikaner 3y
+D,Retrenched,1,1.3157894736842104,percent,304,Other 1y
+D,Retrenched,2,3.6823935558112773,percent,6083,Other 3y
+D,Retrenched,3,0.6024096385542169,percent,166,Afrikaner 1y
+D,Retrenched,4,4.580152671755725,percent,131,Afrikaner 3y
+D,Transfer,1,12.828947368421053,percent,304,Other 1y
+D,Transfer,2,5.063291139240507,percent,6083,Other 3y
+D,Transfer,3,12.048192771084338,percent,166,Afrikaner 1y
+D,Transfer,4,4.580152671755725,percent,131,Afrikaner 3y
+D,Cause unclassified,1,35.72938689217759,percent,473,Other 1y
+D,Cause unclassified,2,21.102464332036316,percent,7710,Other 3y
+D,Cause unclassified,3,15.306122448979592,percent,196,Afrikaner 1y
+D,Cause unclassified,4,10.273972602739725,percent,146,Afrikaner 3y
+D,Rated,1,61.52219873150106,percent,473,Other 1y
+D,Rated,2,76.2905317769131,percent,7710,Other 3y
+D,Rated,3,81.63265306122449,percent,196,Afrikaner 1y
+D,Rated,4,85.61643835616438,percent,146,Afrikaner 3y
+D,Rating among rated,1,5.371134020618556,points,291,Other 1y
+D,Rating among rated,2,5.446276776606596,points,5882,Other 3y
+D,Rating among rated,3,5.54375,points,160,Afrikaner 1y
+D,Rating among rated,4,5.432,points,125,Afrikaner 3y
+D,Later dated spell observed,1,32.76955602536998,percent,473,Other 1y
+D,Later dated spell observed,2,16.653696498054472,percent,7710,Other 3y
+D,Later dated spell observed,3,15.306122448979592,percent,196,Afrikaner 1y
+D,Later dated spell observed,4,8.21917808219178,percent,146,Afrikaner 3y
+D,"Later spell, 18-month coverage",1,32.76955602536998,percent,473,Other 1y
+D,"Later spell, 18-month coverage",2,17.75180856983862,percent,7188,Other 3y
+D,"Later spell, 18-month coverage",3,15.306122448979592,percent,196,Afrikaner 1y
+D,"Later spell, 18-month coverage",4,10.619469026548673,percent,113,Afrikaner 3y
+D,Next term among returners,1,2.0387096774193547,years,155,Other 1y
+D,Next term among returners,2,2.0457394065783165,years,1282,Other 3y
+D,Next term among returners,3,2.1,years,30,Afrikaner 1y
+D,Next term among returners,4,2.0833333333333335,years,12,Afrikaner 3y
+D,"Next term 1 year(s), known next term",1,0.6451612903225806,percent,155,Other 1y
+D,"Next term 1 year(s), known next term",2,0.15600624024961,percent,1282,Other 3y
+D,"Next term 1 year(s), known next term",3,0,percent,30,Afrikaner 1y
+D,"Next term 1 year(s), known next term",4,0,percent,12,Afrikaner 3y
+D,"Next term 2 year(s), known next term",1,94.83870967741936,percent,155,Other 1y
+D,"Next term 2 year(s), known next term",2,95.00780031201248,percent,1282,Other 3y
+D,"Next term 2 year(s), known next term",3,90,percent,30,Afrikaner 1y
+D,"Next term 2 year(s), known next term",4,91.66666666666666,percent,12,Afrikaner 3y
+D,"Next term 3 year(s), known next term",1,4.516129032258064,percent,155,Other 1y
+D,"Next term 3 year(s), known next term",2,4.758190327613105,percent,1282,Other 3y
+D,"Next term 3 year(s), known next term",3,10,percent,30,Afrikaner 1y
+D,"Next term 3 year(s), known next term",4,8.333333333333332,percent,12,Afrikaner 3y
+D,Next daily wage among returners,1,5.229974025974026,shillings,154,Other 1y
+D,Next daily wage among returners,2,5.2614624505928855,shillings,1265,Other 3y
+D,Next daily wage among returners,3,4.538733333333333,shillings,30,Afrikaner 1y
+D,Next daily wage among returners,4,5.229166666666667,shillings,12,Afrikaner 3y

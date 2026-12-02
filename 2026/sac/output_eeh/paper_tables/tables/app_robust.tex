@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Robustness of the term gap}
+\label{tab:robust}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{8cm}rrr@{}}
+\toprule
+& Estimate & Spells & Boer spells \\
+\midrule
+Within month, all spells & $-$0.857 & 10,342 & 390 \\
+Wild cluster bootstrap $p$ (99,999 draws) & 0.009 & & \\
+Within month, complete cases, no controls & $-$0.888 & 7,278 & 122 \\
+Within month, complete cases, with controls & $-$0.870 & 7,278 & 122 \\
+Coarsened exact matching & $-$1.114 & 118 & 36 \\
+Robustness value \citep{CinelliHazlett2020} & 0.368 & & \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Controls are age, height, weight, marital status, farmer and an answer of yes to `Served in Army'. Matching uses enlistment month, signing place, age band, farmer and army service, and weights cells by their number of Boer recruits. The robustness value is the share of the residual variation in both Boer status and the term that an omitted variable would need to explain to reduce the adjusted estimate to zero. Definition B. Source: SAC enlistment registers.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

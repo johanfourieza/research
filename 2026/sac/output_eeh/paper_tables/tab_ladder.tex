@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{The term gap in narrower comparisons}
+\label{tab:ladder}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.4cm}rrrrrrr@{}}
+\toprule
+Recruits compared within & Gap & (SE) & $p$ & \shortstack{Boer-\\weighted gap} & Spells & \shortstack{Boer\\spells} & Cells \\
+\midrule
+Same month & $-$0.857 & (0.219) & 0.009 & $-$0.931 & 5,199 & 389 & 56 \\
+Same week & $-$0.777 & (0.198) & 0.008 & $-$0.855 & 2,248 & 380 & 93 \\
+Same day & $-$0.553 & (0.135) & 0.009 & $-$0.720 & 1,004 & 329 & 112 \\
+Same month and place & $-$0.851 & (0.188) & 0.010 & $-$0.922 & 1,091 & 266 & 94 \\
+Same week and place & $-$0.911 & (0.170) & 0.015 & $-$0.972 & 569 & 200 & 69 \\
+Same day and place & $-$0.557 & (0.112) & 0.026 & $-$0.597 & 254 & 99 & 38 \\
+Same month, on the same-day-and-place spells & $-$1.012 & (0.128) & 0.016 & $-$1.004 & 254 & 99 & 10 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Each row regresses the stated term (years) on a Boer-recruit indicator with fixed effects for the comparison cell, using only cells that contain both groups. Standard errors are CR2, clustered by enlistment month. The Boer-weighted gap averages the within-cell differences using the number of Boer recruits in each cell as weights. Places are standardised signing places. The last row repeats the same-month comparison on the spells kept by the same-day-and-place comparison. Definition B of Boer recruits. Source: SAC enlistment registers.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

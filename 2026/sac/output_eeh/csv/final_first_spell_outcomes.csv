@@ -1,0 +1,48 @@
+afr,contract_years,category,n,total,share,panel
+0,1,Deserted,1,473,0.0021141649048625794,Recorded exit
+0,1,Dismissed,15,473,0.03171247357293869,Recorded exit
+0,1,Other classified,26,473,0.05496828752642706,Recorded exit
+0,1,Retrenched,4,473,0.008456659619450317,Recorded exit
+0,1,Time expired,185,473,0.39112050739957716,Recorded exit
+0,1,Transfer,39,473,0.0824524312896406,Recorded exit
+0,1,Unclassified,169,473,0.3572938689217759,Recorded exit
+0,1,Voluntary,34,473,0.07188160676532769,Recorded exit
+0,3,Deserted,30,7710,0.0038910505836575876,Recorded exit
+0,3,Dismissed,862,7710,0.11180285343709469,Recorded exit
+0,3,Other classified,692,7710,0.08975356679636835,Recorded exit
+0,3,Retrenched,224,7710,0.029053177691309988,Recorded exit
+0,3,Time expired,1225,7710,0.15888456549935148,Recorded exit
+0,3,Transfer,308,7710,0.03994811932555123,Recorded exit
+0,3,Unclassified,1627,7710,0.21102464332036316,Recorded exit
+0,3,Voluntary,2742,7710,0.3556420233463035,Recorded exit
+1,1,Dismissed,34,196,0.17346938775510204,Recorded exit
+1,1,Other classified,2,196,0.01020408163265306,Recorded exit
+1,1,Retrenched,1,196,0.00510204081632653,Recorded exit
+1,1,Time expired,47,196,0.23979591836734693,Recorded exit
+1,1,Transfer,20,196,0.10204081632653061,Recorded exit
+1,1,Unclassified,30,196,0.15306122448979592,Recorded exit
+1,1,Voluntary,62,196,0.3163265306122449,Recorded exit
+1,3,Deserted,2,146,0.0136986301369863,Recorded exit
+1,3,Dismissed,27,146,0.18493150684931506,Recorded exit
+1,3,Other classified,7,146,0.04794520547945205,Recorded exit
+1,3,Retrenched,6,146,0.0410958904109589,Recorded exit
+1,3,Time expired,16,146,0.1095890410958904,Recorded exit
+1,3,Transfer,6,146,0.0410958904109589,Recorded exit
+1,3,Unclassified,15,146,0.10273972602739725,Recorded exit
+1,3,Voluntary,67,146,0.4589041095890411,Recorded exit
+0,1,No later dated entry,318,473,0.6723044397463002,Subsequent entry
+0,1,One year,1,473,0.0021141649048625794,Subsequent entry
+0,1,Three years,7,473,0.014799154334038054,Subsequent entry
+0,1,Two years,147,473,0.3107822410147992,Subsequent entry
+0,3,No later dated entry,6426,7710,0.8334630350194553,Subsequent entry
+0,3,One year,2,7710,2.5940337224383917e-4,Subsequent entry
+0,3,Other term,1,7710,1.2970168612191958e-4,Subsequent entry
+0,3,Term unknown,2,7710,2.5940337224383917e-4,Subsequent entry
+0,3,Three years,61,7710,0.007911802853437094,Subsequent entry
+0,3,Two years,1218,7710,0.15797665369649805,Subsequent entry
+1,1,No later dated entry,166,196,0.8469387755102041,Subsequent entry
+1,1,Three years,3,196,0.015306122448979591,Subsequent entry
+1,1,Two years,27,196,0.1377551020408163,Subsequent entry
+1,3,No later dated entry,134,146,0.9178082191780822,Subsequent entry
+1,3,Three years,1,146,0.00684931506849315,Subsequent entry
+1,3,Two years,11,146,0.07534246575342465,Subsequent entry

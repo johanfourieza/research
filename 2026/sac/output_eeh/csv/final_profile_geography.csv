@@ -1,0 +1,29 @@
+afr,contract_years,category,n,total,share,field
+0,1,Missing or unmapped,174,473,0.3678646934460888,signed_region
+0,1,Transvaal,299,473,0.6321353065539113,signed_region
+0,3,"Cape, Natal or other",5,7710,6.485084306095979e-4,signed_region
+0,3,Missing or unmapped,1907,7710,0.24734111543450066,signed_region
+0,3,Orange River Colony,10,7710,0.0012970168612191958,signed_region
+0,3,Overseas,8,7710,0.0010376134889753567,signed_region
+0,3,Swaziland,154,7710,0.019974059662775615,signed_region
+0,3,Transvaal,5626,7710,0.7297016861219195,signed_region
+1,1,"Cape, Natal or other",1,196,0.00510204081632653,signed_region
+1,1,Missing or unmapped,49,196,0.25,signed_region
+1,1,Swaziland,1,196,0.00510204081632653,signed_region
+1,1,Transvaal,145,196,0.7397959183673469,signed_region
+1,3,"Cape, Natal or other",1,146,0.00684931506849315,signed_region
+1,3,Missing or unmapped,21,146,0.14383561643835616,signed_region
+1,3,Orange River Colony,1,146,0.00684931506849315,signed_region
+1,3,Swaziland,8,146,0.0547945205479452,signed_region
+1,3,Transvaal,115,146,0.7876712328767124,signed_region
+0,1,Missing,461,473,0.9746300211416491,recruit_area
+0,1,Overseas,10,473,0.021141649048625793,recruit_area
+0,1,Southern Africa,2,473,0.004228329809725159,recruit_area
+0,3,Missing,928,7710,0.12036316472114138,recruit_area
+0,3,Overseas,5727,7710,0.7428015564202335,recruit_area
+0,3,Southern Africa,913,7710,0.11841763942931258,recruit_area
+0,3,Unknown,142,7710,0.01841763942931258,recruit_area
+1,1,Missing,194,196,0.9897959183673469,recruit_area
+1,1,Southern Africa,2,196,0.01020408163265306,recruit_area
+1,3,Missing,78,146,0.5342465753424658,recruit_area
+1,3,Southern Africa,68,146,0.4657534246575342,recruit_area

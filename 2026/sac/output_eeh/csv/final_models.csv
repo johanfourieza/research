@@ -1,0 +1,17 @@
+field,model,outcome,term,n,afr_n,months,fe_cells,info_months,estimate,se,df,p,status
+served_army_raw,All; interaction,one,service,2268,247,60,60,52,0.013715464656051649,0.008930267897862219,18.046256895119893,0.14192466295428627,ok
+served_army_raw,All; interaction,one,afr,2268,247,60,60,52,0.3705164576438986,0.10284102134964986,5.69006333983493,0.012408264655844143,ok
+served_army_raw,All; interaction,one,service:afr,2268,247,60,60,52,0.2293181600296988,0.12320989424342176,3.8058824789481407,0.13984904151871475,ok
+served_army_raw,Afrikaners,one,service,247,247,36,36,13,0.11998206542948096,0.07508709717871272,2.1337013940191083,0.24344469810477623,ok
+served_army_raw,Reported service,one,afr,1531,131,56,56,17,0.5916674126627484,0.11957637197699002,2.425430296731971,0.02567864380738115,ok
+served_army_raw,Reported no service,one,afr,737,116,53,53,29,0.38386217466945877,0.09604697003817274,5.451293150360678,0.008691809237846886,ok
+served_army_raw,"Missing service, Afrikaners",missing_service,one,335,335,41,41,5,0.030549785009594273,0.08345089558295236,1.5492348687493755,0.7580816966845384,ok
+served_army_raw,"Missing service, others",missing_service,one,2166,0,60,60,4,0.09253663462937504,0.05037660994945008,1.8666236355595907,0.21657205625008819,ok
+war_service,All; interaction,one,service,723,19,47,47,,,,,,no within-cell outcome variation
+war_service,All; interaction,one,afr,723,19,47,47,,,,,,no within-cell outcome variation
+war_service,All; interaction,one,service:afr,723,19,47,47,,,,,,no within-cell outcome variation
+war_service,Afrikaners,one,service,19,19,11,11,,,,,,no within-cell outcome variation
+war_service,Reported service,one,afr,383,13,36,36,,,,,,no within-cell outcome variation
+war_service,Reported no service,one,afr,340,6,45,45,,,,,,no within-cell outcome variation
+war_service,"Missing service, Afrikaners",missing_service,one,335,335,41,41,5,-1.1152011903711644e-15,3.900508097179418e-16,1.5492348687493755,,insufficient independent variation
+war_service,"Missing service, others",missing_service,one,2166,0,60,60,4,0.023112666357277607,0.027770638183755858,1.8666236355595907,0.49815016100170606,ok

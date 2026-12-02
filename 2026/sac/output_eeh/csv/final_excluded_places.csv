@@ -1,0 +1,60 @@
+afr,cl,site,spells,resolution
+0,Missing key,Missing place,7,Month
+0,Missing key,Lydenburg,2,Month
+0,Missing key,Nylstroom,2,Month
+0,Mixed,Missing place,1120,Month
+0,Mixed,Pretoria,1007,Month
+0,Mixed,Heidelberg,662,Month
+0,"Other only, multiple",Missing place,1226,Month
+0,"Other only, multiple",Heidelberg,935,Month
+0,"Other only, multiple",Pretoria,730,Month
+0,Other singleton,Heidelberg,2,Month
+0,Other singleton,Missing place,2,Month
+0,Other singleton,Barberton,1,Month
+1,B singleton,Standerton,1,Month
+1,Mixed,Pretoria,86,Month
+1,Mixed,Missing place,77,Month
+1,Mixed,Heidelberg,55,Month
+0,Missing key,Missing place,7,Day
+0,Missing key,Lydenburg,2,Day
+0,Missing key,Nylstroom,2,Day
+0,Mixed,Pretoria,202,Day
+0,Mixed,Missing place,153,Day
+0,Mixed,Heidelberg,74,Day
+0,"Other only, multiple",Missing place,2103,Day
+0,"Other only, multiple",Heidelberg,1481,Day
+0,"Other only, multiple",Pretoria,1463,Day
+0,Other singleton,Missing place,92,Day
+0,Other singleton,Pretoria,73,Day
+0,Other singleton,Potchefstroom,58,Day
+1,"B only, multiple",Potchefstroom,5,Day
+1,"B only, multiple",Pretoria,4,Day
+1,"B only, multiple",Heidelberg,3,Day
+1,B singleton,Missing place,6,Day
+1,B singleton,Potchefstroom,6,Day
+1,B singleton,Wakkerstroom,6,Day
+1,Mixed,Pretoria,82,Day
+1,Mixed,Missing place,69,Day
+1,Mixed,Heidelberg,49,Day
+0,Missing key,Missing place,2355,Day and place
+0,Missing key,Lydenburg,2,Day and place
+0,Missing key,Nylstroom,2,Day and place
+0,Mixed,Pretoria,94,Day and place
+0,Mixed,Potchefstroom,27,Day and place
+0,Mixed,Heidelberg,16,Day and place
+0,"Other only, multiple",Heidelberg,1409,Day and place
+0,"Other only, multiple",Pretoria,1388,Day and place
+0,"Other only, multiple",Potchefstroom,953,Day and place
+0,Other singleton,Pretoria,256,Day and place
+0,Other singleton,Potchefstroom,224,Day and place
+0,Other singleton,Heidelberg,174,Day and place
+1,"B only, multiple",Heidelberg,26,Day and place
+1,"B only, multiple",Potchefstroom,14,Day and place
+1,"B only, multiple",Pretoria,14,Day and place
+1,B singleton,Potchefstroom,18,Day and place
+1,B singleton,Heidelberg,17,Day and place
+1,B singleton,Wakkerstroom,12,Day and place
+1,Missing key,Missing place,77,Day and place
+1,Mixed,Pretoria,63,Day and place
+1,Mixed,Potchefstroom,14,Day and place
+1,Mixed,Heidelberg,12,Day and place

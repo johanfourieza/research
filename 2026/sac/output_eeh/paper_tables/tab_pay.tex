@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Daily pay and the engagement}
+\label{tab:pay}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& (1) & (2) & (3) & (4) & (5) \\
+\midrule
+Boer recruit & $-$0.110 & $-$0.097 & $-$0.095 & $-$0.077 & $-$0.009 \\
+ & (0.026) & (0.020) & (0.019) & (0.010) & (0.004) \\
+$R^2$ & 0.147 & 0.625 & 0.651 & 0.695 & 0.856 \\
+\midrule
+Enlistment month & & Yes & Yes & Yes & \\
+Rank & & & Yes & Yes & \\
+Term & & & & Yes & \\
+Month $\times$ term & & & & & Yes \\
+Spells & 10,008 & 10,008 & 10,008 & 10,008 & 10,008 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Dependent variable: log daily pay. Standard errors in parentheses are clustered by enlistment month. Column (5) compares recruits on the same term who enlisted in the same month. With enlistment-month fixed effects, the stated value of the engagement (daily pay multiplied by the days in the term) was 1,758 shillings lower for Boer recruits ($p=0.007$). Source: SAC enlistment registers.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

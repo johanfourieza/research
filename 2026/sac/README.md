@@ -93,9 +93,37 @@ sets the reviewed Afrikaner indicator as the working `afrikaans` column,
 matching the conventions used inside `paper2_analysis.R`, is provided at
 [`scripts/load_data.R`](scripts/load_data.R).
 
-## Reproducing the paper
+## Reproducing the paper (EEH version)
 
-The full analysis pipeline is:
+The current version of the paper uses the files below. They reproduce every
+estimate, table and figure in the submitted manuscript.
+
+| Path | Content |
+|---|---|
+| [`data/sac_eeh_spells.csv`](data/sac_eeh_spells.csv) (and `.rds`) | Analysis file: 10,399 spells, 8,842 persons, 124 variables, with names and register identifiers removed. Adds the three definitions of Boer recruits (A, B, C), standardised signing places, recruitment channels and next-spell links. See [`CODEBOOK_EEH.md`](CODEBOOK_EEH.md). |
+| [`scripts/eeh/`](scripts/eeh/) | Analysis code. `23_final_exhibits.R` is the master build; `22_definitions.R` estimates the gap under each definition; `10_setup.R` holds shared functions. |
+| [`scripts/eeh/figures/`](scripts/eeh/figures/) | Figures (ggplot2) and LaTeX tables built from the exhibit CSVs. |
+| [`output_eeh/`](output_eeh/) | The outputs as published: exhibit CSVs (`csv/final_*.csv`), LaTeX tables (`paper_tables/`) and figures (`figures/`). |
+
+To rebuild everything (about 30 minutes, because the wild cluster bootstrap
+uses 99,999 draws):
+
+```
+cd scripts/eeh
+Rscript run_all.R
+```
+
+Required R packages: dplyr, readr, tidyr, clubSandwich, survival, ggplot2,
+scales and patchwork. The seed is fixed (190208). A full run from this
+package reproduces the published exhibit CSVs and LaTeX tables exactly.
+
+`build_sac()` in `scripts/eeh/10_setup.R` documents how the analysis file was
+made. It needs the raw register transcription, the authors' name-level review
+of southern-origin spells and the place maps, which are not distributed.
+
+## Reproducing the earlier version
+
+The earlier version of the paper used the pipeline below:
 
 ```r
 # From the package root, with sac_clean.csv already in data/:
