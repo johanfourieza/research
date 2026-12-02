@@ -26,7 +26,7 @@ stage.
 | [`2026/path/`](2026/path/) | Testing for Path Dependence in Economic History Publications | Fourie (2026), *Cliometrica*, [doi:10.1007/s11698-026-00346-w](https://doi.org/10.1007/s11698-026-00346-w) (forthcoming) |
 | [`2026/poorfund/`](2026/poorfund/) | Lending without foreclosure: the Cape Town poor fund, 1686–1825 | Fourie & Theron (2026), *Financial History Review* (revise and resubmit) |
 | [`2026/researchteams/`](2026/researchteams/) | AI and entry-level knowledge work: Evidence from economics research assistants | Fourie (2026), submitted to *Economics Letters* |
-| [`2026/sac/`](2026/sac/) | Discrimination After Hiring: Within-Firm Sorting, Slow Employer Learning, and the Cost to the Sorted Worker | Fourie, Inwood & Mariotti (2026), submitted to *Labour Economics* |
+| [`2026/sac/`](2026/sac/) | From Commando to Constable: Fixed Pay and Unequal Terms after the South African War | Fourie, Inwood & Mariotti (2026), submitted to *Explorations in Economic History* |
 | [`2026/unequal_visibility/`](2026/unequal_visibility/) | The Unequal Visibility of Epidemic Death: Smallpox at the Cape, 1713 | Fourie (2026), working paper |
 | [`2026/uprooted/`](2026/uprooted/) | Uprooted: Migration, Coercion, and the Roots of Social Connectedness | Fourie (2026), *Economic Inquiry* (submitted) |
 | [`2026/voortrekker/`](2026/voortrekker/) | Selection into the Great Trek | Fourie & Links (2026), *European Review of Economic History* (forthcoming) |

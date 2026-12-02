@@ -1,30 +1,32 @@
-# Discrimination After Hiring: Within-Firm Sorting, Slow Employer Learning, and the Cost to the Sorted Worker
+# From Commando to Constable: Fixed Pay and Unequal Terms after the South African War
 
 Replication data and code for Fourie, Inwood and Mariotti (2026), submitted to
-*Labour Economics*.
+*Explorations in Economic History*.
 
 ## Overview
 
 This package contains the cleaned analysis dataset and the full analysis code
-for "Discrimination After Hiring: Within-Firm Sorting, Slow Employer
-Learning, and the Cost to the Sorted Worker." The paper uses personnel
+for "From Commando to Constable: Fixed Pay and Unequal Terms after the South African War."
+The paper uses personnel
 records from the South African Constabulary (SAC), a mounted police force
 that employed Afrikaner recruits alongside British, colonial and other
 workers in the decade after the Anglo-Boer War.
 
-The institutional setting is a within-rank, within-class fixed pay schedule:
-any discriminatory premium has to operate through which job a recruit is
-placed in, not through the wage paid once placed. The data jointly observe
-initial assignment, supervisor character ratings, and separation outcomes
-for the same workers, so the paper can ask whether the within-firm
-assignment penalty was later validated by performance and how the
-organisation updated its beliefs over the course of a recruit's tenure.
+Daily pay in the SAC was fixed by the engagement, so contract length was the
+margin on which the terms of different recruits could differ. The paper
+shows that in July to September 1902 most Boer recruits signed one-year
+engagements while other recruits signed three-year engagements, and tests
+four explanations for the difference.
+
+An earlier version of the paper circulated as "Discrimination After Hiring: Within-Firm Sorting, Slow Employer Learning, and the Cost to the Sorted Worker"
+(submitted to *Labour Economics*). The data and code in this package were
+first released with that version.
 
 ## Citation
 
-> Fourie, J., Inwood, K. and Mariotti, M. (2026). *Discrimination After
-> Hiring: Within-Firm Sorting, Slow Employer Learning, and the Cost to
-> the Sorted Worker.* Submitted to Labour Economics.
+> Fourie, J., Inwood, K. and Mariotti, M. (2026). *From Commando to
+> Constable: Fixed Pay and Unequal Terms after the South African War.*
+> Submitted to Explorations in Economic History.
 
 The underlying archival transcriptions of the SAC enlistment registers were
 originally compiled for:
