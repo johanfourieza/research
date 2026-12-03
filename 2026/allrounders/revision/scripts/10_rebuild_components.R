@@ -1,7 +1,7 @@
 # Rebuild one record per player appearance from corrected innings and line-ups. Preserve zero
 # participation and unresolved accounting flags so workload and per-match output use the same
 # denominator.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/execution/corrected_cricsheet_batting_comparison.csv

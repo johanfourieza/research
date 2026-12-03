@@ -1,7 +1,7 @@
 # Combine the selected NPMLE fits, empirical-smearing hurdle fits and retained baseline or
 # block fits. Build playerwise dependence envelopes and balanced simulation summaries without
 # interpreting resampling frequencies as posterior probabilities.
-# Paper exhibits: Final counts, bounds and balanced simulation summaries for Table 4 and Appendix Tables A7-A18.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/extended/hurdle_observed_county.csv
@@ -53,7 +53,10 @@ np[,intersect(c('points','verification_points','expected_change','max_probabilit
 base_rows <- read_extended('marginal_player_probabilities')[!model %in% c('Grid NPMLE prior','Two-part hurdle')]
 hu_all <- rbindlist(lapply(names(configs),function(co)read_extended(paste0('hurdle_observed_',co))))
 hu <- hu_all[model=='Smearing correction'];hu[,`:=`(model='Two-part hurdle',probability_kind='conditional EB probability; empirical smearing; independent parts and margins')]
-z <- rbindlist(list(base_rows,np,hu),use.names=TRUE,fill=TRUE);classification_put(z,'marginal_player_probabilities')
+z <- rbindlist(list(base_rows,np,hu),use.names=TRUE,fill=TRUE)
+# Direct joint frequencies have identical lower and upper endpoints.
+z[grepl('^Paired block ',model),`:=`(lower=q_both,upper=q_both)]
+classification_put(z,'marginal_player_probabilities')
 counts <- classification_count(z);counts[,`:=`(headline_retained=TRUE,interpretation=ifelse(grepl('Paired block',model),'selection-stability sum','conditional expected count'))];classification_put(counts,'marginal_counts')
 # Take playerwise extrema of conditional bounds before summing; the model envelope is a
 # sensitivity range, not a confidence interval.

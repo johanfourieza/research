@@ -1,7 +1,7 @@
 # Reconstruct the 1994-1999 County Championship fixture register from archived scorecard
 # indices. Match dates and unordered team pairs to the provider records so competition
 # membership does not depend on a misleading source label.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - data/staging/source_county.rds

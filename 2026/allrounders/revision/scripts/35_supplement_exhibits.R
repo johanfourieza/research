@@ -1,7 +1,7 @@
 # Render supplementary output-distribution and alternative-definition tables. Separate careers
 # with no bowling from those whose signed containment is nonpositive before clipping the
 # composition basket.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - data/analysis/analysis_county.rds

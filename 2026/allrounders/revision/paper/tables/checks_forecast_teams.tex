@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Entry-team support in forecast samples}\label{tab:checksforecastteams}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lllrrrrrr}
+\toprule
+Competition & Split & Sample & N & Teams & Smallest & Median & Largest & \shortstack{Largest\\per cent} \\
+\midrule
+Tests & Baseline & training &  402 & 10 &  2 & 40.0 &  92 & 22.9 \\
+Tests & Baseline & held out &  109 & 10 &  2 & 11.5 &  14 & 12.8 \\
+Tests & Alternative & training &  285 &  8 &  4 & 31.0 &  74 & 26.0 \\
+Tests & Alternative & held out &  214 & 10 &  5 & 23.0 &  30 & 14.0 \\
+ODIs & Baseline & training &  417 & 11 &  9 & 46.0 &  56 & 13.4 \\
+ODIs & Baseline & held out &  259 & 18 &  1 & 14.5 &  27 & 10.4 \\
+ODIs & Alternative & training &  210 &  9 &  2 & 27.0 &  35 & 16.7 \\
+ODIs & Alternative & held out &  511 & 19 &  2 & 34.0 &  49 & 9.6 \\
+T20Is & Baseline & training &   62 & 10 &  1 & 6.5 &  10 & 16.1 \\
+T20Is & Baseline & held out &   60 & 18 &  1 & 3.5 &   6 & 10.0 \\
+County & Baseline & training & 1557 & 18 & 21 & 87.5 & 123 & 7.9 \\
+County & Baseline & held out &  262 & 18 & 10 & 14.0 &  25 & 9.5 \\
+County & Alternative & training & 1329 & 18 &  2 & 75.0 & 101 & 7.6 \\
+County & Alternative & held out &  529 & 18 & 21 & 28.5 &  42 & 7.9 \\
+Shield & Baseline & training &  455 &  6 & 24 & 73.5 & 112 & 24.6 \\
+Shield & Baseline & held out &  101 &  6 & 14 & 16.0 &  21 & 20.8 \\
+Shield & Alternative & training &  376 &  6 & 14 & 63.0 &  95 & 25.3 \\
+Shield & Alternative & held out &  180 &  6 & 25 & 30.0 &  36 & 20.0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item Counts refer to the common forecast samples and are verified against saved inference and prediction files. Team size counts players. The CSV also reports the inverse sum of squared team shares. No few-cluster inference correction is implied by these descriptive counts. County denotes county first-class; Shield denotes Sheffield Shield.\end{tablenotes}
+\end{threeparttable}
+\end{table}

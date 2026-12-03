@@ -1,7 +1,7 @@
 # Rebuild limited-overs containment scales under alternative economy percentiles and
 # reference-country pools. Refit the specialist floors and priors as well as the currency so
 # the comparison uses a coherent reference population.
-# Paper exhibits: Main Table 2; Appendix Table A20
+# Paper exhibits: Main Table 2; Appendix Table A23
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

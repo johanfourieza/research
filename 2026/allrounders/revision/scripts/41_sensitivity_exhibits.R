@@ -1,7 +1,7 @@
 # Turn the stored exposure, variance and accounting checks into readable sensitivity tables.
 # Keep probability bounds, forecast denominators and common-support restrictions explicit in
 # the table notes.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/sensitivity_classification_sensitivity.csv

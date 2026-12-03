@@ -1,0 +1,9 @@
+competition,comparator,specification,supported,unsupported_cells,supported_dual_share,valid_resamples,evaluated_resamples,valid_probability
+"county","Batting role","volume",TRUE,0,1,1000000,1000000,1.00000000000001
+"county","Bowling role","volume",TRUE,0,1,1000000,1000000,1.00000000000001
+"county","Batting role","volume_output",TRUE,0,1,999999,1000000,0.999999000000011
+"county","Bowling role","volume_output",TRUE,0,1,1000000,1000000,1.00000000000001
+"sheffield","Batting role","volume",TRUE,0,1,462,462,1
+"sheffield","Bowling role","volume",TRUE,0,1,462,462,1
+"sheffield","Batting role","volume_output",TRUE,0,1,385,462,0.91358024691358
+"sheffield","Bowling role","volume_output",TRUE,0,1,441,462,0.985746742112483

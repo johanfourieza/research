@@ -1,7 +1,7 @@
 # Define the workload rules, sufficient statistics and Gaussian random-intercept calculations
 # shared across analyses. Centralising these functions keeps denominators, shrinkage and
 # conditional dependence bounds consistent across competitions.
-# Paper exhibits: Shared workload definitions, REML, posterior calculations and table writer for Sections 3-6.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - scripts/revision_common.R

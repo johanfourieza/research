@@ -1,7 +1,7 @@
 # Display how observed candidate means, sampling error and shrinkage produce the reported
 # posterior estimates. Summarise within-career serial correlation separately as a diagnostic of
 # the independence assumption.
-# Paper exhibits: Licensed candidate display (Appendix Table A5) and serial diagnostics (Appendix Table A8).
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/extended/autocorrelation_summary.csv

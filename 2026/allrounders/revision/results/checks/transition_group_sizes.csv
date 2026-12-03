@@ -1,0 +1,25 @@
+specification,competition,role,players,debuts,deaths,complete_players,censored_players
+"baseline","county","Bowling role",388,39,0,377,11
+"baseline","county","Batting role",636,44,0,618,18
+"baseline","county","Insufficient/other",1798,42,4,1725,70
+"baseline","sheffield","Insufficient/other",1620,67,7,1585,35
+"baseline","sheffield","Bowling role",164,35,0,159,5
+"baseline","county","Dual role",70,11,0,69,1
+"baseline","sheffield","Batting role",227,44,0,218,9
+"baseline","sheffield","Dual role",20,7,0,20,0
+"intensity","county","Bowling role",1292,67,2,1242,49
+"intensity","county","Batting role",616,44,0,600,16
+"intensity","county","Insufficient/other",894,14,2,860,32
+"intensity","sheffield","Bowling role",927,71,2,898,29
+"intensity","sheffield","Insufficient/other",857,31,5,846,11
+"intensity","county","Dual role",90,11,0,87,3
+"intensity","sheffield","Batting role",206,36,0,197,9
+"intensity","sheffield","Dual role",41,15,0,41,0
+"complete_followup","county","Bowling role",377,39,0,377,0
+"complete_followup","county","Batting role",618,44,0,618,0
+"complete_followup","county","Insufficient/other",1725,39,4,1725,0
+"complete_followup","sheffield","Insufficient/other",1585,67,7,1585,0
+"complete_followup","sheffield","Bowling role",159,35,0,159,0
+"complete_followup","county","Dual role",69,11,0,69,0
+"complete_followup","sheffield","Batting role",218,44,0,218,0
+"complete_followup","sheffield","Dual role",20,7,0,20,0

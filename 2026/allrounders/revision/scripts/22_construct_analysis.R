@@ -1,7 +1,7 @@
 # Construct workload roles, era-adjusted output per appearance and career composition from
 # admissible scorecards. Specialist reference prices put batting and bowling on comparable
 # scales while retaining signed containment for statistical modelling.
-# Paper exhibits: Main Table 1; Main Figure 1; Appendix Table A3
+# Paper exhibits: Main Table 1; Main Figure 1; Appendix Table A5
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

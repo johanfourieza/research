@@ -1,7 +1,7 @@
 # Apply evidence-backed identity corrections within explicitly identified competitions and
 # matches. Write a ledger of changed appearances so corrected career boundaries can be traced
 # to their source records.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - data/corrected/source_county.rds

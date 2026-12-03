@@ -14,88 +14,118 @@ revision/config/field_dictionary.csv,Supporting metadata or licence
 revision/config/run_order.csv,Supporting metadata or licence
 revision/paper/additional_macros.tex,Supporting metadata or licence
 revision/paper/macros_classification.tex,Supporting metadata or licence
+revision/paper/macros_classification_checks.tex,Current numerical macro definitions
 revision/paper/macros_prospective.tex,Supporting metadata or licence
+revision/paper/macros_transition_checks.tex,Current numerical macro definitions
 revision/paper/results_macros.tex,Supporting metadata or licence
-revision/paper/tables/alternative_definitions.tex,Appendix Table A26
-revision/paper/tables/appearance_margins.tex,Appendix Table A31
-revision/paper/tables/bootstrap.tex,Appendix Table A4
-revision/paper/tables/calibration.tex,Appendix Table A35
-revision/paper/tables/candidate_decomposition.tex,Appendix Table A5
-revision/paper/tables/classification_sensitivity.tex,Appendix Table A22
-revision/paper/tables/decomposition.tex,Appendix Table A32
-revision/paper/tables/decomposition_all.tex,Appendix Table A33
+revision/paper/tables/alternative_definitions.tex,Appendix Table A32
+revision/paper/tables/appearance_margins.tex,Appendix Table A38
+revision/paper/tables/bootstrap.tex,Appendix Table A7
+revision/paper/tables/calibration.tex,Appendix Table A42
+revision/paper/tables/candidate_decomposition.tex,Appendix Table A8
+revision/paper/tables/checks_eligibility_gates.tex,Appendix Table A30
+revision/paper/tables/checks_forecast_teams.tex,Appendix Table A33
+revision/paper/tables/checks_identity_exclusions.tex,Appendix Table A2
+revision/paper/tables/checks_rarity.tex,Appendix Table A28
+revision/paper/tables/checks_rate_floors.tex,Appendix Table A29
+revision/paper/tables/checks_share_scale.tex,Appendix Table A6
+revision/paper/tables/checks_transition.tex,Appendix Table A51; Appendix Table A52; Appendix Table A53
+revision/paper/tables/checks_validation_audit.tex,Appendix Table A1
+revision/paper/tables/checks_workload_posterior.tex,"Supplementary aggregate table, retained for sensitivity analysis."
+revision/paper/tables/checks_workload_raw.tex,Appendix Table A27
+revision/paper/tables/classification_sensitivity.tex,Appendix Table A25
+revision/paper/tables/decomposition.tex,Appendix Table A39
+revision/paper/tables/decomposition_all.tex,Appendix Table A40
 revision/paper/tables/definitions.tex,Main Table 9
 revision/paper/tables/dual.tex,Main Table 2
-revision/paper/tables/entry_era.tex,Appendix Table A44
-revision/paper/tables/evidence_scope.tex,Appendix Table A45
-revision/paper/tables/extras.tex,Appendix Table A1
-revision/paper/tables/forecast_alternative.tex,Appendix Table A28
+revision/paper/tables/entry_era.tex,Appendix Table A54
+revision/paper/tables/evidence_scope.tex,Appendix Table A55
+revision/paper/tables/extras.tex,Appendix Table A3
+revision/paper/tables/forecast_alternative.tex,Appendix Table A35
 revision/paper/tables/forecast_baseline.tex,Main Table 5
-revision/paper/tables/forecast_exposure.tex,Appendix Table A27
-revision/paper/tables/forecast_inference.tex,Appendix Table A29
-revision/paper/tables/grid.tex,Appendix Table A19
-revision/paper/tables/hurdle_diagnosis.tex,Appendix Table A10
-revision/paper/tables/index.tex,Appendix Table A34
+revision/paper/tables/forecast_exposure.tex,Appendix Table A34
+revision/paper/tables/forecast_inference.tex,Appendix Table A36
+revision/paper/tables/grid.tex,Appendix Table A22
+revision/paper/tables/hurdle_diagnosis.tex,Appendix Table A13
+revision/paper/tables/index.tex,Appendix Table A41
 revision/paper/tables/marginal_envelope.tex,Main Table 4
-revision/paper/tables/marginal_models.tex,Appendix Table A7
-revision/paper/tables/matched_wicket_ratios.tex,Appendix Table A36
-revision/paper/tables/matched_wicket_ratios_all.tex,Appendix Table A37
-revision/paper/tables/material_sensitivity.tex,Appendix Table A21
-revision/paper/tables/npmle_resolution.tex,Appendix Table A9
-revision/paper/tables/predictive_brier.tex,Appendix Table A30
-revision/paper/tables/promotion_adjustment.tex,Appendix Table A39
-revision/paper/tables/promotion_cox_diagnostic.tex,Appendix Table A38
+revision/paper/tables/marginal_models.tex,Appendix Table A10
+revision/paper/tables/matched_wicket_ratios.tex,Appendix Table A43
+revision/paper/tables/matched_wicket_ratios_all.tex,Appendix Table A44
+revision/paper/tables/material_sensitivity.tex,Appendix Table A24
+revision/paper/tables/npmle_resolution.tex,Appendix Table A12
+revision/paper/tables/predictive_brier.tex,Appendix Table A37
+revision/paper/tables/promotion_adjustment.tex,Appendix Table A46
+revision/paper/tables/promotion_cox_diagnostic.tex,Appendix Table A45
 revision/paper/tables/promotion_descriptive.tex,Main Table 7
-revision/paper/tables/promotion_overlap.tex,Appendix Table A40
-revision/paper/tables/promotion_overlap_limits.tex,Appendix Table A41
+revision/paper/tables/promotion_overlap.tex,Appendix Table A47
+revision/paper/tables/promotion_overlap_limits.tex,Appendix Table A48
 revision/paper/tables/promotion_periods.tex,Main Table 8
-revision/paper/tables/promotion_ph.tex,Appendix Table A43
-revision/paper/tables/promotion_support.tex,Appendix Table A42
+revision/paper/tables/promotion_ph.tex,Appendix Table A50
+revision/paper/tables/promotion_support.tex,Appendix Table A49
 revision/paper/tables/rarity.tex,Main Table 3
-revision/paper/tables/rate_floors.tex,Appendix Table A24
+revision/paper/tables/rate_floors.tex,"Supplementary aggregate table, retained for sensitivity analysis."
 revision/paper/tables/role_contrasts.tex,Main Table 6
 revision/paper/tables/sample.tex,Main Table 1
-revision/paper/tables/serial_diagnostics.tex,Appendix Table A8
-revision/paper/tables/signed_distribution.tex,Appendix Table A2
-revision/paper/tables/simulation.tex,Appendix Table A11
-revision/paper/tables/simulation_county.tex,Appendix Table A17
-revision/paper/tables/simulation_expected_bias.tex,Appendix Table A12
-revision/paper/tables/simulation_false_count.tex,Appendix Table A13
-revision/paper/tables/simulation_missed_count.tex,Appendix Table A14
-revision/paper/tables/simulation_odis.tex,Appendix Table A15
-revision/paper/tables/simulation_sheffield.tex,Appendix Table A18
-revision/paper/tables/simulation_t20is.tex,Appendix Table A16
-revision/paper/tables/split_calibration.tex,Appendix Table A6
-revision/paper/tables/test_candidates.tex,Appendix Table A23
-revision/paper/tables/whiteball.tex,Appendix Table A20
-revision/paper/tables/whiteball_currency.tex,Appendix Table A25
-revision/paper/tables/zero_mass.tex,Appendix Table A3
-revision/results/additive_output_index.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A34
-revision/results/alternative_definition_outputs.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A26
-revision/results/bootstrap_summary.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A4
+revision/paper/tables/serial_diagnostics.tex,Appendix Table A11
+revision/paper/tables/signed_distribution.tex,Appendix Table A4
+revision/paper/tables/simulation.tex,Appendix Table A14
+revision/paper/tables/simulation_county.tex,Appendix Table A20
+revision/paper/tables/simulation_expected_bias.tex,Appendix Table A15
+revision/paper/tables/simulation_false_count.tex,Appendix Table A16
+revision/paper/tables/simulation_missed_count.tex,Appendix Table A17
+revision/paper/tables/simulation_odis.tex,Appendix Table A18
+revision/paper/tables/simulation_sheffield.tex,Appendix Table A21
+revision/paper/tables/simulation_t20is.tex,Appendix Table A19
+revision/paper/tables/split_calibration.tex,Appendix Table A9
+revision/paper/tables/test_candidates.tex,Appendix Table A26
+revision/paper/tables/whiteball.tex,Appendix Table A23
+revision/paper/tables/whiteball_currency.tex,Appendix Table A31
+revision/paper/tables/zero_mass.tex,Appendix Table A5
+revision/results/additive_output_index.csv,Supporting analytical evidence. Used by Appendix Table A41
+revision/results/alternative_definition_outputs.csv,Supporting analytical evidence. Used by Appendix Table A32
+revision/results/bootstrap_summary.csv,Supporting analytical evidence. Used by Appendix Table A7
 revision/results/bowling_margin_decomposition.csv,"Supporting check: bowling margin decomposition. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
+revision/results/checks/containment_divisors.csv,Aggregate classification or transition evidence
+revision/results/checks/eligibility_gates.csv,Aggregate classification or transition evidence
+revision/results/checks/fig_rarity_populations.csv,Aggregate classification or transition evidence
+revision/results/checks/fig_transition_comparisons.csv,Aggregate classification or transition evidence
+revision/results/checks/forecast_entry_teams.csv,Aggregate classification or transition evidence
+revision/results/checks/identity_exclusions.csv,Aggregate classification or transition evidence
+revision/results/checks/rarity_references.csv,Aggregate classification or transition evidence
+revision/results/checks/rate_floors.csv,Aggregate classification or transition evidence
+revision/results/checks/share_scale.csv,Aggregate classification or transition evidence
+revision/results/checks/test_bowling_variance.csv,Aggregate classification or transition evidence
+revision/results/checks/transition_group_sizes.csv,Aggregate classification or transition evidence
+revision/results/checks/transition_period_ratio.csv,Aggregate classification or transition evidence
+revision/results/checks/transition_role_overlap.csv,Aggregate classification or transition evidence
+revision/results/checks/transition_support_summary.csv,Aggregate classification or transition evidence
+revision/results/checks/validation_coverage.csv,Aggregate classification or transition evidence
+revision/results/checks/validation_discrepancies.csv,Aggregate classification or transition evidence
+revision/results/checks/validation_fields.csv,Aggregate classification or transition evidence
+revision/results/checks/workload_benchmark.csv,Aggregate classification or transition evidence
 revision/results/classification_comparators.csv,"Supporting check: classification comparators. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/copula_independent_checks.csv,"Supporting check: copula independent checks. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/currency_sensitivity.csv,"Supporting check: currency sensitivity. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/dependence_sensitivity.csv,"Supporting check: dependence sensitivity. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/dual_bootstrap.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A4
-revision/results/dual_counts.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 2; Appendix Table A21
+revision/results/dual_bootstrap.csv,Supporting analytical evidence. Used by Appendix Table A7
+revision/results/dual_counts.csv,Supporting analytical evidence. Used by Main Table 2; Appendix Table A24
 revision/results/eb_fits.csv,"Supporting check: eb fits. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/eb_future_calibration.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A35
-revision/results/extended/appearance_margins.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A31
-revision/results/extended/autocorrelation_summary.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A8
+revision/results/eb_future_calibration.csv,Supporting analytical evidence. Used by Appendix Table A42
+revision/results/extended/appearance_margins.csv,Supporting analytical evidence. Used by Appendix Table A38
+revision/results/extended/autocorrelation_summary.csv,Supporting analytical evidence. Used by Appendix Table A11
 revision/results/extended/block_floor_draws.csv,"Supporting check: block floor draws. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/cohort_flow.csv,"Supporting check: cohort flow. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/fig_floor_quantile.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Figure 4
-revision/results/extended/fig_forecast_differences.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Figure A2
+revision/results/extended/fig_floor_quantile.csv,Supporting analytical evidence. Used by Main Figure 4
+revision/results/extended/fig_forecast_differences.csv,Supporting analytical evidence. Used by Appendix Figure A2
 revision/results/extended/fig_promotion_landmark_risks.csv,"Supporting check: fig promotion landmark risks. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/fig_promotion_overlap.csv,"Supporting check: fig promotion overlap. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/fig_reliability.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Figure A1
-revision/results/extended/fig_threshold_grid.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Figure 5
+revision/results/extended/fig_reliability.csv,Supporting analytical evidence. Used by Appendix Figure A1
+revision/results/extended/fig_threshold_grid.csv,Supporting analytical evidence. Used by Main Figure 5
 revision/results/extended/fig_whiteball_profiles.csv,"Supporting check: fig whiteball profiles. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/fig_wicket_decomposition.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Figure 7
+revision/results/extended/fig_wicket_decomposition.csv,Supporting analytical evidence. Used by Main Figure 7
 revision/results/extended/forecast_equivalence.csv,"Supporting check: forecast equivalence. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/forecast_inference.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 5; Appendix Table A28; Appendix Table A29; Appendix Table A30
+revision/results/extended/forecast_inference.csv,Supporting analytical evidence. Used by Main Table 5; Appendix Table A35; Appendix Table A36; Appendix Table A37
 revision/results/extended/forecast_outer_bootstrap.csv,"Supporting check: forecast outer bootstrap. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/forecast_warnings.csv,"Supporting check: forecast warnings. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/grid_fix_summary.csv,"Supporting check: grid fix summary. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
@@ -103,60 +133,60 @@ revision/results/extended/headline_numbers.csv,"Supporting check: headline numbe
 revision/results/extended/hurdle_diagnosis.csv,"Supporting check: hurdle diagnosis. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/hurdle_integration_summary.csv,"Supporting check: hurdle integration summary. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/hurdle_matched_summary.csv,"Supporting check: hurdle matched summary. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/hurdle_observed_comparison.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A10
+revision/results/extended/hurdle_observed_comparison.csv,Supporting analytical evidence. Used by Appendix Table A13
 revision/results/extended/hurdle_quadrature_summary.csv,"Supporting check: hurdle quadrature summary. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/marginal_counts.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A7
-revision/results/extended/marginal_envelope.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 4; Main Table 9
+revision/results/extended/marginal_counts.csv,Supporting analytical evidence. Used by Appendix Table A10
+revision/results/extended/marginal_envelope.csv,Supporting analytical evidence. Used by Main Table 4; Main Table 9
 revision/results/extended/marginal_fit_diagnostics.csv,"Supporting check: marginal fit diagnostics. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/matched_decomposition.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A32; Appendix Table A33; Appendix Table A36; Appendix Table A37
+revision/results/extended/matched_decomposition.csv,Supporting analytical evidence. Used by Appendix Table A39; Appendix Table A40; Appendix Table A43; Appendix Table A44
 revision/results/extended/mild_tail_check.csv,"Supporting check: mild tail check. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/missing_average_audit.csv,"Supporting check: missing average audit. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/npmle_grid_resolution.csv,"Supporting check: npmle grid resolution. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/npmle_optimisation_audit.csv,"Supporting check: npmle optimisation audit. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/npmle_prior_grid.csv,"Supporting check: npmle prior grid. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/npmle_selected.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A9
-revision/results/extended/npmle_stability.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A9
-revision/results/extended/promotion_adjustment_diagnostic.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A39
-revision/results/extended/promotion_cox_diagnostic.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A38
+revision/results/extended/npmle_selected.csv,Supporting analytical evidence. Used by Appendix Table A12
+revision/results/extended/npmle_stability.csv,Supporting analytical evidence. Used by Appendix Table A12
+revision/results/extended/promotion_adjustment_diagnostic.csv,Supporting analytical evidence. Used by Appendix Table A46
+revision/results/extended/promotion_cox_diagnostic.csv,Supporting analytical evidence. Used by Appendix Table A45
 revision/results/extended/promotion_destination_sensitivity.csv,"Supporting check: promotion destination sensitivity. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/promotion_extended_mortality_audit.csv,"Supporting check: promotion extended mortality audit. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/promotion_headline_numbers.csv,"Supporting check: promotion headline numbers. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/promotion_landmark_differences.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 7
-revision/results/extended/promotion_landmark_risks.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 7
-revision/results/extended/promotion_overlap.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A40
-revision/results/extended/promotion_overlap_limits.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A41
+revision/results/extended/promotion_landmark_differences.csv,Supporting analytical evidence. Used by Main Table 7
+revision/results/extended/promotion_landmark_risks.csv,Supporting analytical evidence. Used by Main Table 7
+revision/results/extended/promotion_overlap.csv,Supporting analytical evidence. Used by Appendix Table A47
+revision/results/extended/promotion_overlap_limits.csv,Supporting analytical evidence. Used by Appendix Table A48
 revision/results/extended/promotion_overlap_margins.csv,"Supporting check: promotion overlap margins. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/promotion_overlap_medians.csv,"Supporting check: promotion overlap medians. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/promotion_period_hazards.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 8
+revision/results/extended/promotion_period_hazards.csv,Supporting analytical evidence. Used by Main Table 8
 revision/results/extended/promotion_period_mortality_sensitivity.csv,"Supporting check: promotion period mortality sensitivity. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/promotion_ph_diagnostic.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A43
+revision/results/extended/promotion_ph_diagnostic.csv,Supporting analytical evidence. Used by Appendix Table A50
 revision/results/extended/promotion_reproduction.csv,"Supporting check: promotion reproduction. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/promotion_support_diagnostic.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A42
-revision/results/extended/rarity_rate_floors.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A24
-revision/results/extended/rarity_reference.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 3; Main Table 9
+revision/results/extended/promotion_support_diagnostic.csv,Supporting analytical evidence. Used by Appendix Table A49
+revision/results/extended/rarity_rate_floors.csv,Supporting analytical evidence. See the descriptive filename and column definitions.
+revision/results/extended/rarity_reference.csv,Supporting analytical evidence. Used by Main Table 3; Main Table 9
 revision/results/extended/rarity_strata.csv,"Supporting check: rarity strata. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/role_cells.csv,"Supporting check: role cells. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/role_contrasts.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 6; Main Figure 6
+revision/results/extended/role_contrasts.csv,Supporting analytical evidence. Used by Main Table 6; Main Figure 6
 revision/results/extended/role_covariance_audit.csv,"Supporting check: role covariance audit. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/simulation_balanced_summary.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A11; Appendix Table A12; Appendix Table A13; Appendix Table A14; Appendix Table A15; Appendix Table A16; Appendix Table A17; Appendix Table A18
+revision/results/extended/simulation_balanced_summary.csv,Supporting analytical evidence. Used by Appendix Table A14; Appendix Table A15; Appendix Table A16; Appendix Table A17; Appendix Table A18; Appendix Table A19; Appendix Table A20; Appendix Table A21
 revision/results/extended/simulation_paired_differences.csv,"Supporting check: simulation paired differences. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/extended/split_calibration_replicates.csv,"Supporting check: split calibration replicates. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/split_calibration_summary.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A6
+revision/results/extended/split_calibration_summary.csv,Supporting analytical evidence. Used by Appendix Table A9
 revision/results/extended/split_reliability_replicates.csv,"Supporting check: split reliability replicates. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/extended/table2_exhibit_data.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 2
-revision/results/extended/threshold_grid_summary.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A19
-revision/results/extended/whiteball_category_counts.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A25
-revision/results/extended/whiteball_currency_reference.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A25
+revision/results/extended/table2_exhibit_data.csv,Supporting analytical evidence. Used by Main Table 2
+revision/results/extended/threshold_grid_summary.csv,Supporting analytical evidence. Used by Appendix Table A22
+revision/results/extended/whiteball_category_counts.csv,Supporting analytical evidence. Used by Appendix Table A31
+revision/results/extended/whiteball_currency_reference.csv,Supporting analytical evidence. Used by Appendix Table A31
 revision/results/extended/whiteball_icc.csv,"Supporting check: whiteball icc. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/native_wicket_sensitivity.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 2; Appendix Table A21
-revision/results/output_distributions.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A2
+revision/results/native_wicket_sensitivity.csv,Supporting analytical evidence. Used by Main Table 2; Appendix Table A24
+revision/results/output_distributions.csv,Supporting analytical evidence. Used by Appendix Table A4
 revision/results/prediction_coverage.csv,"Supporting check: prediction coverage. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/prediction_performance.csv,"Supporting check: prediction performance. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/promotion_additional_sensitivity.csv,"Supporting check: promotion additional sensitivity. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/promotion_adjustment_sequence.csv,"Supporting check: promotion adjustment sequence. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/promotion_cohort_flow.csv,"Supporting check: promotion cohort flow. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/promotion_cox.csv,"Supporting check: promotion cox. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/promotion_era_risks.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A44
+revision/results/promotion_era_risks.csv,Supporting analytical evidence. Used by Appendix Table A54
 revision/results/promotion_event_history_roles.csv,"Supporting check: promotion event history roles. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/promotion_landmark_differences.csv,"Supporting check: promotion landmark differences. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/promotion_landmark_risks.csv,"Supporting check: promotion landmark risks. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
@@ -165,27 +195,27 @@ revision/results/promotion_ph_diagnostics.csv,"Supporting check: promotion ph di
 revision/results/promotion_sample.csv,"Supporting check: promotion sample. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/prospective_output_gaps.csv,"Supporting check: prospective output gaps. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/quarantined_match_influence.csv,"Supporting check: quarantined match influence. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/reference_prices.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Figure 1
+revision/results/reference_prices.csv,Supporting analytical evidence. Used by Main Figure 1
 revision/results/reml_independent_checks.csv,"Supporting check: reml independent checks. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/role_prior_sensitivity.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A21
-revision/results/sample.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 1; Main Table 9
-revision/results/sensitivity_additive_index_weighting.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A34
-revision/results/sensitivity_classification_sensitivity.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A22
-revision/results/sensitivity_extras_convention.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A1
-revision/results/sensitivity_forecast_exposure.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A27
+revision/results/role_prior_sensitivity.csv,Supporting analytical evidence. Used by Appendix Table A24
+revision/results/sample.csv,Supporting analytical evidence. Used by Main Table 1; Main Table 9
+revision/results/sensitivity_additive_index_weighting.csv,Supporting analytical evidence. Used by Appendix Table A41
+revision/results/sensitivity_classification_sensitivity.csv,Supporting analytical evidence. Used by Appendix Table A25
+revision/results/sensitivity_extras_convention.csv,Supporting analytical evidence. Used by Appendix Table A3
+revision/results/sensitivity_forecast_exposure.csv,Supporting analytical evidence. Used by Appendix Table A34
 revision/results/sensitivity_grid_denominators.csv,"Supporting check: sensitivity grid denominators. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/sensitivity_odi_extras_harmonised.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A1
+revision/results/sensitivity_odi_extras_harmonised.csv,Supporting analytical evidence. Used by Appendix Table A3
 revision/results/sensitivity_share_by_role.csv,"Supporting check: sensitivity share by role. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/sensitivity_transition_overlap.csv,"Supporting check: sensitivity transition overlap. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/sensitivity_transition_support_refit.csv,"Supporting check: sensitivity transition support refit. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/sensitivity_wicket_ratio_intervals.csv,"Supporting check: sensitivity wicket ratio intervals. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/share_algebra.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Main Table 9
+revision/results/share_algebra.csv,Supporting analytical evidence. Used by Main Table 9
 revision/results/share_rca_prediction_equivalence.csv,"Supporting check: share rca prediction equivalence. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/test_debut_linkage_summary.csv,"Supporting check: test debut linkage summary. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/threshold_grid.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A19
+revision/results/threshold_grid.csv,Supporting analytical evidence. Used by Appendix Table A22
 revision/results/threshold_grid_summary.csv,"Supporting check: threshold grid summary. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/results/whiteball_reference_cells.csv,"Supporting check: whiteball reference cells. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
-revision/results/whiteball_reference_sensitivity.csv,Aggregate diagnostic or sensitivity check supporting Sections 3-6; not necessarily a separate printed exhibit.; Appendix Table A20
+revision/results/whiteball_reference_sensitivity.csv,Supporting analytical evidence. Used by Appendix Table A23
 revision/results/zero_mass.csv,"Supporting check: zero mass. Aggregate scope, units and dimensions are given by the CSV column names; linked analytical family is identified by the filename."
 revision/scripts/03_stage_and_audit.R,"Stage the five scorecard collections and test whether line-ups, innings totals and dismissal credits agree. Keep questionable identities and accounting discrepancies visible before constructing any output measure."
 revision/scripts/05_cricsheet_pilot.R,"Reconstruct a seeded sample of scorecards from independent ball-by-ball records. Comparing batting, bowling and team totals distinguishes counting conventions from transcription errors."
@@ -230,6 +260,10 @@ revision/scripts/51_aggregate_tables.R,"Regenerate the numerical table bodies fr
 revision/scripts/52_conceptual_tables.R,"Check that the two supplied conceptual table bodies are present. Their definitions describe the measurement framework and evidence scope, so they require no estimated quantities or licensed data."
 revision/scripts/53_release_checks.R,"Parse every R file and check every exhibit and execution-stage reference. Fail before regeneration if a script, public result or required table is missing from the package."
 revision/scripts/54_private_tables.R,Render the candidate and zero-mass displays that need separately held career-level inputs. Refresh their associated sensitivity displays using the same table functions as the aggregate workflow.
+revision/scripts/55_classification_checks.R,Classification or transition estimation/rendering code
+revision/scripts/56_transition_checks.R,Classification or transition estimation/rendering code
+revision/scripts/57_classification_transition_figures.R,Classification or transition estimation/rendering code
+revision/scripts/58_checks_tables.R,Classification or transition estimation/rendering code
 revision/scripts/analysis_common.R,"Define the workload rules, sufficient statistics and Gaussian random-intercept calculations shared across analyses. Centralising these functions keeps denominators, shrinkage and conditional dependence bounds consistent across competitions."
 revision/scripts/baseline_tables.R,Render baseline and sensitivity tables directly from aggregate CSV files. Apply the same competition ordering and precision as the analytical displays so regeneration preserves every printed quantity.
 revision/scripts/classification_helpers.R,"Provide the marginal estimators used to assess specialist-relative dual output. The functions distinguish Gaussian shrinkage, paired resampling, grid mixing distributions and participation/conditional-output models while returning comparable exceedance probabilities."
@@ -243,6 +277,6 @@ revision/scripts/run_replication.R,"Run the selected sequence of source reconstr
 revision/scripts/simulation_tables.R,"Render the matched simulation comparisons at the reported probability cutoff. Display Monte Carlo uncertainty beside false classifications, missed classifications and expected-count bias rather than treating simulation averages as exact."
 revision/scripts/table_style.R,"Apply the paper's terminology, column alignment and explanatory notes to the extended analytical tables. The wrapper changes presentation while passing numerical cell values to the common table writer."
 revision/supplement/CRICSHEET_NOTICE.md,Supporting metadata or licence
-revision/supplement/analysis_scope.csv,Appendix Table A45
+revision/supplement/analysis_scope.csv,Evidential status of the analyses; Appendix Table A55.
 revision/supplement/cricsheet_match_manifest.csv,Supporting metadata or licence
 revision/supplement/synthetic_checks.R,"Test clipping, output composition, probability bounds and survival timing on small constructed examples. Compare the vectorised competing-risk bootstrap with scalar calculations to catch denominator and event-order mistakes."

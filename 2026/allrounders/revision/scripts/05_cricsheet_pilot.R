@@ -1,7 +1,7 @@
 # Reconstruct a seeded sample of scorecards from independent ball-by-ball records. Comparing
 # batting, bowling and team totals distinguishes counting conventions from transcription
 # errors.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - ../source_archive/raw/cricsheet/MANIFEST_matches.csv

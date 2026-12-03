@@ -1,7 +1,7 @@
 # Build the admissible analysis sample by excluding unresolved identity, competition and
 # innings-accounting cases. Open only the analytical scopes supported by the completed checks;
 # unverified biography remains outside estimation.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/baseline_manifest.csv

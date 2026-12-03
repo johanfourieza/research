@@ -1,0 +1,61 @@
+comp,pool,percentile,decade,lo,hi,e,players,divisor,matches,appearances,variant,source
+odis,All countries,0.65,1970,1970,1980,4.25596839230122,96,0.740304745449635,598,13156,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.65,1980,1980,1980,4.28799026013039,84,0.596634027689503,516,11352,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.65,1990,1990,1990,4.5077108194113,134,0.302929433232945,933,20526,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.65,2000,2000,2000,4.95541401273885,201,0.734307649317184,1405,31007,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.65,2010,2010,2010,5.3588415554932,202,0.867999348855891,1287,28195,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.65,2020,2020,2020,5.4599038379944,129,1.05134720704536,713,15432,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,1970,1970,1980,4.40605473194126,96,1.35584963526401,598,13156,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,1980,1980,1980,4.44574282998224,84,1.23941460542889,516,11352,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,1990,1990,1990,4.66598980707431,134,0.952886527266855,933,20526,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,2000,2000,2000,5.07184058730991,201,1.19286221361555,1405,31007,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,2010,2010,2010,5.53070476926048,202,1.54578267582525,1287,28195,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,2020,2020,2020,5.64839319470699,129,1.79057228688381,713,15432,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.85,1970,1970,1980,4.55204869254735,96,1.95461056587479,598,13156,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.85,1980,1980,1980,4.56886775973566,84,1.74110097133308,516,11352,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.85,1990,1990,1990,4.88551907584448,134,1.85436187590272,933,20526,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.85,2000,2000,2000,5.28099173553719,201,2.01661928111674,1405,31007,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.85,2010,2010,2010,5.69737723376199,202,2.20309505249817,1287,28195,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.85,2020,2020,2020,5.84106656711365,129,2.54620640641252,713,15432,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.65,1970,1970,1980,4.25596839230122,96,0.742726190142972,598,13090,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.65,1980,1980,1980,4.28799026013039,84,0.596634027689503,516,11352,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.65,1990,1990,1990,4.4670854495233,130,0.190426509970509,932,19976,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.65,2000,2000,2000,4.95571269928392,185,0.854441790782289,1335,27948,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.65,2010,2010,2010,5.40906770255272,184,0.929411882493109,1204,25143,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.65,2020,2020,2020,5.6509963109617,78,0.768184342357817,478,9852,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.75,1970,1970,1980,4.40605473194126,96,1.35873946185196,598,13090,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.75,1980,1980,1980,4.44574282998224,84,1.23941460542889,516,11352,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.75,1990,1990,1990,4.65175054746926,130,0.949880522114437,932,19976,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.75,2000,2000,2000,5.08277703604806,185,1.35834590675072,1335,27948,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.75,2010,2010,2010,5.53923725128574,184,1.44355045069114,1204,25143,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.75,2020,2020,2020,5.76773603380746,78,1.21420544544729,478,9852,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.85,1970,1970,1980,4.55204869254735,96,1.95795600306684,598,13090,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.85,1980,1980,1980,4.56886775973566,84,1.74110097133308,516,11352,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.85,1990,1990,1990,4.88560816834899,130,1.91164379207203,932,19976,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.85,2000,2000,2000,5.28584268971196,185,2.1636514810677,1335,27948,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.85,2010,2010,2010,5.75454623287671,184,2.29396940499203,1204,25143,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,Fixed twelve-country subset,0.85,2020,2020,2020,5.93005764038222,78,1.8343787699581,478,9852,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.65,2000,2000,2010,7.63446497813712,106,0.335176748875328,1024,22337,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.65,2010,2010,2010,7.63062367692558,90,0.314125658639024,897,19546,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.65,2020,2020,2020,7.4187725631769,321,0.227057331814309,2635,56807,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.75,2000,2000,2010,8.02345318105842,106,0.981992771422548,1024,22337,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.75,2010,2010,2010,7.96050469714241,90,0.862650320363523,897,19546,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.75,2020,2020,2020,7.80494505494506,321,0.853172236164209,2635,56807,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.85,2000,2000,2010,8.35741232317246,106,1.53730556079059,1024,22337,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.85,2010,2010,2010,8.32373770013849,90,1.466632507531,897,19546,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,All countries,0.85,2020,2020,2020,8.11034482758621,321,1.34832751913163,2635,56807,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.65,2000,2000,2010,7.86427267276779,89,0.372277798759322,733,14601,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.65,2010,2010,2010,7.8292329784781,74,0.254028536977295,613,12157,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.65,2020,2020,2020,8.1143605015674,100,0.312127341913204,731,14336,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.75,2000,2000,2010,8.16606498194946,89,0.88238899615451,733,14601,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.75,2010,2010,2010,8.15123912792117,74,0.798784080303149,613,12157,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.75,2020,2020,2020,8.31687144690996,100,0.64860025700548,731,14336,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.85,2000,2000,2010,8.47164223390544,89,1.39889777768931,733,14601,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.85,2010,2010,2010,8.37958699054229,74,1.1850927398881,613,12157,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+t20is,Fixed twelve-country subset,0.85,2020,2020,2020,8.51138218565354,100,0.971780790142088,731,14336,Economy percentile and country pool,scripts/30_whiteball_reference_checks.R:5-25
+odis,All countries,0.75,1970,1970,1980,4.44022697062148,96,1.31440912910529,598,13156,ODI extras harmonised,scripts/39_exposure_and_threshold_checks.R:187-232
+odis,All countries,0.75,1980,1980,1980,4.4922072095954,84,1.27607861873108,516,11352,ODI extras harmonised,scripts/39_exposure_and_threshold_checks.R:187-232
+odis,All countries,0.75,1990,1990,1990,4.66598980707431,134,0.952886527266855,933,20526,ODI extras harmonised,scripts/39_exposure_and_threshold_checks.R:187-232
+odis,All countries,0.75,2000,2000,2000,5.07184058730991,201,1.19286221361555,1405,31007,ODI extras harmonised,scripts/39_exposure_and_threshold_checks.R:187-232
+odis,All countries,0.75,2010,2010,2010,5.53070476926048,202,1.54578267582525,1287,28195,ODI extras harmonised,scripts/39_exposure_and_threshold_checks.R:187-232
+odis,All countries,0.75,2020,2020,2020,5.64839319470699,129,1.79057228688381,713,15432,ODI extras harmonised,scripts/39_exposure_and_threshold_checks.R:187-232

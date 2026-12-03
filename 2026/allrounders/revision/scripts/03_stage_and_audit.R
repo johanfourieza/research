@@ -1,7 +1,7 @@
 # Stage the five scorecard collections and test whether line-ups, innings totals and dismissal
 # credits agree. Keep questionable identities and accounting discrepancies visible before
 # constructing any output measure.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - ../data/raw/daft/county/countycricket_batting.csv

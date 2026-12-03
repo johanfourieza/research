@@ -1,7 +1,7 @@
 # Select reproducible career examples and recompute their workload rules independently. Check
 # modal batting position, empty innings and additive output identities to distinguish an
 # implementation check from a judgement about a player role.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/execution/corrected_innings_accounting.csv

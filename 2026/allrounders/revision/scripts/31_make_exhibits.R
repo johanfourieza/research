@@ -1,7 +1,7 @@
 # Render the baseline sample and classification displays from stored results. The
 # classification-only mode also exports the exact threshold-grid and Table 2 data used by the
 # public aggregate route.
-# Paper exhibits: Main Table 1; Main Figure 1; Main Table 2
+# Paper exhibits: Main Table 1; Main Table 2
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/additive_output_index.csv

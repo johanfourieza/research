@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\caption{Output shares depend on the accounting currency}\label{tab:checkssharescale}
+\begin{threeparttable}
+\fontsize{10}{12}\selectfont\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Competition & Currency & \shortstack{Pool\\share} & \shortstack{RCA share\\band} & N & \shortstack{Qualifier\\shares} & \shortstack{Dual role\\at one} \\
+\midrule
+Tests & Wickets x0.8 & 0.553 & 0.332--0.921 &  1 & 0.419--0.419 &  0 \\
+Tests & Wickets x1 & 0.497 & 0.298--0.828 &  1 & 0.366--0.366 &  0 \\
+Tests & Wickets x1.2 & 0.452 & 0.271--0.753 &  1 & 0.325--0.325 &  0 \\
+ODIs & Containment p75 & 0.915 & 0.549--1.000 & 10 & 0.754--0.908 & 60 \\
+ODIs & Containment p85 & 0.887 & 0.532--1.000 & 10 & 0.734--0.864 & 34 \\
+ODIs & Era-priced wickets & 0.490 & 0.294--0.816 & 10 & 0.411--0.664 &  0 \\
+T20Is & Containment p75 & 0.898 & 0.539--1.000 & 22 & 0.722--0.924 & 39 \\
+T20Is & Containment p85 & 0.871 & 0.523--1.000 & 22 & 0.702--0.913 & 22 \\
+T20Is & Era-priced wickets & 0.488 & 0.293--0.814 & 22 & 0.413--0.695 &  0 \\
+County & Wickets x0.8 & 0.552 & 0.331--0.920 & 10 & 0.305--0.486 &  0 \\
+County & Wickets x1 & 0.496 & 0.298--0.827 & 10 & 0.260--0.431 &  0 \\
+County & Wickets x1.2 & 0.451 & 0.271--0.752 & 10 & 0.226--0.387 &  0 \\
+Shield & Wickets x0.8 & 0.553 & 0.332--0.922 &  3 & 0.340--0.405 &  0 \\
+Shield & Wickets x1 & 0.497 & 0.298--0.829 &  3 & 0.292--0.353 &  0 \\
+Shield & Wickets x1.2 & 0.452 & 0.271--0.753 &  3 & 0.256--0.312 &  0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\fontsize{10}{12}\selectfont\item All accepted players form the output-weighted reference pool. The baseline posterior qualifier identities are fixed at cutoff 0.5; raw qualifiers are also supplied in the CSV. RCA bands use the symmetric batting index within plus or minus 0.25. Negative career containment is set to zero after summing. The final column counts evaluable dual-role players who bowled but have share one because net containment is nonpositive. County denotes county first-class; Shield denotes Sheffield Shield.\end{tablenotes}
+\end{threeparttable}
+\end{table}

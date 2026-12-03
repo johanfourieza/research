@@ -1,7 +1,7 @@
 # Construct time-updated domestic-to-Test risk intervals using only completed earlier matches.
 # Fit descriptive hazard diagnostics and landmark cumulative incidence with death as a
 # competing event.
-# Paper exhibits: Appendix Table A44
+# Paper exhibits: Appendix Table A54
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

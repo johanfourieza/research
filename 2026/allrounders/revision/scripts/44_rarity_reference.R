@@ -2,7 +2,7 @@
 # how much joint output would arise without their observed pairing. Repeat over
 # specialist-floor quantiles and report native-rate floors so the rarity result can be
 # separated from its chosen output scale.
-# Paper exhibits: Main Table 3; Main Figure 4; Appendix Table A24
+# Paper exhibits: Main Table 3; Main Figure 4
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json
@@ -101,7 +101,7 @@ tab <- s[variant=='Stratified' & type=='Raw means',.(Competition=unname(comp_lab
   Bat=n_bat,Bowl=n_bowl,Joint=observed,Independent=classification_fmt(independence_raw,1),
   `Stratified null`=classification_fmt(null_mean,1),`95 percent range`=paste(null_lower,null_upper,sep='--'))]
 tex_table(tab,'rarity','Observed joint output and re-pairing references','tab:extendedrarity',
-  'Median specialist per-appearance floors. Re-pairing preserves entry decade and career-appearance bands within competition; 5,000 draws. The null describes output sorting conditional on exposure, not innate ability. The probability-threshold and dual-workload variants are in the accompanying CSV.')
+  'Eligible players; median specialist per-match floors. Bat and Bowl count players exceeding the batting and bowling floors; Joint counts those exceeding both. Independent is the product of the two marginal counts divided by N. Re-pairing preserves entry decade and career-appearance bands within competition; 5,000 draws. The range contains the central null draws. The null describes output sorting conditional on exposure, not innate ability. Appendix references use separate draws, so their means can differ by up to 0.3.')
 tex_table(rates[,.(Competition=unname(comp_labels[comp]),N,`Runs/innings floor`=classification_fmt(bat_floor_runs_per_innings),
   `Wickets/ball floor`=classification_fmt(bowl_floor_wickets_per_ball,4),Bat=n_bat,Bowl=n_bowl,Joint=raw_both,
   Independent=classification_fmt(independence,1))], 'rate_floors','Native rate floors','tab:extendedrates',

@@ -1,7 +1,7 @@
 # Test whether workload thresholds, sampling variances and bowling-accounting conventions alter
 # the classification. Compare forecast exposure controls and inspect overlap of transition
 # histories to expose limits of adjusted role comparisons.
-# Paper exhibits: Appendix Table A1; Appendix Table A22; Appendix Table A23; Appendix Table A27
+# Paper exhibits: Appendix Table A3; Appendix Table A25; Appendix Table A26; Appendix Table A34; Appendix Table A41
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

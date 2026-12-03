@@ -1,7 +1,7 @@
 # Reconcile first-Test entrants with domestic histories and inspect alternative transition
 # restrictions. The resulting coverage counts show which links support the descriptive
 # promotion comparisons.
-# Paper exhibits: Appendix Table A26
+# Paper exhibits: Appendix Table A32
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

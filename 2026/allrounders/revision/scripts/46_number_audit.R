@@ -1,7 +1,7 @@
 # Check the headline numerical claims directly against the released aggregate files. Assert
 # model counts, currency comparisons, complete simulation cells and the equality between
 # matched decomposition and the regression contrast.
-# Paper exhibits: Audit headline counts, model ranges, simulation completeness and matched decomposition in Tables 2-8.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/extended/marginal_counts.csv
@@ -43,5 +43,17 @@ check('Balanced simulation cells',nrow(s)==5L*6L*7L*3L*10L && all(s[comp=='tests
 g <- get('extended/role_contrasts.csv');d <- get('extended/matched_decomposition.csv')
 gap <- d[weighting=='Matched player' & measure=='gap'];comparison <- merge(gap,g[discipline=='bowl'],by=c('comp','cohort'))
 check('Matched coefficient decomposition',nrow(comparison)>0L && all(abs(comparison$estimate-comparison$difference)<1e-8))
+e<-get('extended/marginal_envelope.csv')[match(c('tests','odis','t20is','county','sheffield'),comp)]
+check('Corrected envelope endpoints',all(e$certain==c(0,6,16,6,2))&&all(e$possible==c(5,17,33,17,3))&&
+ all(round(e$expected_lower,2)==c(1.04,6.30,17.60,7.80,2.18))&&all(round(e$expected_upper,2)==c(8.77,20.59,40.72,24.98,7.14)))
+x<-get('checks/rate_floors.csv')[comp=='tests'][match(c('match_match','innings_match','match_ball','innings_ball'),cell)]
+check('Fixed-scale Test denominator comparisons',all(x$observed==c(1,6,13,17))&&all(round(x$null_mean,1)==c(45.6,49.8,49.7,53.3)))
+x<-get('checks/rarity_references.csv')[comp=='tests'&population=='within dual']
+check('Within-role Test reference',nrow(x)==1&&x$N==154&&x$observed==1&&round(x$null_mean,1)==5.0)
+x<-get('checks/fig_transition_comparisons.csv')
+check('Complete transition contrasts and volume intervals',nrow(x)==20L&&all(x$supported)&&
+ all(x[specification=='volume',difference_lower]<0)&&all(x[specification=='volume',difference_upper]>0))
+x<-get('checks/transition_period_ratio.csv')
+check('Paired period contrast remains inconclusive',all(round(x$late_to_early_ratio,3)==.565)&&all(x$lower<1)&all(x$upper>1))
 out <- rbindlist(checks);print(out);stopifnot(all(out$passed))
 cat('Aggregate number audit passed. PDF documents are not inputs to this public audit.\n')

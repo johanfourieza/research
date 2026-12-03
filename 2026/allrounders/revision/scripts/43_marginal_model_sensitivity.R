@@ -2,7 +2,7 @@
 # Paired moving blocks preserve within-career dependence, while alternative prior and hurdle
 # models test distributional assumptions; their probability and stability summaries remain
 # distinct.
-# Paper exhibits: Main Table 4; Appendix Table A7; Appendix Table A8
+# Paper exhibits: Main Table 4; Appendix Table A10; Appendix Table A11
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

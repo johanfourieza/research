@@ -1,7 +1,7 @@
 # Compare who exceeds both specialist floors when bowling output is containment or wickets.
 # Rebuild the country-restricted reference population and summarise category profiles so
 # currency sensitivity is visible rather than hidden in one count.
-# Paper exhibits: Appendix Table A25
+# Paper exhibits: Appendix Table A31
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

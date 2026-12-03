@@ -1,6 +1,6 @@
 # Exercise the production Gaussian and NPMLE routines on deterministic synthetic examples.
 # Check posterior formulas and mixture optimality without needing any licensed player records.
-# Paper exhibits: Synthetic check of production REML, posterior moments and NPMLE optimality supporting Appendix Table A9.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

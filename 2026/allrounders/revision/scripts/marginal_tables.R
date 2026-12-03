@@ -1,7 +1,7 @@
 # Display marginal-model counts, conditional bounds and numerical optimality checks. Keep
 # posterior expected counts separate from bootstrap stability sums because they answer
 # different questions.
-# Paper exhibits: Table 4 and Appendix Tables A7, A9-A10 from aggregate model summaries.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/extended/hurdle_observed_comparison.csv
@@ -23,14 +23,14 @@ tex_table(counts[,.(Competition=unname(comp_labels[comp]),Model=model,Count=clas
   Expected=classification_fmt(expected),`Count bounds`=paste(certain,possible,sep='--'),
   `Expected bounds`=paste(classification_fmt(expected_lower),classification_fmt(expected_upper),sep='--'))],
   'marginal_models','Sensitivity to marginal models and paired resampling','tab:extendedmarginal',
-  'Median floors; cutoff 0.5. Paired blocks use the original 500 resamples and report selection frequencies and stability sums, not posterior probabilities or expected counts. The hurdle uses empirical smearing and deterministic quadrature. NPMLE uses the verified grid stated in the resolution table. Bounds condition on each fitted marginal; neither these bounds nor the model range is a confidence interval.')
+  'Median floors; cutoff 0.5. Paired blocks use 500 resamples and report selection frequencies and stability sums, not posterior probabilities or expected counts. The hurdle uses empirical smearing and deterministic quadrature. NPMLE uses the grid stated in the resolution table. Bounds are Fr\\\'echet bounds for the probabilistic models; for the paired-block rows both endpoints equal the direct joint frequency. Neither these bounds nor the model range is a confidence interval.')
 tex_table(env[,.(Competition=unname(comp_labels[comp]),`Model counts`=paste(model_count_min,model_count_max,sep='--'),
   `Expected counts`=paste(classification_fmt(posterior_expected_min),classification_fmt(posterior_expected_max),sep='--'),
   `Bootstrap sums`=paste(classification_fmt(bootstrap_sum_min),classification_fmt(bootstrap_sum_max),sep='--'),
   `Envelope counts`=paste(certain,possible,sep='--'),
   `Envelope sums`=paste(classification_fmt(expected_lower),classification_fmt(expected_upper),sep='--'))],
   'marginal_envelope','Model sensitivity and bounds conditional on the marginals','tab:extendedenvelope',
-  'Expected counts use the retained probabilistic models only. Bootstrap sums describe selection stability. The wider envelope takes the minimum lower and maximum upper bound separately for each player across all retained models, including bootstrap events. It is not a confidence interval.')
+  'Counts use cutoff 0.5. Expected counts sum the products of the two marginal probabilities (posterior independence) over the four probabilistic models. Bootstrap sums add the direct joint selection frequencies from the three paired-block schemes. The envelope takes, for each player, the lowest lower and highest upper value across all seven specifications: Fr\\\'echet bounds for the probabilistic models and the direct joint frequency for the resampling schemes. It is not a confidence interval.')
 tex_table(stability[,.(Competition=unname(comp_labels[comp]),Points=points,Count=classified,Expected=classification_fmt(expected,3),
   `Bat KKT`=formatC(bat_kkt,format='e',digits=1),`Bowl KKT`=formatC(bowl_kkt,format='e',digits=1))],
   'npmle_resolution','NPMLE support resolution and optimality checks','tab:extendednpmle',

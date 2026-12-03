@@ -1,7 +1,7 @@
 # Provide the marginal estimators used to assess specialist-relative dual output. The functions
 # distinguish Gaussian shrinkage, paired resampling, grid mixing distributions and
 # participation/conditional-output models while returning comparable exceedance probabilities.
-# Paper exhibits: Shared marginal estimators for Table 4 and Appendix Tables A5-A18.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

@@ -1,6 +1,6 @@
 # Parse every R file and check every exhibit and execution-stage reference. Fail before
 # regeneration if a script, public result or required table is missing from the package.
-# Paper exhibits: Check all 63 exhibit entries, parse every R script and validate driver paths.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - ../EXHIBIT_MAP.csv
@@ -124,7 +124,7 @@ args <- commandArgs(FALSE)
 revision_dir <- dirname(dirname(normalizePath(sub('^--file=', '', args[grepl('^--file=', args)]))))
 suppressPackageStartupMessages(library(data.table))
 release_dir <- dirname(revision_dir)
-map <- fread(file.path(release_dir,'EXHIBIT_MAP.csv'));stopifnot(nrow(map)==63L,!anyDuplicated(map$label))
+map <- fread(file.path(release_dir,'EXHIBIT_MAP.csv'));stopifnot(nrow(map)==74L,!anyDuplicated(map$label))
 scripts <- list.files(file.path(revision_dir,'scripts'),pattern='[.]R$',full.names=TRUE)
 # Parse every analytical module before using any outputs, catching broken syntax without
 # executing licensed analyses.

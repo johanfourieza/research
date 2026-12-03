@@ -1,7 +1,7 @@
 # Render baseline and sensitivity tables directly from aggregate CSV files. Apply the same
 # competition ordering and precision as the analytical displays so regeneration preserves every
 # printed quantity.
-# Paper exhibits: Tables 1-2 and Appendix Tables A1-A2, A4, A19-A22, A26-A27, A34-A35, A44 from aggregates.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/additive_output_index.csv

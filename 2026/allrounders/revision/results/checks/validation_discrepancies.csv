@@ -1,0 +1,21 @@
+comp,stage,discipline,player_innings_rows,unique_players,matches,discrepant_rows,percent,value_mismatch,unresolved_identity,missing_rows,source
+tests,Original pilot,batting,465,190,12,0,0,0,0,0,audit/execution/cricsheet_batting_comparison.csv
+odis,Original pilot,batting,228,193,13,3,1.31578947368421,0,1,2,audit/execution/cricsheet_batting_comparison.csv
+t20is,Original pilot,batting,205,189,13,11,5.36585365853659,0,5,6,audit/execution/cricsheet_batting_comparison.csv
+county,Original pilot,batting,470,216,13,1,0.212765957446809,0,0,1,audit/execution/cricsheet_batting_comparison.csv
+sheffield,Original pilot,batting,444,133,12,3,0.675675675675676,3,0,0,audit/execution/cricsheet_batting_comparison.csv
+tests,Original pilot,bowling,242,111,12,3,1.2396694214876,3,0,0,audit/execution/cricsheet_bowling_comparison.csv
+odis,Original pilot,bowling,145,124,13,3,2.06896551724138,3,0,0,audit/execution/cricsheet_bowling_comparison.csv
+t20is,Original pilot,bowling,146,138,13,4,2.73972602739726,0,2,2,audit/execution/cricsheet_bowling_comparison.csv
+county,Original pilot,bowling,270,127,13,1,0.37037037037037,0,0,1,audit/execution/cricsheet_bowling_comparison.csv
+sheffield,Original pilot,bowling,245,81,12,3,1.22448979591837,3,0,0,audit/execution/cricsheet_bowling_comparison.csv
+tests,Corrected-source pilot,batting,465,190,12,0,0,0,0,0,audit/execution/corrected_cricsheet_batting_comparison.csv
+odis,Corrected-source pilot,batting,227,192,13,0,0,0,0,0,audit/execution/corrected_cricsheet_batting_comparison.csv
+t20is,Corrected-source pilot,batting,200,188,13,0,0,0,0,0,audit/execution/corrected_cricsheet_batting_comparison.csv
+county,Corrected-source pilot,batting,470,216,13,0,0,0,0,0,audit/execution/corrected_cricsheet_batting_comparison.csv
+sheffield,Corrected-source pilot,batting,444,133,12,3,0.675675675675676,3,0,0,audit/execution/corrected_cricsheet_batting_comparison.csv
+tests,Corrected-source pilot,bowling,242,111,12,3,1.2396694214876,3,0,0,audit/execution/corrected_cricsheet_bowling_comparison.csv
+odis,Corrected-source pilot,bowling,145,124,13,3,2.06896551724138,3,0,0,audit/execution/corrected_cricsheet_bowling_comparison.csv
+t20is,Corrected-source pilot,bowling,144,137,13,0,0,0,0,0,audit/execution/corrected_cricsheet_bowling_comparison.csv
+county,Corrected-source pilot,bowling,270,127,13,0,0,0,0,0,audit/execution/corrected_cricsheet_bowling_comparison.csv
+sheffield,Corrected-source pilot,bowling,245,81,12,3,1.22448979591837,3,0,0,audit/execution/corrected_cricsheet_bowling_comparison.csv

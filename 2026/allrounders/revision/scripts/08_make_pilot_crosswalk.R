@@ -1,6 +1,6 @@
 # Resolve spelling and initial differences in the independent scorecard sample. Links remain
 # specific to competition, match and team so a similar name cannot merge unrelated careers.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/execution/cricsheet_name_queries.csv

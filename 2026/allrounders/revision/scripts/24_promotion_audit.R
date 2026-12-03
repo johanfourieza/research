@@ -1,7 +1,7 @@
 # Assemble domestic entry and first-Test dates and flag boundary entries, simultaneous starts
 # and deaths requiring verification. These checks determine which histories can enter the
 # descriptive transition analysis.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

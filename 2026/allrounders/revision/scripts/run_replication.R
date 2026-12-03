@@ -1,7 +1,7 @@
 # Run the selected sequence of source reconstruction, licensed estimation or public aggregate
 # checks. Each subprocess must succeed before the next starts, so a failed prerequisite cannot
 # silently leave later displays based on incomplete results.
-# Paper exhibits: Run the public aggregate checks or licensed reconstruction in config/run_order.csv.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/run_order.csv
@@ -48,6 +48,10 @@
 #   - scripts/numerical_checks.R
 #   - scripts/synthetic_checks.R
 #   - supplement/synthetic_checks.R
+#   - scripts/55_classification_checks.R
+#   - scripts/56_transition_checks.R
+#   - scripts/57_classification_transition_figures.R
+#   - scripts/58_checks_tables.R
 # Outputs (private intermediate records are produced only in licensed execution):
 #   - No direct file writes; the selected subprocesses write the files listed in their headers.
 # Run order: Entry point; choose aggregate, source or licensed. Executes config/run_order.csv in row order.
@@ -65,6 +69,7 @@ stopifnot(mode %in% c('aggregate','licensed','source'))
 if(mode=='licensed') {
  competitions <- c('tests','odis','t20is','county','sheffield')
  required <- c(paste0('data/analysis/analysis_',competitions,'.rds'),paste0('data/analysis/forecast_',competitions,'.rds'),'data/analysis/promotion.rds','data/analysis/player_match_tests.rds',paste0('data/corrected/source_',c('county','sheffield'),'.rds'))
+ required <- c(required,'data/analysis/player_match_county.rds','data/analysis/player_match_sheffield.rds','data/corrected/source_odis.rds')
  missing <- required[!file.exists(file.path(revision_dir,required))]
  if(length(missing))stop('Supply separately licensed prepared inputs listed in PRIVATE_INPUTS.md: ',paste(missing,collapse=', '))
 }

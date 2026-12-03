@@ -1,7 +1,7 @@
 # Provide event-time updates and weighted competing-risk calculations for domestic-to-Test
 # transitions. Shared cluster multiplicities preserve the dependence between role-specific
 # landmark risks when estimating their difference.
-# Paper exhibits: Shared event-time, competing-risk and weighted-bootstrap functions for Tables 7-8 and Appendix Tables A38-A44.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - None; the caller supplies in-memory data or this script constructs synthetic data.

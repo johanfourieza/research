@@ -1,7 +1,7 @@
 # Regenerate the numerical table bodies from public aggregate summaries. Reuse the analytical
 # scripts' rendering expressions without executing their private-data estimation blocks,
 # preserving the paper's formatting and display precision.
-# Paper exhibits: Main Tables 1-8; Appendix Tables A1-A44 except A3, A5 and A23, whose supplied displays are retained because they require private records.
+# Paper exhibits: Main Table 3; Main Table 4; Main Table 5; Main Table 6; Main Table 7; Main Table 8; Appendix Table A3; Appendix Table A4; Appendix Table A7; Appendix Table A9; Appendix Table A10; Appendix Table A11; Appendix Table A12; Appendix Table A13; Appendix Table A14; Appendix Table A15; Appendix Table A16; Appendix Table A17; Appendix Table A18; Appendix Table A19; Appendix Table A20; Appendix Table A21; Appendix Table A22; Appendix Table A23; Appendix Table A24; Appendix Table A25; Appendix Table A31; Appendix Table A32; Appendix Table A34; Appendix Table A35; Appendix Table A36; Appendix Table A37; Appendix Table A38; Appendix Table A39; Appendix Table A40; Appendix Table A41; Appendix Table A42; Appendix Table A43; Appendix Table A44; Appendix Table A45; Appendix Table A46; Appendix Table A47; Appendix Table A48; Appendix Table A49; Appendix Table A50; Appendix Table A54
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

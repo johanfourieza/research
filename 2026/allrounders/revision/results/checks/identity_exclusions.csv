@@ -1,0 +1,20 @@
+comp,resolution,era,appearances,basis
+tests,Broad era,Before 2000,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+tests,Broad era,2000--2025,6,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+odis,Broad era,Before 2000,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+odis,Broad era,2000--2025,432,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+t20is,Broad era,Before 2000,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+t20is,Broad era,2000--2025,1364,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+county,Broad era,Before 2000,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+county,Broad era,2000--2025,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+sheffield,Broad era,Before 2000,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+sheffield,Broad era,2000--2025,0,Exact excluded-player career totals; reconciliation to analysis_gate_coverage
+tests,Decade,2020,6,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+odis,Decade,2020,264,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+odis,Decade,2010,91,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+odis,Decade,Unallocated decade,63,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+odis,Decade,2000,14,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+t20is,Decade,2020,1111,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+t20is,Decade,2010,151,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+t20is,Decade,Unallocated decade,99,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated
+t20is,Decade,2000,3,Exact same-decade careers plus dated registry rows; other appearances explicitly unallocated

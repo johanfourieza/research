@@ -1,7 +1,7 @@
 # Classify discrepancies between corrected scorecards and independent delivery records. Known
 # over-counting conventions are distinguished from unresolved differences before the analysis
 # sample is admitted.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/execution/corrected_cricsheet_batting_comparison.csv

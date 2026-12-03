@@ -1,0 +1,19 @@
+comp,split,sample,players,teams,minimum,q25,median,q75,maximum,largest_share,effective_teams,source
+tests,Baseline,training,402,10,2,18.75,40,50.5,92,0.228855721393035,6.7531968240702,data/analysis/forecast_tests.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+tests,Baseline,held out,109,10,2,10.25,11.5,14,14,0.128440366972477,8.98034769463341,data/analysis/forecast_tests.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+tests,Alternative,training,285,8,4,22,31,48.25,74,0.259649122807018,5.62305295950156,data/analysis/forecast_tests.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+tests,Alternative,held out,214,10,5,19,23,26,30,0.14018691588785,8.98313063946646,data/analysis/forecast_tests.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+odis,Baseline,training,417,11,9,30,46,48.5,56,0.134292565947242,9.48399236433052,data/analysis/forecast_odis.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+odis,Baseline,held out,259,18,1,9.25,14.5,20.75,27,0.104247104247104,14.071953010279,data/analysis/forecast_odis.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+odis,Alternative,training,210,9,2,23,27,29,35,0.166666666666667,7.65093684941013,data/analysis/forecast_odis.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+odis,Alternative,held out,511,19,2,12,34,41,49,0.0958904109589041,13.7064196105191,data/analysis/forecast_odis.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+t20is,Baseline,training,62,10,1,5,6.5,8.5,10,0.161290322580645,8.42982456140351,data/analysis/forecast_t20is.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+t20is,Baseline,held out,60,18,1,2.25,3.5,4,6,0.1,15.5172413793103,data/analysis/forecast_t20is.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+county,Baseline,training,1557,18,21,81.25,87.5,96,123,0.0789980732177264,17.1115808940306,data/analysis/forecast_county.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+county,Baseline,held out,262,18,10,13,14,16,25,0.0954198473282443,17.1096709870389,data/analysis/forecast_county.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+county,Alternative,training,1329,18,2,68.25,75,83.25,101,0.0759969902182092,16.732897541566,data/analysis/forecast_county.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+county,Alternative,held out,529,18,21,26.25,28.5,31.75,42,0.0793950850661626,17.4999061972359,data/analysis/forecast_county.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+sheffield,Baseline,training,455,6,24,66.75,73.5,99,112,0.246153846153846,5.22750801706941,data/analysis/forecast_sheffield.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+sheffield,Baseline,held out,101,6,14,14.25,16,19.25,21,0.207920792079208,5.83915283342873,data/analysis/forecast_sheffield.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+sheffield,Alternative,training,376,6,14,52.5,63,84.75,95,0.252659574468085,5.05672794906646,data/analysis/forecast_sheffield.rds; results/extended/forecast_predictions.csv; forecast_inference.csv
+sheffield,Alternative,held out,180,6,25,26.5,30,32.75,36,0.2,5.89734255551511,data/analysis/forecast_sheffield.rds; results/extended/forecast_predictions.csv; forecast_inference.csv

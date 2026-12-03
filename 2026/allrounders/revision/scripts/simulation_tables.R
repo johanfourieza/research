@@ -1,7 +1,7 @@
 # Render the matched simulation comparisons at the reported probability cutoff. Display Monte
 # Carlo uncertainty beside false classifications, missed classifications and expected-count
 # bias rather than treating simulation averages as exact.
-# Paper exhibits: Appendix Tables A11-A18 from matched simulation summaries.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/extended/simulation_balanced_summary.csv

@@ -1,6 +1,6 @@
 # Apply individually documented scorecard corrections to staged copies. Each replacement checks
 # the expected old value and records the evidence, making the resulting totals auditable.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - data/staging/source_county.rds

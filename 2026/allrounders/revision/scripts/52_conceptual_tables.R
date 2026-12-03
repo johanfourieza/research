@@ -1,7 +1,7 @@
 # Check that the two supplied conceptual table bodies are present. Their definitions describe
 # the measurement framework and evidence scope, so they require no estimated quantities or
 # licensed data.
-# Paper exhibits: Verify the fixed definitions in Table 9 and Appendix Table A45.
+# Paper exhibits: Main Table 9; Appendix Table A55
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - paper/tables/definitions.tex
@@ -16,4 +16,4 @@
 args <- commandArgs(FALSE)
 revision_dir <- dirname(dirname(normalizePath(sub('^--file=', '', args[grepl('^--file=', args)]))))
 stopifnot(all(file.exists(file.path(revision_dir,'paper/tables',c('definitions.tex','evidence_scope.tex')))))
-cat('Table 9 and Appendix Table A45: fixed conceptual definitions supplied.\n')
+cat('Table 9 and Appendix Table A55: fixed conceptual definitions supplied.\n')

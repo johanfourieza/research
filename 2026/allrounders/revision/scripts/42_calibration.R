@@ -1,7 +1,7 @@
 # Randomly split each career to test whether fitted exceedance probabilities predict the noisy
 # mean in the other half. Also define known-truth career simulations that retain career lengths
 # and empirical output structure while varying zeros, tails and serial dependence.
-# Paper exhibits: Appendix Table A5; Appendix Table A6; Appendix Figure A1
+# Paper exhibits: Appendix Table A8; Appendix Table A9; Appendix Figure A1
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

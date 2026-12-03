@@ -1,7 +1,7 @@
 # Attach documented death dates to domestic entry histories. Verified deaths provide competing
 # exits from the chance of a first Test cap instead of being silently counted as administrative
 # censoring.
-# Paper exhibits: Supporting source/diagnostic check for Sections 2-6; no standalone paper exhibit.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/execution/promotion_death_queries.csv

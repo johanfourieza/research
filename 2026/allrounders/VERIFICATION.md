@@ -1,6 +1,6 @@
 # Verification
 
-Verification used an isolated copy of this package. Original paper files and result files were fingerprinted and remained unchanged.
+Verification on 3 December 2026 used a fresh package copy outside the working tree. Research paper, result, script and data fingerprints remained unchanged.
 
 Commands completed:
 
@@ -9,18 +9,14 @@ Rscript revision/scripts/run_replication.R aggregate
 Rscript revision/scripts/49_marginal_model_validation.R summary
 ```
 
-The aggregate run parsed 55 R scripts and checked all 63 exhibit mappings and driver paths. All 116 released source-result CSVs retained every numeric column, row count and column count. The currency-category extract additionally drops only the identity-list column.
-All 52 comparable existing table bodies preserved their ordered displayed numeric tokens, including captions and notes. The two conceptual tables were extracted without changing their definitions. Tables A3, A5 and A23 retain their supplied aggregate displays because their underlying records are private.
-All seven aggregate figures regenerated to byte-identical PNG files. PDF byte hashes are not used for this comparison because PDF creation metadata can change.
-Synthetic checks exercise clipping, composition, probability bounds, survival boundaries, weighted competing-risk incidence and the production REML/posterior and NPMLE functions. The aggregate audit checks headline counts, model ranges, simulation completeness and the matched wicket decomposition.
-The summary command was checked with separately held private model fits and aggregate simulation samples placed only in the isolated workspace. Model counts, model envelopes and balanced simulation summaries agreed numerically to tolerance 1e-12 after sorting their identifying columns. Only macro definitions used by the paper are released; their names and formatted values match the originals exactly.
+The aggregate route parsed 59 analytical R modules, resolved all execution dependencies and checked 74 current exhibits (Main Tables 1-9 and Figures 1-7; Appendix Tables A1-A55 and Figures A1-A3).
+All 134 aggregate CSV comparisons preserve every numeric column and row. The existing currency-category extract omits its identity-list column. New CSVs were reviewed column by column; individual records, team-indexed records, historical verification outputs and detailed sparse support cells are excluded.
+All 62 source-backed table files agree in every displayed numeric token and in their full contents after public path and label substitutions. The two conceptual tables are extracted from the current manuscript and appendix. The three supplied tables requiring private records are Appendix Tables A5, A8 and A26.
+All eight aggregate figures regenerate to byte-identical PNG files relative to the current paper. PDFs are generated alongside PNGs; PDF byte hashes are not compared because creation metadata changes. Figures 2 and 3 require licensed player inputs and were not regenerated.
+The four classification/prospective macro files preserve current original command names and formatted values. The baseline scalar macro interfaces are checked separately. Public macro filenames differ from their manuscript input filenames; the package does not compile the manuscript.
+The summary command ran only on separately held completed fits and simulation samples in a second isolated directory. Counts, corrected envelopes and balanced simulation summaries agree to 1e-12 after key alignment. Every paired-block lower and upper endpoint equals its direct joint frequency. No model was refitted.
+The aggregate number audit checks baseline and updated classification counts, denominator comparisons, transition intervals and the paired period contrast. Synthetic checks cover clipping, composition, probability bounds, survival boundaries, weighted incidence, and production REML/posterior and NPMLE functions.
+All 17 existing scanner fixtures pass: 16 prohibited examples are rejected and the exact fixed-macro example is accepted. Scanner rules are unchanged. Exact existing macro command tokens are the only exceptions to incidental substring matches; values and comments remain scanned.
+The explicit whitelist, complete file catalogue and SHA-256 manifest are checked against the curated source and built package. MANIFEST.csv excludes its own hash.
 
-Full licensed estimation and the raw-source reconstruction were not rerun for this package. Their production estimators are supplied; they require separately licensed inputs and can take hours. SESSION_INFO.txt records the local environment; startup locale warnings did not prevent the checks.
-
-The build scanner rejects provider keys, local user paths, email addresses, prohibited naming, task suffixes and private-result schemas. Negative fixtures confirmed each rejection. Existing LaTeX command names are preserved exactly as required by the paper interface; only exact pre-existing command tokens are exempt from incidental substring matches. Values and comments remain scanned. The package manifest excludes itself to avoid a circular hash.
-
-## Release maintenance verification
-
-The aggregate route and the private-fit summary were rerun after the path and documentation changes. All 116 aggregate CSV comparisons, all 52 comparable table numerical displays, seven PNG byte comparisons and three model/simulation summary comparisons passed. Both supplied macro files remain byte-identical. All 55 analytical R modules and the synthetic-check script parse; the 63-exhibit map and execution order resolve.
-Every script now lists its input and output files, analytical purpose, exhibit links and execution order. Runtime headers distinguish recorded timings from estimates where completion logs contain no elapsed timer. Recorded timings use Windows x86-64, an Intel Core i9-10900X at 3.70 GHz and R 4.5.2. No full licensed re-estimation was needed for these naming and comment changes.
-The scanner also rejects review-round naming in both file contents and paths, including empty directories. Negative fixtures cover each added naming pattern in both locations, while exact existing manuscript macro command tokens remain allowed. Header and comment edits were checked for identical parsed R expressions; renaming was checked separately, including table selection and generated filenames.
+The full licensed route, new licensed classification/transition estimation modules, raw-source reconstruction and manuscript PDF audit were not run for this package update. Production code is supplied and parsed; licensed estimation requires the inputs in PRIVATE_INPUTS.md. No packages were installed. Existing locale startup warnings did not prevent the checks.

@@ -1,7 +1,7 @@
 # Render the candidate and zero-mass displays that need separately held career-level inputs.
 # Refresh their associated sensitivity displays using the same table functions as the aggregate
 # workflow.
-# Paper exhibits: Appendix Tables A3, A5 and A23 from licensed inputs; also refreshes the associated aggregate sensitivity tables.
+# Paper exhibits: Appendix Table A5; Appendix Table A8; Appendix Table A26
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

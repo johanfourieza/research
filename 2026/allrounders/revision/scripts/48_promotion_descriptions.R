@@ -1,7 +1,7 @@
 # Estimate first-Test cumulative incidence among entrants still uncapped at the two-year
 # landmark. Use the same entry-team resamples for role-specific risks and their difference, and
 # retain overlap and proportional-hazards checks as descriptive diagnostics.
-# Paper exhibits: Main Table 7; Main Table 8; Appendix Table A38; Appendix Table A39; Appendix Table A40; Appendix Table A41; Appendix Table A42; Appendix Table A43
+# Paper exhibits: Main Table 7; Main Table 8; Appendix Table A45; Appendix Table A46; Appendix Table A47; Appendix Table A48; Appendix Table A49; Appendix Table A50
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json
@@ -219,7 +219,7 @@ cat('Overlap, period hazards, destination sensitivity and diagnostic refits comp
 fmt<-function(x,d=2)ifelse(is.finite(x),formatC(x,format='f',digits=d),'--')
 # Format lower and upper limits as a bracketed interval at the requested decimal precision.
 ci<-function(l,u,d=2)paste0('[',fmt(l,d),', ',fmt(u,d),']')
-main<-rr[,.(Competition=comp_labels[comp],Role=role,Players=as.character(n),Debuts=as.character(events),`Risk (%)`=fmt(100*estimate,1),`95% CI`=ci(100*lower,100*upper,1))]
+main<-rr[,.(Competition=comp_labels[comp],Role=sub('All-round role','Dual role',as.character(role),fixed=TRUE),Players=as.character(n),Debuts=as.character(events),`Risk (%)`=fmt(100*estimate,1),`95% CI`=ci(100*lower,100*upper,1))]
 main<-rbind(main,df[,.(Competition=comp_labels[comp],Role='Dual minus batting',Players='--',Debuts='--',`Risk (%)`=fmt(100*estimate,1),`95% CI`=ci(100*lower,100*upper,1))])
 tex_table(main,'promotion_descriptive','Observed Test debuts after the two-year landmark','tab:extendedpromotion',
  'Aalen--Johansen incidence over the next three years among entrants alive and without a Test cap at the two-year landmark. Death is competing and administrative end is censoring. Role is fixed at landmark. Group risks and paired differences use identical entry-team resampling: one million draws for county and the exact six-team multinomial distribution for Shield. Differences are percentage points. These descriptive quantities do not separate role from its defining bowling history.')
@@ -232,7 +232,7 @@ tex_table(cox[,.(Scope=scope,Players=players,Events=events,HR=fmt(HR),`95% CI`=c
 tex_table(adj[,.(Specification=specification,Players=players,Events=events,HR=fmt(HR),`95% CI`=ci(lower,upper))],
  'promotion_adjustment','Adjustment sequence: diagnostic only','tab:extendedadjustment',
  'Identical histories, current roles, entry-decade effects and competition strata. Successively adds prior appearance and output splines. Archived entry-team jackknife intervals; point estimates verified by refitting. The sequence diagnoses sensitivity to conditioning and cannot identify a role effect.')
-tex_table(ov[,.(Competition=comp_labels[comp],`Box role`=reference_role,Role=role,`Events before`=events_before,`Events inside`=events_after,`Years before`=fmt(person_years_before,1),`Years inside`=fmt(person_years_after,1),`Time retained (%)`=fmt(100*time_retained,1))],
+tex_table(ov[,.(Competition=comp_labels[comp],`Box role`=reference_role,Role=sub('All-round role','Dual role',as.character(role),fixed=TRUE),`Events before`=events_before,`Events inside`=events_after,`Years before`=fmt(person_years_before,1),`Years inside`=fmt(person_years_after,1),`Time retained (%)`=fmt(100*time_retained,1))],
  'promotion_overlap','Overlap of transition histories: diagnostic only','tab:extendedoverlap',
  'Boxes use marginal fifth and ninety-fifth percentiles over the reference-role intervals separately by competition. Both reference-role and dual-role intervals are restricted. Pooled marginal boxes do not establish joint support within event risk sets. Bowling-role boxes are a descriptive comparison, not a replacement identification strategy.')
 tex_table(bx[,.(Competition=comp_labels[comp],`Box role`=reference_role,Variable=covariate,Lower=fmt(lower,3),Upper=fmt(upper,3))],

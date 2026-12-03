@@ -1,6 +1,6 @@
 # Draw seven paper figures from released aggregate plot data. Each panel shows the recorded
 # estimate, reference curve or uncertainty interval without refitting a statistical model.
-# Paper exhibits: Main Figure 1; Main Figure 4; Main Figure 5; Main Figure 6; Main Figure 7; Appendix Figure A1; Appendix Figure A2
+# Paper exhibits: Main Figure 1; Main Figure 5; Main Figure 6; Main Figure 7; Appendix Figure A1; Appendix Figure A2
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - results/extended/fig_floor_quantile.csv

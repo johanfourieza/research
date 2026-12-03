@@ -1,7 +1,7 @@
 # Check NPMLE support resolution and full-grid optimality, and separate hurdle integration from
 # the empirical residual-mean correction. Run matched known-truth simulations with shared seeds
 # and summarise only complete model-by-scenario comparisons.
-# Paper exhibits: Main Table 4; Appendix Table A7; Appendix Table A9; Appendix Table A10; Appendix Table A11; Appendix Table A12; Appendix Table A13; Appendix Table A14; Appendix Table A15; Appendix Table A16; Appendix Table A17; Appendix Table A18
+# Paper exhibits: Main Table 4; Appendix Table A10; Appendix Table A12; Appendix Table A13; Appendix Table A14; Appendix Table A15; Appendix Table A16; Appendix Table A17; Appendix Table A18; Appendix Table A19; Appendix Table A20; Appendix Table A21
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

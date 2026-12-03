@@ -1,7 +1,7 @@
 # Define portable input paths, competition file families and basic validation helpers. Keep
 # provider data access explicit and require the stored data-admissibility decision before
 # substantive estimation.
-# Paper exhibits: Portable paths, CSV readers and licensed-input validation for all empirical exhibits.
+# Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - ../data/raw/daft/county/countycricket_batting.csv

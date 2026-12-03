@@ -1,7 +1,7 @@
 # Fit batting and bowling random-intercept models and compare career means with specialist
 # output floors. Report raw counts, conditional joint probabilities, dependence bounds and
 # threshold sensitivity so classification is not reduced to a single cutoff.
-# Paper exhibits: Main Table 2; Main Figure 2; Main Figure 3; Main Figure 5; Appendix Table A4; Appendix Table A19
+# Paper exhibits: Main Table 2; Main Figure 2; Main Figure 3; Main Figure 5; Appendix Table A7; Appendix Table A22
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - config/data_gate.json

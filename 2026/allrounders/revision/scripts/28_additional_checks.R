@@ -1,7 +1,7 @@
 # Check output distributions, alternative role definitions and the transport of early-career
 # posterior predictions. Recompute specialist-relative output under explicit weightings to show
 # how denominators affect the comparisons.
-# Paper exhibits: Appendix Table A2; Appendix Table A21; Appendix Table A34; Appendix Table A35
+# Paper exhibits: Appendix Table A4; Appendix Table A24; Appendix Table A41; Appendix Table A42
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
 #   - audit/execution/match_accounting_quarantine.csv
