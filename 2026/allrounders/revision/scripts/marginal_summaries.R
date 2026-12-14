@@ -23,6 +23,7 @@
 #   - results/extended/npmle_stability_tests.csv
 #   - results/extended/simulation_npmle_samples_{suffix}.csv (optional)
 #   - results/extended/simulation_samples_{suffix}.csv
+#   - results/extended/simulation_fit_details_{suffix}.csv
 # Outputs (private intermediate records are produced only in licensed execution):
 #   - results/extended/hurdle_observed_comparison.csv
 #   - results/extended/marginal_counts.csv
@@ -35,7 +36,8 @@
 # (1 Gaussian, 2 Zero-inflated, 3 Heavy-tailed, 4 Heteroscedastic,
 # 5 Block-resampled, 6 Mild-t5); optional _from{first_rep} identifies a resumed batch.
 # The driver uses tests_s12/s34/s56 and the same three suffixes for odis,
-# t20is, county and sheffield; fine-grid refits use tests_s1 through tests_s6.
+# t20is and sheffield. County uses s12_from1 (1-15), s12_from16 (16-30),
+# s34 and s56. Fine-grid refits use tests_s1 through tests_s6.
 # Run order: Sourced by the analytical or rendering module named in the code; no independent estimation stage.
 # Run time: Under a minute from prepared inputs.
 # Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
@@ -68,7 +70,13 @@ classification_put(classification_count(hu_all),'hurdle_observed_comparison')
 # Combine completed samples only after checking every competition, scenario, model and cutoff has
 # the intended replication count.
 if(mode=='summary') {
-  fresh <- rbindlist(lapply(list.files(classification_dir,'^simulation_samples_.*[.]csv$',full.names=TRUE),fread))
+  fresh <- rbindlist(lapply(batch_files('simulation_samples_'),fread))
+  details <- rbindlist(lapply(batch_files('simulation_fit_details_'),fread),fill=TRUE)
+  dk <- c('comp','scenario','replicate','model')
+  needed <- unique(fresh[model %in% c('Grid NPMLE prior','Two-part hurdle'),..dk])
+  margins <- details[,.(n=.N,distinct=uniqueN(if(model=='Grid NPMLE prior')discipline else column)),by=dk]
+  stopifnot(!anyDuplicated(fresh,by=c(dk,'cutoff')),all(margins$n==2L & margins$distinct==2L),
+    fsetequal(needed,margins[,..dk]))
   # Fine-grid-only refits replace the same model/sample, not the truth or rivals.
   refits <- list.files(classification_dir,'^simulation_npmle_samples_.*[.]csv$',full.names=TRUE)
   if(length(refits)) {
@@ -76,6 +84,7 @@ if(mode=='summary') {
     fresh <- rbindlist(list(fresh[!refined,on=kk],refined),fill=TRUE)
   }
   stopifnot(nrow(fresh[, .N,by=.(comp,scenario,model,cutoff)])==5L*6L*7L*3L)
+  stopifnot(!anyDuplicated(fresh,by=c(dk,'cutoff')))
   complete <- fresh[, .N,by=.(comp,scenario,model,cutoff)]
   stopifnot(all(complete[comp=='tests',N]==50L),all(complete[comp!='tests',N]==30L))
   stopifnot(abs(fresh[comp=='tests' & model=='Two-part hurdle' & scenario=='Gaussian' & cutoff==.5,mean(expected_bias)])<5)

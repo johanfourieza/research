@@ -36,9 +36,7 @@ source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file='
 suppressPackageStartupMessages(library(survival))
 source(file.path(revision_dir, 'scripts/promotion_helpers.R'))
 require_data_gate('domestic-to-Test observed transitions')
-# Advance each input date by calendar years, preserving the calendar convention used for landmark
-# horizons.
-add_years<-function(x,k)as.IDate(vapply(as.Date(x),function(d)as.numeric(seq(as.Date(d,origin='1970-01-01'),by=paste(k,'years'),length.out=2)[2]),numeric(1)),origin='1970-01-01')
+# Calendar functions are shared with the mortality screen.
 dom<-rbindlist(lapply(c('county','sheffield'),function(co){z<-readRDS(file.path(revision_dir,'data/analysis',paste0('player_match_',co,'.rds')));z[,comp:=co];z}),fill=TRUE)
 bb<-rbindlist(lapply(c('county','sheffield'),function(co){z<-readRDS(file.path(revision_dir,'data/analysis',paste0('analysis_',co,'.rds')))$batting;z[,comp:=co];z}))
 setorder(dom,player,start_date,comp,match_id)
@@ -57,6 +55,7 @@ entry[,end:=pmin(admin_end,test,death,na.rm=TRUE)]
 entry[,status:=fcase(!is.na(test)&test==end,1L,!is.na(death)&death==end,2L,default=0L)]
 entry[,`:=`(follow_days=as.numeric(end-entry),entry_cluster=paste(entry_comp,entry_team,sep=':'))]
 stopifnot(all(entry$follow_days>0),!anyDuplicated(entry$player))
+entry[,analysis_stop:=anniversary_time(entry,end,horizon,1827)]
 dom<-merge(dom,entry[,.(player,entry,end,entry_comp,entry_decade,entry_cluster,status,landmark,horizon,admin_end)],by='player')
 dom<-dom[end_date<end];setorder(dom,player,end_date,start_date,match_id)
 bb<-merge(bb,dom[,.(player,match_id,comp,end_date)],by=c('player','match_id','comp'))
@@ -78,7 +77,7 @@ for(i in seq_len(nrow(entry))) {
  # Create open-left, closed-right intervals ending at debut, death or censoring; the last
  # interval alone can contain a debut event.
  states<-states[update<total];setorder(states,update)
- states[,`:=`(tstart=update,tstop=c(update[-1],total))]
+ states[,`:=`(tstart=update,elapsed_stop=c(update[-1],total),tstop=c(update[-1],e$analysis_stop))]
  states[,role:=factor(fcase(past_innings>=20 & !is.na(position)&position<=7 & past_balls>=2000,'All-round role',past_innings>=20 & !is.na(position)&position<=7,'Batting role',past_balls>=2000,'Bowling role',default='Insufficient/other'),levels=c('Batting role','All-round role','Bowling role','Insufficient/other'))]
  states[,`:=`(bat_rate=fifelse(past_matches>0,past_runs/past_matches,0),wicket_rate=fifelse(past_matches>0,past_wickets/past_matches,0),event=0L)]
  states[.N,event:=as.integer(e$status==1)]
@@ -93,6 +92,7 @@ for(i in seq_len(nrow(entry))) {
  }
 }
 risk<-rbindlist(risk);land<-rbindlist(landrows)
+land[,follow:=anniversary_time(landmark,end,horizon,1096)]
 saveRDS(list(entry=entry,risk=risk,landmark=land),file.path(revision_dir,'data/analysis/promotion.rds'))
 put(entry[,.(entrants=.N,Test_events=sum(status==1),deaths=sum(status==2),admin_censored=sum(status==0 & horizon>cutoff),five_year_non_events=sum(status==0 & horizon<=cutoff),events_first_two_years=sum(status==1 & test<=landmark)),by=entry_comp],'promotion_sample')
 put(risk[event==1,.(events=.N),by=.(entry_comp,role)],'promotion_event_history_roles')
@@ -149,7 +149,7 @@ put(land[complete==TRUE,.(n=.N,events=sum(status==1),risk=mean(status==1)),by=.(
 # recorded death versus no recorded competing exit without imputing an age.
 rs<-copy(risk)
 for(pl in entry[status==2,player]) {
- ee<-entry[player==pl];idx<-which(rs$player==pl);set(rs,tail(idx,1),'tstop',as.numeric(ee$admin_end-ee$entry))
+ ee<-entry[player==pl];idx<-which(rs$player==pl);set(rs,tail(idx,1),'tstop',anniversary_time(ee$entry,ee$admin_end,ee$horizon,1827))
 }
 fs<-fit_one(rs);put(data.table(specification='Ignore all recorded deaths',pooled_HR=exp(coef(fs)['roleAll-round role'])),'promotion_mortality_sensitivity')
 cat('Promotion analyses complete; age and national eligibility not inferred\n')

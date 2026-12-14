@@ -4,6 +4,7 @@
 # Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/lookup_20.rds (private)
 #   - data/corrected/source_county.rds
 #   - data/corrected/source_odis.rds
 #   - data/corrected/source_sheffield.rds
@@ -26,18 +27,9 @@
 # Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
 
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'revision_common.R'))
+lookup <- readRDS(file.path(revision_dir,'config/lookup_20.rds'))
 setDTthreads(2)
-rules<-rbindlist(list(
- data.table(id='I008',old=provider_identity('Robinson, RT', '1940-9-15'),new=provider_identity('Robinson, RT', '1958-11-21'),team='Nottinghamshire',url='https://www.trentbridge.co.uk/trentbridge/history/players/tim-robinson.html'),
- data.table(id='I001',old=provider_identity('Pretorius, D', '1977-12-6'),new=provider_identity('Pretorius, D', '1989-3-29'),team='Northamptonshire',url='https://nccc.co.uk/news/wakely-pretorius-and-sanderson-extend-dominance/'),
- data.table(id='I002',old=provider_identity('Saini, N', '1988-10-28'),new=provider_identity('Saini, N', '1992-11-23'),team=c('Kent','Worcestershire'),url='https://www.kentcricket.co.uk/profile/navdeep-saini/'),
- data.table(id='I003',old=provider_identity('Patel, AR', '1994-7-31'),new=provider_identity('Patel, AR', '1994-1-20'),team='Durham',url='https://www.durhamcricket.co.uk/news-and-media/lees-patel-set-for-durham-debuts/'),
- data.table(id='I004',old=provider_identity('Sandhu, GS', '1992-3-24'),new=provider_identity('Sandhu, GS', '1993-6-14'),team='Sussex',url='https://sussexcricket.co.uk/news/durham-vs-sussex;https://www.cricket.com.au/players/CA%3A1048/gurinder-sandhu'),
- data.table(id='I005a',old=provider_identity('Haider Ali', '0-0-0'),new=provider_identity('Haider Ali', '2000-10-2'),team=c('Pakistan','Derbyshire'),url='https://www.pcb.com.pk/player/haider-ali-46727.html'),
- data.table(id='I005b',old=provider_identity('Haider Ali', '0-0-0'),new=provider_identity('Haider Ali', '1994-7-5'),team='United Arab Emirates',url='https://www.pcb.com.pk/player-detail.php?action=view_profile&player_id=39799;https://www.icc-cricket.com/rankings/70196/haider-ali'),
- data.table(id='I006',old=provider_identity('Yasir Ali', '1996-3-6'),new=provider_identity('Yasir Ali (Sp)', '1991-12-9'),team='Spain',url='https://www.cricketspain.es/es-es/team/yasir-ali'),
- data.table(id='I007',old=provider_identity('Usman Khan', '1995-5-10'),new=provider_identity('Usman Khan (Fr)', '1990-10-6'),team='France',url='https://www.pcb.com.pk/player/usman-khan-47987.html;https://www.francecricket.com/wp-content/uploads/EDF-MAS-2021.pdf;https://www.icc-cricket.com/rankings/86975/usman-khan')
-))
+rules<-as.data.table(lookup$rules)
 fwrite(rules,file.path(revision_dir,'config/verified_identity_rules.csv'))
 allsource<-lapply(names(configs),function(comp)readRDS(file.path(revision_dir,'data/corrected',paste0('source_',comp,'.rds'))));names(allsource)<-names(configs)
 metadata<-rbindlist(lapply(allsource,function(x)x$players),fill=TRUE)
@@ -64,7 +56,7 @@ for(comp in names(configs)) {
    val<-if(length(vals)==1)vals else NA
    set(x$players,idx,v,val)
   }
-  if(rule$id=='I005a')set(x$players,idx,'birth_date',as.IDate('2000-10-02'))
+  if(rule$id=='I005a')set(x$players,idx,'birth_date',as.IDate(lookup$corrected_birth))
   changes[[length(changes)+1L]]<-data.table(comp,match_id=mids,old=rule$old,new=rule$new,id=rule$id)
  }
  stopifnot(!anyDuplicated(x$players,by=c('match_id','player')))

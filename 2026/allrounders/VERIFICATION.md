@@ -1,22 +1,22 @@
 # Verification
 
-Verification on 3 December 2026 used a fresh package copy outside the working tree. Research paper, result, script and data fingerprints remained unchanged.
-
-Commands completed:
+The 14 December 2026 local checks used R 4.5.2 and seed 2412. Run the aggregate command from a fresh package copy.
 
 ```text
 Rscript revision/scripts/run_replication.R aggregate
-Rscript revision/scripts/49_marginal_model_validation.R summary
 ```
 
-The aggregate route parsed 59 analytical R modules, resolved all execution dependencies and checked 74 current exhibits (Main Tables 1-9 and Figures 1-7; Appendix Tables A1-A55 and Figures A1-A3).
-All 134 aggregate CSV comparisons preserve every numeric column and row. The existing currency-category extract omits its identity-list column. New CSVs were reviewed column by column; individual records, team-indexed records, historical verification outputs and detailed sparse support cells are excluded.
-All 62 source-backed table files agree in every displayed numeric token and in their full contents after public path and label substitutions. The two conceptual tables are extracted from the current manuscript and appendix. The three supplied tables requiring private records are Appendix Tables A5, A8 and A26.
-All eight aggregate figures regenerate to byte-identical PNG files relative to the current paper. PDFs are generated alongside PNGs; PDF byte hashes are not compared because creation metadata changes. Figures 2 and 3 require licensed player inputs and were not regenerated.
-The four classification/prospective macro files preserve current original command names and formatted values. The baseline scalar macro interfaces are checked separately. Public macro filenames differ from their manuscript input filenames; the package does not compile the manuscript.
-The summary command ran only on separately held completed fits and simulation samples in a second isolated directory. Counts, corrected envelopes and balanced simulation summaries agree to 1e-12 after key alignment. Every paired-block lower and upper endpoint equals its direct joint frequency. No model was refitted.
-The aggregate number audit checks baseline and updated classification counts, denominator comparisons, transition intervals and the paired period contrast. Synthetic checks cover clipping, composition, probability bounds, survival boundaries, weighted incidence, and production REML/posterior and NPMLE functions.
-All 17 existing scanner fixtures pass: 16 prohibited examples are rejected and the exact fixed-macro example is accepted. Scanner rules are unchanged. Exact existing macro command tokens are the only exceptions to incidental substring matches; values and comments remain scanned.
-The explicit whitelist, complete file catalogue and SHA-256 manifest are checked against the curated source and built package. MANIFEST.csv excludes its own hash.
+The aggregate workflow checks 59 analytical scripts, all declared dependencies, 74 numbered exhibits and 14 numerical assertions. It also runs synthetic checks on clipping, composition, survival and weighted incidence, and numerical checks on REML, posterior calculations and mixture fitting.
 
-The full licensed route, new licensed classification/transition estimation modules, raw-source reconstruction and manuscript PDF audit were not run for this package update. Production code is supplied and parsed; licensed estimation requires the inputs in PRIVATE_INPUTS.md. No packages were installed. Existing locale startup warnings did not prevent the checks.
+- All 134 aggregate CSVs are compared numerically to the working results. The currency count extract omits the identity column. Aggregate input hashes are checked before and after regeneration.
+- There are 60 full source-backed table files, two conceptual tables and two labelled placeholders for licensed displays. The two withheld displays were also regenerated privately with script 54 and their numeric tokens checked against the paper. All 64 table labels and all six released macro files are checked. Commands reporting individual candidate results are withheld.
+- The eight aggregate PNGs are compared byte for byte against the paper. Creation metadata can vary in PDFs. Two further figures require licensed inputs.
+- The unchanged scanner runs on staging and the final package. Sixteen negative fixtures and one allowed fixed command test its rules. The whitelist, file catalogue, byte lengths and SHA-256 hashes are verified against the curated source and built files. The manifest excludes itself.
+
+## Separate private checks
+
+The working analysis rebuilt the entry histories, refitted the Cox models and recalculated landmark risks, differences and intervals with one million county draws and 462 weighted Shield allocations. All eight complete groups agree with their observed fractions. The five Shield bowling comparisons use the same anniversary endpoint as the descriptive risks.
+
+The public summary was tested with private saved fits and diagnostics in a separate directory. All four county resume checks found no pending fits. An additional obsolete unsplit sample and diagnostic file were ignored. Classification counts, envelopes and balanced simulation summaries agree with the working results to tolerance 1e-12 after key alignment. Paired-block bounds agree with the joint frequencies. The private inputs for identity corrections reproduced the five corrected competition objects and the mortality dates.
+
+The full licensed pipeline, raw-source acquisition, long simulations and manuscript PDF compilation were outside these checks. No packages were installed. Locale startup warnings and numeric type promotion during summary reshaping did not prevent verification.

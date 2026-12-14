@@ -390,9 +390,9 @@ macroI('TestsPooledRemlVariance',varianceI[pool=='Union prior pool',reml_sigma2]
 macroI('TestsRegularRemlVariance',varianceI[pool=='Regular bowlers (2000 balls)',reml_sigma2],3,
   'results/checks/test_bowling_variance.csv','Regular-bowler Gaussian REML sigma squared')
 
-shakibindexI <- grep('Shakib Al Hasan',c$player,fixed=TRUE);stopifnot(length(shakibindexI)==1L)
-shakibI <- rbindlist(lapply(c('Baseline posterior','No shrinkage, pooled residual SE','No shrinkage, own residual SE'),function(method) {
-  i <- shakibindexI
+leaderIndex <- which.max(ifelse(c$evaluable,b$q$q_both,-Inf))
+leaderI <- rbindlist(lapply(c('Baseline posterior','No shrinkage, pooled residual SE','No shrinkage, own residual SE'),function(method) {
+  i <- leaderIndex
   if(method=='Baseline posterior'){u <- b$q$q_bat[i];v <- b$q$q_bowl[i];sebat <- b$pb$sd[i];sebowl <- b$pw$sd[i]} else {
     sebat <- if(method=='No shrinkage, pooled residual SE')sqrt(b$fb$sigma2/b$sb$n[i]) else sqrt(b$sb$ss[i]/(b$sb$n[i]-1)/b$sb$n[i])
     sebowl <- if(method=='No shrinkage, pooled residual SE')sqrt(b$fw$sigma2/b$sw$n[i]) else sqrt(b$sw$ss[i]/(b$sw$n[i]-1)/b$sw$n[i])
@@ -402,11 +402,7 @@ shakibI <- rbindlist(lapply(c('Baseline posterior','No shrinkage, pooled residua
     se_bat=sebat,se_bowl=sebowl,observed_bat=b$sb$m[i],observed_bowl=b$sw$m[i],bat_floor=b$bf,bowl_floor=b$wf,
     source='results/extended/candidate_decomposition.csv; data/analysis/analysis_tests.rds; classification_base; Normal tails at fixed floors')
 }))
-putI(shakibI,'individual_tail_diagnostic')
-for(methodName in c('No shrinkage, pooled residual SE','No shrinkage, own residual SE'))for(field in c('q_bowl','lower')) {
-  macroI(paste0('Shakib',if(grepl('pooled',methodName))'NoShrink' else 'OwnVarianceNoShrink',if(field=='q_bowl')'Bowling' else 'Lower'),
-    shakibI[method==methodName][[field]],3,'results/checks/individual_tail_diagnostic.csv',paste(methodName,field))
-}
+putI(leaderI,'individual_tail_diagnostic')
 
 forecastI <- read_extended('forecast_inference');predictionI <- read_extended('forecast_predictions')
 fsummaryI <- fteamsI <- list()

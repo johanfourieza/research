@@ -16,6 +16,20 @@
 # same-day event risk sets.
 history_update <- function(completed, entry) as.numeric(completed - entry) + .5
 
+add_years<-function(x,k)as.IDate(vapply(as.Date(x),function(d)as.numeric(seq(as.Date(d,origin='1970-01-01'),by=paste(k,'years'),length.out=2)[2]),numeric(1)),origin='1970-01-01')
+
+# Only the closing anniversary moves, including any event or death on it.
+# Keep elapsed days for earlier exits and half-day updates. The maximum
+# calendar length (731, 1096 or 1827 days) places every complete record in
+# the last risk set. Person-time always uses actual dates, never this index.
+anniversary_time <- function(start, exit, horizon, terminal) {
+  span <- as.numeric(horizon - start)
+  days <- as.numeric(exit - start)
+  stopifnot(all(days >= 0 & days <= span & span <= terminal))
+  days[exit == horizon] <- terminal
+  days
+}
+
 # Group risks and differences must use the same entry-team multiplicities.
 # Six-team Shield resampling is enumerated exactly; county draws are batched.
 # Return group incidences and their paired difference under common entry-team multiplicities,

@@ -42,7 +42,7 @@ load_function <- function(script, name) {
   stopifnot(sum(at)==1L)
   eval(expr[[which(at)]], envir=.GlobalEnv)
 }
-load_function('27_promotion_analysis.R', 'add_years')
+# Calendar functions are supplied by promotion_helpers.R.
 load_function('27_promotion_analysis.R', 'cif')
 inputs <- c('data/analysis/promotion.rds',
   paste0('data/analysis/player_match_', competitions, '.rds'),
@@ -61,7 +61,7 @@ pm <- readRDS(file.path(revision_dir, 'data/analysis/promotion.rds'))
 land <- copy(pm$landmark)
 entry <- copy(pm$entry)
 stopifnot(!anyDuplicated(land$player), all(land$end>land$landmark),
-          all(land$follow==as.numeric(land$end-land$landmark)),
+          all(land$follow==anniversary_time(land$landmark,land$end,land$horizon,1096)),
           all(land$complete==(land$horizon<=cutoff)))
 
 # As in script 27, histories include both domestic competitions and update half
@@ -317,13 +317,12 @@ for(co in competitions) for(ref in refs) {
 }
 
 # Independent package check of every point estimate, including all cell risks.
-# Three calendar years have 1,095 or 1,096 days. A day-1,096 event can therefore
-# follow a day-1,095 horizon censor even in the complete-potential-follow-up set.
-# Do not incorrectly require AJ to equal events/N in that case.
+# Check the common anniversary independently of the stored follow-up index.
 package_aj <- function(d) {
   if(!nrow(d))return(NA_real_)
   if(!any(d$status==1))return(0)
   d <- copy(d)
+  d[,follow:=ifelse(end==horizon,1096,as.numeric(end-landmark))]
   d[,outcome:=factor(status,levels=0:2,labels=c('Censor','Test','Death'))]
   fit <- survfit(Surv(follow,outcome)~1,data=d)
   unname(tail(fit$pstate[,match('Test',fit$states)],1))
@@ -359,9 +358,10 @@ for(i in seq_len(nrow(results))) {
 }
 complete_audit <- land[complete==TRUE,.(players=.N,debuts=sum(status==1),
   event_fraction=mean(status==1),aj_risk=package_aj(.SD),
-  events_after_day_1095=sum(status==1 & follow>1095),
-  non_event_horizons_day_1095=sum(status==0 & follow==1095)),by=.(entry_comp,role)]
+  events_after_day_1095=sum(status==1 & as.numeric(end-landmark)>1095),
+  non_event_horizons_day_1095=sum(status==0 & as.numeric(end-landmark)==1095)),by=.(entry_comp,role)]
 complete_audit[,`:=`(role=display_role(role),aj_minus_event_fraction=aj_risk-event_fraction)]
+stopifnot(all(abs(complete_audit$aj_minus_event_fraction)<1e-12))
 out(complete_audit,'transition_calendar_horizon_audit')
 
 # These periods are 0-2 and 2-5 years AFTER landmark, as in script 48.
@@ -391,7 +391,7 @@ for(basis in c('Reviewed deaths through entry plus five years','Source-date exte
     d[,lo:=if(period=='early')landmark else period_two]
     d[,hi:=pmin(end_extended,if(period=='early')period_two else period_five)]
     d <- d[hi>lo]
-    d[,`:=`(tstart=as.numeric(lo-landmark),tstop=as.numeric(hi-landmark),
+    d[,`:=`(tstart=0,tstop=if(period=='early')anniversary_time(lo,hi,period_two,731) else anniversary_time(lo,hi,period_five,1096),
       event=as.integer(status_extended==1 & hi==end_extended),dual=as.integer(role==dual))]
     d
   })

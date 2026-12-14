@@ -221,7 +221,7 @@ put(rbindlist(ratios),'sensitivity_wicket_ratio_intervals');put(index,'sensitivi
 # B8: covariate overlap for the first-Test transition models (#3)
 # ---------------------------------------------------------------------------
 pm<-readRDS(file.path(revision_dir,'data/analysis/promotion.rds'));risk<-pm$risk;land<-pm$landmark
-risk[,len:=tstop-tstart]
+risk[,len:=elapsed_stop-tstart]
 covs<-c('past_matches','bat_rate','wicket_rate')
 overlap<-list()
 for(sc in c('county','sheffield')) {

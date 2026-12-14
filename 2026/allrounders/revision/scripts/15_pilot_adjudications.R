@@ -4,6 +4,7 @@
 # Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/lookup_15.rds (private)
 #   - audit/execution/corrected_cricsheet_batting_comparison.csv
 #   - audit/execution/corrected_cricsheet_bowling_comparison.csv
 #   - audit/execution/corrected_cricsheet_team_comparison.csv
@@ -17,6 +18,7 @@
 # Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
 
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
+lookup <- readRDS(file.path(revision_dir,'config/lookup_15.rds'))
 z<-rbindlist(lapply(c("batting","bowling"),function(tab) {
  q<-read_csv(file.path(revision_dir,"audit/execution",paste0("corrected_cricsheet_",tab,"_comparison.csv")))[status!="agree"]
  q[,table:=tab];q
@@ -31,8 +33,8 @@ for(i in seq_len(nrow(z))) {
    z[i,`:=`(decision="retain_scorecard_convention",reason="Actual legal deliveries differ from scorecard balls exactly by documented miscounted overs",evidence=paste0("all_json.zip:",r$cricsheet_id,".json; innings.miscounted_overs"))]
  }
 }
-z[comp=="sheffield" & match_id=="20250208_02337_Gabba",`:=`(decision="retain_daft_confirmed_scorecard",reason="Queensland club archive supports DAFT batter scores and bowling figures; Cricsheet allocation differs",evidence="https://www.cricketarchive.co.uk/Queensland/Scorecards/1356/1356169.html")]
-z[comp=="sheffield" & match_id=="20241101_02325_Bellrve" & grepl("^Doran,",player),`:=`(decision="retain_daft_confirmed_scorecard",reason="WACA match report independently states Doran 16 from 145 balls; Cricsheet gives 12",evidence="https://www.wacricket.com.au/news/4162560/couch-hat-trick-seals-remarkable-win-over-tigers")]
+z[comp=="sheffield" & match_id==lookup$fields[[1]],`:=`(decision="retain_daft_confirmed_scorecard",reason="Queensland club archive supports DAFT batter scores and bowling figures; Cricsheet allocation differs",evidence=lookup$fields[[2]])]
+z[comp=="sheffield" & match_id==lookup$fields[[3]] & grepl(lookup$fields[[4]],player),`:=`(decision="retain_daft_confirmed_scorecard",reason=lookup$fields[[5]],evidence=lookup$fields[[6]])]
 write_audit(z,"cricsheet_pilot_adjudications")
 print(z[,.(records=.N),by=.(table,decision)])
 tm<-read_csv(file.path(revision_dir,"audit/execution/corrected_cricsheet_team_comparison.csv"))

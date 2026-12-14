@@ -28,7 +28,7 @@ Use R 4.5.2 or a compatible version. The public aggregate route uses data.table,
 Rscript revision/scripts/run_replication.R aggregate
 ```
 
-This parses every released R file, checks the exhibit map, regenerates aggregate tables and eight aggregate figures, audits headline numbers, and runs synthetic mathematical and numerical checks. It preserves Appendix Tables A5, A8 and A26, whose underlying records are private, and the two conceptual tables. Figure files are generated under `revision/paper/figures/`.
+This parses every released R file, checks the exhibit map, regenerates aggregate tables and eight aggregate figures, audits headline numbers, and runs synthetic mathematical and numerical checks. It preserves Appendix Table A5 and the two conceptual tables. Tables A8 and A26 have labelled placeholders. Their individual results are generated only during licensed execution. Figure files are generated under `revision/paper/figures/`.
 
 ```text
 Rscript revision/scripts/run_replication.R source
@@ -37,11 +37,23 @@ Rscript revision/scripts/run_replication.R licensed
 
 These commands need the separately licensed inputs in PRIVATE_INPUTS.md. The source stage prepares the scorecards; the licensed stage runs classification, calibration, marginal sensitivity, prospective comparisons and promotion descriptions. The executable order is explicit in `revision/config/run_order.csv`; script numbers identify analytical modules and the driver resolves their dependencies. Long simulations can take hours.
 
+## Follow-up and restart conventions
+
+The first Test can occur on the fifth anniversary of domestic entry. The two-year landmark analysis assigns every fifth anniversary the same closing time, including debuts and deaths on that day. Earlier exits keep their elapsed days. Entry-based Cox models and each period after the landmark use the same convention at their own closing anniversary. Exposure totals use actual days. The unadjusted Shield bowling risk is 21.610 per cent. With complete potential follow-up it is 35/159, or 22.013 per cent.
+
+The county batches for scenarios 1 and 2 cover replications 1-15 and 16-30. In the simulation arguments the number before the scenario pair is the last replication and the optional final number is the first. Script 49 uses only these two batches, including matching diagnostics. It ignores an older unsplit file. For a read-only check, replace `simulate` with `resume-check` in each county command in the run order. Completed batches return before generating samples.
+
+### Earlier inputs
+
+Neither public route needs the private historical comparisons. The working audit uses the **before&#95;C/** archive from the original classification analysis. It holds the initial 161-point prior, observed probabilities and counts from script 43, the longer baseline series and budget from the earlier script 42 and its recovery runs, and the original tables and macro dictionary. Historical comparisons require that frozen archive. The current licensed route generates the five retained observed models in script 43 and combines them with selected prior and hurdle fits and the balanced simulation samples in script 49.
+
+The private audit also compares against a frozen second-round results snapshot. Its earlier scripts 25 and 39 produced forecast performance, prospective gaps and exposure comparisons. Script 27 produced the old landmark risks and differences. The current public scripts 45 and 48 estimate directly from prepared data. Rebuilding current inputs cannot reproduce the historical snapshot.
+
 ## Scope and provenance
 
-EXHIBIT_MAP.csv maps all 74 main-text and appendix tables and figures using their compiled labels and numbers. FILE_CATALOG.csv records the purpose of every released script and result, including supporting diagnostics. Named display tables contain career aggregates only. Provider keys, underlying player records, prediction rows, weights, checkpoints, logs and manuscripts are excluded. Tables 9 and A55 are conceptual definitions rather than estimated outputs.
+EXHIBIT_MAP.csv maps all 74 main-text and appendix tables and figures using their compiled labels and numbers. FILE_CATALOG.csv records the purpose of every released script and result, including supporting diagnostics. Player names, individual examples, provider keys, underlying player records, prediction rows, weights, checkpoints, logs and manuscripts are excluded. Tables 9 and A55 are conceptual definitions rather than estimated outputs.
 
-The copied macro files are `revision/paper/macros_classification.tex` and `macros_prospective.tex`. Their LaTeX macro command names are fixed interfaces used by the manuscript source. The package does not compile manuscript documents.
+The copied macro files are `revision/paper/macros_classification.tex` and `macros_prospective.tex`. Retained LaTeX commands preserve the manuscript names. Individual examples and their commands are withheld. The package does not compile manuscript documents.
 
 MANIFEST.csv records paths, byte lengths and SHA-256 hashes of all other package files. Hashes refer to the supplied package, before regeneration. VERIFICATION.md records which commands were actually run and what was compared. CC BY 4.0 applies to the released material; it does not grant rights to the separately licensed provider inputs.
 

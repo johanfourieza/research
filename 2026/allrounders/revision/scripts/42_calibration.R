@@ -37,7 +37,6 @@ if(stage %in% c('all','calibration')) {
     comp <- names(configs)[ci]; a <- classification_load(comp); c <- a$career; base <- classification_base(a)
     if(comp=='tests') {
       candidates <- which(c$evaluable)[order(-base$q$q_both[c$evaluable])][1:8]
-      candidates <- union(candidates,grep('Shakib Al Hasan',c$player,fixed=TRUE))
       for(d in c('bat','bowl')) {
         s <- if(d=='bat')base$sb else base$sw; f <- if(d=='bat')base$fb else base$fw
         pp <- if(d=='bat')base$pb else base$pw; floor <- if(d=='bat')base$bf else base$wf
@@ -107,11 +106,7 @@ if(stage %in% c('all','calibration')) {
     Brier=classification_fmt(brier,3),Intercept=classification_fmt(intercept),Slope=classification_fmt(slope))],
     'split_calibration','Random split-career predictive calibration','tab:extendedsplit',
     '200 random splits. Probabilities predict the held-out half-career mean exceeding the training-half specialist median, including held-out sampling variance. Full-career roles, eligibility and era scales are fixed. Split variation is conditional on these records; it is not independent-player sampling uncertainty or direct validation of latent ability.')
-  sh <- dd[grepl('Shakib Al Hasan',player,fixed=TRUE)]
   mac <- list(SplitReplications='200')
-  for(d in c('bat','bowl'))for(nm in c('observed_mean','model_SE','shrinkage_weight','posterior_mean','posterior_SD','floor','observed_margin_SE'))
-    mac[[paste0('Shakib',d,gsub('_','',nm))]] <- classification_fmt(sh[discipline==d][[nm]],3)
-  for(nm in c('q_bat','q_bowl','q_both'))mac[[paste0('Shakib',gsub('_','',nm))]] <- classification_fmt(sh[1][[nm]],3)
   classification_macro(mac,'calibration')
 }
 

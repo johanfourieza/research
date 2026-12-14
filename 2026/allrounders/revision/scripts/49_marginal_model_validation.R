@@ -92,7 +92,8 @@
 # (1 Gaussian, 2 Zero-inflated, 3 Heavy-tailed, 4 Heteroscedastic,
 # 5 Block-resampled, 6 Mild-t5); optional _from{first_rep} identifies a resumed batch.
 # The driver uses tests_s12/s34/s56 and the same three suffixes for odis,
-# t20is, county and sheffield; fine-grid refits use tests_s1 through tests_s6.
+# t20is and sheffield. County uses s12_from1 (1-15), s12_from16 (16-30),
+# s34 and s56. Fine-grid refits use tests_s1 through tests_s6.
 # Run order: run_replication.R licensed; position and arguments are fixed in config/run_order.csv.
 # Run time: Recorded Test two-scenario batches with 50 replicates took 2,503.65-3,437.33 seconds (42-57 minutes); the complete five-competition simulation takes hours. Summary mode: under a minute.
 # Timing machine: Windows x86-64, Intel Core i9-10900X at 3.70 GHz, R 4.5.2.
@@ -169,8 +170,19 @@ if(mode=='diagnose') {
 
 # Give all models the same simulated careers and seeds so differences reflect estimators rather
 # than different random samples.
-if(mode=='simulate') {
-  a <- classification_load(co);ci <- match(co,names(configs));records <- list();diags <- list();failures <- list()
+# Exactly one partition per scenario. Both county halves are authoritative,
+# even if an obsolete unsplit CSV is present. Use the identical partition for
+# scores, diagnostics and timing. Sort as in the original directory listing.
+batch_files <- function(prefix, required=TRUE) {
+  suffix <- as.vector(outer(names(configs),c('_s12','_s34','_s56'),paste0))
+  suffix <- sort(c(setdiff(suffix,'county_s12'),'county_s12_from1','county_s12_from16'))
+  paths <- file.path(classification_dir,paste0(prefix,suffix,'.csv'))
+  if(required && !all(file.exists(paths)))stop('Missing batches: ',paste(basename(paths[!file.exists(paths)]),collapse=', '))
+  paths[file.exists(paths)]
+}
+
+if(mode %in% c('simulate','resume-check')) {
+  ci <- match(co,names(configs));records <- list();diags <- list();failures <- list()
   reps <- if(length(args)>2L)as.integer(args[3]) else if(co=='tests')50L else 30L
   inner <- as.integer(Sys.getenv('ALLROUNDERS_BLOCK_DRAWS','30'))
   points <- as.integer(Sys.getenv('ALLROUNDERS_NPMLE_POINTS','641'))
@@ -181,16 +193,29 @@ if(mode=='simulate') {
   # Resume complete method/scenario checkpoints; retry only failed NPMLE fits.
   old <- if(file.exists(file.path(classification_dir,paste0('simulation_samples_',suffix,'.csv'))))read_extended(paste0('simulation_samples_',suffix)) else data.table()
   olddiag <- if(file.exists(file.path(classification_dir,paste0('simulation_fit_details_',suffix,'.csv'))))read_extended(paste0('simulation_fit_details_',suffix)) else data.table()
-  if(nrow(olddiag)) {
-    bad <- unique(olddiag[model=='Grid NPMLE prior' & !converged,.(scenario,replicate,model)])
-    if(nrow(bad)) {
-      old <- old[!bad,on=.(scenario,replicate,model)]
-      olddiag <- olddiag[!bad,on=.(scenario,replicate,model)]
-    }
-    complete_diag <- olddiag[,.(diagnostic_rows=.N),by=.(scenario,replicate,model)][diagnostic_rows==2L]
-    missing_diag <- unique(old[model %in% c('Grid NPMLE prior','Two-part hurdle'),.(scenario,replicate,model)])[!complete_diag,on=.(scenario,replicate,model)]
-    if(nrow(missing_diag))old <- old[!missing_diag,on=.(scenario,replicate,model)]
-  }
+  # Test completeness before creating synthetic careers or touching checkpoints.
+  if(nrow(old)) {
+    stopifnot(all(old$comp==co),all(old$replicate %in% seq.int(first_rep,reps)),
+      all(old$scenario %in% scenarios[selected_scenarios]))
+    ok <- old[,.(ok=.N==3L && setequal(cutoff,c(.3,.5,.7))),by=.(scenario,replicate,model)][ok==TRUE]
+    needs <- c('Grid NPMLE prior','Two-part hurdle')
+    if(nrow(olddiag)) {
+      good <- olddiag[,.(valid=.N==2L && if(model=='Grid NPMLE prior')
+        setequal(discipline,c('bat','bowl')) && all(converged) else setequal(column,c('y_bat','y_bowl'))),
+        by=.(scenario,replicate,model)][valid==TRUE]
+      incomplete <- ok[model %in% needs][!good,on=.(scenario,replicate,model)]
+      ok <- ok[!incomplete,on=.(scenario,replicate,model)]
+    } else ok <- ok[!model %in% needs]
+    old <- old[ok,on=.(scenario,replicate,model),nomatch=0][,ok:=NULL]
+    if(nrow(olddiag))olddiag <- olddiag[ok,on=.(scenario,replicate,model),nomatch=0][,ok:=NULL]
+  } else olddiag <- data.table()
+  methods <- c('Gaussian baseline','Discipline-specific prior','Grid NPMLE prior',
+               'Paired block 3','Paired block 5','Paired block 10','Two-part hurdle')
+  pending <- CJ(scenario=scenarios[selected_scenarios],replicate=seq.int(first_rep,reps),model=methods)
+  if(nrow(old))pending <- pending[!old,on=.(scenario,replicate,model)]
+  cat(suffix, nrow(old),'scores,',nrow(olddiag),'diagnostics,',nrow(pending),'fits pending\n')
+  if(mode=='resume-check' || !nrow(pending))quit(save='no',status=as.integer(nrow(pending)>0))
+  a <- classification_load(co)
   if(nrow(old))records[[1L]] <- old
   if(nrow(olddiag))diags[[1L]] <- olddiag
   previous_seconds <- if(file.exists(file.path(classification_dir,paste0('simulation_timing_',suffix,'.csv'))))
@@ -199,8 +224,7 @@ if(mode=='simulate') {
   for(b in seq.int(first_rep,reps))for(si in selected_scenarios) {
     scenario <- scenarios[si];t0 <- proc.time()[3]
     sim <- simulate_careers(a,scenario,2412L+100000L*b+1000L*ci+si);base <- classification_base(sim$a)
-    methods <- c('Gaussian baseline','Discipline-specific prior','Grid NPMLE prior',
-      'Paired block 3','Paired block 5','Paired block 10','Two-part hurdle')
+
     for(mi in seq_along(methods)) {
       method <- methods[mi];tm <- proc.time()[3]
       if(nrow(old) && old[scenario==scenarios[si] & replicate==b & model==method,.N]==3L)next
@@ -295,7 +319,7 @@ if(mode=='select') {
 if(mode=='repair-npmle') {
   # Run after workers finish. Repair actual failed fits, retaining their sample
   # seeds; never substitute a different scenario or silently drop a replication.
-  for(path in list.files(classification_dir,'^simulation_fit_details_.*[.]csv$',full.names=TRUE)) {
+  for(path in batch_files('simulation_fit_details_',FALSE)) {
     dg <- fread(path);bad <- unique(dg[model=='Grid NPMLE prior' & !converged,.(comp,scenario,replicate)])
     required_reps <- if(grepl('county_s12_from',basename(path)))15L else if(all(dg$comp=='tests'))50L else 30L
     if(any(dg[,uniqueN(replicate),by=.(scenario,model)]$V1<required_reps))next

@@ -66,6 +66,12 @@ rscript <- file.path(R.home('bin'),if(.Platform$OS.type=='windows')'Rscript.exe'
 mode <- commandArgs(TRUE);mode <- if(length(mode))mode[1] else 'aggregate'
 steps <- fread(file.path(revision_dir,'config/run_order.csv'))
 stopifnot(mode %in% c('aggregate','licensed','source'))
+if(mode!='aggregate') {
+ ids <- if(mode=='source') c('08','09','15','20','26') else c('36','41')
+ lookups <- paste0('config/lookup_',ids,'.rds')
+ missing <- lookups[!file.exists(file.path(revision_dir,lookups))]
+ if(length(missing))stop('Supply private adjudication or display inputs in PRIVATE_INPUTS.md: ',paste(missing,collapse=', '))
+}
 if(mode=='licensed') {
  competitions <- c('tests','odis','t20is','county','sheffield')
  required <- c(paste0('data/analysis/analysis_',competitions,'.rds'),paste0('data/analysis/forecast_',competitions,'.rds'),'data/analysis/promotion.rds','data/analysis/player_match_tests.rds',paste0('data/corrected/source_',c('county','sheffield'),'.rds'))

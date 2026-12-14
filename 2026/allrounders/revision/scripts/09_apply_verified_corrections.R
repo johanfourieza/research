@@ -3,6 +3,7 @@
 # Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/lookup_09.rds (private)
 #   - data/staging/source_county.rds
 #   - data/staging/source_odis.rds
 #   - data/staging/source_sheffield.rds
@@ -23,6 +24,7 @@
 # Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
 
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
+lookup <- readRDS(file.path(revision_dir,'config/lookup_09.rds'))
 ledger<-list();totals<-list()
 # Append the supplied old/new field values, affected rows and documentary evidence to the
 # correction ledger.
@@ -30,18 +32,7 @@ record<-function(id,comp,table,match_id,field,old,new,source,reason,n=1L) {
  ledger[[length(ledger)+1L]]<<-data.table(correction_id=id,comp,table,match_id,field,old=as.character(old),new=as.character(new),
  source,reason,affected_rows=n,verification="Source adjudication",date="2026-10-08")
 }
-source_url<-list(
- buss="https://i.imgci.com/db/ARCHIVE/1960S/1965/ENG_LOCAL/CC/WORCS_SUSSEX_CC_28-30JUL1965.html",
- prideaux="https://i.imgci.com/db/ARCHIVE/1970S/1972/ENG_LOCAL/CC/SUSSEX_ESSEX_CC_03-05MAY1972.html",
- cornford="https://i.imgci.com/db/ARCHIVE/1940S/1947/ENG_LOCAL/CC/SUSSEX_KENT_CC_09-12AUG1947.html",
- buck="https://www.cricketarchive.co.uk/Lancashire/Scorecards/898/898198.html",
- sufiyan="https://www.moneycontrol.com/sports/cricket/cricket-live-score/new-zealand-vs-pakistan/6611/nzpk04022025248581.html;Cricsheet:1443555",
- ridgway="https://i.imgci.com/db/ARCHIVE/1950S/1959/ENG_LOCAL/CC/NOTTS_KENT_CC_29-31JUL1959.html",
- inchmore="https://i.imgci.com/db/ARCHIVE/1970S/1979/ENG_LOCAL/CC/SURREY_WORCS_CC_25-27JUL1979.html",
- param="https://www.mykhel.com/cricket/malaysia-vs-singapore-2023-match-3-scorecard-58666/",
- abbas="https://www.sporty.co.nz/cricketwellington/squads/firebirds-player-profiles/muhammad-abbas;https://archive.nzc.nz/Players/2260/2260088/2260088.html",
- procter="https://cricket.co.za/wp-content/uploads/2024/09/12439-CSA-IR-FA.pdf",
- sobers="https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-garfield-sobers")
+# Evidence is indexed in the private correction inputs.
 # Use a separate competition sample so role thresholds and output scales are never pooled across
 # formats.
 for(comp in names(configs)) {
@@ -71,70 +62,70 @@ for(comp in names(configs)) {
    set(x[[tab]],i=idx,j=field,value=value)
  }
  if(comp=="county") {
-   ref<-"https://cricketarchive.com/Middlesex/Scorecards/70/70420.html"
-   idx<-which(x$batting$match_id=="20000821_01513_Bristol" & x$batting$innings==2 & grepl("^Johnson, RL ",x$batting$batter))
-   replace_field("C014","batting",idx,"bowler",provider_identity('Ball, MCJ', '1970-4-26'),provider_identity('Smith, AM', '1967-10-1'),ref,"Johnson dismissed by Smith; independently verified dismissal card")
-   idx<-which(x$batting$match_id=="20000821_01513_Bristol" & x$batting$innings==2 & grepl("^Fraser, ARC ",x$batting$batter))
-   replace_field("C014","batting",idx,"bowler",provider_identity('Lewis, J', '1975-8-26'),provider_identity('Ball, MCJ', '1970-4-26'),ref,"Fraser dismissed by Ball; paired error concealed by unchanged Ball wicket total")
-   insert_bat("C001","19650728_01799_Worcest",1L,2L,"^Buss, A ",10L,10L,source_url$buss)
-   idx<-which(x$batting$match_id=="19720503_03552_Hove" & x$batting$teams==1 & x$batting$innings==2 & x$batting$player==4)
-   replace_field("C002","batting",idx,"batter",provider_identity('Prideaux, RM', '1939-7-31'),provider_identity('Parks, JM', '1931-10-21'),source_url$prideaux,"Existing 7-not-out row belongs to Parks; independently verified alongside missing Prideaux innings")
-   insert_bat("C002","19720503_03552_Hove",1L,2L,"^Prideaux, RM ",3L,14L,source_url$prideaux)
-   insert_bat("C003","19470809_00522_Hstngs",2L,2L,"^Cornford, JH ",11L,0L,source_url$cornford)
-   insert_bat("C004","20160716_03634_Sthprt",1L,2L,"^Buck, NL ",10L,27L,source_url$buck,list(fours=2L,sixes=2L,ballsfaced=46L,time=53L))
-   mid<-"20160716_03634_Sthprt";who<-x$players[match_id==mid & grepl("^Buck, NL ",player),player]
+   ref<-lookup$fields[[1]]
+   idx<-which(x$batting$match_id==lookup$fields[[2]] & x$batting$innings==2 & grepl(lookup$fields[[3]],x$batting$batter))
+   replace_field("C014","batting",idx,"bowler",provider_identity(lookup$fields[[4]], lookup$fields[[5]]),provider_identity(lookup$fields[[6]], lookup$fields[[7]]),ref,lookup$fields[[8]])
+   idx<-which(x$batting$match_id==lookup$fields[[9]] & x$batting$innings==2 & grepl(lookup$fields[[10]],x$batting$batter))
+   replace_field("C014","batting",idx,"bowler",provider_identity(lookup$fields[[11]], lookup$fields[[12]]),provider_identity(lookup$fields[[13]], lookup$fields[[14]]),ref,lookup$fields[[15]])
+   insert_bat("C001",lookup$fields[[16]],lookup$fields[[17]],lookup$fields[[18]],lookup$fields[[19]],lookup$fields[[20]],lookup$fields[[21]],lookup$evidence[[1]])
+   idx<-which(x$batting$match_id==lookup$fields[[22]] & x$batting$teams==1 & x$batting$innings==2 & x$batting$player==4)
+   replace_field("C002","batting",idx,"batter",provider_identity(lookup$fields[[23]], lookup$fields[[24]]),provider_identity(lookup$fields[[25]], lookup$fields[[26]]),lookup$evidence[[2]],lookup$fields[[27]])
+   insert_bat("C002",lookup$fields[[28]],lookup$fields[[29]],lookup$fields[[30]],lookup$fields[[31]],lookup$fields[[32]],lookup$fields[[33]],lookup$evidence[[2]])
+   insert_bat("C003",lookup$fields[[34]],lookup$fields[[35]],lookup$fields[[36]],lookup$fields[[37]],lookup$fields[[38]],lookup$fields[[39]],lookup$evidence[[3]])
+   insert_bat("C004",lookup$fields[[40]],lookup$fields[[41]],lookup$fields[[42]],lookup$fields[[43]],lookup$fields[[44]],lookup$fields[[45]],lookup$evidence[[4]],list(fours=lookup$fields[[46]],sixes=lookup$fields[[47]],ballsfaced=lookup$fields[[48]],time=lookup$fields[[49]]))
+   mid<-lookup$fields[[50]];who<-x$players[match_id==mid & grepl(lookup$fields[[51]],player),player]
    stopifnot(length(who)==1,nrow(x$bowling[match_id==mid & bowler==who & innings==2])==0)
    row<-x$bowling[NA_integer_]
-   vals<-list(match_id=mid,balls_per_over=6L,teams=1L,innings=2L,player=2L,bowler=who,overs=4L,maidens=0L,runs=26L,wickets=0L,
-     extraballs=0L,noballs=0L,wides=0L,hat_trick=0L,source_file="revision_overlay:C005",source_row=NA_integer_,vintage="verified_overlay")
+   vals<-list(match_id=mid,balls_per_over=lookup$fields[[52]],teams=lookup$fields[[53]],innings=lookup$fields[[54]],player=lookup$fields[[55]],bowler=who,overs=lookup$fields[[56]],maidens=lookup$fields[[57]],runs=lookup$fields[[58]],wickets=lookup$fields[[59]],
+     extraballs=lookup$fields[[60]],noballs=lookup$fields[[61]],wides=lookup$fields[[62]],hat_trick=lookup$fields[[63]],source_file="revision_overlay:C005",source_row=lookup$fields[[64]],vintage="verified_overlay")
    for(v in names(vals))set(row,j=v,value=vals[[v]])
    x$bowling<-rbind(x$bowling,row,fill=TRUE)
-   record("C005",comp,"bowling",mid,"row",NA,paste0(who,";overs=4;balls=24;runs=26;wickets=0"),source_url$buck,"Replacement player's entire bowling spell omitted")
-   idx<-which(x$batting$match_id=="19590729_04166_Wrksp" & x$batting$innings==2 & grepl("^Winfield, HM ",x$batting$batter))
-   replace_field("C006","batting",idx,"bowler",provider_identity('Brown, A', '1935-10-17'),provider_identity('Ridgway, F', '1923-8-10'),source_url$ridgway,"Dismissal attribution conflicts with independently verified bowling card")
-   idx<-which(x$batting$match_id=="19790725_01015_Guildfd" & x$batting$innings==2 & grepl("^Howarth, GP ",x$batting$batter))
-   replace_field("C007","batting",idx,"bowler",provider_identity('Humphries, DJ', '1953-8-6'),provider_identity('Inchmore, JD', '1949-2-22'),source_url$inchmore,"Wicketkeeper was incorrectly named as dismissing bowler")
+   record("C005",comp,"bowling",mid,"row",NA,paste0(who,";overs=4;balls=24;runs=26;wickets=0"),lookup$evidence[[4]],"Replacement player's entire bowling spell omitted")
+   idx<-which(x$batting$match_id==lookup$fields[[65]] & x$batting$innings==2 & grepl(lookup$fields[[66]],x$batting$batter))
+   replace_field("C006","batting",idx,"bowler",provider_identity(lookup$fields[[67]], lookup$fields[[68]]),provider_identity(lookup$fields[[69]], lookup$fields[[70]]),lookup$evidence[[6]],"Dismissal attribution conflicts with independently verified bowling card")
+   idx<-which(x$batting$match_id==lookup$fields[[71]] & x$batting$innings==2 & grepl(lookup$fields[[72]],x$batting$batter))
+   replace_field("C007","batting",idx,"bowler",provider_identity(lookup$fields[[73]], lookup$fields[[74]]),provider_identity(lookup$fields[[75]], lookup$fields[[76]]),lookup$evidence[[7]],"Wicketkeeper was incorrectly named as dismissing bowler")
  }
  if(comp=="odis") {
-   insert_bat("C008","20250402_04862_Hamiltn",2L,1L,"^Sufiyan Muqeem ",12L,13L,source_url$sufiyan)
+   insert_bat("C008",lookup$fields[[77]],lookup$fields[[78]],lookup$fields[[79]],lookup$fields[[80]],lookup$fields[[81]],lookup$fields[[82]],lookup$evidence[[5]])
    # Scope identity repair to line-ups actually representing New Zealand. Do not globally rename the Pakistani player.
    nt<-unique(x$teams[team=="New Zealand",.(match_id,teams)])
-   old<-provider_identity('Mohammad Abbas', '1990-3-10');new<-provider_identity('Abbas, MA', '2003-11-29')
+   old<-provider_identity(lookup$fields[[83]], lookup$fields[[84]]);new<-provider_identity(lookup$fields[[85]], lookup$fields[[86]])
    affected<-merge(x$players[player==old],nt,by=c("match_id","teams"))$match_id
    stopifnot(length(affected)>0)
    identity_fields<-c("player","batter","bowler","fielder","captain","wicketkeeper","player1_of_match","player2_of_match","playeclassification_of_match","player4_of_match")
    for(tab in names(x))for(v in intersect(identity_fields,names(x[[tab]]))) {
      if(!is.character(x[[tab]][[v]]))next
      idx<-which(x[[tab]]$match_id%in%affected & x[[tab]][[v]]==old)
-     if(length(idx))replace_field("C009",tab,idx,v,old,new,source_url$abbas,"Split New Zealand all-rounder from Pakistani bowler; match/team-scoped identity correction")
+     if(length(idx))replace_field("C009",tab,idx,v,old,new,lookup$evidence[[9]],"Split New Zealand all-rounder from Pakistani bowler; match/team-scoped identity correction")
    }
    idx<-which(x$players$match_id%in%affected & x$players$player==new)
-   set(x$players,i=idx,j="birth_date",value=as.IDate("2003-11-29"))
+   set(x$players,i=idx,j="birth_date",value=as.IDate(lookup$fields[[87]]))
    # Birth/style are identity-specific; copying the Pakistani player's metadata would preserve the collision.
-   vals<-list(rh_bat=1L,lh_bat=0L,rh_bowl=0L,lh_bowl=1L,fast=0L,fast_medium=1L,medium_fast=0L,medium=0L,slow_medium=0L,lob=0L,seam=0L,off_break=0L,leg_break=0L,googly=0L)
-   record("C009",comp,"players",paste(affected,collapse=";"),"birth_date","1990-03-10","2003-11-29",source_url$abbas,"Correct date for distinct New Zealand identity",length(idx))
+   vals<-list(rh_bat=lookup$fields[[88]],lh_bat=lookup$fields[[89]],rh_bowl=lookup$fields[[90]],lh_bowl=lookup$fields[[91]],fast=lookup$fields[[92]],fast_medium=lookup$fields[[93]],medium_fast=lookup$fields[[94]],medium=lookup$fields[[95]],slow_medium=lookup$fields[[96]],lob=lookup$fields[[97]],seam=lookup$fields[[98]],off_break=lookup$fields[[99]],leg_break=lookup$fields[[100]],googly=lookup$fields[[101]])
+   record("C009",comp,"players",paste(affected,collapse=";"),"birth_date",lookup$fields[[102]],lookup$fields[[103]],lookup$evidence[[9]],"Correct date for distinct New Zealand identity",length(idx))
    for(v in names(vals)) {
      oldv<-paste(unique(x$players[[v]][idx]),collapse=";")
-     if(!all(x$players[[v]][idx]==vals[[v]]))record("C009",comp,"players",paste(affected,collapse=";"),v,oldv,vals[[v]],source_url$abbas,"Metadata belong to corrected New Zealand identity",length(idx))
+     if(!all(x$players[[v]][idx]==vals[[v]]))record("C009",comp,"players",paste(affected,collapse=";"),v,oldv,vals[[v]],lookup$evidence[[9]],"Metadata belong to corrected New Zealand identity",length(idx))
      set(x$players,i=idx,j=v,value=vals[[v]])
    }
  }
  if(comp=="t20is") {
-   insert_bat("C013","20211021_01337_Almra",1L,1L,"^Dernbach, JW ",11L,0L,"Cricsheet archive member 1282748.json; registry 7be8a0ed; Italy innings")
-   idx<-which(x$batting$match_id=="20230928_02257_Hngzh" & x$batting$bowler==provider_identity('Param, NMS', '1995-10-21'))
-   replace_field("C010","batting",idx,"bowler",provider_identity('Param, NMS', '1995-10-21'),provider_identity('Param, AE', '1990-7-19'),source_url$param,"Three dismissals credited to Navin instead of Anish in batting table; bowling table already correct")
+   insert_bat("C013",lookup$fields[[104]],lookup$fields[[105]],lookup$fields[[106]],lookup$fields[[107]],lookup$fields[[108]],lookup$fields[[109]],lookup$fields[[110]])
+   idx<-which(x$batting$match_id==lookup$fields[[111]] & x$batting$bowler==provider_identity(lookup$fields[[112]], lookup$fields[[113]]))
+   replace_field("C010","batting",idx,"bowler",provider_identity(lookup$fields[[114]], lookup$fields[[115]]),provider_identity(lookup$fields[[116]], lookup$fields[[117]]),lookup$evidence[[8]],lookup$fields[[118]])
  }
  # Keep repertoire classification distinct from a fabricated match-level delivery style.
  x$players[,style_override:=NA_character_]
- idx<-which(grepl("^Sobers, GS ",x$players$player))
+ idx<-which(grepl(lookup$fields[[119]],x$players$player))
  if(length(idx)) {
    set(x$players,i=idx,j="style_override",value="mixed")
-   record("C011",comp,"players","all Sobers appearances","style_override",NA,"mixed",source_url$sobers,"Career repertoire override only; does not assert style used in each match",length(idx))
+   record("C011",comp,"players",lookup$fields[[120]],"style_override",NA,"mixed",lookup$evidence[[11]],"Career repertoire override only; does not assert style used in each match",length(idx))
  }
- idx<-which(grepl("^Procter, MJ ",x$players$player) & as.character(x$players$death_date)=="2023-02-17")
+ idx<-which(grepl(lookup$fields[[121]],x$players$player) & as.character(x$players$death_date)==lookup$fields[[122]])
  if(length(idx)) {
-   set(x$players,i=idx,j="death_date",value=as.IDate("2024-02-17"))
-   record("C012",comp,"players","all Mike Procter appearances","death_date","2023-02-17","2024-02-17",source_url$procter,"Death year independently verified against CSA and ICC",length(idx))
+   set(x$players,i=idx,j="death_date",value=as.IDate(lookup$fields[[123]]))
+   record("C012",comp,"players",lookup$fields[[124]],"death_date",lookup$fields[[125]],lookup$fields[[126]],lookup$evidence[[10]],"Death year independently verified against CSA and ICC",length(idx))
  }
  assert_unique(x$players,c("match_id","player"),paste(comp,"corrected line-up"))
  assert_unique(x$batting,c("match_id","teams","innings","batter"),paste(comp,"corrected batting"))

@@ -27,7 +27,7 @@ if (!isTRUE(attr(tex_table, 'extended_style'))) {
       missed_count='Missed classifications', expected_bias='Expected-count bias',
       participation='Participation', balls='Balls per bowled match', rate='Wickets per ball',
       'Lognormal MC'='Lognormal: Monte Carlo', 'Lognormal quadrature'='Lognormal: quadrature',
-      'Signed correction'='Signed lognormal', 'Smearing correction'='Empirical smearing',
+      'Signed correction'='Signed Student-t', 'Smearing correction'='Empirical smearing',
       GLOBAL='Global')
     # Translate text cells through the display dictionary; numerical table columns are passed
     # through unchanged.
@@ -70,7 +70,7 @@ if (!isTRUE(attr(tex_table, 'extended_style'))) {
     if(file=='hurdle_diagnosis') {
       caption <- 'Hurdle integration and conditional-mean sensitivity'
       notes <- paste('Eligible players at median specialist floors. Lognormal rows use a lognormal residual mean,',
-        'with Monte Carlo or deterministic quadrature integration. Signed lognormal retains negative synthetic outputs.',
+        'with Monte Carlo or deterministic quadrature integration. Signed Student-t retains negative synthetic outputs and fits them with Student-t residuals (five degrees of freedom) on the original scale; where outputs can be negative, the empirical-smearing row uses the same component.',
         'Empirical smearing uses the pooled empirical residual mean and deterministic quadrature.',
         'Count is the number classified and Expected sums joint probabilities. Empirical smearing enters the marginal-model comparison.')
     }

@@ -60,7 +60,8 @@ out<-function(x,n)fwrite(x,file.path(extended_results_dir,paste0(n,'.csv')))
 started<-proc.time()[3]
 pm<-readRDS(file.path(revision_dir,'data/analysis/promotion.rds'))
 risk<-copy(pm$risk);land<-copy(pm$landmark);entry<-copy(pm$entry)
-risk[,len:=tstop-tstart]
+risk[,len:=elapsed_stop-tstart]
+stopifnot(all(land$follow==anniversary_time(land$landmark,land$end,land$horizon,1096)))
 # Load the actual production Cox and calendar functions without executing their
 # data-writing top-level analyses. Nothing is refitted with a substitute model.
 # Parse a named production script and evaluate exactly one requested function definition without
@@ -70,7 +71,7 @@ load_function<-function(script,name) {
  ix<-vapply(ee,function(e)is.call(e)&&identical(e[[1]],as.name('<-'))&&identical(e[[2]],as.name(name)),logical(1))
  stopifnot(sum(ix)==1L);eval(ee[[which(ix)]],envir=.GlobalEnv)
 }
-load_function('27_promotion_analysis.R','add_years')
+# add_years and anniversary_time come from promotion_helpers.R.
 load_function('27_promotion_analysis.R','fit_one')
 load_function('27_promotion_analysis.R','cif')
 
@@ -118,7 +119,7 @@ for(co in c('county','sheffield')) {
   x<-z[role==role_name];ci<-joint[measure==role_name]
   stopifnot(abs(cif(x)-ci$estimate)<1e-12)
   rr[[length(rr)+1L]]<-cbind(data.table(comp=co,role=role_name,n=nrow(x),events=sum(x$status==1),deaths=sum(x$status==2),
-   censored=sum(x$status==0 & !x$complete),person_years=sum(x$follow)/365.25,event_fraction=mean(x$status==1),complete_n=sum(x$complete)),ci[,!'measure'])
+   censored=sum(x$status==0 & !x$complete),person_years=sum(as.numeric(x$end-x$landmark))/365.25,event_fraction=mean(x$status==1),complete_n=sum(x$complete)),ci[,!'measure'])
  }
  di<-joint[measure=='difference'];diffs[[co]]<-cbind(data.table(comp=co),di[,!'measure'])
  # Weighted percentile endpoints use the cumulative probability of the team
@@ -152,7 +153,7 @@ for(period in c('0-2','2-5')) {
  if(mortality_basis=='Source-date extension sensitivity')z[additional_source_exit==TRUE,`:=`(end_extended=source_death,status_extended=2L)]
  z[,lo:=if(period=='0-2')landmark else period_two]
  z[,hi:=pmin(end_extended,if(period=='0-2')period_two else period_five)]
- z<-z[hi>lo];z[,`:=`(tstart=as.numeric(lo-landmark),tstop=as.numeric(hi-landmark),event=as.integer(status_extended==1 & hi==end_extended),dual=as.integer(role=='All-round role'))]
+ z<-z[hi>lo];z[,`:=`(tstart=0,tstop=if(period=='0-2')anniversary_time(lo,hi,period_two,731) else anniversary_time(lo,hi,period_five,1096),event=as.integer(status_extended==1 & hi==end_extended),dual=as.integer(role=='All-round role'))]
  for(sc in c('pooled','county','sheffield')) {
   d<-if(sc=='pooled')copy(z)else copy(z[entry_comp==sc])
   form<-if(sc=='pooled')Surv(tstart,tstop,event)~dual+strata(entry_comp)else Surv(tstart,tstop,event)~dual
@@ -162,8 +163,8 @@ for(period in c('0-2','2-5')) {
   stopifnot(all(is.finite(loo)),is.finite(beta))
   se<-sqrt((G-1)/G*sum((loo-mean(loo))^2))
   periods[[length(periods)+1L]]<-data.table(scope=sc,period_after_landmark=period,mortality_basis,dual_players=sum(d$dual),batting_players=sum(d$dual==0),
-   dual_events=sum(d[dual==1,event]),batting_events=sum(d[dual==0,event]),dual_person_years=sum(d[dual==1,tstop-tstart])/365.25,
-   batting_person_years=sum(d[dual==0,tstop-tstart])/365.25,HR=exp(beta),lower=exp(beta-qt(.975,G-1)*se),upper=exp(beta+qt(.975,G-1)*se),
+   dual_events=sum(d[dual==1,event]),batting_events=sum(d[dual==0,event]),dual_person_years=sum(d[dual==1,as.numeric(hi-lo)])/365.25,
+   batting_person_years=sum(d[dual==0,as.numeric(hi-lo)])/365.25,HR=exp(beta),lower=exp(beta-qt(.975,G-1)*se),upper=exp(beta+qt(.975,G-1)*se),
    clusters=G,se_log_hr=se,followup='Fixed role at two-year landmark; follow-up extended to entry plus seven years; pooled model stratifies competition only')
  }
 }

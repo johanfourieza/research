@@ -3,6 +3,7 @@
 # Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/lookup_08.rds (private)
 #   - audit/execution/cricsheet_name_queries.csv
 #   - config/cricsheet_pilot_crosswalk.csv
 #   - data/staging/source_county.rds
@@ -19,6 +20,7 @@
 # Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
 
 source(file.path(dirname(sub("^--file=", "", commandArgs(FALSE)[grepl("^--file=", commandArgs(FALSE))])), "revision_common.R"))
+lookup <- readRDS(file.path(revision_dir,'config/lookup_08.rds'))
 q<-read_csv(file.path(revision_dir,"audit/execution/cricsheet_name_queries.csv"))
 # Normalise name text to uppercase letters for conservative matching; return one token per input
 # name.
@@ -27,16 +29,7 @@ clean<-function(z) toupper(gsub("[^A-Za-z]","",iconv(z,to="ASCII//TRANSLIT")))
 # spelling.
 bare<-function(z)trimws(gsub(" *\\([^)]*\\)","",sub(" \\{b.*","",z)))
 # Explicit variants checked against the two team lists. Different identities remain open.
-aliases<-c("Sameer Patel"="Patel, SAS", "Sarfaraj Patel"="Patel, SAH", "H Singh"="Harmanjot Singh", "Z Khan"="Zaheer Khan", "DPMD Jayawardene"="Jayawardena, DPMD", "HAPW Jayawardene"="Jayawardane, HAPW",
- "S Randiv"="Kaluhalamulla, HKSR", "Mehedi Hasan Miraz"="Mehidy Hasan Miraz", "KS Bharat"="Srikar Bharat, K", "Washington Sundar"="Washington Sundar, MS",
- "Yousuf Youhana"="Mohammad Yousuf", "Najeeb Amar"="Najeeb Aamer", "Yasir Ali Chowdhury"="Yasir Ali",
- "Simi Singh"="Simranjit Singh", "Abdullah Shafique"="Abdullah Shafiq", "Faheem Ashraf"="Fahim Ashraf",
- "Mohammad Wasim"="Mohammad Wasim jr", "N Dickwella"="Dickwella, DPDN", "Mudassir Iqbal"="Iqbal Mudassir",
- "Anjar Tadarus"="Tadarus, MA", "MV Matsau"="Matsau, MJ", "S Sesazi"="Ssesazi, S", "S Dube"="Dubey, ShR",
- "R Sandaruwan"="de Silva, BRS", "Ahmer Bin Nisar"="Ahmer Bin Nasir", "Haider Butt"="Haider Ali Butt",
- "Imran Ali Butt"="Imran Ali", "Ubaid Minhas"="Ubaid Murtaza", "Abdul Hashim"="Abdul Hashmi",
- "B Kumar"="Bhuvneshwar Kumar", "A Dananjaya"="Perera, MKPAD", "PWH de Silva"="Hasaranga, W",
- "B Akhilesh Reddy"="Bodugum, AR", "H Lin Aung"="Htet Lin Aung", "Thuya Aung"="Thuya Aung, Y")
+aliases<-lookup$aliases
 rows<-list()
 # Apply the same analysis to each competition, retaining its own population and specialist
 # reference groups.
@@ -55,18 +48,14 @@ for(co in names(configs)) {
      substr(sub("^[^,]+, *","",p$bare),1,1)==initial)
    method<-"unique_complete_surname_and_first_initial_within_team"
   }
-  # Full given-name variant: Dhruv Jurel versus Jurel, DC; no nearest-string rule.
+  # Match the surname and initial only within the same side.
   if(!length(pick) && grepl(" ",nm)) {
    surname<-sub(".* ","",nm);initial<-substr(nm,1,1)
    pick<-which(grepl(",",p$bare) & clean(sub(",.*","",p$bare))==clean(surname) &
      substr(sub("^[^,]+, *","",p$bare),1,1)==initial)
    method<-"unique_surname_and_given_initial_within_team"
   }
-  # Never collapse the New Zealand Abbas into the Pakistani bowler.
-  # Lesotho Patels were resolved from full-name/DOB profiles, not from their matching scores:
-  # https://www.moneycontrol.com/sports/cricket/player-profile-sarfaraj-patel-88788.html
-  # https://www.cricbuzz.com/profiles/34886/samir-patel
-  if(r$name=="MA Abbas")pick<-integer()
+  if(r$name %in% lookup$exclude)pick<-integer()
   rows[[length(rows)+1L]]<-data.table(comp=co,match_id=r$match_id,teams=r$teams,cricsheet_name=r$name,
     player=if(length(pick)==1)p$player[pick]else NA_character_,method=method,
     status=if(length(pick)==1)"linked_for_count_pilot"else"requires_identity_adjudication")

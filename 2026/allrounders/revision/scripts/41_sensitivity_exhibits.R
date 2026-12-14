@@ -4,6 +4,7 @@
 # Paper exhibits: Shared analytical or rendering support; see EXHIBIT_MAP.csv.
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/lookup_41.rds (private)
 #   - results/sensitivity_classification_sensitivity.csv
 #   - results/sensitivity_extras_convention.csv
 #   - results/sensitivity_forecast_exposure.csv
@@ -26,6 +27,7 @@
 # Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
 
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'analysis_common.R'))
+lookup <- readRDS(file.path(revision_dir,'config/lookup_41.rds'))
 # Read the named baseline result CSV from results/ and return its data table; the name excludes
 # the extension.
 read_result<-function(n)read_csv(file.path(results_dir,paste0(n,'.csv')))
@@ -53,11 +55,13 @@ tex_table(w[,c('Specification',label(names(configs))),with=FALSE],'classificatio
  'Entries are the number of evaluable players whose joint probability of exceeding both median specialist floors is at least one half under posterior independence; dual-role counts are in parentheses. Participation intensity also requires an innings at seven or higher in at least half of all appearances for a batting role, and bowling in at least half of all appearances for a bowling role. Ball intensity requires the ball minimum to be reached at an average of at least one-thirtieth of the minimum per appearance (66.7 balls in the long formats). Both rebuild the specialist pools and floors. Posterior-mean floors take the median of the specialists\' shrunken rather than observed career means. Player-specific variance replaces the common residual variance with each player\'s own variance shrunk towards it with $\\nu$ prior degrees of freedom.',
  align='lrrrrr')
 pe<-read_result('sensitivity_probability_examples')[comp=='tests']
-pe[,name:=fcase(grepl('^Shakib',player),'Shakib Al Hasan',grepl('^Botham',player),'Ian Botham',grepl('^Cairns',player),'Chris Cairns',default=NA_character_)]
+pe[,name:=unname(lookup$display[sub(' \\{.*','',player)])]
+leaders<-pe[variant==ord[1]][order(-joint_independent),name][1:3]
+pe<-pe[name %in% leaders]
 pe<-pe[!is.na(name)];pe[,cell:=paste0(fmt(joint_independent,2),' [',fmt(joint_lower,2),', ',fmt(joint_upper,2),']')]
 pw<-dcast(pe,variant~name,value.var='cell');pw<-pw[match(ord,variant)];pw[,variant:=sub('nu=','$\\\\nu$=',variant)]
 setnames(pw,'variant','Specification')
-tex_table(pw[,.(Specification,`Shakib Al Hasan`,`Chris Cairns`,`Ian Botham`)],'test_candidates','Joint probabilities of the leading Test candidates','tab:test_candidates',
+tex_table(pw[,c('Specification',leaders),with=FALSE],'test_candidates','Joint probabilities of the leading Test candidates','tab:test_candidates',
  'Joint probability of exceeding both median specialist floors under posterior independence, with the Fr\\\'echet bounds in brackets. Specifications as in Table~\\ref{tab:classification_sensitivity}.',align='lrrr')
 
 # A5: forecasts with and without exposure terms, two chronological splits.

@@ -51,6 +51,10 @@ check('Fixed-scale Test denominator comparisons',all(x$observed==c(1,6,13,17))&&
 x<-get('checks/rarity_references.csv')[comp=='tests'&population=='within dual']
 check('Within-role Test reference',nrow(x)==1&&x$N==154&&x$observed==1&&round(x$null_mean,1)==5.0)
 x<-get('checks/fig_transition_comparisons.csv')
+sh <- x[competition=='sheffield' & comparator=='Bowling role']
+check('Shield bowling anniversary endpoint',nrow(sh)==5L &&
+  round(100*sh[specification=='raw',comparator_risk],3)==21.610 &&
+  abs(sh[specification=='complete_followup',comparator_risk]-35/159)<1e-12)
 check('Complete transition contrasts and volume intervals',nrow(x)==20L&&all(x$supported)&&
  all(x[specification=='volume',difference_lower]<0)&&all(x[specification=='volume',difference_upper]>0))
 x<-get('checks/transition_period_ratio.csv')

@@ -82,6 +82,11 @@ tr <- res('checks', 'fig_transition_comparisons.csv')
 spec <- c(raw = 'Unadjusted', volume = 'Same appearances', volume_output = 'Appearances and output',
           intensity = 'Intensity-based role', complete_followup = 'Complete follow-up')
 stopifnot(all(tr$specification %in% names(spec)), all(tr$supported))
+# Reject stale elapsed-day inputs before drawing the anniversary contrasts.
+complete <- tr[specification=='complete_followup']
+stopifnot(nrow(complete)==4L,
+  all(abs(complete$dual_risk-complete$dual_debuts/complete$dual_players)<1e-12),
+  all(abs(complete$comparator_risk-complete$comparator_debuts/complete$comparator_players)<1e-12))
 tr[, Specification := factor(spec[specification], levels = rev(unname(spec)))]
 tr[, Competition := factor(comp_levels[competition], levels = c('County first-class', 'Sheffield Shield'))]
 tr[, Comparator := factor(comparator, levels = c('Batting role', 'Bowling role'), labels = c('Against batting role', 'Against bowling role'))]

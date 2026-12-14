@@ -3,6 +3,7 @@
 # Paper exhibits: Main Figure 2
 # Paths below are relative to revision/; ../ is the package root.
 # Inputs (including sourced code; optional/resume inputs are marked):
+#   - config/lookup_36.rds (private)
 #   - data/analysis/dual_tests.rds
 #   - results/dual_counts.csv
 #   - scripts/analysis_common.R
@@ -16,6 +17,7 @@
 # Licence: CC BY 4.0 code; separately licensed DAFT records are not distributed.
 
 source(file.path(dirname(sub('^--file=', '', commandArgs(FALSE)[grepl('^--file=', commandArgs(FALSE))])), 'analysis_common.R'))
+lookup <- readRDS(file.path(revision_dir,'config/lookup_36.rds'))
 suppressPackageStartupMessages({library(ggplot2);library(ggrepel)})
 # Figure 2: Test players' shrunken mean outputs against the median specialist
 # floors, with five selected all-rounders labelled.
@@ -33,9 +35,9 @@ dd<-readRDS(file.path(revision_dir,'data/analysis/dual_tests.rds'))$career[evalu
 
 # Labelled players: DAFT name pattern -> display name. Each pattern must match
 # exactly one evaluable Test player, so a changed identity key fails loudly.
-labelled<-c('^Shakib Al Hasan '='Shakib Al Hasan','^Kallis, JH '='Jacques Kallis','^Botham, IT '='Ian Botham','^Sobers, GS '='Garfield Sobers','^Imran Khan '='Imran Khan')
+labelled<-lookup
 lab<-rbindlist(lapply(names(labelled),function(pat){x<-dd[grepl(pat,player)];stopifnot(nrow(x)==1);x[,.(player,label=labelled[[pat]],post_bat,post_bowl)]}))
-nudges<-data.table(label=c('Shakib Al Hasan','Jacques Kallis','Ian Botham','Garfield Sobers','Imran Khan'),nudge_x=c(.35,0,.3,0,-.25),nudge_y=c(.5,.45,.75,.45,.45))
+nudges<-data.table(label=unname(labelled),nudge_x=c(.35,0,.3,0,-.25),nudge_y=c(.5,.45,.75,.45,.45))
 lab<-merge(lab,nudges,by='label',sort=FALSE)
 
 plot<-ggplot(dd,aes(post_bat,post_bowl,colour=role))+
