@@ -1,7 +1,7 @@
 # When Everyone Writes Well: The Economics of Writing with AI
 
 Replication data and code for the working-paper evidence in Section 8 and
-Figure 1 of Fourie (2026), currently under revision at *Kyklos*.
+Figure 1 of Fourie (2026), forthcoming in *Kyklos*.
 
 ## Overview
 
@@ -26,7 +26,7 @@ half-year, 95% CI 1.5 to 4.1).
 ## What this release contains
 
 This release contains **only the variables needed to reproduce Figure 1 and
-every number in Section 8**:
+the estimates in Section 8**:
 
 1. `data/papers.csv`: one row per working paper, with its series, half-year of
    issue, the two prose indicators, disclosed AI use and, for papers issued
@@ -53,8 +53,8 @@ Rscript run_all.R
 ```
 
 `run_all.R` runs `scripts/01_trends.R`, `02_groups.R` and `03_figure.R`, then
-`04_check_numbers.R`, which stops with an error if any number reported in
-Section 8 or Figure 1 is not reproduced. It writes `results/session_info.txt`.
+`04_check_numbers.R`, which stops with an error if any of the Section 8
+estimates it checks is not reproduced. It writes `results/session_info.txt`.
 Requires R (4.3 or later) with `dplyr`, `tidyr`, `fixest`, `ggplot2`,
 `patchwork` and `svglite`. Runtime is under a minute.
 
@@ -103,7 +103,7 @@ classified papers covers only papers whose affiliations could be classified.
 ## Citation
 
 > Fourie, J. (2026). "When Everyone Writes Well: The Economics of Writing with AI." Stellenbosch
-> University. Under revision, *Kyklos*.
+> University. *Kyklos*, forthcoming.
 
 Detector: Goldsmith-Pinkham, P. (2026). *econ-ai-detector*. Software
 repository, https://github.com/paulgp/econ-ai-detector.
