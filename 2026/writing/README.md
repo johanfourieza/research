@@ -34,7 +34,10 @@ the estimates in Section 8**:
 2. `data/affiliation_classification.csv`: the country codes the two
    classifiers assigned to each of the 1,838 distinct affiliations, and the
    final code. It contains no affiliation text.
-3. The four scripts that produce every result, and their outputs in `results/`.
+3. The four scripts that produce the Section 8 estimates and Figure 1, and
+   their outputs in `results/`.
+4. `scripts/appendix_s1_checks.R`: numerical checks of the formal results in
+   Appendix S1 of the article (see below).
 
 **The data are author-name-free but identifier-retaining.** No author names,
 email addresses or affiliation strings are included. Each paper keeps its
@@ -63,7 +66,22 @@ Requires R (4.3 or later) with `dplyr`, `tidyr`, `fixest`, `ggplot2`,
 | `01_trends.R` | `results/trends.csv` (Figure 1, panel A) and `results/correlations.csv` (detector flag and disclosed use: r = 0.07 on 13,103 papers) |
 | `02_groups.R` | `results/shares_by_group.csv`, `results/shares_by_group_year.csv` (panel B) and `results/within_series_estimates.csv` |
 | `03_figure.R` | `results/figure1.{pdf,svg,png}` |
-| `04_check_numbers.R` | a check of every Section 8 number |
+| `04_check_numbers.R` | a check of the Section 8 estimates |
+
+### Numerical checks of Appendix S1
+
+The article's formal results are derived in Appendix S1, published with the
+article as Supporting Information. `scripts/appendix_s1_checks.R` checks
+selected examples and comparative statics from Propositions 1–4 of that
+appendix. It does not prove the general claims. It uses base R only, needs no
+data, and is run separately:
+
+```
+Rscript scripts/appendix_s1_checks.R
+```
+
+It prints PASS or FAIL for each of 83 checks and exits with an error if any
+check fails.
 
 ## How the variables were constructed
 
