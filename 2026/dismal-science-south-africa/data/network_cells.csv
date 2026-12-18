@@ -1,0 +1,25 @@
+group,journal,period,slots,corpus,full
+Four peers,AER,2020-24,7,3,7
+SA,AER,2020-24,2,1,2
+Four peers,REStat,2020-24,24,8,15
+SA,REStat,2020-24,7,0,1
+Four peers,EJ,2015-19,18,6,13
+Four peers,EJ,2020-24,20,15,17
+SA,EJ,2020-24,2,1,1
+SA,EJ,2015-19,1,0,0
+Four peers,AEJApp,2015-19,16,6,15
+Four peers,AEJApp,2020-24,10,8,9
+SA,AEJApp,2020-24,2,0,0
+SA,AEJApp,2015-19,2,0,1
+Four peers,JDE,2015-19,38,10,24
+SA,JDE,2015-19,2,0,1
+Four peers,JDE,2020-24,75,22,50
+SA,JDE,2020-24,10,3,3
+Four peers,JIE,2015-19,23,12,16
+SA,JIE,2015-19,1,0,0
+Four peers,JIE,2020-24,33,16,24
+SA,JIE,2020-24,1,0,1
+Four peers,IMFER,2020-24,5,2,3
+SA,IMFER,2020-24,1,0,0
+Four peers,IER,2020-24,8,4,7
+SA,IER,2020-24,1,0,1

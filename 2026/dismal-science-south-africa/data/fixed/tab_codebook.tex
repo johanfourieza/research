@@ -1,0 +1,30 @@
+{\footnotesize
+\begin{longtable}{>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{12.3cm}}
+\caption{Classification codebook (v1.1)}\label{tab:codebook}\\
+\toprule
+Question & Categories and decision rules \\
+\midrule
+\endfirsthead
+\multicolumn{2}{l}{\emph{Table~\ref{tab:codebook} continued}}\\
+\toprule
+Question & Categories and decision rules \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\multicolumn{2}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\emph{Notes:} Abridged from the codebook used for all 139,291 records (\texttt{CODEBOOK\_fields\_methods\_v1\_1.md} in the replication archive). The main analysis keeps records with economics status `core'.}\\
+\endlastfoot
+Economics status & \emph{core}: the research question and analysis are economic, whatever the journal; \emph{adjacent}: economic content inside another discipline's question (for example, a costing inside a clinical trial); \emph{non-economics}: no economic question or method. Decided on the research question, not the authors or journal. \\
+\addlinespace
+Primary JEL field & One first-level JEL letter (A--R, Y, Z). O is used only when development is the question, not because the country is poor; C only when the method is the contribution; M absorbs business and management papers without an economic question. \\
+\addlinespace
+Subfields (multi-select) & Urban and spatial (R1--R5, housing, transport); crime and conflict (K42, policing, violence); IO and competition (L1--L4, regulation, procurement); behavioural and experimental (D9, C9); political economy and public choice (D7, P16, H11); theory and mathematical (C6, C7, D5, D8); econometric methods (C1--C5 contributions); energy (Q4); environment and climate (Q5); agriculture and land (Q1, Q15); health (I1); education (I2); poverty, inequality and transfers (I3, D31, D63); labour markets (J); migration (F22, J61, O15); firms and productivity (D2, L2, firm-level O3); trade (F1); monetary and central banking (E4, E5); fiscal and tax (H2, H3, H5, H6); financial markets and asset pricing (G1); banking and credit (G2); economic history (N); race and affirmative action (J15, J7); gender and demography (J1). \\
+\addlinespace
+Primary method & \emph{Causal design}: an explicit identification strategy (RCT, natural experiment, difference-in-differences or event study, IV with an argued exclusion restriction, regression discontinuity, synthetic control, bunching). \emph{Structural quantitative}: an estimated or calibrated economic model (structural estimation, DSGE or CGE, quantitative macro). \emph{Theory}: a formal model without estimation. \emph{Time-series econometrics}: dynamics of aggregates or prices without a design-based identification argument (VAR, cointegration, ARDL, Granger causality, GARCH, connectedness, country-panel ``nexus'' models). \emph{Cross-section or panel regression}: relationships across people, households, firms, or regions without a design-based argument, including decompositions. \emph{Descriptive statistics}: tables, figures, indices, or accounting exercises without regression. \emph{Qualitative or interpretive}: case studies, interviews, documentary or policy argument. \emph{Prediction or machine learning}: prediction is the goal. \emph{Methods development}: a new estimator, test, algorithm, or Monte Carlo evidence. \emph{Review or other}: literature reviews, surveys, meta-analyses, tutorials. \\
+\addlinespace
+Data (multi-select) & Administrative microdata; survey microdata; experimental; financial-market series; macro aggregate series; cross-country panel; geospatial or remote sensing; text or archival; qualitative fieldwork; none (theory, review). \\
+\addlinespace
+Setting and confidence & Geographic focus (own country, another single country, multi-country, none); confidence (high, medium, low). Records without a usable abstract are coded from the title with low confidence. \\
+\end{longtable}}

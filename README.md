@@ -18,7 +18,7 @@ stage.
 | [`2026/allrounders/`](2026/allrounders/) | Identifying All-Rounders in Cricket | Fourie (2026), under review at the *Journal of Sports Analytics* |
 | [`2026/biplots/`](2026/biplots/) | Biplots for Historical Household Data: Evidence from Cape Tax Records | Fourie, Lubbe, Nienkemper-Swanepoel & von Fintel (2026), *Historical Methods* (revise and resubmit) |
 | [`2026/capecolonyprices/`](2026/capecolonyprices/) | Inflation in the long eighteenth-century Cape Colony | Fourie (2026), submitted to *Studies in Economics and Econometrics* |
-| [`2026/dismal-science-south-africa/`](2026/dismal-science-south-africa/) | The Dismal State of the Dismal Science in South Africa | Fourie (2026), submitted to the *South African Journal of Economics* |
+| [`2026/dismal-science-south-africa/`](2026/dismal-science-south-africa/) | The Dismal State of the Dismal Science in South Africa | Fourie (2026), [accepted](https://doi.org/10.1111/saje.70050) by the *South African Journal of Economics* |
 | [`2026/econpolicymakers/`](2026/econpolicymakers/) | Economics for policymakers: How AI can strengthen policymaking in South Africa | Fourie & Welker (2026), submitted to *Development Southern Africa* |
 | [`2026/ferrara_comment/`](2026/ferrara_comment/) | Large language models and economic history: A comment on Ferrara (2026) | Fourie (2026), *Explorations in Economic History* (forthcoming) |
 | [`2026/follow-on/`](2026/follow-on/) | Do Cricket Captains Maximise Winning? Evidence from 125 Years of the Follow-On Rule | Fourie (2026), working paper |

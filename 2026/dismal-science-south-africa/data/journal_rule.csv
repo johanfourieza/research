@@ -1,0 +1,126 @@
+raw_rank,journal,include,exclusion_reason,filtered_rank,set_top30,set_top50,dev_panel,dev_group,in_v8_19,set_top30_headline,coverage,coverage_eligible
+1,The Quarterly Journal of Economics,TRUE,,1,TRUE,TRUE,FALSE,,TRUE,TRUE,0.8892265193370166,TRUE
+2,Journal of Political Economy,TRUE,,2,TRUE,TRUE,FALSE,,TRUE,TRUE,0.6802631578947368,TRUE
+3,Econometrica,TRUE,,3,TRUE,TRUE,FALSE,,TRUE,TRUE,0.6943337760070828,TRUE
+4,The Review of Economic Studies,TRUE,,4,TRUE,TRUE,FALSE,,TRUE,TRUE,0.9173533688802714,TRUE
+5,Brookings Papers on Economic Activity,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+6,Journal of Economic Literature,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+7,Journal of Finance,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+8,Annual Review of Economics,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+9,American Economic Review,TRUE,,5,TRUE,TRUE,FALSE,,TRUE,TRUE,0.8271554091158704,TRUE
+10,American Economic Review: Insights,TRUE,,6,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9848714069591528,TRUE
+11,American Economic Journal: Economic Policy,TRUE,,7,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9840534979423868,TRUE
+12,Journal of Monetary Economics,TRUE,,8,TRUE,TRUE,FALSE,,TRUE,TRUE,0.9895266868076537,TRUE
+13,The Review of Economics and Statistics,TRUE,,9,TRUE,TRUE,FALSE,,TRUE,TRUE,0.7820355610055181,TRUE
+14,The Review of Financial Studies,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+15,Journal of the European Economic Association,TRUE,,10,TRUE,TRUE,FALSE,,TRUE,TRUE,0.914277439907327,TRUE
+16,Journal of Labor Economics,TRUE,,11,TRUE,TRUE,FALSE,,TRUE,TRUE,0.7454128440366973,TRUE
+17,American Economic Journal: Macroeconomics,TRUE,,12,TRUE,TRUE,FALSE,,TRUE,TRUE,0.9828358208955223,TRUE
+18,Journal of Financial Economics,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+19,Journal of Political Economy Macroeconomics,TRUE,,13,TRUE,TRUE,FALSE,,FALSE,TRUE,0.8547008547008547,TRUE
+20,Journal of Economic Growth,TRUE,,14,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9808383233532936,TRUE
+21,Economic Policy,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+22,Journal of Human Resources,TRUE,,15,TRUE,FALSE,FALSE,,TRUE,FALSE,0.5706591433700949,FALSE
+23,Journal of Economic Perspectives,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+24,The Economic Journal,TRUE,,16,TRUE,TRUE,FALSE,,TRUE,TRUE,0.7959119165525235,TRUE
+25,American Economic Journal: Applied Economics,TRUE,,17,TRUE,TRUE,FALSE,,TRUE,TRUE,0.9666276346604216,TRUE
+26,Journal of International Economics,TRUE,,18,TRUE,TRUE,FALSE,,TRUE,TRUE,0.972978116079924,TRUE
+27,Journal of Public Economics,TRUE,,19,TRUE,TRUE,FALSE,,TRUE,TRUE,0.981988936060723,TRUE
+28,IMF Economic Review,TRUE,,20,TRUE,TRUE,FALSE,,FALSE,TRUE,0.8650717703349282,TRUE
+29,Quantitative Economics,TRUE,,21,TRUE,TRUE,FALSE,,FALSE,TRUE,0.978984238178634,TRUE
+30,Review of Economic Dynamics,TRUE,,22,TRUE,TRUE,FALSE,,FALSE,TRUE,0.982066609735269,TRUE
+31,BIS Quarterly Review,FALSE,Non-research or central-bank review/software series,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+32,Journal of Financial Intermediation,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+33,International Journal of Central Banking,TRUE,,23,TRUE,FALSE,FALSE,,FALSE,FALSE,0.12666666666666668,FALSE
+34,Journal of Econometrics,TRUE,,24,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9891537910569936,TRUE
+35,Annual Review of Financial Economics,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+36,Journal of Urban Economics,TRUE,,25,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9871056241426612,TRUE
+37,Journal of Development Economics,TRUE,,26,TRUE,TRUE,TRUE,dev_economics,TRUE,TRUE,0.9803836722919372,TRUE
+38,The World Bank Research Observer,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+39,RAND Journal of Economics,TRUE,,27,TRUE,TRUE,FALSE,,TRUE,TRUE,0.7619647355163728,TRUE
+40,Journal of Business & Economic Statistics,TRUE,,28,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9508406043839116,TRUE
+41,Review of Finance,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+42,"Journal of Money, Credit and Banking",TRUE,,29,TRUE,FALSE,FALSE,,FALSE,FALSE,0.517905102954342,FALSE
+43,Journal of Applied Econometrics,TRUE,,30,TRUE,TRUE,FALSE,,FALSE,TRUE,0.9896543022962402,TRUE
+44,The Review of Corporate Finance Studies,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+45,European Economic Review,TRUE,,31,FALSE,TRUE,FALSE,,FALSE,TRUE,0.9859530996052938,TRUE
+46,Journal of the Association of Environmental and Resource Economists,TRUE,,32,FALSE,FALSE,FALSE,,FALSE,FALSE,0.30319634703196346,FALSE
+47,International Economic Review,TRUE,,33,FALSE,TRUE,FALSE,,FALSE,TRUE,0.8012535910159311,TRUE
+48,The Econometrics Journal,TRUE,,34,FALSE,TRUE,FALSE,,FALSE,TRUE,0.984341637010676,TRUE
+49,Economica,TRUE,,35,FALSE,TRUE,FALSE,,FALSE,FALSE,0.7465618860510805,TRUE
+50,Journal of Health Economics,TRUE,,36,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9956270771383592,TRUE
+51,Theoretical Economics,TRUE,,37,FALSE,TRUE,FALSE,,FALSE,FALSE,0.994823123382226,TRUE
+52,Experimental Economics,TRUE,,38,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9905829596412556,TRUE
+53,Labour Economics,TRUE,,39,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9882404181184667,TRUE
+54,Journal of Accounting Research,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+55,Journal of Financial and Quantitative Analysis,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+56,AEA Papers and Proceedings,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+57,Journal of Environmental Economics and Management,TRUE,,40,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9918424194190212,TRUE
+58,Journal of Economic Theory,TRUE,,41,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9837206066508974,TRUE
+59,Journal of Accounting and Economics,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+60,Review of Environmental Economics and Policy,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+61,Stata Journal,FALSE,Non-research or central-bank review/software series,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+62,The World Bank Economic Review,TRUE,,42,FALSE,FALSE,FALSE,,FALSE,FALSE,0.7414082145850797,FALSE
+63,Journal of Economic Surveys,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+64,Economic Policy Review,FALSE,Non-research or central-bank review/software series,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+65,American Journal of Political Science,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+66,Journal of Population Economics,TRUE,,43,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9946702198534312,TRUE
+67,Journal of Economic Dynamics and Control,TRUE,,44,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9904324531190204,TRUE
+68,American Journal of Health Economics,TRUE,,45,FALSE,FALSE,FALSE,,FALSE,FALSE,0.5817555938037866,FALSE
+69,Scandinavian Journal of Economics,TRUE,,46,FALSE,TRUE,FALSE,,FALSE,FALSE,0.8190972222222223,TRUE
+70,Annual Review of Resource Economics,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+71,Critical Finance Review,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+72,Journal of Financial Stability,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+73,Journal of Law and Economics,TRUE,,47,FALSE,TRUE,FALSE,,FALSE,FALSE,0.849624060150376,TRUE
+74,Journal of Political Economy Microeconomics,TRUE,,48,FALSE,TRUE,FALSE,,FALSE,FALSE,0.8297872340425532,TRUE
+75,The Review of Asset Pricing Studies,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+76,Journal of International Money and Finance,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+77,Journal of Human Capital,TRUE,,49,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9662379421221864,TRUE
+78,Journal of Economic Geography,TRUE,,50,FALSE,TRUE,FALSE,,FALSE,FALSE,0.9302532207907596,TRUE
+79,Oxford Bulletin of Economics and Statistics,TRUE,,51,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+80,Management Science,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+81,Journal of the Economic Science Association,TRUE,,52,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+82,Journal of Comparative Economics,TRUE,,53,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+83,IZA Journal of Labor Economics,TRUE,,54,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+84,Economics of Education Review,TRUE,,55,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+85,Explorations in Economic History,TRUE,,56,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+86,Econometric Theory,TRUE,,57,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+87,Journal of Risk and Uncertainty,TRUE,,58,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+88,Demography,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+89,The Journal of Economic History,TRUE,,59,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+90,Economic Bulletin Articles,FALSE,Non-research or central-bank review/software series,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+91,Journal of Banking & Finance,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+92,Journal of Corporate Finance,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+93,The Journal of Economic Inequality,TRUE,,60,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+94,Canadian Journal of Economics/Revue canadienne d'économique,TRUE,,61,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+95,American Political Science Review,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+96,Fiscal Studies,TRUE,,62,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+97,Oxford Review of Economic Policy,FALSE,"Survey, invited, proceedings or policy-panel outlet",,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+98,Economic Inquiry,TRUE,,63,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+99,Review of Income and Wealth,TRUE,,64,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+100,Journal of Policy Analysis and Management,TRUE,,65,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+101,ILR Review,TRUE,,66,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+102,Journal of Econometric Methods,TRUE,,67,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+103,Journal of Economic Behavior & Organization,TRUE,,68,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+104,Strategic Management Journal,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+105,American Economic Journal: Microeconomics,TRUE,,69,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+106,Journal of Economics & Management Strategy,TRUE,,70,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+107,"The Journal of Law, Economics, and Organization",TRUE,,71,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+108,Industrial Relations: A Journal of Economy and Society,TRUE,,72,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+109,Political Analysis,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+110,Journal of Business Venturing,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+111,"Journal of Law, Finance, and Accounting",FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+112,Journal of Macroeconomics,TRUE,,73,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+113,Games and Economic Behavior,TRUE,,74,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+114,Regional Science and Urban Economics,TRUE,,75,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+115,National Tax Journal,TRUE,,76,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+116,European Journal of Political Economy,TRUE,,77,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+117,Review of Accounting Studies,FALSE,Finance or accounting journal,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+118,Financial Stability Review,FALSE,Non-research or central-bank review/software series,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+119,IZA Journal of Labor Policy,TRUE,,78,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+120,Research Policy,FALSE,Primary discipline outside economics,,FALSE,FALSE,FALSE,,FALSE,FALSE,,
+138,Economic Development and Cultural Change,TRUE,,,FALSE,FALSE,TRUE,dev_economics,FALSE,FALSE,0.7981273408239701,TRUE
+159,World Development,TRUE,,,FALSE,FALSE,TRUE,dev_studies,TRUE,FALSE,0.9914572242169122,TRUE
+223,Journal of African Economies,TRUE,,,FALSE,FALSE,TRUE,dev_studies,TRUE,FALSE,0.8470530930345835,TRUE
+250,Journal of Development Studies,TRUE,,,FALSE,FALSE,TRUE,dev_studies,FALSE,FALSE,0.9351633546648704,TRUE
+378,Review of Development Economics,TRUE,,,FALSE,FALSE,TRUE,dev_economics,FALSE,FALSE,0.9895511754927572,TRUE
