@@ -95,7 +95,8 @@ not publish them.
 - **Johan Fourie**, LEAP, Department of Economics, Stellenbosch University
   (johanf@sun.ac.za)
 - **Sugnet Lubbe**, MuViSU, Department of Statistics and Actuarial Science,
-  Stellenbosch University
+  Stellenbosch University; National Institute for Theoretical and
+  Computational Sciences (NITheCS)
 - **Johané Nienkemper-Swanepoel**, MuViSU, Department of Statistics and
   Actuarial Science, Stellenbosch University
 - **Dieter von Fintel**, LEAP, Department of Economics, Stellenbosch University
