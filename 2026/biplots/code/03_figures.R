@@ -234,7 +234,10 @@ write_tex_table(cs,"cluster_search")
 bs<-tables$boot_angles
 write_tex_table(data.frame(Variable=nice(bs$variable),Reference=bs$angle_reference,`Aligned lower`=bs$aligned_lower,`Aligned upper`=bs$aligned_upper,check.names=FALSE),"boot_angles")
 nl<-tables$nonlinear
-write_tex_table(data.frame(Method=nl$method,Parameter=nl$parameter,Seed=nl$seed,`Neighbour overlap`=nl$neighbor_overlap,`Profile RMSE`=nl$profile_rmse,check.names=FALSE),"nonlinear")
+# Seeds, years and decades are labels, not quantities: pass them as text so
+# they print without thousands separators (20260914, not 20,260,914), and keep
+# the column alignment the tables had before.
+write_tex_table(data.frame(Method=nl$method,Parameter=nl$parameter,Seed=as.character(nl$seed),`Neighbour overlap`=nl$neighbor_overlap,`Profile RMSE`=nl$profile_rmse,check.names=FALSE),"nonlinear","lrrrr")
 vf<-tables$variable_fit; vf<-vf[vf$specification=="D",,drop=FALSE]
 write_tex_table(data.frame(Variable=nice(vf$variable),`PC1 (%)`=100*vf$predictivity_PC1,`PC2 (%)`=100*vf$predictivity_PC2,`Two PCs (%)`=100*vf$predictivity_2D,RMSE=vf$reconstruction_rmse,check.names=FALSE),"variable_fit")
 zp<-tables$zero_positive
@@ -256,9 +259,9 @@ write_tex_table(data.frame(`First quantity`=nice(co$variable1),`Second quantity`
 tm<-tables$temporal_fit
 write_tex_table(data.frame(Decade=tm$period,Records=tm$n,Households=tm$households,`Fixed fit (%)`=100*tm$fit_fixed_2D,`Separate fit (%)`=100*tm$fit_separate_2D,`Maximum angle`=tm$max_angle,check.names=FALSE),"temporal_fit")
 hs<-hull_sensitivity
-write_tex_table(data.frame(Decade=hs$decade,N=hs$full_n,`Sample N`=hs$sample_n,`Full hull`=hs$full_hull_area,`Sample hull`=hs$sample_hull_area,`Full central`=hs$full_central90_area,`Sample central`=hs$sample_central90_area,check.names=FALSE),"temporal_hull_sensitivity")
-coverage<-do.call(rbind,lapply(names(results$pca),function(nm) {m<-results$pca[[nm]];data.frame(Sample=nm,Variables=length(m$variables),Records=nrow(m$data),First=min(m$data$year),Last=max(m$data$year),`Observed years`=length(unique(m$data$year)),check.names=FALSE)}))
-write_tex_table(coverage,"coverage")
+write_tex_table(data.frame(Decade=as.character(hs$decade),N=hs$full_n,`Sample N`=hs$sample_n,`Full hull`=hs$full_hull_area,`Sample hull`=hs$sample_hull_area,`Full central`=hs$full_central90_area,`Sample central`=hs$sample_central90_area,check.names=FALSE),"temporal_hull_sensitivity","rrrrrrr")
+coverage<-do.call(rbind,lapply(names(results$pca),function(nm) {m<-results$pca[[nm]];data.frame(Sample=nm,Variables=length(m$variables),Records=nrow(m$data),First=as.character(min(m$data$year)),Last=as.character(max(m$data$year)),`Observed years`=length(unique(m$data$year)),check.names=FALSE)}))
+write_tex_table(coverage,"coverage","lrrrrr")
 ct<-tables$colony_districts
 write_tex_table(data.frame(District=ct$district,N=ct$n,Year=ifelse(ct$year_min==ct$year_max,as.character(ct$year_min),paste0(ct$year_min,"-",ct$year_max)),`Mean PC1`=ct$PC1_mean,`SD PC1`=ct$PC1_sd,`Mean PC2`=ct$PC2_mean,`SD PC2`=ct$PC2_sd,check.names=FALSE),"colony_districts")
 cw<-tables$colony_within_district

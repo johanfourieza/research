@@ -1,8 +1,15 @@
 # Biplots for Historical Household Data: Evidence from Cape Tax Records
 
-Replication code and aggregate results for Fourie, Lubbe, Nienkemper-Swanepoel
-and von Fintel (2026), circulated as a LEAP working paper and under review at
-*Historical Methods: A Journal of Quantitative and Interdisciplinary History*.
+Code and aggregate results for:
+
+> Fourie, Johan, Sugnet Lubbe, Johané Nienkemper-Swanepoel, and Dieter von
+> Fintel. 2026. "Biplots for historical household data: Evidence from Cape tax
+> records." *Historical Methods: A Journal of Quantitative and
+> Interdisciplinary History*, forthcoming.
+> https://doi.org/10.1080/01615440.2026.2776067
+
+The article has been accepted and is in production. The DOI will work once it
+is published online.
 
 ## Overview
 
@@ -20,29 +27,49 @@ test whether the picture can be trusted.
 
 **We are not permitted to redistribute the underlying transcriptions.** The
 raw tax-census files, household links and household-level extracts are held by
-their custodians and require permission to access. This release therefore
-contains:
+their custodians, and access requires their permission. This release contains:
 
-1. **All analysis code** (`code/`): the complete pipeline from the raw
-   transcriptions to every table, figure and number in the paper.
-2. **Aggregate results** (`data/results/`): every summary table the pipeline
-   produces, as CSV. Files that contain record references or source-cell text
-   are withheld.
+1. **Analysis code** (`code/`): the pipeline from the raw transcriptions to
+   the tables, figures and numbers in the paper.
+2. **Aggregate results** (`data/results/`): the summary tables the pipeline
+   produces, as CSV.
 3. **Figures** (`docs/figures/`) in PDF and 300 dpi PNG.
-4. **Documentation** (`CODEBOOK.md`, `docs/`): variable definitions, the
-   SHA-256 hashes of the required input files, and the R package versions used.
+4. **Documentation** (`CODEBOOK.md`, `docs/`): variable definitions, SHA-256
+   hashes of the two required input files, and R package versions.
 
-The aggregate results contain the numbers behind every table and figure in
-the paper. Regenerating them requires authorised access to the source files
-listed in `docs/input_manifest.csv`.
+The CSV files hold the numbers behind the tables, with these exceptions:
+
+- **Table A5** (the worked calibration example) comes from one household's
+  return, so its file is withheld.
+- **The points in Figures 2, 4, A1, A2 and A3** are household-level scores.
+  The figures are included; the scores are not available as data.
+- Files that contain record references or source-cell text are withheld.
+
+## Which file is which figure
+
+The file names follow an earlier order, so some numbers differ from the paper.
+
+| Figure in the paper | File in `docs/figures/` |
+|---|---|
+| Figure 1 | `fig1_availability` |
+| Figure 2 | `fig2_D_biplot` |
+| Figure 3 | `fig4_transformations` |
+| Figure 4 | `fig3_temporal` |
+| Figure 5 | `fig5_distribution` |
+| Figure A1 | `figA1_colony_biplot` |
+| Figure A2 | `figA3_nonlinear` |
+| Figure A3 | `figA2_cva` |
 
 ## Reproducing the analysis
 
-1. Obtain the source files `stellenbosch_temp.csv` and `1825 series.xlsx` from
-   their custodians and place them in `data/raw/`. The SHA-256 hashes in
-   `docs/input_manifest.csv` identify the exact files used.
-2. Install R and the package versions listed in
-   `docs/dependency_manifest.csv`.
+This requires authorised access to the transcriptions.
+
+1. Obtain `stellenbosch_temp.csv` and `1825 series.xlsx` from their custodians
+   and place them in `data/raw/`. The hashes in `docs/input_manifest.csv`
+   identify the exact versions used.
+2. Install R and the packages named near the top of `code/00_run.R`.
+   `docs/dependency_manifest.csv` records the versions installed on the
+   authors' computer; it also lists packages that this project does not use.
 3. From this folder, run:
 
 ```
@@ -50,21 +77,25 @@ Rscript code/00_run.R --verify --analysis-only
 ```
 
 This runs `01_clean.R`, `02_analysis.R` and `03_figures.R` twice in fresh
-processes and checks that the outputs are identical. Random seeds are fixed in
-the scripts.
+processes and checks that all CSV and RDS outputs agree to within 1e-8. Omit
+`--verify` to run the pipeline once. Random seeds are fixed in the scripts.
+Results are written to `output/`.
 
-## Citation
+Keep the `--analysis-only` option: without it, the runner also tries to build
+the manuscript, which is not part of this release. Where the scripts mention
+`HM_revision`, they mean this folder. `00_explore.R` is an exploratory script
+and is not needed for the results.
 
-> Fourie, Johan, Sugnet Lubbe, Johané Nienkemper-Swanepoel, and Dieter von
-> Fintel. 2026. "Biplots for historical household data: Evidence from Cape tax
-> records." Working Paper, Department of Economics, Stellenbosch University.
+The pipeline writes household-level files to `data/analysis/` and `output/`.
+The `.gitignore` in this folder keeps them out of version control. Please do
+not publish them.
 
-## Principal investigators
+## Authors
 
 - **Johan Fourie**, LEAP, Department of Economics, Stellenbosch University
   (johanf@sun.ac.za)
 - **Sugnet Lubbe**, MuViSU, Department of Statistics and Actuarial Science,
-  Stellenbosch University; NITheCS
+  Stellenbosch University
 - **Johané Nienkemper-Swanepoel**, MuViSU, Department of Statistics and
   Actuarial Science, Stellenbosch University
 - **Dieter von Fintel**, LEAP, Department of Economics, Stellenbosch University

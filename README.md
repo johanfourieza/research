@@ -16,7 +16,7 @@ stage.
 |---|---|---|
 | [`2026/1713smallpox/`](2026/1713smallpox/) | A Disease Never Seen Here: Measuring the Severity of the 1713 Smallpox Epidemic at the Cape | Fourie (2026), submitted to *The History of the Family* |
 | [`2026/allrounders/`](2026/allrounders/) | Identifying All-Rounders in Cricket | Fourie (2026), under review at the *Journal of Sports Analytics* |
-| [`2026/biplots/`](2026/biplots/) | Biplots for Historical Household Data: Evidence from Cape Tax Records | Fourie, Lubbe, Nienkemper-Swanepoel & von Fintel (2026), *Historical Methods* (revise and resubmit) |
+| [`2026/biplots/`](2026/biplots/) | Biplots for Historical Household Data: Evidence from Cape Tax Records | Fourie, Lubbe, Nienkemper-Swanepoel & von Fintel (2026), *Historical Methods*, forthcoming ([DOI](https://doi.org/10.1080/01615440.2026.2776067)) |
 | [`2026/capecolonyprices/`](2026/capecolonyprices/) | Inflation in the long eighteenth-century Cape Colony | Fourie (2026), submitted to *Studies in Economics and Econometrics* |
 | [`2026/dismal-science-south-africa/`](2026/dismal-science-south-africa/) | The Dismal State of the Dismal Science in South Africa | Fourie (2026), [accepted](https://doi.org/10.1111/saje.70050) by the *South African Journal of Economics* |
 | [`2026/econpolicymakers/`](2026/econpolicymakers/) | Economics for policymakers: How AI can strengthen policymaking in South Africa | Fourie & Welker (2026), submitted to *Development Southern Africa* |

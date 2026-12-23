@@ -1,0 +1,9 @@
+# Restricted inputs and household-level outputs must never be committed.
+data/raw/
+data/linked/
+data/analysis/
+# Files created by running the pipeline.
+output/
+docs/execution/
+.build/
+library/

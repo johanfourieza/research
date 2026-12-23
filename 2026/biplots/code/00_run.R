@@ -8,9 +8,13 @@ root<-normalizePath(file.path(dirname(script),".."),winslash="/");setwd(root)
 editing_source<-"paper/manuscript.md"
 active_source<-"paper/manuscript.tex"
 markdown_layout<-"paper/manuscript_layout.tex"
-source("code/manuscript_markdown.R")
-render_manuscript_markdown(editing_source,markdown_layout,active_source)
-stopifnot(file.exists(active_source))
+# An --analysis-only run needs neither the manuscript nor Pandoc, so it also
+# works from the public package, which does not include the manuscript.
+if(!"--analysis-only"%in%args) {
+  source("code/manuscript_markdown.R")
+  render_manuscript_markdown(editing_source,markdown_layout,active_source)
+  stopifnot(file.exists(active_source))
+}
 # The frozen resubmission is the baseline for the marked copy of the next
 # round, so a reviewer sees only what changed since the version they read.
 submitted_dir<-file.path(root,"../archive/2026-09_HM_resubmission_R2/source")
